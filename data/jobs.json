@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-11-28T08:36:43+00:00",
+  "generated_at": "2026-11-28T18:00:56+00:00",
   "date": "2026-11-28",
   "recency_days": 365,
   "companies_total": 191,
-  "companies_scanned_ok": 93,
+  "companies_scanned_ok": 87,
   "companies_failed": [
    "AIG",
    "Abbott",
@@ -24,6 +24,7 @@
    "CrowdStrike",
    "DBS Bank",
    "Deutsche Bank",
+   "Dow",
    "Ecolab",
    "Equinix",
    "FIS",
@@ -37,7 +38,9 @@
    "M&G",
    "MSD (Merck & Co.)",
    "Maersk",
+   "Marsh McLennan",
    "Marvell",
+   "Mastercard",
    "Medline",
    "Michelin",
    "Mondelez",
@@ -45,12 +48,15 @@
    "Novartis",
    "Nvidia",
    "P&G",
+   "Pfizer",
    "Philips",
+   "Priceline (Booking Holdings)",
    "Red Hat",
    "Rockwell Automation",
    "S&P Global",
    "Salesforce",
    "Sandvik",
+   "TIAA",
    "Telstra",
    "Thermo Fisher Scientific",
    "VMware (Broadcom)",
@@ -111,15 +117,17 @@
    "Citi",
    "Fiserv",
    "Maersk",
+   "Mastercard",
    "Mondelez",
    "Nvidia",
-   "P&G"
+   "P&G",
+   "Priceline (Booking Holdings)"
   ],
-  "jobs": 163,
-  "companies_with_jobs": 50,
+  "jobs": 160,
+  "companies_with_jobs": 49,
   "uncertain": 15,
-  "fresh": 0,
-  "linkedin": "45 of 101 companies checked in the last 24 h; not checked in 24 h: Johnson & Johnson, P&G, Barclays, Allstate, Maersk, Thermo Fisher Scientific, Mondelez, Baker Hughes and 48 more (this scan: searched 6 companies)",
+  "fresh": 3,
+  "linkedin": "38 of 107 companies checked in the last 24 h; not checked in 24 h: PhonePe, Nvidia, bp, BNP Paribas, Tesla, Johnson & Johnson, FedEx, UBS and 61 more (this scan: stopped after 0 of 6 companies: LinkedIn answered 429)",
   "companies_checked_on_linkedin": [
    "AIG",
    "Abbott",
@@ -146,6 +154,7 @@
    "CrowdStrike",
    "DBS Bank",
    "Deutsche Bank",
+   "Dow",
    "Dream Sports",
    "Ecolab",
    "Equinix",
@@ -168,7 +177,9 @@
    "M&G",
    "MSD (Merck & Co.)",
    "Maersk",
+   "Marsh McLennan",
    "Marvell",
+   "Mastercard",
    "Media.net",
    "Medline",
    "Michelin",
@@ -181,8 +192,10 @@
    "Nvidia",
    "Nykaa",
    "P&G",
+   "Pfizer",
    "Philips",
    "PhonePe",
+   "Priceline (Booking Holdings)",
    "RBL Bank",
    "Red Hat",
    "Rockwell Automation",
@@ -192,6 +205,7 @@
    "Sandvik",
    "Sciative",
    "Société Générale",
+   "TIAA",
    "TeamViewer",
    "Telstra",
    "Tesla",
@@ -209,10 +223,10 @@
    "Workday",
    "bp"
   ],
-  "linkedin_crosscheck": "22 of 90 scanned companies cross-checked on LinkedIn in the last 4 days; 4 roles the careers sites missed",
-  "missed_by_site": 5,
+  "linkedin_crosscheck": "16 of 84 scanned companies cross-checked on LinkedIn in the last 4 days; 3 roles the careers sites missed",
+  "missed_by_site": 4,
   "scanner_alerts": [],
-  "rejected": 436
+  "rejected": 423
  },
  "jobs": [
   {
@@ -231,6 +245,24 @@
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
+  },
+  {
+   "company": "Amazon",
+   "title": "Data Engineer I, CMT",
+   "location": "Bengaluru, Karnataka, India",
+   "location_tags": [
+    "Remote"
+   ],
+   "posted": "2026-11-26",
+   "days_ago": 2,
+   "url": "https://in.linkedin.com/jobs/view/data-engineer-i-cmt-at-amazon-4495544446",
+   "source": "linkedin",
+   "match": "title",
+   "flags": [],
+   "crosscheck": true,
+   "fresh": true,
+   "first_seen": "2026-11-28",
+   "new": true
   },
   {
    "company": "Amazon",
@@ -262,24 +294,6 @@
    "posted": "2026-11-10",
    "days_ago": 18,
    "url": "https://in.linkedin.com/jobs/view/data-engineer-i-at-amazon-4481247187",
-   "source": "linkedin",
-   "match": "title",
-   "flags": [],
-   "crosscheck": true,
-   "fresh": false,
-   "first_seen": "2026-11-13",
-   "new": false
-  },
-  {
-   "company": "Amazon",
-   "title": "Data Engineer I, SPIV Data Engineering",
-   "location": "Bengaluru, Karnataka, India",
-   "location_tags": [
-    "Remote"
-   ],
-   "posted": "2026-11-05",
-   "days_ago": 23,
-   "url": "https://in.linkedin.com/jobs/view/data-engineer-i-spiv-data-engineering-at-amazon-4487761167",
    "source": "linkedin",
    "match": "title",
    "flags": [],
@@ -460,23 +474,6 @@
   },
   {
    "company": "Barclays",
-   "title": "Consumer Risk Data Engineer VP",
-   "location": "Pune Division, Maharashtra, India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": "2026-11-24",
-   "days_ago": 4,
-   "url": "https://in.linkedin.com/jobs/view/consumer-risk-data-engineer-vp-at-barclays-4493022929",
-   "source": "linkedin",
-   "match": "title",
-   "flags": [],
-   "fresh": false,
-   "first_seen": "2026-11-25",
-   "new": false
-  },
-  {
-   "company": "Barclays",
    "title": "Data Engineer",
    "location": "Pune Division, Maharashtra, India",
    "location_tags": [
@@ -545,6 +542,23 @@
   },
   {
    "company": "Barclays",
+   "title": "Senior Abinitio + Big data Dev",
+   "location": "Pune Division, Maharashtra, India",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-10-29",
+   "days_ago": 30,
+   "url": "https://in.linkedin.com/jobs/view/senior-abinitio-%2B-big-data-dev-at-barclays-4482217211",
+   "source": "linkedin",
+   "match": "title",
+   "flags": [],
+   "fresh": true,
+   "first_seen": "2026-11-28",
+   "new": true
+  },
+  {
+   "company": "Barclays",
    "title": "Data Engineer",
    "location": "Pune Division, Maharashtra, India",
    "location_tags": [
@@ -579,37 +593,20 @@
   },
   {
    "company": "Barclays",
-   "title": "Data Engineer",
+   "title": "Cloud Data Engineer",
    "location": "Pune Division, Maharashtra, India",
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-10-06",
-   "days_ago": 53,
-   "url": "https://in.linkedin.com/jobs/view/data-engineer-at-barclays-4473687634",
+   "posted": "2026-08-20",
+   "days_ago": 100,
+   "url": "https://in.linkedin.com/jobs/view/cloud-data-engineer-at-barclays-4453846020",
    "source": "linkedin",
    "match": "title",
    "flags": [],
-   "fresh": false,
-   "first_seen": "2026-11-16",
-   "new": false
-  },
-  {
-   "company": "Barclays",
-   "title": "Data Engineer-VP",
-   "location": "Pune Division, Maharashtra, India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": "2026-10-01",
-   "days_ago": 58,
-   "url": "https://in.linkedin.com/jobs/view/data-engineer-vp-at-barclays-4472627956",
-   "source": "linkedin",
-   "match": "title",
-   "flags": [],
-   "fresh": false,
-   "first_seen": "2026-11-16",
-   "new": false
+   "fresh": true,
+   "first_seen": "2026-11-28",
+   "new": true
   },
   {
    "company": "BlackRock",
@@ -711,24 +708,6 @@
    "flags": [],
    "fresh": false,
    "first_seen": "2026-11-14",
-   "new": false
-  },
-  {
-   "company": "Bloomberg",
-   "title": "Senior Software Engineer - Data License Analytics, Pune",
-   "location": "Pune Division, Maharashtra, India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": "2026-11-23",
-   "days_ago": 5,
-   "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-data-license-analytics-pune-at-bloomberg-4492605434",
-   "source": "linkedin",
-   "match": "title",
-   "flags": [],
-   "crosscheck": true,
-   "fresh": false,
-   "first_seen": "2026-11-25",
    "new": false
   },
   {
@@ -1780,23 +1759,6 @@
   },
   {
    "company": "FedEx",
-   "title": "Data Engineer-Senior II-11",
-   "location": "Chennai, Tamil Nadu, India",
-   "location_tags": [
-    "Remote"
-   ],
-   "posted": "2026-11-11",
-   "days_ago": 17,
-   "url": "https://in.linkedin.com/jobs/view/data-engineer-senior-ii-11-at-fedex-4408784121",
-   "source": "linkedin",
-   "match": "title",
-   "flags": [],
-   "fresh": false,
-   "first_seen": "2026-11-17",
-   "new": false
-  },
-  {
-   "company": "FedEx",
    "title": "Data Engineer-Senior II-12",
    "location": "Chennai, Tamil Nadu, India",
    "location_tags": [
@@ -2320,6 +2282,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-11-28T08:36:43+00:00",
    "fresh": false,
    "first_seen": "2026-10-30",
    "new": false
@@ -2339,6 +2302,7 @@
    "flags": [
     "title borderline"
    ],
+   "carried_from": "2026-11-28T08:36:43+00:00",
    "fresh": false,
    "first_seen": "2026-10-29",
    "new": false
@@ -2358,6 +2322,7 @@
    "flags": [
     "title borderline"
    ],
+   "carried_from": "2026-11-28T08:36:43+00:00",
    "fresh": false,
    "first_seen": "2026-10-29",
    "new": false
@@ -2375,6 +2340,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-11-28T08:36:43+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -2392,6 +2358,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-11-28T08:36:43+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -2409,6 +2376,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-11-28T08:36:43+00:00",
    "fresh": false,
    "first_seen": "2026-11-27",
    "new": true
@@ -2807,6 +2775,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-11-28T08:36:43+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -2824,6 +2793,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-11-28T08:36:43+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -3060,8 +3030,8 @@
     "Pune",
     "Remote"
    ],
-   "posted": "2026-11-06",
-   "days_ago": 22,
+   "posted": "2026-11-27",
+   "days_ago": 1,
    "url": "https://in.linkedin.com/jobs/view/senior-data-engineer-%E2%80%93-microsoft-fabric-data-integration-pune-chennai-at-wolters-kluwer-4443133794",
    "source": "linkedin",
    "match": "title",
