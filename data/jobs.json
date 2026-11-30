@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-11-30T00:47:54+00:00",
+  "generated_at": "2026-11-30T09:11:13+00:00",
   "date": "2026-11-30",
   "recency_days": 365,
   "companies_total": 191,
-  "companies_scanned_ok": 91,
+  "companies_scanned_ok": 88,
   "companies_failed": [
    "AIG",
    "Abbott",
@@ -24,12 +24,14 @@
    "CrowdStrike",
    "DBS Bank",
    "Deutsche Bank",
+   "Dow",
    "Ecolab",
    "Equinix",
    "FIS",
    "Fiserv",
    "General Mills",
    "Hitachi (Vantara, Payment Services)",
+   "Johnson & Johnson",
    "Johnson Controls",
    "KONE",
    "LSEG",
@@ -38,11 +40,13 @@
    "Maersk",
    "Marsh McLennan",
    "Marvell",
+   "Mastercard",
    "Medline",
    "Michelin",
    "Mondelez",
    "Northern Trust",
    "Novartis",
+   "Nvidia",
    "P&G",
    "Pfizer",
    "Philips",
@@ -58,8 +62,7 @@
    "VMware (Broadcom)",
    "Voya",
    "Wolters Kluwer",
-   "Workday",
-   "bp"
+   "Workday"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -112,14 +115,15 @@
   "companies_carried": [
    "Cisco",
    "Citi",
-   "P&G",
-   "Priceline (Booking Holdings)"
+   "Mastercard",
+   "Nvidia",
+   "P&G"
   ],
-  "jobs": 154,
-  "companies_with_jobs": 48,
-  "uncertain": 17,
+  "jobs": 155,
+  "companies_with_jobs": 47,
+  "uncertain": 19,
   "fresh": 1,
-  "linkedin": "38 of 103 companies checked in the last 24 h; not checked in 24 h: PhonePe, BNP Paribas, Tesla, FedEx, UBS, P&G, Société Générale, SBI and 57 more (this scan: stopped after 1 of 6 companies: LinkedIn answered 429)",
+  "linkedin": "40 of 107 companies checked in the last 24 h; not checked in 24 h: PhonePe, Nvidia, BNP Paribas, Tesla, Johnson & Johnson, FedEx, UBS, Société Générale and 59 more (this scan: stopped after 0 of 6 companies: LinkedIn answered 429)",
   "companies_checked_on_linkedin": [
    "AIG",
    "Abbott",
@@ -145,8 +149,9 @@
    "DBS Bank",
    "Dassault Systèmes",
    "Deutsche Bank",
-   "Dream Sports",
+   "Dow",
    "Ecolab",
+   "Emirates NBD",
    "Equinix",
    "Eruditus",
    "FIS",
@@ -161,6 +166,7 @@
    "IndusInd Bank",
    "Jefferies",
    "Jio",
+   "Johnson & Johnson",
    "Johnson Controls",
    "KONE",
    "Kotak Mahindra Bank",
@@ -170,6 +176,7 @@
    "Maersk",
    "Marsh McLennan",
    "Marvell",
+   "Mastercard",
    "Medline",
    "Michelin",
    "Mitsubishi Electric India",
@@ -177,6 +184,7 @@
    "Mondelez",
    "Northern Trust",
    "Novartis",
+   "Nvidia",
    "Nykaa",
    "P&G",
    "Pfizer",
@@ -202,13 +210,12 @@
    "Voya",
    "Wolters Kluwer",
    "Workday",
-   "Yes Bank",
-   "bp"
+   "Yes Bank"
   ],
-  "linkedin_crosscheck": "28 of 88 scanned companies cross-checked on LinkedIn in the last 4 days; 4 roles the careers sites missed",
-  "missed_by_site": 4,
+  "linkedin_crosscheck": "25 of 84 scanned companies cross-checked on LinkedIn in the last 4 days; 4 roles the careers sites missed",
+  "missed_by_site": 5,
   "scanner_alerts": [],
-  "rejected": 422
+  "rejected": 411
  },
  "jobs": [
   {
@@ -405,6 +412,25 @@
   },
   {
    "company": "BMC Software",
+   "title": "Lead/Principal Product Manager - Airflow",
+   "location": "Pune, India",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-11-24",
+   "days_ago": 6,
+   "url": "https://jobs.bmc.com/Careers/JobDetail/Lead-Product-Manager-India/48874",
+   "source": "avature",
+   "match": "keyword:airflow",
+   "flags": [
+    "title borderline"
+   ],
+   "fresh": true,
+   "first_seen": "2026-11-30",
+   "new": true
+  },
+  {
+   "company": "BMC Software",
    "title": "Senior Data Engineer",
    "location": "Pune, India",
    "location_tags": [
@@ -586,7 +612,7 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-11-30",
    "new": true
   },
@@ -1345,18 +1371,19 @@
   {
    "company": "Cummins",
    "title": "Data Engineer - Senior 7 (Data Modeler)",
-   "location": "Pune, India",
+   "location": "Pune Division, Maharashtra, India",
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-09-02",
-   "days_ago": 89,
-   "url": "https://dejobs.org/pune-ind/data-engineer-senior-7-data-modeler/6F2A2A4283EA4F038A692AAA736917BA/job/",
-   "source": "jobsyn",
+   "posted": "2026-11-28",
+   "days_ago": 2,
+   "url": "https://in.linkedin.com/jobs/view/data-engineer-senior-7-data-modeler-at-cummins-india-4461308101",
+   "source": "linkedin",
    "match": "title",
    "flags": [],
+   "crosscheck": true,
    "fresh": false,
-   "first_seen": "2026-11-27",
+   "first_seen": "2026-10-25",
    "new": false
   },
   {
@@ -2075,23 +2102,6 @@
    "new": false
   },
   {
-   "company": "JPMorgan Chase",
-   "title": "Software Engineer III - React/UI, Python backend, ETL/Data Engineering",
-   "location": "Mumbai, Maharashtra, India",
-   "location_tags": [
-    "Mumbai"
-   ],
-   "posted": "2026-11-27",
-   "days_ago": 3,
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808780",
-   "source": "oracle",
-   "match": "title",
-   "flags": [],
-   "fresh": false,
-   "first_seen": "2026-11-23",
-   "new": false
-  },
-  {
    "company": "Jefferies",
    "title": "VP - Snowflake Data Engineer - Risk Technology",
    "location": "Pune Division, Maharashtra, India",
@@ -2211,6 +2221,7 @@
    "flags": [
     "title borderline"
    ],
+   "carried_from": "2026-11-30T00:47:54+00:00",
    "fresh": false,
    "first_seen": "2026-10-29",
    "new": false
@@ -2230,6 +2241,7 @@
    "flags": [
     "title borderline"
    ],
+   "carried_from": "2026-11-30T00:47:54+00:00",
    "fresh": false,
    "first_seen": "2026-10-29",
    "new": false
@@ -2247,6 +2259,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-11-30T00:47:54+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -2264,6 +2277,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-11-30T00:47:54+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -2281,6 +2295,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-11-30T00:47:54+00:00",
    "fresh": false,
    "first_seen": "2026-11-27",
    "new": false
@@ -2311,12 +2326,12 @@
    ],
    "posted": "2026-11-06",
    "days_ago": 24,
-   "url": "https://www.metlifecareers.com/en_US/ml/JobDetail/Sr-Software-Platform-Engineer-I-Data-Engineer/21474",
+   "url": "https://www.metlifecareers.com/en_US/ml/JobDetail/Senior-Data-Engineer-Databricks-Data-Modeling-Architecture/21475",
    "source": "avature",
    "match": "title",
    "flags": [],
    "fresh": false,
-   "first_seen": "2026-11-14",
+   "first_seen": "2026-11-08",
    "new": false
   },
   {
@@ -2610,6 +2625,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-11-30T00:47:54+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -2635,37 +2651,35 @@
   {
    "company": "Priceline (Booking Holdings)",
    "title": "Senior Data Engineer",
-   "location": "Mumbai",
+   "location": "Mumbai, Maharashtra, India",
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-09-30",
-   "days_ago": 61,
-   "url": "https://priceline.wd1.myworkdayjobs.com/en-US/Priceline/job/Mumbai/Senior-Data-Engineer_R5797",
-   "source": "workday",
+   "posted": "2026-11-20",
+   "days_ago": 10,
+   "url": "https://in.linkedin.com/jobs/view/senior-data-engineer-at-priceline-4467546456",
+   "source": "linkedin",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-11-28T08:36:43+00:00",
    "fresh": false,
-   "first_seen": "2026-10-24",
+   "first_seen": "2026-11-14",
    "new": false
   },
   {
    "company": "Priceline (Booking Holdings)",
    "title": "Staff Data Engineer",
-   "location": "Mumbai",
+   "location": "Mumbai, Maharashtra, India",
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-09-25",
-   "days_ago": 66,
-   "url": "https://priceline.wd1.myworkdayjobs.com/en-US/Priceline/job/Mumbai/Staff-Data-Architect_R5735",
-   "source": "workday",
+   "posted": "2026-11-19",
+   "days_ago": 11,
+   "url": "https://in.linkedin.com/jobs/view/staff-data-engineer-at-priceline-4440086642",
+   "source": "linkedin",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-11-28T08:36:43+00:00",
    "fresh": false,
-   "first_seen": "2026-10-24",
+   "first_seen": "2026-11-14",
    "new": false
   },
   {
@@ -2763,6 +2777,23 @@
    "posted": null,
    "days_ago": null,
    "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/525818",
+   "source": "avature",
+   "match": "title",
+   "flags": [
+    "multiple locations - check"
+   ],
+   "fresh": false,
+   "first_seen": "2026-10-24",
+   "new": false
+  },
+  {
+   "company": "Siemens Digital Industries Software",
+   "title": "Senior Data Engineer",
+   "location": "Multiple Locations",
+   "location_tags": [],
+   "posted": null,
+   "days_ago": null,
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/524101",
    "source": "avature",
    "match": "title",
    "flags": [
