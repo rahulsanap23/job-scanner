@@ -59,6 +59,17 @@ jobs:
           if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event.inputs.trigger }}" = "cron" ]; then gap="--min-gap"; fi
           python -m scanner.linkedin_refresh --batch "${{ github.event.inputs.batch || '8' }}" $gap
 
+      - name: Read LinkedIn job alert emails
+        # Optional: needs the GMAIL_USER and GMAIL_APP_PASSWORD secrets (docs/linkedin-alerts.md).
+        # Gmail never rate-limits this, so it runs every hour even when LinkedIn's search is blocked.
+        if: ${{ !cancelled() }}
+        continue-on-error: true
+        timeout-minutes: 5
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+        run: python -m scanner.linkedin_alerts
+
       - name: Commit the cache and descriptions
         run: |
           git config user.name "github-actions[bot]"

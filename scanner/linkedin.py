@@ -42,6 +42,7 @@ def _since(params):
         params["f_TPR"] = POSTED_WITHIN
     return params
 REMOTE_KEY = "_remote_india"  # cache entry for the general remote-India search
+ALERTS_KEY = "_email_alerts"  # cache entry for roles from LinkedIn job alert emails (scanner/linkedin_alerts.py)
 REMOTE_PAGES = 3   # 10 results a page, newest first
 CARD = re.compile(r"<li>(.*?)</li>", re.S)
 FILLER = {"india", "pvt", "private", "ltd", "limited", "inc", "llc", "plc", "corp", "corporation", "co",
@@ -155,15 +156,19 @@ def scan_remote(companies, http, pages=REMOTE_PAGES, log=print):
 
 
 def remote_jobs(cache, now):
-    """{company: [cards]} from the latest remote-India search if it is recent enough, and when it ran."""
+    """{company: [cards]} from the latest remote-India search and the job alert emails, when recent
+    enough (CACHE_DAYS), and when the newest of them was read."""
     from datetime import timedelta
-    entry = cache.get(REMOTE_KEY) or {}
-    if entry.get("checked_at", "") < (now - timedelta(days=CACHE_DAYS)).isoformat(timespec="seconds"):
-        return {}, None
-    by = {}
-    for card in entry.get("jobs") or []:
-        by.setdefault(card.get("target"), []).append(card)
-    return by, entry.get("checked_at")
+    cutoff = (now - timedelta(days=CACHE_DAYS)).isoformat(timespec="seconds")
+    by, at = {}, None
+    for key in (REMOTE_KEY, ALERTS_KEY):
+        entry = cache.get(key) or {}
+        if entry.get("checked_at", "") < cutoff:
+            continue
+        at = max(at or "", entry["checked_at"])
+        for card in entry.get("jobs") or []:
+            by.setdefault(card.get("target"), []).append(card)
+    return by, at
 
 
 def fresh_entry(cache, name, now):
@@ -175,12 +180,19 @@ def fresh_entry(cache, name, now):
     return None
 
 
+def job_id(card):
+    """LinkedIn's job number when the card links to /jobs/view/ (search and alert links differ in form)."""
+    m = re.search(r"/jobs/view/(?:[^/?]*?-)?(\d{6,})", card.get("url") or card.get("id") or "")
+    return m.group(1) if m else card.get("id")
+
+
 def add_unique(*lists):
     out, seen = [], set()
     for lst in lists:
         for card in lst or []:
-            if card.get("id") not in seen:
-                seen.add(card.get("id"))
+            k = job_id(card)
+            if k not in seen:
+                seen.add(k)
                 out.append(card)
     return out
 
@@ -292,7 +304,7 @@ def run_fallback(targets, http, cache_path, now, keep=None):
         if entry and entry.get("checked_at", "") >= cutoff:
             results[c["name"]] = entry.get("jobs") or []
             when[c["name"]] = entry["checked_at"]
-    live = {c["name"] for c in targets} | set(keep or []) | {REMOTE_KEY}  # keep cross-check results too
+    live = {c["name"] for c in targets} | set(keep or []) | {REMOTE_KEY, ALERTS_KEY}  # keep cross-check results too
     save_cache(cache_path, {k: v for k, v in cache.items() if k in live and v.get("checked_at", "") >= cutoff})
     return results, when, coverage_note(targets, cache, now, run_note)
 

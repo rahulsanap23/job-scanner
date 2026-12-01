@@ -11,7 +11,7 @@ Scheduled Claude task (daily 8 AM + 4 PM IST)          ──reads──▶  rev
 
 Both workflows are also started by a free external cron (cron-job.org), because GitHub's own
 schedule runs late or not at all when it is busy; whichever trigger comes second skips itself.
-Setup: [docs/scheduling.md](docs/scheduling.md).
+Setup: [docs/scheduling.md](docs/scheduling.md) and [docs/linkedin-alerts.md](docs/linkedin-alerts.md) (LinkedIn job alert emails, the source GitHub's servers can't be blocked from).
 
 ### Rate limits
 
@@ -45,6 +45,8 @@ Setup: [docs/scheduling.md](docs/scheduling.md).
 | `data/scan_report.json` | Per-company status: ok / partial / error / not scanned, with counts, examples of near misses, `alerts` and the LinkedIn cross-check result |
 | `data/rejected.json` | Every role with a data title that was dropped, and why (city, older than 365 days with its date, …): the answer to "why isn't this role on the board?" |
 | `data/history.json` | Each company's posting count for its last 14 successful scans; a big drop (or Workday paging cut short) shows up in `meta.scanner_alerts` and the board footer. Also tells a failed site how old its last good scan is |
+| `scanner/linkedin_alerts.py` | Reads LinkedIn job alert emails from a Gmail inbox (IMAP, read-only) every hour and before each scan; roles at target companies go into `data/linkedin_cache.json` under `_email_alerts` and count as LinkedIn results. Needs the `GMAIL_USER` / `GMAIL_APP_PASSWORD` secrets |
+| `docs/linkedin-alerts.md` | Why and how: one-time setup of the Gmail app password, the two secrets and the LinkedIn alerts |
 | `docs/scheduling.md` | One-time setup of the free external cron that starts both workflows on time |
 | `data/seen.json` | When each role was first seen (drives the NEW tag) |
 | `data/descriptions.json` | Full description per role URL: status `ok`, `needs_linkedin` (waiting for the LinkedIn lookup) or `failed` (not found anywhere) |

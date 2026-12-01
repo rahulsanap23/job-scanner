@@ -50,6 +50,14 @@ jobs:
             if [ -n "$last" ] && [ $(( $(date -u +%s) - $(date -u -d "$last" +%s) )) -lt 6000 ]; then
               skip=true   # a scan finished in the last 100 minutes
             fi
+            # Only inside the scan windows (5:45-9:00 AM and 2:45-6:00 PM IST). GitHub's schedule has
+            # started this workflow hours off its cron time (e.g. 4:20 AM IST on 1 Dec), which made the
+            # 6 AM retry skip itself and left the 8 AM board on an old scan.
+            m=$(( 10#$(TZ=Asia/Kolkata date +%H) * 60 + 10#$(TZ=Asia/Kolkata date +%M) ))
+            if ! { [ $m -ge 345 ] && [ $m -le 540 ]; } && ! { [ $m -ge 885 ] && [ $m -le 1080 ]; }; then
+              echo "$(TZ=Asia/Kolkata date +%H:%M) IST is outside the scan windows"
+              skip=true
+            fi
           fi
           echo "skip=$skip" >> "$GITHUB_OUTPUT"
           echo "skip=$skip"
@@ -63,6 +71,17 @@ jobs:
       - name: Install
         if: steps.check.outputs.skip != 'true'
         run: pip install -r requirements.txt
+
+      - name: Read LinkedIn job alert emails
+        # Optional: needs the GMAIL_USER and GMAIL_APP_PASSWORD secrets (docs/linkedin-alerts.md);
+        # without them it prints a note and does nothing
+        if: steps.check.outputs.skip != 'true'
+        continue-on-error: true
+        timeout-minutes: 5
+        env:
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+        run: python -m scanner.linkedin_alerts
 
       - name: Scan careers sites
         if: steps.check.outputs.skip != 'true'

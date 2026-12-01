@@ -119,7 +119,9 @@ def plan(companies, reports, cache, scanned_at, batch=BATCH, now=None):
 
 
 def last_search(cache):
-    return max((v.get("checked_at", "") for v in cache.values() if isinstance(v, dict)), default="")
+    """When LinkedIn's search was last used (alert emails are read from Gmail, so they don't count)."""
+    return max((v.get("checked_at", "") for k, v in cache.items()
+                if isinstance(v, dict) and k != linkedin.ALERTS_KEY), default="")
 
 
 def refresh(batch=BATCH, dry_run=False, log=print, min_gap=0):
