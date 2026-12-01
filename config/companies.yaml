@@ -1119,11 +1119,17 @@ companies:
   careers_url: https://jobs.amdocs.com/careers
   note: 'platform: Amdocs own site (jobs.amdocs.com)'
 - name: SailPoint
-  sources: []
+  sources:
+  - type: workday
+    host: sailpoint.wd1.myworkdayjobs.com
+    tenant: sailpoint
+    site: SailPoint
   careers_url: https://www.sailpoint.com/careers/
   note: 'URL unverified (not found in search); confirm before relying on it'
 - name: Acquia
-  sources: []
+  sources:
+  - type: greenhouse
+    token: acquia
   careers_url: https://job-boards.greenhouse.io/acquia
   note: 'platform: Greenhouse, board acquia'
 - name: EDB
@@ -1136,7 +1142,11 @@ companies:
   careers_url: https://careers.rapid7.com/
   note: 'platform: Rapid7 own site; Pune jobs listed there'
 - name: ReliaQuest
-  sources: []
+  sources:
+  - type: workday
+    host: reliaquest.wd5.myworkdayjobs.com
+    tenant: reliaquest
+    site: ReliaQuest_Careers
   careers_url: https://www.reliaquest.com/careers/
   note: 'URL unverified; jobs seen on aggregators only'
 - name: LogicMonitor
@@ -1148,7 +1158,9 @@ companies:
   careers_url: https://jobs.lever.co/coupa
   note: 'platform: Lever, site coupa'
 - name: FloQast
-  sources: []
+  sources:
+  - type: lever
+    site: floqast
   careers_url: https://jobs.lever.co/floqast
   note: 'platform: Lever, site floqast'
 - name: Avalara
@@ -1166,7 +1178,9 @@ companies:
   aliases: ['IDeaS']
   note: 'platform: iCIMS'
 - name: Zocdoc
-  sources: []
+  sources:
+  - type: greenhouse
+    token: zocdoc
   careers_url: https://job-boards.greenhouse.io/zocdoc
   note: 'platform: Greenhouse, board zocdoc'
 - name: CrelioHealth
@@ -1183,7 +1197,9 @@ companies:
   careers_url: https://zendesk.wd1.myworkdayjobs.com/zendesk
   note: 'platform: Workday, host zendesk.wd1, site zendesk. Pune data platform team exists'
 - name: OpenGov
-  sources: []
+  sources:
+  - type: ashby
+    org: opengov
   careers_url: https://jobs.ashbyhq.com/opengov
   note: 'platform: Ashby, org opengov'
 - name: Infoblox
@@ -1191,11 +1207,15 @@ companies:
   careers_url: https://jobs.jobvite.com/infoblox
   note: 'platform: Jobvite (also an Oracle site at efpv.fa.us6.oraclecloud.com CX_1)'
 - name: SonicWall
-  sources: []
+  sources:
+  - type: greenhouse
+    token: sonicwall
   careers_url: https://job-boards.greenhouse.io/sonicwall
   note: 'platform: Greenhouse, board sonicwall. Has Pune data engineer roles'
 - name: Litmos
-  sources: []
+  sources:
+  - type: greenhouse
+    token: litmos
   careers_url: https://job-boards.greenhouse.io/litmos
   note: 'platform: Greenhouse, board litmos (EU board also exists)'
 - name: Sonny's Enterprises
@@ -1224,21 +1244,33 @@ companies:
   careers_url: https://careers.adyen.com/
   note: 'platform: own site / Greenhouse board adyen. Mumbai shows 0 openings, mostly commercial roles'
 - name: Fuel Cycle
-  sources: []
+  sources:
+  - type: ashby
+    org: Fuel-Cycle
   careers_url: https://jobs.ashbyhq.com/fuel-cycle
   note: 'platform: Ashby, org fuel-cycle'
 
 # ---------- Weaker / mixed 7 ----------
 - name: Chamberlain Group
-  sources: []
+  sources:
+  - type: workday
+    host: chamberlain.wd1.myworkdayjobs.com
+    tenant: chamberlain
+    site: Chamberlain_Group
   careers_url: https://chamberlain.wd1.myworkdayjobs.com/Chamberlain_Group
   note: 'platform: Workday, host chamberlain.wd1, site Chamberlain_Group'
 - name: Level Access
-  sources: []
+  sources:
+  - type: greenhouse
+    token: levelaccess
   careers_url: https://job-boards.greenhouse.io/levelaccess
   note: 'platform: Greenhouse, board levelaccess. India roles are remote'
 - name: TransUnion
-  sources: []
+  sources:
+  - type: workday
+    host: transunion.wd5.myworkdayjobs.com
+    tenant: transunion
+    site: TransUnion
   careers_url: https://transunion.wd5.myworkdayjobs.com/TransUnion
   note: 'platform: Workday, host transunion.wd5, site TransUnion'
 - name: Truein
@@ -1280,7 +1312,11 @@ companies:
   aliases: ['WACKER']
   note: 'platform: own e-recruiting; India listings not confirmed'
 - name: Magnum Ice Cream Company
-  sources: []
+  sources:
+  - type: workday
+    host: tmicc.wd502.myworkdayjobs.com
+    tenant: tmicc
+    site: Magnum_External_Career_Site
   careers_url: https://tmicc.wd502.myworkdayjobs.com/Magnum_External_Career_Site
   aliases: ['The Magnum Ice Cream Company', 'TMICC']
   note: 'platform: Workday, host tmicc.wd502, site Magnum_External_Career_Site (older jobs on unilever.wd3 site TMICC). Pune Ice Cream Office'
@@ -1300,12 +1336,16 @@ companies:
   careers_url: https://www.circle.com/careers
   note: 'remote; platform not confirmed. India DE roles unverified'
 - name: Metropolis Technologies
-  sources: []
+  sources:
+  - type: greenhouse
+    token: metropolis
   careers_url: https://job-boards.greenhouse.io/metropolis
   aliases: ['Metropolis']
   note: 'platform: Greenhouse, board metropolis. Has a Bengaluru office'
 - name: Reddit
-  sources: []
+  sources:
+  - type: greenhouse
+    token: reddit
   careers_url: https://job-boards.greenhouse.io/reddit
   note: 'platform: Greenhouse, board reddit. India roles seen are contract community roles'
 - name: Shopify
@@ -1313,7 +1353,9 @@ companies:
   careers_url: https://www.shopify.com/careers
   note: 'own site; some roles remote India/Singapore'
 - name: YipitData
-  sources: []
+  sources:
+  - type: greenhouse
+    token: yipitdata
   careers_url: https://job-boards.greenhouse.io/yipitdata
   note: 'platform: Greenhouse, board yipitdata (second board yipitdatajobs). Mostly US remote'
 
