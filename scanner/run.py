@@ -107,6 +107,41 @@ def is_workday(c):
     return any(s.get("type") == "workday" for s in c.get("sources") or [])
 
 
+def shard_companies(companies, index, count):
+    """The Workday companies one shard job scans: every `count`-th Workday company, in config order.
+    Each shard runs on its own GitHub runner (its own IP address), because Workday rate-limits per IP."""
+    wd = [c for c in companies if is_workday(c)]
+    return [c for i, c in enumerate(wd) if i % count == index]
+
+
+def save_shard(path, companies, results):
+    out = {c["name"]: [results[c["name"]][0], results[c["name"]][1]] for c in companies if c["name"] in results}
+    os.makedirs(os.path.dirname(os.path.abspath(path)), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(out, f, ensure_ascii=False)
+
+
+def load_shards(folder):
+    """Results saved by the shard jobs: {company: (jobs, report)}. A missing or broken file is skipped,
+    and its companies are then scanned by the main job as before."""
+    out = {}
+    if not folder or not os.path.isdir(folder):
+        return out
+    answered = lambda rep: rep.get("status") != "error"  # noqa: E731
+    for name in sorted(os.listdir(folder)):
+        if not (name.startswith("shard-") and name.endswith(".json")):
+            continue
+        try:
+            with open(os.path.join(folder, name), encoding="utf-8") as f:
+                for company, (js, rep) in json.load(f).items():
+                    # waves run one after another: a later wave only replaces a failure
+                    if company not in out or (not answered(out[company][1]) and answered(rep)):
+                        out[company] = (js, rep)
+        except (ValueError, OSError, TypeError):
+            continue
+    return out
+
+
 def scan_all(companies, today, workers=10, debug=False, log=print):
     """Scan every company: Workday sites WORKDAY_WORKERS at a time (they rate-limit per IP address),
     everything else `workers` at a time, both groups side by side. Returns {name: (jobs, report)}."""
@@ -367,6 +402,11 @@ def main():
     ap.add_argument("--debug", action="store_true")
     ap.add_argument("--no-write", action="store_true")
     ap.add_argument("--no-linkedin", action="store_true", help="skip the LinkedIn fallback")
+    ap.add_argument("--shard", help="I/N: scan only this share of the Workday companies and save them to --shard-out "
+                                    "(run as parallel jobs, each on its own runner IP)")
+    ap.add_argument("--shard-out", default="shards/shard.json")
+    ap.add_argument("--skip-answered", help="folder of earlier shard files: companies they already got an answer for are not scanned again")
+    ap.add_argument("--preloaded", help="folder of shard-*.json files from the shard jobs; those companies are not scanned again")
     args = ap.parse_args()
 
     today = today_utc()
@@ -376,8 +416,22 @@ def main():
         companies = [c for c in companies if norm(c["name"]) in wanted]
 
     log = lambda m: print(m, flush=True)  # noqa: E731
-    results = scan_all(companies, today, args.workers, args.debug, log)
-    retry_failed(companies, results, today, args.debug, log)
+    if args.shard:
+        i, n = (int(x) for x in args.shard.split("/"))
+        answered = {k for k, (_, rep) in load_shards(args.skip_answered).items() if rep.get("status") != "error"}
+        mine = shard_companies([c for c in companies if c["name"] not in answered], i, n)
+        log(f"shard {i}/{n}: {len(mine)} Workday companies: " + ", ".join(c["name"] for c in mine))
+        results = scan_all(mine, today, args.workers, args.debug, log)  # no second try: the next wave runs on a new IP
+        save_shard(args.shard_out, mine, results)
+        log(f"shard {i}/{n}: {sum(1 for r in results.values() if r[1]['status'] != 'error')} of {len(mine)} answered")
+        return
+    pre = {k: v for k, v in load_shards(args.preloaded).items() if k in {c['name'] for c in companies}}
+    todo = [c for c in companies if c["name"] not in pre]
+    if pre:
+        log(f"{len(pre)} Workday companies came from the shard jobs; scanning the other {len(todo)} here")
+    results = scan_all(todo, today, args.workers, args.debug, log)
+    retry_failed(todo, results, today, args.debug, log)
+    results.update(pre)
     jobs, reports = [], []
     for c in companies:
         js, rep = results[c["name"]]

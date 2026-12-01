@@ -23,7 +23,104 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  check:
+    # Two triggers start each scan: GitHub's schedule (often late, sometimes dropped) and an
+    # external cron (docs/scheduling.md). Whichever comes second skips itself, so a scan
+    # never runs twice and Workday isn't asked twice. A manual "Run workflow" always runs.
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      skip: ${{ steps.check.outputs.skip }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Start from the latest data
+        run: |
+          git fetch -q --depth=1 origin "$GITHUB_REF_NAME"
+          git reset -q --hard FETCH_HEAD
+      - name: Skip a retry if the scan it backs up already finished
+        id: check
+        run: |
+          skip=false
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event.inputs.trigger }}" = "cron" ]; then
+            last=$(python3 -c "import json;print(json.load(open('data/jobs.json'))['meta']['generated_at'])" 2>/dev/null || echo "")
+            if [ -n "$last" ] && [ $(( $(date -u +%s) - $(date -u -d "$last" +%s) )) -lt 6000 ]; then
+              skip=true   # a scan finished in the last 100 minutes
+            fi
+          fi
+          echo "skip=$skip" >> "$GITHUB_OUTPUT"
+          echo "skip=$skip"
+
+  workday1:
+    # Workday refuses GitHub runner IPs at random: some requests from a runner get through, most get a 429.
+    # Each job below gets its own runner and IP, so the Workday companies are scanned in up to 2 waves of 8
+    # parallel jobs; wave 1 tries only the companies no earlier wave got an answer for.
+    # A shard that crashes just leaves its companies to the next wave, and finally to the main job.
+    needs: check
+    if: needs.check.outputs.skip != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    continue-on-error: true
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Scan this share of the Workday companies
+        run: python -m scanner.run --shard ${{ matrix.shard }}/8 --shard-out shards/shard-w1-${{ matrix.shard }}.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: shard-w1-${{ matrix.shard }}
+          path: shards/shard-w1-${{ matrix.shard }}.json
+          if-no-files-found: ignore
+          retention-days: 1
+
+  workday2:
+    # Workday refuses GitHub runner IPs at random: some requests from a runner get through, most get a 429.
+    # Each job below gets its own runner and IP, so the Workday companies are scanned in up to 2 waves of 8
+    # parallel jobs; wave 2 tries only the companies no earlier wave got an answer for.
+    # A shard that crashes just leaves its companies to the next wave, and finally to the main job.
+    needs: [check, workday1]
+    if: always() && needs.check.outputs.skip != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    continue-on-error: true
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        continue-on-error: true   # earlier waves' results, so only the companies still failing are tried again
+        with:
+          pattern: shard-*
+          merge-multiple: true
+          path: earlier
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Scan this share of the Workday companies
+        run: python -m scanner.run --shard ${{ matrix.shard }}/8 --shard-out shards/shard-w2-${{ matrix.shard }}.json --skip-answered earlier
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: shard-w2-${{ matrix.shard }}
+          path: shards/shard-w2-${{ matrix.shard }}.json
+          if-no-files-found: ignore
+          retention-days: 1
+
   scan:
+    needs: [check, workday2]
+    if: always() && needs.check.outputs.skip != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -38,48 +135,33 @@ jobs:
           git reset -q --hard FETCH_HEAD
           git log -1 --format="data as of %cI (%s)"
 
-      - name: Skip a retry if the scan it backs up already finished
-        id: check
-        run: |
-          # Two triggers start each scan: GitHub's schedule (often late, sometimes dropped) and an
-          # external cron (docs/scheduling.md). Whichever comes second skips itself, so a scan
-          # never runs twice and Workday isn't asked twice. A manual "Run workflow" always runs.
-          skip=false
-          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event.inputs.trigger }}" = "cron" ]; then
-            last=$(python3 -c "import json;print(json.load(open('data/jobs.json'))['meta']['generated_at'])" 2>/dev/null || echo "")
-            if [ -n "$last" ] && [ $(( $(date -u +%s) - $(date -u -d "$last" +%s) )) -lt 6000 ]; then
-              skip=true   # a scan finished in the last 100 minutes
-            fi
-          fi
-          echo "skip=$skip" >> "$GITHUB_OUTPUT"
-          echo "skip=$skip"
+      - uses: actions/download-artifact@v4
+        continue-on-error: true   # no shard results: the main job scans everything itself
+        with:
+          pattern: shard-*
+          merge-multiple: true
+          path: shards
 
       - uses: actions/setup-python@v5
-        if: steps.check.outputs.skip != 'true'
         with:
           python-version: "3.12"
           cache: pip
 
       - name: Install
-        if: steps.check.outputs.skip != 'true'
         run: pip install -r requirements.txt
 
       - name: Scan careers sites
-        if: steps.check.outputs.skip != 'true'
-        run: python -m scanner.run
+        run: python -m scanner.run --preloaded shards
 
       - name: Fetch job descriptions (new roles only)
-        if: steps.check.outputs.skip != 'true'
         continue-on-error: true   # a description problem must never block the scan
         timeout-minutes: 10
         run: python -m scanner.descriptions
 
       - name: Build board page
-        if: steps.check.outputs.skip != 'true'
         run: python -m scanner.board
 
       - name: Commit results
-        if: steps.check.outputs.skip != 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

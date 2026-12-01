@@ -187,3 +187,25 @@ def test_polite_http_skips_requests_after_the_deadline(no_sleep, monkeypatch):
 def test_workday_india_list_threshold_is_small():
     # reading everything only pays off for short lists; longer ones use the term searches
     assert workday.FULL_LIST_MAX <= 200
+
+
+def test_shards_split_the_workday_companies_without_overlap(tmp_path):
+    cs = [{"name": f"W{i}", "sources": [{"type": "workday"}]} for i in range(10)] + [{"name": "G", "sources": [{"type": "greenhouse"}]}]
+    parts = [run.shard_companies(cs, i, 4) for i in range(4)]
+    names = [c["name"] for p in parts for c in p]
+    assert sorted(names) == sorted(f"W{i}" for i in range(10)) and len(names) == len(set(names))
+    res = {"W0": ([{"title": "x"}], {"company": "W0", "status": "ok"}), "W4": ([], {"company": "W4", "status": "error"})}
+    run.save_shard(str(tmp_path / "shard-0.json"), parts[0], res)
+    (tmp_path / "shard-1.json").write_text("not json")
+    got = run.load_shards(str(tmp_path))
+    assert set(got) == {"W0", "W4"} and got["W0"][0][0]["title"] == "x"
+    assert run.load_shards(str(tmp_path / "missing")) == {}
+
+
+def test_a_later_wave_only_replaces_a_failure(tmp_path):
+    import json as j
+    fail, good = [[], {"company": "A", "status": "error"}], [[{"title": "t"}], {"company": "A", "status": "ok"}]
+    (tmp_path / "shard-w1-0.json").write_text(j.dumps({"A": fail, "B": good}))
+    (tmp_path / "shard-w2-0.json").write_text(j.dumps({"A": good, "B": fail}))
+    got = run.load_shards(str(tmp_path))
+    assert got["A"][1]["status"] == "ok" and got["B"][1]["status"] == "ok"
