@@ -1133,7 +1133,9 @@ companies:
   careers_url: https://job-boards.greenhouse.io/acquia
   note: 'platform: Greenhouse, board acquia'
 - name: EDB
-  sources: []
+  sources:
+  - type: greenhouse
+    token: edb
   careers_url: https://www.enterprisedb.com/careers
   aliases: ['EnterpriseDB']
   note: 'platform: Greenhouse, board edb (boards.greenhouse.io/embed/job_board?for=edb)'
@@ -1150,11 +1152,15 @@ companies:
   careers_url: https://www.reliaquest.com/careers/
   note: 'URL unverified; jobs seen on aggregators only'
 - name: LogicMonitor
-  sources: []
+  sources:
+  - type: greenhouse
+    token: logicmonitor
   careers_url: https://www.logicmonitor.com/careers
   note: 'platform: Greenhouse (gh_jid links), board likely logicmonitor'
 - name: Coupa
-  sources: []
+  sources:
+  - type: lever
+    site: coupa
   careers_url: https://jobs.lever.co/coupa
   note: 'platform: Lever, site coupa'
 - name: FloQast
@@ -1168,7 +1174,9 @@ companies:
   careers_url: https://careers.avalara.com/
   note: 'platform: iCIMS'
 - name: Arista Networks
-  sources: []
+  sources:
+  - type: smartrecruiters
+    company_id: AristaNetworks
   careers_url: https://www.arista.com/en/careers
   aliases: ['Arista']
   note: 'platform: SmartRecruiters, company AristaNetworks'
@@ -1188,12 +1196,19 @@ companies:
   careers_url: https://creliohealth.com/careers/
   note: 'URL unverified; nothing found in search'
 - name: UKG
-  sources: []
+  sources:
+  - type: eightfold
+    host: ukg.eightfold.ai
+    domain: ukg.com
   careers_url: https://ukg.eightfold.ai/careers
   aliases: ['Ultimate Kronos Group']
   note: 'platform: Eightfold (ukg.eightfold.ai, also apply.ukg.com)'
 - name: Zendesk
-  sources: []
+  sources:
+  - type: workday
+    host: zendesk.wd1.myworkdayjobs.com
+    tenant: zendesk
+    site: zendesk
   careers_url: https://zendesk.wd1.myworkdayjobs.com/zendesk
   note: 'platform: Workday, host zendesk.wd1, site zendesk. Pune data platform team exists'
 - name: OpenGov
@@ -1203,7 +1218,9 @@ companies:
   careers_url: https://jobs.ashbyhq.com/opengov
   note: 'platform: Ashby, org opengov'
 - name: Infoblox
-  sources: []
+  sources:
+  - type: jobvite
+    company: infoblox
   careers_url: https://jobs.jobvite.com/infoblox
   note: 'platform: Jobvite (also an Oracle site at efpv.fa.us6.oraclecloud.com CX_1)'
 - name: SonicWall
@@ -1240,7 +1257,9 @@ companies:
   careers_url: https://softlinkglobal.keka.com/careers
   note: 'platform: Keka'
 - name: Adyen
-  sources: []
+  sources:
+  - type: greenhouse
+    token: adyen
   careers_url: https://careers.adyen.com/
   note: 'platform: own site / Greenhouse board adyen. Mumbai shows 0 openings, mostly commercial roles'
 - name: Fuel Cycle
@@ -1283,7 +1302,9 @@ companies:
   aliases: ['ProMobi', 'Scalefusion']
   note: 'URL unverified; jobs seen on aggregators only'
 - name: Baxter Planning
-  sources: []
+  sources:
+  - type: jazzhr
+    account: baxterplanning
   careers_url: https://baxterplanning.applytojob.com/apply
   note: 'platform: JazzHR (applytojob.com)'
 - name: Biz2Credit
@@ -1294,7 +1315,11 @@ companies:
 
 # ---------- Hardware / industrial GCCs 6 ----------
 - name: Generac
-  sources: []
+  sources:
+  - type: workday
+    host: generac.wd5.myworkdayjobs.com
+    tenant: generac
+    site: external
   careers_url: https://careers.generac.com/en/brands/gbtc/
   note: 'Pune GBTC page; also Workday generac.wd5 site external'
 - name: Infinite Electronics
@@ -1321,14 +1346,19 @@ companies:
   aliases: ['The Magnum Ice Cream Company', 'TMICC']
   note: 'platform: Workday, host tmicc.wd502, site Magnum_External_Career_Site (older jobs on unilever.wd3 site TMICC). Pune Ice Cream Office'
 - name: ArcelorMittal
-  sources: []
+  sources:
+  - type: oracle
+    host: emfg.fa.em4.oraclecloud.com
+    site: CX_4001
   careers_url: https://amgbt.arcelormittal.com/explore-opportunities/
   aliases: ['ArcelorMittal GBT']
   note: 'GCC page; group board is Oracle host emfg.fa.em4.oraclecloud.com site CX_4001'
 
 # ---------- Remote leads ----------
 - name: Cloudflare
-  sources: []
+  sources:
+  - type: greenhouse
+    token: cloudflare
   careers_url: https://job-boards.greenhouse.io/cloudflare
   note: 'platform: Greenhouse, board cloudflare. Remote India DE roles unverified'
 - name: Circle
