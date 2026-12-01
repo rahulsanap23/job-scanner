@@ -262,3 +262,23 @@ def test_query_parameters_end_up_inside_the_relayed_address(no_sleep, monkeypatc
     url, kw = seen[0]
     assert "params" not in kw and url.count("?") == 1
     assert "domain%3Dmicrosoft.com" in url and "start%3D0" in url
+
+def test_parallel_slices_split_the_queue_without_overlap(monkeypatch):
+    from scanner import linkedin_refresh as lr
+    names = [f"C{i}" for i in range(12)]
+    companies = [{"name": n} for n in names]
+    reports = [{"company": n, "status": "ok", "fetched": 5} for n in names]
+    monkeypatch.setattr(lr, "load_report", lambda: ({"generated_at": ""}, reports))
+    monkeypatch.setattr(lr, "load_companies", lambda: companies)
+    monkeypatch.setattr(lr.linkedin, "load_cache", lambda p: {lr.linkedin.REMOTE_KEY: {"checked_at": "2999"}})
+    seen = []
+    monkeypatch.setattr(lr.linkedin, "scan_targets",
+                        lambda q, http, log=print: (seen.append([c["name"] for c in q]), ({}, [], "ok"))[1])
+    monkeypatch.setattr(lr.linkedin, "record", lambda *a: None)
+    monkeypatch.setattr(lr.linkedin, "save_cache", lambda *a: None)
+    monkeypatch.setattr(lr.descriptions, "linkedin_lookup", lambda log=print: None)
+    for i in range(3):
+        lr.refresh(batch=4, part=(i, 3), log=lambda *_: None)
+    flat = [n for q in seen for n in q]
+    assert len(seen) == 3 and len(flat) == 12 and set(flat) == set(names)
+    assert lr.parse_slice("2/3") == (1, 3)

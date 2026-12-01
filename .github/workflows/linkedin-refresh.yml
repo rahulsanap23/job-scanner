@@ -28,16 +28,19 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  refresh:
+  search:
+    # three jobs at the same time, each on its own GitHub runner and IP, each searching its own
+    # third of the batch, so LinkedIn's per-IP limit is hit three times less often
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [1, 2, 3]
     steps:
       - uses: actions/checkout@v4
 
       - name: Start from the latest data
-        # A run that waited in the queue (behind another run of this workflow) was checked out at
-        # the commit it was triggered on. Move to the latest commit, so it sees what the run before
-        # it saved (skip checks, seen.json, history.json, the LinkedIn cache).
         run: |
           git fetch -q --depth=1 origin "$GITHUB_REF_NAME"
           git reset -q --hard FETCH_HEAD
@@ -51,28 +54,61 @@ jobs:
       - name: Install
         run: pip install -r requirements.txt
 
-      - name: Search LinkedIn for the next batch
-        # GitHub's schedule and the external cron (docs/scheduling.md) both start this; --min-gap
-        # makes the second one in the same hour skip itself. A manual run always searches.
+      - name: Search LinkedIn for this job's share of the batch
+        # --min-gap makes a second trigger in the same hour skip itself. A manual run always searches.
         run: |
           gap=""
           if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event.inputs.trigger }}" = "cron" ]; then gap="--min-gap"; fi
-          python -m scanner.linkedin_refresh --batch "${{ github.event.inputs.batch || '8' }}" $gap
+          python -m scanner.linkedin_refresh --batch "${{ github.event.inputs.batch || '8' }}" --slice "${{ matrix.part }}/3" $gap
+
+      - name: Keep this job's results
+        run: |
+          mkdir -p out
+          cp data/linkedin_cache.json out/linkedin_cache.json
+          cp data/descriptions.json out/descriptions.json 2>/dev/null || echo "{}" > out/descriptions.json
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: refresh-${{ matrix.part }}
+          path: out
+          retention-days: 1
+
+  commit:
+    needs: search
+    if: always() && needs.search.result != 'cancelled'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: refresh-*
+          path: parts
 
       - name: Commit the cache and descriptions
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          cp data/linkedin_cache.json /tmp/linkedin_cache.json
-          cp data/descriptions.json /tmp/descriptions.json 2>/dev/null || echo "{}" > /tmp/descriptions.json
+          ls -R parts || true
           for attempt in 1 2 3; do
-            # start from the latest main and merge our results in (cache: company by company, newest
-            # wins; descriptions: role by role, a found description wins), so a scan or another
+            # start from the latest main and merge every job's results in (cache: company by company,
+            # newest wins; descriptions: role by role, a found description wins), so a scan or another
             # refresh that pushed meanwhile is never overwritten
             git fetch -q origin "$GITHUB_REF_NAME"
             git reset -q --hard "origin/$GITHUB_REF_NAME"
-            python -m scanner.linkedin_refresh --merge /tmp/linkedin_cache.json
-            python -m scanner.descriptions --merge /tmp/descriptions.json
+            for d in parts/*/; do
+              python -m scanner.linkedin_refresh --merge "$d/linkedin_cache.json"
+              python -m scanner.descriptions --merge "$d/descriptions.json"
+            done
             git add data/linkedin_cache.json data/descriptions.json
             if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
             git commit -q -m "linkedin refresh $(TZ=Asia/Kolkata date '+%F %H:%M')"

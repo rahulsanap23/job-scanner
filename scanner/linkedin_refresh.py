@@ -122,7 +122,15 @@ def last_search(cache):
     return max((v.get("checked_at", "") for v in cache.values() if isinstance(v, dict)), default="")
 
 
-def refresh(batch=BATCH, dry_run=False, log=print, min_gap=0):
+def parse_slice(text):
+    """'2/3' -> (1, 3): this job is the second of three parallel jobs (each on its own GitHub IP)."""
+    i, n = (int(x) for x in text.split("/"))
+    if not 1 <= i <= n:
+        raise ValueError(f"bad slice {text}")
+    return i - 1, n
+
+
+def refresh(batch=BATCH, dry_run=False, log=print, min_gap=0, part=(0, 1)):
     meta, reports = load_report()
     if not reports:
         log("no scan report yet; nothing to refresh")
@@ -135,8 +143,14 @@ def refresh(batch=BATCH, dry_run=False, log=print, min_gap=0):
         return
     companies = load_companies()
     do_remote = remote_due(cache, now)
-    slots = max(1, batch - linkedin.REMOTE_PAGES) if do_remote else batch  # the remote search uses a few slots
-    urgent, queue = plan(companies, reports, cache, meta.get("generated_at"), slots, now)
+    idx, parts = part
+    do_remote = do_remote and idx == 0  # the general remote search and description lookups run in the first job only
+    # every parallel job plans the same full queue (same checkout) and takes every n-th company of it
+    total = batch * parts
+    slots = max(1, total - linkedin.REMOTE_PAGES) if remote_due(cache, now) else total
+    urgent, full = plan(companies, reports, cache, meta.get("generated_at"), slots, now)
+    queue = full[idx::parts]
+    urgent = [c for c in urgent if c in queue]
     fallback = {r["company"] for r in reports if needs_linkedin(r)}
 
     today = today_utc()
@@ -177,6 +191,8 @@ def refresh(batch=BATCH, dry_run=False, log=print, min_gap=0):
         if note.startswith("stopped: LinkedIn answered"):
             log("descriptions: skipping LinkedIn lookups this run (rate limited)")
             return
+    if idx != 0:
+        return
     # roles whose careers site gave no description: look a few up on LinkedIn (same company + title)
     try:
         descriptions.linkedin_lookup(log=log)
@@ -200,11 +216,13 @@ def main():
     ap.add_argument("--merge", metavar="OURS", help="merge this cache file into data/linkedin_cache.json and exit")
     ap.add_argument("--min-gap", nargs="?", type=int, const=MIN_GAP_MINUTES, default=0, metavar="MIN",
                     help=f"skip if LinkedIn was searched in the last MIN minutes (default {MIN_GAP_MINUTES})")
+    ap.add_argument("--slice", default="1/1", metavar="I/N",
+                    help="run as job I of N parallel jobs: take every N-th company of the planned queue")
     args = ap.parse_args()
     if args.merge:
         merge(args.merge)
     else:
-        refresh(args.batch, args.dry_run, min_gap=args.min_gap)
+        refresh(args.batch, args.dry_run, min_gap=args.min_gap, part=parse_slice(args.slice))
 
 
 if __name__ == "__main__":
