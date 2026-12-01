@@ -1102,3 +1102,219 @@ companies:
   - type: rippling
     slug: forbes-advisor
   careers_url: https://ats.rippling.com/forbes-advisor/jobs
+
+# Paste under the existing list in config/companies.yaml (same indent as other entries).
+# All start as `sources: []` on purpose: I could not verify feeds from here.
+# Run the probe-sources workflow, then replace `sources: []` with the verified entry it prints.
+# "platform:" in each note is what the careers URL itself shows. It is a hint, not a verified feed.
+
+# ---------- Core 28 ----------
+- name: IBM
+  sources: []
+  careers_url: https://www.ibm.com/in-en/careers
+  aliases: ['IBM India']
+  note: 'platform: IBM own site; no public feed seen'
+- name: Amdocs
+  sources: []
+  careers_url: https://jobs.amdocs.com/careers
+  note: 'platform: Amdocs own site (jobs.amdocs.com)'
+- name: SailPoint
+  sources: []
+  careers_url: https://www.sailpoint.com/careers/
+  note: 'URL unverified (not found in search); confirm before relying on it'
+- name: Acquia
+  sources: []
+  careers_url: https://job-boards.greenhouse.io/acquia
+  note: 'platform: Greenhouse, board acquia'
+- name: EDB
+  sources: []
+  careers_url: https://www.enterprisedb.com/careers
+  aliases: ['EnterpriseDB']
+  note: 'platform: Greenhouse, board edb (boards.greenhouse.io/embed/job_board?for=edb)'
+- name: Rapid7
+  sources: []
+  careers_url: https://careers.rapid7.com/
+  note: 'platform: Rapid7 own site; Pune jobs listed there'
+- name: ReliaQuest
+  sources: []
+  careers_url: https://www.reliaquest.com/careers/
+  note: 'URL unverified; jobs seen on aggregators only'
+- name: LogicMonitor
+  sources: []
+  careers_url: https://www.logicmonitor.com/careers
+  note: 'platform: Greenhouse (gh_jid links), board likely logicmonitor'
+- name: Coupa
+  sources: []
+  careers_url: https://jobs.lever.co/coupa
+  note: 'platform: Lever, site coupa'
+- name: FloQast
+  sources: []
+  careers_url: https://jobs.lever.co/floqast
+  note: 'platform: Lever, site floqast'
+- name: Avalara
+  sources: []
+  careers_url: https://careers.avalara.com/
+  note: 'platform: iCIMS'
+- name: Arista Networks
+  sources: []
+  careers_url: https://www.arista.com/en/careers
+  aliases: ['Arista']
+  note: 'platform: SmartRecruiters, company AristaNetworks'
+- name: IDeaS Revenue Solutions
+  sources: []
+  careers_url: https://ideas-sas.icims.com/jobs/intro
+  aliases: ['IDeaS']
+  note: 'platform: iCIMS'
+- name: Zocdoc
+  sources: []
+  careers_url: https://job-boards.greenhouse.io/zocdoc
+  note: 'platform: Greenhouse, board zocdoc'
+- name: CrelioHealth
+  sources: []
+  careers_url: https://creliohealth.com/careers/
+  note: 'URL unverified; nothing found in search'
+- name: UKG
+  sources: []
+  careers_url: https://ukg.eightfold.ai/careers
+  aliases: ['Ultimate Kronos Group']
+  note: 'platform: Eightfold (ukg.eightfold.ai, also apply.ukg.com)'
+- name: Zendesk
+  sources: []
+  careers_url: https://zendesk.wd1.myworkdayjobs.com/zendesk
+  note: 'platform: Workday, host zendesk.wd1, site zendesk. Pune data platform team exists'
+- name: OpenGov
+  sources: []
+  careers_url: https://jobs.ashbyhq.com/opengov
+  note: 'platform: Ashby, org opengov'
+- name: Infoblox
+  sources: []
+  careers_url: https://jobs.jobvite.com/infoblox
+  note: 'platform: Jobvite (also an Oracle site at efpv.fa.us6.oraclecloud.com CX_1)'
+- name: SonicWall
+  sources: []
+  careers_url: https://job-boards.greenhouse.io/sonicwall
+  note: 'platform: Greenhouse, board sonicwall. Has Pune data engineer roles'
+- name: Litmos
+  sources: []
+  careers_url: https://job-boards.greenhouse.io/litmos
+  note: 'platform: Greenhouse, board litmos (EU board also exists)'
+- name: Sonny's Enterprises
+  sources: []
+  careers_url: https://careers-sonnysdirect.icims.com/jobs/intro
+  aliases: ["Sonny's"]
+  note: 'platform: iCIMS'
+- name: Synopsys
+  sources: []
+  careers_url: https://careers.synopsys.com/
+  note: 'platform: Synopsys own site; Mumbai office is R&D, few data roles'
+- name: BookMyShow
+  sources: []
+  careers_url: https://bookmyshow.hire.trakstar.com/
+  note: 'platform: Trakstar (also recruiterbox legacy links)'
+- name: eClinicalWorks
+  sources: []
+  careers_url: https://www.eclinicalworks.com/careers/
+  note: 'platform: own site; India roles not clear from search'
+- name: Softlink Global
+  sources: []
+  careers_url: https://softlinkglobal.keka.com/careers
+  note: 'platform: Keka'
+- name: Adyen
+  sources: []
+  careers_url: https://careers.adyen.com/
+  note: 'platform: own site / Greenhouse board adyen. Mumbai shows 0 openings, mostly commercial roles'
+- name: Fuel Cycle
+  sources: []
+  careers_url: https://jobs.ashbyhq.com/fuel-cycle
+  note: 'platform: Ashby, org fuel-cycle'
+
+# ---------- Weaker / mixed 7 ----------
+- name: Chamberlain Group
+  sources: []
+  careers_url: https://chamberlain.wd1.myworkdayjobs.com/Chamberlain_Group
+  note: 'platform: Workday, host chamberlain.wd1, site Chamberlain_Group'
+- name: Level Access
+  sources: []
+  careers_url: https://job-boards.greenhouse.io/levelaccess
+  note: 'platform: Greenhouse, board levelaccess. India roles are remote'
+- name: TransUnion
+  sources: []
+  careers_url: https://transunion.wd5.myworkdayjobs.com/TransUnion
+  note: 'platform: Workday, host transunion.wd5, site TransUnion'
+- name: Truein
+  sources: []
+  careers_url: https://truein.com/
+  note: 'small; own site, applications via os.truein.com. LinkedIn only'
+- name: ProMobi Technologies
+  sources: []
+  careers_url: https://promobitech.com/
+  aliases: ['ProMobi', 'Scalefusion']
+  note: 'URL unverified; jobs seen on aggregators only'
+- name: Baxter Planning
+  sources: []
+  careers_url: https://baxterplanning.applytojob.com/apply
+  note: 'platform: JazzHR (applytojob.com)'
+- name: Biz2Credit
+  sources: []
+  careers_url: https://www.biz2credit.com/careers
+  aliases: ['Biz2X']
+  note: 'own site; Pune office in Baner'
+
+# ---------- Hardware / industrial GCCs 6 ----------
+- name: Generac
+  sources: []
+  careers_url: https://careers.generac.com/en/brands/gbtc/
+  note: 'Pune GBTC page; also Workday generac.wd5 site external'
+- name: Infinite Electronics
+  sources: []
+  careers_url: https://www.infiniteelectronics.com/
+  note: 'URL unverified; Pune GCC announced 18 Nov 2026, no careers page found yet'
+- name: thyssenkrupp Automotive Technology
+  sources: []
+  careers_url: https://jobs.thyssenkrupp.com/en?cityState=Pune_IN_Maharashtra
+  aliases: ['thyssenkrupp India']
+  note: 'platform: thyssenkrupp own board; Automotive Technology filter showed 0 jobs'
+- name: WACKER Chemie
+  sources: []
+  careers_url: https://www.wacker.com/cms/en-us/careers/fields-of-work/it-and-digitalization.html
+  aliases: ['WACKER']
+  note: 'platform: own e-recruiting; India listings not confirmed'
+- name: Magnum Ice Cream Company
+  sources: []
+  careers_url: https://tmicc.wd502.myworkdayjobs.com/Magnum_External_Career_Site
+  aliases: ['The Magnum Ice Cream Company', 'TMICC']
+  note: 'platform: Workday, host tmicc.wd502, site Magnum_External_Career_Site (older jobs on unilever.wd3 site TMICC). Pune Ice Cream Office'
+- name: ArcelorMittal
+  sources: []
+  careers_url: https://amgbt.arcelormittal.com/explore-opportunities/
+  aliases: ['ArcelorMittal GBT']
+  note: 'GCC page; group board is Oracle host emfg.fa.em4.oraclecloud.com site CX_4001'
+
+# ---------- Remote leads ----------
+- name: Cloudflare
+  sources: []
+  careers_url: https://job-boards.greenhouse.io/cloudflare
+  note: 'platform: Greenhouse, board cloudflare. Remote India DE roles unverified'
+- name: Circle
+  sources: []
+  careers_url: https://www.circle.com/careers
+  note: 'remote; platform not confirmed. India DE roles unverified'
+- name: Metropolis Technologies
+  sources: []
+  careers_url: https://job-boards.greenhouse.io/metropolis
+  aliases: ['Metropolis']
+  note: 'platform: Greenhouse, board metropolis. Has a Bengaluru office'
+- name: Reddit
+  sources: []
+  careers_url: https://job-boards.greenhouse.io/reddit
+  note: 'platform: Greenhouse, board reddit. India roles seen are contract community roles'
+- name: Shopify
+  sources: []
+  careers_url: https://www.shopify.com/careers
+  note: 'own site; some roles remote India/Singapore'
+- name: YipitData
+  sources: []
+  careers_url: https://job-boards.greenhouse.io/yipitdata
+  note: 'platform: Greenhouse, board yipitdata (second board yipitdatajobs). Mostly US remote'
+
+# Vertafore is deliberately left out: its India offices are Hyderabad and Ahmedabad, not Pune/Mumbai.
