@@ -472,9 +472,11 @@ companies:
 - name: Kotak Mahindra Bank
   aliases:
   - Kotak
-  sources: []
+  sources:
+  - type: oracle
+    host: hcbt.fa.em2.oraclecloud.com
+    site: CX_4001
   careers_url: https://www.kotak.bank.in/en/about-us/careers.html
-  note: no public job feed found
 - name: Bloomberg
   sources:
   - type: avature
