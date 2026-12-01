@@ -1119,6 +1119,7 @@ companies:
   careers_url: https://jobs.amdocs.com/careers
   note: 'platform: Amdocs own site (jobs.amdocs.com)'
 - name: SailPoint
+  skip_linkedin: true
   sources:
   - type: workday
     host: sailpoint.wd1.myworkdayjobs.com
@@ -1127,12 +1128,14 @@ companies:
   careers_url: https://www.sailpoint.com/careers/
   note: 'URL unverified (not found in search); confirm before relying on it'
 - name: Acquia
+  skip_linkedin: true
   sources:
   - type: greenhouse
     token: acquia
   careers_url: https://job-boards.greenhouse.io/acquia
   note: 'platform: Greenhouse, board acquia'
 - name: EDB
+  skip_linkedin: true
   sources:
   - type: greenhouse
     token: edb
@@ -1144,6 +1147,7 @@ companies:
   careers_url: https://careers.rapid7.com/
   note: 'platform: Rapid7 own site; Pune jobs listed there'
 - name: ReliaQuest
+  skip_linkedin: true
   sources:
   - type: workday
     host: reliaquest.wd5.myworkdayjobs.com
@@ -1152,18 +1156,21 @@ companies:
   careers_url: https://www.reliaquest.com/careers/
   note: 'URL unverified; jobs seen on aggregators only'
 - name: LogicMonitor
+  skip_linkedin: true
   sources:
   - type: greenhouse
     token: logicmonitor
   careers_url: https://www.logicmonitor.com/careers
   note: 'platform: Greenhouse (gh_jid links), board likely logicmonitor'
 - name: Coupa
+  skip_linkedin: true
   sources:
   - type: lever
     site: coupa
   careers_url: https://jobs.lever.co/coupa
   note: 'platform: Lever, site coupa'
 - name: FloQast
+  skip_linkedin: true
   sources:
   - type: lever
     site: floqast
@@ -1174,6 +1181,7 @@ companies:
   careers_url: https://careers.avalara.com/
   note: 'platform: iCIMS'
 - name: Arista Networks
+  skip_linkedin: true
   sources:
   - type: smartrecruiters
     company_id: AristaNetworks
@@ -1186,6 +1194,7 @@ companies:
   aliases: ['IDeaS']
   note: 'platform: iCIMS'
 - name: Zocdoc
+  skip_linkedin: true
   sources:
   - type: greenhouse
     token: zocdoc
@@ -1196,6 +1205,7 @@ companies:
   careers_url: https://creliohealth.com/careers/
   note: 'URL unverified; nothing found in search'
 - name: UKG
+  skip_linkedin: true
   sources:
   - type: eightfold
     host: ukg.eightfold.ai
@@ -1204,6 +1214,7 @@ companies:
   aliases: ['Ultimate Kronos Group']
   note: 'platform: Eightfold (ukg.eightfold.ai, also apply.ukg.com)'
 - name: Zendesk
+  skip_linkedin: true
   sources:
   - type: workday
     host: zendesk.wd1.myworkdayjobs.com
@@ -1212,6 +1223,7 @@ companies:
   careers_url: https://zendesk.wd1.myworkdayjobs.com/zendesk
   note: 'platform: Workday, host zendesk.wd1, site zendesk. Pune data platform team exists'
 - name: OpenGov
+  skip_linkedin: true
   sources:
   - type: ashby
     org: opengov
@@ -1225,12 +1237,14 @@ companies:
   careers_url: https://jobs.jobvite.com/infoblox
   note: 'platform: Jobvite (also an Oracle site at efpv.fa.us6.oraclecloud.com CX_1)'
 - name: SonicWall
+  skip_linkedin: true
   sources:
   - type: greenhouse
     token: sonicwall
   careers_url: https://job-boards.greenhouse.io/sonicwall
   note: 'platform: Greenhouse, board sonicwall. Has Pune data engineer roles'
 - name: Litmos
+  skip_linkedin: true
   sources:
   - type: greenhouse
     token: litmos
@@ -1258,12 +1272,14 @@ companies:
   careers_url: https://softlinkglobal.keka.com/careers
   note: 'platform: Keka'
 - name: Adyen
+  skip_linkedin: true
   sources:
   - type: greenhouse
     token: adyen
   careers_url: https://careers.adyen.com/
   note: 'platform: own site / Greenhouse board adyen. Mumbai shows 0 openings, mostly commercial roles'
 - name: Fuel Cycle
+  skip_linkedin: true
   sources:
   - type: ashby
     org: Fuel-Cycle
@@ -1280,12 +1296,14 @@ companies:
   careers_url: https://chamberlain.wd1.myworkdayjobs.com/Chamberlain_Group
   note: 'platform: Workday, host chamberlain.wd1, site Chamberlain_Group'
 - name: Level Access
+  skip_linkedin: true
   sources:
   - type: greenhouse
     token: levelaccess
   careers_url: https://job-boards.greenhouse.io/levelaccess
   note: 'platform: Greenhouse, board levelaccess. India roles are remote'
 - name: TransUnion
+  skip_linkedin: true
   sources:
   - type: workday
     host: transunion.wd5.myworkdayjobs.com
@@ -1303,6 +1321,7 @@ companies:
   aliases: ['ProMobi', 'Scalefusion']
   note: 'URL unverified; jobs seen on aggregators only'
 - name: Baxter Planning
+  skip_linkedin: true
   sources:
   - type: jazzhr
     account: baxterplanning
@@ -1338,6 +1357,7 @@ companies:
   aliases: ['WACKER']
   note: 'platform: own e-recruiting; India listings not confirmed'
 - name: Magnum Ice Cream Company
+  skip_linkedin: true
   sources:
   - type: workday
     host: tmicc.wd502.myworkdayjobs.com
@@ -1357,6 +1377,7 @@ companies:
 
 # ---------- Remote leads ----------
 - name: Cloudflare
+  skip_linkedin: true
   sources:
   - type: greenhouse
     token: cloudflare
@@ -1367,6 +1388,7 @@ companies:
   careers_url: https://www.circle.com/careers
   note: 'remote; platform not confirmed. India DE roles unverified'
 - name: Metropolis Technologies
+  skip_linkedin: true
   sources:
   - type: greenhouse
     token: metropolis
@@ -1374,6 +1396,7 @@ companies:
   aliases: ['Metropolis']
   note: 'platform: Greenhouse, board metropolis. Has a Bengaluru office'
 - name: Reddit
+  skip_linkedin: true
   sources:
   - type: greenhouse
     token: reddit
@@ -1384,6 +1407,7 @@ companies:
   careers_url: https://www.shopify.com/careers
   note: 'own site; some roles remote India/Singapore'
 - name: YipitData
+  skip_linkedin: true
   sources:
   - type: greenhouse
     token: yipitdata
