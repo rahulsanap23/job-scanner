@@ -1,55 +1,40 @@
 {
  "meta": {
-  "generated_at": "2026-12-01T09:47:57+00:00",
+  "generated_at": "2026-12-01T11:34:02+00:00",
   "date": "2026-12-01",
   "recency_days": 365,
   "companies_total": 191,
-  "companies_scanned_ok": 89,
+  "companies_scanned_ok": 106,
   "companies_failed": [
    "AIG",
    "Abbott",
-   "Air Products",
-   "AllianceBernstein (Equitable)",
-   "Allstate",
-   "Amadeus",
-   "Autodesk",
    "Automattic",
    "Baker Hughes",
    "Barclays",
    "BlackRock",
-   "BrowserStack",
    "Cisco",
    "Citi",
-   "Cohesity",
    "CrowdStrike",
    "DBS Bank",
    "Deutsche Bank",
    "Dow",
    "Ecolab",
-   "Equinix",
-   "FIS",
-   "Fiserv",
    "General Mills",
    "Hitachi (Vantara, Payment Services)",
-   "Johnson & Johnson",
    "Johnson Controls",
    "KONE",
    "LSEG",
    "M&G",
-   "MSD (Merck & Co.)",
    "Maersk",
    "Marsh McLennan",
-   "Marvell",
-   "Mastercard",
    "Medline",
-   "Michelin",
    "Mondelez",
    "Northern Trust",
    "Novartis",
-   "P&G",
+   "Nvidia",
+   "Pfizer",
    "Philips",
    "Priceline (Booking Holdings)",
-   "Red Hat",
    "Rockwell Automation",
    "S&P Global",
    "Salesforce",
@@ -57,10 +42,8 @@
    "TIAA",
    "Telstra",
    "Thermo Fisher Scientific",
-   "VMware (Broadcom)",
    "Voya",
    "Wolters Kluwer",
-   "Workday",
    "bp"
   ],
   "companies_not_scanned": [
@@ -112,33 +95,24 @@
    "Yes Bank"
   ],
   "companies_carried": [
-   "Mastercard",
-   "P&G"
+   "Nvidia"
   ],
-  "jobs": 129,
+  "jobs": 126,
   "companies_with_jobs": 45,
-  "uncertain": 16,
-  "fresh": 6,
-  "linkedin": "47 of 106 companies checked in the last 24 h; not checked in 24 h: PhonePe, BNP Paribas, Tesla, FedEx, UBS, P&G, Société Générale, SBI and 51 more (this scan: stopped after 1 of 6 companies: LinkedIn answered 429)",
+  "uncertain": 18,
+  "fresh": 3,
+  "linkedin": "39 of 89 companies checked in the last 24 h; not checked in 24 h: PhonePe, BNP Paribas, Tesla, FedEx, UBS, Société Générale, SBI, Pfizer and 42 more (this scan: stopped after 0 of 6 companies: LinkedIn answered 429)",
   "companies_checked_on_linkedin": [
    "AIG",
    "Abbott",
-   "Air Products",
-   "AllianceBernstein (Equitable)",
-   "Allstate",
-   "Amadeus",
-   "Autodesk",
    "Automattic",
    "Axis Bank",
-   "BNP Paribas",
    "BNY",
    "Baker Hughes",
    "Barclays",
    "BlackRock",
-   "BrowserStack",
    "Cisco",
    "Citi",
-   "Cohesity",
    "Confluent",
    "CrowdStrike",
    "DBS Bank",
@@ -147,11 +121,7 @@
    "Dow",
    "Ecolab",
    "Emirates NBD",
-   "Equinix",
-   "FIS",
-   "FedEx",
    "Federal Bank",
-   "Fiserv",
    "General Mills",
    "HDFC Bank",
    "Hitachi (Vantara, Payment Services)",
@@ -161,28 +131,22 @@
    "Jefferies",
    "Jio",
    "JioHotstar",
-   "Johnson & Johnson",
    "Johnson Controls",
    "KONE",
    "Kotak Mahindra Bank",
    "LSEG",
    "M&G",
-   "MSD (Merck & Co.)",
    "Maersk",
    "Marsh McLennan",
-   "Marvell",
-   "Mastercard",
    "Medline",
-   "Michelin",
    "Mizuho",
    "Mondelez",
    "Northern Trust",
    "Novartis",
-   "P&G",
+   "Nvidia",
+   "Pfizer",
    "Philips",
-   "PhonePe",
    "Priceline (Booking Holdings)",
-   "Red Hat",
    "Rockwell Automation",
    "S&P Global",
    "SBI",
@@ -192,21 +156,22 @@
    "TIAA",
    "TeamViewer",
    "Telstra",
-   "Tesla",
    "Thermo Fisher Scientific",
    "Tietoevry",
-   "UBS",
-   "VMware (Broadcom)",
    "Voya",
    "Wolters Kluwer",
-   "Workday",
    "Yes Bank",
    "bp"
   ],
-  "linkedin_crosscheck": "35 of 85 scanned companies cross-checked on LinkedIn in the last 4 days; 3 roles the careers sites missed",
-  "missed_by_site": 5,
-  "scanner_alerts": [],
-  "rejected": 412
+  "linkedin_crosscheck": "53 of 102 scanned companies cross-checked on LinkedIn in the last 4 days; 3 roles the careers sites missed",
+  "missed_by_site": 3,
+  "scanner_alerts": [
+   {
+    "company": "Air Products",
+    "why": "read 1 postings, usually about 398"
+   }
+  ],
+  "rejected": 441
  },
  "jobs": [
   {
@@ -401,40 +366,6 @@
    "new": false
   },
   {
-   "company": "BNP Paribas",
-   "title": "Python Data Engineer",
-   "location": "Mumbai, Maharashtra, India",
-   "location_tags": [
-    "Mumbai"
-   ],
-   "posted": "2026-11-13",
-   "days_ago": 18,
-   "url": "https://in.linkedin.com/jobs/view/python-data-engineer-at-bnp-paribas-4490745382",
-   "source": "linkedin",
-   "match": "title",
-   "flags": [],
-   "fresh": false,
-   "first_seen": "2026-11-14",
-   "new": false
-  },
-  {
-   "company": "BNP Paribas",
-   "title": "Assistant Manager - Data Engineer",
-   "location": "Mumbai, Maharashtra, India",
-   "location_tags": [
-    "Mumbai"
-   ],
-   "posted": "2026-11-11",
-   "days_ago": 20,
-   "url": "https://in.linkedin.com/jobs/view/assistant-manager-data-engineer-at-bnp-paribas-4489932102",
-   "source": "linkedin",
-   "match": "title",
-   "flags": [],
-   "fresh": false,
-   "first_seen": "2026-11-12",
-   "new": false
-  },
-  {
    "company": "Barclays",
    "title": "Data Engineer - B4",
    "location": "Pune Division, Maharashtra, India",
@@ -447,7 +378,7 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
   },
@@ -566,7 +497,7 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
   },
@@ -787,7 +718,7 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
   },
@@ -804,7 +735,7 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
   },
@@ -1236,7 +1167,7 @@
     "title borderline"
    ],
    "crosscheck": true,
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
   },
@@ -1260,18 +1191,18 @@
   {
    "company": "Fiserv",
    "title": "Lead - Data Engineer",
-   "location": "Pune City, Maharashtra, India",
+   "location": "Pune - Trion Business Park, India",
    "location_tags": [
     "Pune"
    ],
    "posted": "2026-11-24",
    "days_ago": 7,
-   "url": "https://in.linkedin.com/jobs/view/lead-data-engineer-at-fiserv-4494330703",
-   "source": "linkedin",
+   "url": "https://fiserv.wd5.myworkdayjobs.com/en-US/EXT/job/Pune---Trion-Business-Park-India/Lead---Data-Engineer_R-10404839",
+   "source": "workday",
    "match": "title",
    "flags": [],
    "fresh": false,
-   "first_seen": "2026-11-29",
+   "first_seen": "2026-11-26",
    "new": false
   },
   {
@@ -1542,6 +1473,63 @@
    "new": false
   },
   {
+   "company": "HSBC",
+   "title": "Oracle Integration Cloud Service, Oracle ETL Integration/Senior Consultant Specialist",
+   "location": "Pune, India",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-12-01",
+   "days_ago": 0,
+   "url": "https://dejobs.org/pune-ind/oracle-integration-cloud-service-oracle-etl-integrationsenior-consultant-specialist/5B8285B90DE54C80A7585680159D0924/job/",
+   "source": "jobsyn",
+   "match": "keyword:etl",
+   "flags": [
+    "title borderline"
+   ],
+   "fresh": true,
+   "first_seen": "2026-12-01",
+   "new": true
+  },
+  {
+   "company": "HSBC",
+   "title": "Lead Software Engineer Cloud Platforms, Data & AI / Associate Director, Software Engineering",
+   "location": "Pune, India",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-11-23",
+   "days_ago": 8,
+   "url": "https://dejobs.org/pune-ind/lead-software-engineer-cloud-platforms-data-ai-associate-director-software-engineering/D0C868986ADC41AB89EF1228206FCAFC/job/",
+   "source": "jobsyn",
+   "match": "pattern",
+   "flags": [
+    "title borderline"
+   ],
+   "fresh": false,
+   "first_seen": "2026-11-24",
+   "new": false
+  },
+  {
+   "company": "HSBC",
+   "title": "GCP, Bigquery, Python, Agentic AI/Senior Consultant Specialist",
+   "location": "Pune, India",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-10-30",
+   "days_ago": 32,
+   "url": "https://dejobs.org/pune-ind/gcp-bigquery-python-agentic-aisenior-consultant-specialist/E7178CB952184D00963B79E78A327840/job/",
+   "source": "jobsyn",
+   "match": "keyword:bigquery",
+   "flags": [
+    "title borderline"
+   ],
+   "fresh": false,
+   "first_seen": "2026-10-30",
+   "new": false
+  },
+  {
    "company": "HighLevel",
    "title": "Staff Engineer – Distributed Data Systems & Infrastructure",
    "location": "India",
@@ -1699,57 +1687,35 @@
   {
    "company": "Mastercard",
    "title": "Lead Data Engineer",
-   "location": "Pune Division, Maharashtra, India",
+   "location": "Pune, India",
    "location_tags": [
     "Pune"
    ],
    "posted": "2026-11-30",
    "days_ago": 1,
-   "url": "https://in.linkedin.com/jobs/view/lead-data-engineer-at-mastercard-4494553720",
-   "source": "linkedin",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Lead-Data-Engineer_R-291934",
+   "source": "workday",
    "match": "title",
    "flags": [],
-   "crosscheck": true,
-   "fresh": false,
+   "fresh": true,
    "first_seen": "2026-12-01",
    "new": true
   },
   {
    "company": "Mastercard",
    "title": "Senior Data Engineer, Data Engineering",
-   "location": "Pune Division, Maharashtra, India",
+   "location": "Pune, India",
    "location_tags": [
     "Pune"
    ],
    "posted": "2026-11-30",
    "days_ago": 1,
-   "url": "https://in.linkedin.com/jobs/view/senior-data-engineer-data-engineering-at-mastercard-4494556637",
-   "source": "linkedin",
+   "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Senior-Data-Engineer--Data-Engineering_R-286436",
+   "source": "workday",
    "match": "title",
    "flags": [],
-   "crosscheck": true,
    "fresh": false,
-   "first_seen": "2026-12-01",
-   "new": true
-  },
-  {
-   "company": "Mastercard",
-   "title": "Lead Data Scientist (AI/ML, Python, Langchain, GenAI, Pyspark, SQL)",
-   "location": "Pune, India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": "2026-10-29",
-   "days_ago": 33,
-   "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Lead-Data-Scientist--AI-ML--Python--Langchain--GenAI--Pyspark--SQL-_R-293966",
-   "source": "workday",
-   "match": "keyword:pyspark",
-   "flags": [
-    "title borderline"
-   ],
-   "carried_from": "2026-11-30T00:47:54+00:00",
-   "fresh": false,
-   "first_seen": "2026-10-29",
+   "first_seen": "2026-10-24",
    "new": false
   },
   {
@@ -1767,45 +1733,9 @@
    "flags": [
     "title borderline"
    ],
-   "carried_from": "2026-11-30T00:47:54+00:00",
+   "date_source": "posting page",
    "fresh": false,
    "first_seen": "2026-10-29",
-   "new": false
-  },
-  {
-   "company": "Mastercard",
-   "title": "Data Engineer II",
-   "location": "Navi Mumbai, India (Finicity)",
-   "location_tags": [
-    "Navi Mumbai"
-   ],
-   "posted": "2026-10-06",
-   "days_ago": 56,
-   "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Navi-Mumbai-India-Finicity/Senior-Data-Engineer_R-287943",
-   "source": "workday",
-   "match": "title",
-   "flags": [],
-   "carried_from": "2026-11-30T00:47:54+00:00",
-   "fresh": false,
-   "first_seen": "2026-10-24",
-   "new": false
-  },
-  {
-   "company": "Mastercard",
-   "title": "Principal Data Engineer - Data Quality",
-   "location": "Pune, India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": "2026-10-05",
-   "days_ago": 57,
-   "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Principal-Data-Engineer---Data-Quality_R-292616-1",
-   "source": "workday",
-   "match": "title",
-   "flags": [],
-   "carried_from": "2026-11-30T00:47:54+00:00",
-   "fresh": false,
-   "first_seen": "2026-10-24",
    "new": false
   },
   {
@@ -1821,9 +1751,29 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-11-30T00:47:54+00:00",
+   "date_source": "posting page",
    "fresh": false,
    "first_seen": "2026-11-27",
+   "new": false
+  },
+  {
+   "company": "Mastercard",
+   "title": "Lead Data Scientist (AI/ML, Python, Langchain, GenAI, Pyspark, SQL)",
+   "location": "Pune, India",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": null,
+   "days_ago": null,
+   "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Lead-Data-Scientist--AI-ML--Python--Langchain--GenAI--Pyspark--SQL-_R-293966",
+   "source": "workday",
+   "match": "keyword:pyspark",
+   "flags": [
+    "title borderline"
+   ],
+   "date_note": "site only says Posted 30+ Days Ago",
+   "fresh": false,
+   "first_seen": "2026-10-29",
    "new": false
   },
   {
@@ -1897,19 +1847,19 @@
   {
    "company": "Michelin",
    "title": "Databricks Platform Expert",
-   "location": "Pune Division, Maharashtra, India",
+   "location": "Pune",
    "location_tags": [
     "Pune"
    ],
    "posted": "2026-11-26",
    "days_ago": 5,
-   "url": "https://in.linkedin.com/jobs/view/databricks-platform-expert-at-michelin-4495012605",
-   "source": "linkedin",
+   "url": "https://michelinhr.wd3.myworkdayjobs.com/en-US/Michelin/job/Pune/Databricks-Platform-Expert_R-2025044388-1",
+   "source": "workday",
    "match": "keyword:databricks",
    "flags": [],
-   "fresh": false,
-   "first_seen": "2026-11-27",
-   "new": false
+   "fresh": true,
+   "first_seen": "2026-12-01",
+   "new": true
   },
   {
    "company": "Mizuho",
@@ -2113,6 +2063,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-01T09:47:57+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -2148,7 +2099,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-11-29T18:24:39+00:00",
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
@@ -2276,23 +2226,6 @@
   },
   {
    "company": "Siemens Digital Industries Software",
-   "title": "Responsable Data Engineering F/H",
-   "location": "Multiple Locations",
-   "location_tags": [],
-   "posted": null,
-   "days_ago": null,
-   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/529985",
-   "source": "avature",
-   "match": "title",
-   "flags": [
-    "multiple locations - check"
-   ],
-   "fresh": true,
-   "first_seen": "2026-12-01",
-   "new": true
-  },
-  {
-   "company": "Siemens Digital Industries Software",
    "title": "Senior Analytics Engineer (m/f/d)",
    "location": "Multiple Locations",
    "location_tags": [],
@@ -2393,23 +2326,6 @@
    ],
    "fresh": false,
    "first_seen": "2026-11-27",
-   "new": false
-  },
-  {
-   "company": "Vodafone (VOIS)",
-   "title": "AWS Data Engineer - VOIS",
-   "location": "Pune, Maharashtra, India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": "2026-11-09",
-   "days_ago": 22,
-   "url": "https://jobs.vodafone.com/careers/job/563018698344659",
-   "source": "eightfold",
-   "match": "title",
-   "flags": [],
-   "fresh": false,
-   "first_seen": "2026-11-12",
    "new": false
   },
   {
