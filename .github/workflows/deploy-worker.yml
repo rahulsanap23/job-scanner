@@ -35,7 +35,8 @@ jobs:
           if [ -z "$URL" ]; then echo "WORKDAY_PROXY_URL secret not set yet: add it, then run this again"; exit 0; fi
           sleep 5
           for host in citi.wd5.myworkdayjobs.com/wday/cxs/citi/2 mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers; do
-            code=$(curl -s -o /tmp/out.json -w '%{http_code}' -X POST "$URL/?u=https%3A%2F%2F$(printf %s "$host" | sed 's#/#%2F#g')%2Fjobs" \
+            code=$(curl -s -D /tmp/h.txt -o /tmp/out.json -w '%{http_code}' -X POST "$URL/?u=https%3A%2F%2F$(printf %s "$host" | sed 's#/#%2F#g')%2Fjobs" \
               -H "X-Proxy-Key: $KEY" -H 'Content-Type: application/json' -d '{"appliedFacets":{},"limit":1,"offset":0,"searchText":""}')
-            echo "$host -> HTTP $code $(head -c 120 /tmp/out.json)"
+            if grep -qi '^x-relayed-by: cloudflare-worker' /tmp/h.txt; then who="relay answered"; else who="NOT OUR RELAY (WORKDAY_PROXY_URL points at another Worker)"; fi
+            echo "$host -> HTTP $code, $who: $(head -c 100 /tmp/out.json)"
           done
