@@ -209,3 +209,28 @@ def test_a_later_wave_only_replaces_a_failure(tmp_path):
     (tmp_path / "shard-w2-0.json").write_text(j.dumps({"A": good, "B": fail}))
     got = run.load_shards(str(tmp_path))
     assert got["A"][1]["status"] == "ok" and got["B"][1]["status"] == "ok"
+
+
+def test_workday_requests_go_through_the_cloudflare_relay(no_sleep, monkeypatch):
+    monkeypatch.setenv("WORKDAY_PROXY_URL", "https://workday-relay.example.workers.dev/")
+    monkeypatch.setenv("WORKDAY_PROXY_KEY", "k")
+    h = http_mod.Http(polite=True)
+    seen = []
+
+    def fake(method, url, **kw):
+        seen.append((method, url, kw.get("headers", {})))
+        return Resp(200)
+
+    monkeypatch.setattr(h.s, "request", fake)
+    h.post("https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs", json={"limit": 1}, headers={"Accept": "application/json"})
+    method, url, headers = seen[0]
+    assert method == "POST"
+    assert url == ("https://workday-relay.example.workers.dev/?u="
+                   "https%3A%2F%2Fciti.wd5.myworkdayjobs.com%2Fwday%2Fcxs%2Fciti%2F2%2Fjobs")
+    assert headers["X-Proxy-Key"] == "k" and headers["Accept"] == "application/json"
+    # other sites, and Workday without the setting, are untouched
+    h.get("https://boards-api.greenhouse.io/v1/boards/x/jobs")
+    assert seen[1][1].startswith("https://boards-api.greenhouse.io/")
+    monkeypatch.delenv("WORKDAY_PROXY_URL")
+    h.get("https://citi.wd5.myworkdayjobs.com/x/job/y")
+    assert seen[2][1].startswith("https://citi.wd5.myworkdayjobs.com/")
