@@ -187,3 +187,28 @@ def test_polite_http_skips_requests_after_the_deadline(no_sleep, monkeypatch):
 def test_workday_india_list_threshold_is_small():
     # reading everything only pays off for short lists; longer ones use the term searches
     assert workday.FULL_LIST_MAX <= 200
+
+
+def test_workday_requests_go_through_the_cloudflare_relay(no_sleep, monkeypatch):
+    monkeypatch.setenv("WORKDAY_PROXY_URL", "https://workday-relay.example.workers.dev/")
+    monkeypatch.setenv("WORKDAY_PROXY_KEY", "k")
+    h = http_mod.Http(polite=True)
+    seen = []
+
+    def fake(method, url, **kw):
+        seen.append((method, url, kw.get("headers", {})))
+        return Resp(200)
+
+    monkeypatch.setattr(h.s, "request", fake)
+    h.post("https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs", json={"limit": 1}, headers={"Accept": "application/json"})
+    method, url, headers = seen[0]
+    assert method == "POST"
+    assert url == ("https://workday-relay.example.workers.dev/?u="
+                   "https%3A%2F%2Fciti.wd5.myworkdayjobs.com%2Fwday%2Fcxs%2Fciti%2F2%2Fjobs")
+    assert headers["X-Proxy-Key"] == "k" and headers["Accept"] == "application/json"
+    # other sites, and Workday without the setting, are untouched
+    h.get("https://boards-api.greenhouse.io/v1/boards/x/jobs")
+    assert seen[1][1].startswith("https://boards-api.greenhouse.io/")
+    monkeypatch.delenv("WORKDAY_PROXY_URL")
+    h.get("https://citi.wd5.myworkdayjobs.com/x/job/y")
+    assert seen[2][1].startswith("https://citi.wd5.myworkdayjobs.com/")
