@@ -1,5 +1,5 @@
-// Relay for public careers APIs that refuse GitHub's shared runner IPs (429): Workday, Microsoft's
-// careers search and LinkedIn's public job search. The Worker sends the request from Cloudflare's network instead. Free plan: 100,000 requests/day, no server to keep running.
+// Relay for public careers APIs that refuse GitHub's shared runner IPs (429): Workday and Microsoft's
+// careers search (LinkedIn also answers 429 to Cloudflare, so it is not relayed). The Worker sends the request from Cloudflare's network instead. Free plan: 100,000 requests/day, no server to keep running.
 //
 //   POST https://<worker>/?u=<url-encoded Workday URL>      header X-Proxy-Key: <PROXY_KEY>
 //
@@ -7,7 +7,6 @@
 const ALLOWED = [
   /^https:\/\/[a-z0-9-]+\.wd\d+\.myworkdayjobs\.com\/(wday\/cxs\/|[^?]*\/job\/)/i,
   /^https:\/\/apply\.careers\.microsoft\.com\/api\/pcsx\//i,
-  /^https:\/\/www\.linkedin\.com\/jobs-guest\/jobs\/api\//i,
 ];
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36";
 

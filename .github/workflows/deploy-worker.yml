@@ -45,5 +45,3 @@ jobs:
           check Citi POST "https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs" "$body"
           check Mastercard POST "https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs" "$body"
           check Microsoft GET "https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=data&start=0&location=India"
-          check LinkedIn GET "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=data%20engineer&location=India&start=0"
-          check LinkedIn2 GET "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=data%20engineer%20Barclays&location=Pune&start=0"

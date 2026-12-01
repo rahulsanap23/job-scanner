@@ -19,11 +19,11 @@ POLITE_429_WAITS = (15,)     # polite mode: one short wait before retrying a 429
                              # a 24 Nov test run waited 3 min per 429 and most sites still refused
 
 
-RELAYED = (".myworkdayjobs.com/", "//apply.careers.microsoft.com/api/pcsx/", "//www.linkedin.com/jobs-guest/jobs/api/")
+RELAYED = (".myworkdayjobs.com/", "//apply.careers.microsoft.com/api/pcsx/")
 
 
 def _relay(url):
-    """Requests to Workday, Microsoft's careers search and LinkedIn's public job search go through the
+    """Requests to Workday and Microsoft's careers search go through the
     Cloudflare Worker in cloudflare/ when WORKDAY_PROXY_URL is set (these sites refuse GitHub's runner
     IPs). Returns (url, extra headers)."""
     base = os.environ.get("WORKDAY_PROXY_URL", "").strip()
