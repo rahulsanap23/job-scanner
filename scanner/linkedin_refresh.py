@@ -91,8 +91,9 @@ def plan(companies, reports, cache, scanned_at, batch=BATCH, now=None):
     usable = [(by_name[r["company"]], r) for r in reports
               if r.get("company") in by_name and not by_name[r["company"]].get("skip_linkedin")]
     wanted = [(c, r) for c, r in usable if needs_linkedin(r)]
-    others = [c for c, r in usable if not needs_linkedin(r)] + \
-             [c for c in companies if c["name"] not in reported and not c.get("skip_linkedin")]
+    others = [c for c, r in usable if not needs_linkedin(r) and not c.get("skip_crosscheck")] + \
+             [c for c in companies if c["name"] not in reported and not c.get("skip_linkedin")
+              and not c.get("skip_crosscheck")]
 
     def checked(c):
         return (cache.get(c["name"]) or {}).get("checked_at", "")
