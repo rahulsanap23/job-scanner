@@ -8,7 +8,7 @@ Adapters narrow the search server-side where the platform allows it (keyword
 search, India filter); the shared filters in scanner/filters.py do the rest.
 """
 from . import (amazon, ashby, atlassian, avature, csb, csb_rss, csb_unify, eightfold, epam, goldman, greenhouse,
-               jazzhr, jibe, jobsyn, jobvite, kula, lever, oracle, phenom, rippling, smartrecruiters, visa, workable,
+               icims, jazzhr, jibe, jobsyn, jobvite, kula, lever, oracle, phenom, rippling, smartrecruiters, visa, workable,
                workday)
 
 ADAPTERS = {
@@ -34,6 +34,7 @@ ADAPTERS = {
     "visa": visa.scan,
     "kula": kula.scan,
     "jazzhr": jazzhr.scan,
+    "icims": icims.scan,
     "epam": epam.scan,
     "rippling": rippling.scan,
 }

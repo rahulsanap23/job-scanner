@@ -1181,7 +1181,9 @@ companies:
   aliases: ['Arista']
   note: 'platform: SmartRecruiters, company AristaNetworks'
 - name: IDeaS Revenue Solutions
-  sources: []
+  sources:
+  - type: icims
+    host: ideas-sas.icims.com
   careers_url: https://ideas-sas.icims.com/jobs/intro
   aliases: ['IDeaS']
   note: 'platform: iCIMS'
@@ -1219,8 +1221,9 @@ companies:
   note: 'platform: Ashby, org opengov'
 - name: Infoblox
   sources:
-  - type: jobvite
-    company: infoblox
+  - type: oracle
+    host: efpv.fa.us6.oraclecloud.com
+    site: CX_1
   careers_url: https://jobs.jobvite.com/infoblox
   note: 'platform: Jobvite (also an Oracle site at efpv.fa.us6.oraclecloud.com CX_1)'
 - name: SonicWall
@@ -1236,7 +1239,9 @@ companies:
   careers_url: https://job-boards.greenhouse.io/litmos
   note: 'platform: Greenhouse, board litmos (EU board also exists)'
 - name: Sonny's Enterprises
-  sources: []
+  sources:
+  - type: icims
+    host: careers-sonnysdirect.icims.com
   careers_url: https://careers-sonnysdirect.icims.com/jobs/intro
   aliases: ["Sonny's"]
   note: 'platform: iCIMS'
