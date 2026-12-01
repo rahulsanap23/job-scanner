@@ -6,7 +6,7 @@ name: probe-sources
 on:
   workflow_dispatch:
   push:
-    branches: [probe]
+    branches: [probe-feeds]
 
 permissions:
   contents: write
