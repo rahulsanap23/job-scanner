@@ -1,12 +1,11 @@
 {
  "meta": {
-  "generated_at": "2026-12-01T15:38:10+00:00",
+  "generated_at": "2026-12-01T15:59:15+00:00",
   "date": "2026-12-01",
   "recency_days": 365,
   "companies_total": 191,
-  "companies_scanned_ok": 143,
+  "companies_scanned_ok": 144,
   "companies_failed": [
-   "Automattic",
    "Microsoft"
   ],
   "companies_not_scanned": [
@@ -58,14 +57,15 @@
    "Yes Bank"
   ],
   "companies_carried": [],
-  "jobs": 170,
-  "companies_with_jobs": 49,
-  "uncertain": 22,
-  "fresh": 32,
-  "linkedin": "6 of 52 companies checked in the last 24 h; not checked in 24 h: PhonePe, Microsoft, BNP Paribas, Tesla, FedEx, UBS, Société Générale, SBI and 38 more (this scan: stopped after 0 of 6 companies: LinkedIn answered 429)",
+  "jobs": 172,
+  "companies_with_jobs": 50,
+  "uncertain": 23,
+  "fresh": 1,
+  "linkedin": "9 of 52 companies checked in the last 24 h; not checked in 24 h: Tesla, FedEx, UBS, Société Générale, SBI, Mizuho, HDFC Bank, BNY and 35 more (this scan: stopped after 3 of 6 companies: LinkedIn answered 429)",
   "companies_checked_on_linkedin": [
    "Automattic",
    "Axis Bank",
+   "BNP Paribas",
    "BNY",
    "Confluent",
    "Dassault Systèmes",
@@ -79,7 +79,9 @@
    "Jio",
    "JioHotstar",
    "Kotak Mahindra Bank",
+   "Microsoft",
    "Mizuho",
+   "PhonePe",
    "SBI",
    "TeamViewer",
    "Tietoevry",
@@ -90,10 +92,14 @@
   "scanner_alerts": [
    {
     "company": "Air Products",
-    "why": "read 1 postings, usually about 398"
+    "why": "read 1 postings, usually about 340"
+   },
+   {
+    "company": "Automattic",
+    "why": "read 0 postings, usually about 6"
    }
   ],
-  "rejected": 586
+  "rejected": 587
  },
  "jobs": [
   {
@@ -289,6 +295,23 @@
    "new": false
   },
   {
+   "company": "BNP Paribas",
+   "title": "Assistant Manager - Data Engineer",
+   "location": "Mumbai, Maharashtra, India",
+   "location_tags": [
+    "Mumbai"
+   ],
+   "posted": "2026-11-11",
+   "days_ago": 20,
+   "url": "https://in.linkedin.com/jobs/view/assistant-manager-data-engineer-at-bnp-paribas-4489932102",
+   "source": "linkedin",
+   "match": "title",
+   "flags": [],
+   "fresh": false,
+   "first_seen": "2026-11-12",
+   "new": false
+  },
+  {
    "company": "Barclays",
    "title": "Data Engineer - B4",
    "location": "Pune, Gera Commerzone SEZ",
@@ -301,7 +324,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
   },
@@ -335,7 +358,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
   },
@@ -352,7 +375,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
   },
@@ -369,7 +392,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
   },
@@ -437,7 +460,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
   },
@@ -454,7 +477,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
   },
@@ -471,7 +494,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
   },
@@ -488,7 +511,7 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
   },
@@ -505,7 +528,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
   },
@@ -522,7 +545,7 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
   },
@@ -539,7 +562,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
   },
@@ -624,7 +647,7 @@
    "source": "workday",
    "match": "keyword:pyspark",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
   },
@@ -1783,7 +1806,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
   },
@@ -1802,7 +1825,7 @@
    "flags": [
     "title borderline"
    ],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
   },
@@ -1819,7 +1842,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
   },
@@ -1836,7 +1859,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
   },
@@ -1853,7 +1876,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
   },
@@ -1870,7 +1893,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
   },
@@ -1925,7 +1948,7 @@
    "flags": [
     "title borderline"
    ],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
   },
@@ -2083,7 +2106,7 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
   },
@@ -2117,7 +2140,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
   },
@@ -2153,7 +2176,7 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
   },
@@ -2221,7 +2244,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
   },
@@ -2378,7 +2401,7 @@
    "source": "workday",
    "match": "keyword:databricks",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
   },
@@ -2586,7 +2609,7 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
   },
@@ -2603,7 +2626,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
   },
@@ -2620,7 +2643,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
   },
@@ -2706,7 +2729,7 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
   },
@@ -2811,7 +2834,7 @@
    "flags": [
     "title borderline"
    ],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
   },
@@ -2830,7 +2853,7 @@
    "flags": [
     "title borderline"
    ],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
   },
@@ -2847,7 +2870,7 @@
    "flags": [
     "multiple locations - check"
    ],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
   },
@@ -2901,6 +2924,23 @@
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
+  },
+  {
+   "company": "Siemens Digital Industries Software",
+   "title": "Technical Marketing Engineer - Data Analytics & AI",
+   "location": "Multiple Locations",
+   "location_tags": [],
+   "posted": null,
+   "days_ago": null,
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/513445",
+   "source": "avature",
+   "match": "pattern",
+   "flags": [
+    "multiple locations - check"
+   ],
+   "fresh": true,
+   "first_seen": "2026-12-01",
+   "new": true
   },
   {
    "company": "Siemens Digital Industries Software",
@@ -3036,7 +3076,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
   }
