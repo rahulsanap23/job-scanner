@@ -50,14 +50,15 @@ jobs:
           echo "skip=$skip" >> "$GITHUB_OUTPUT"
           echo "skip=$skip"
 
-  workday:
-    # Workday refuses requests per IP address, and every job on GitHub gets a different runner (and IP).
-    # So the Workday companies are split over 8 parallel jobs, each scanning its share (python -m scanner.run --shard).
-    # A shard that fails just leaves its companies to the main job, which scans them as before.
+  workday1:
+    # Workday refuses GitHub runner IPs at random: some requests from a runner get through, most get a 429.
+    # Each job below gets its own runner and IP, so the Workday companies are scanned in up to 4 waves of 8
+    # parallel jobs; wave 1 tries only the companies no earlier wave got an answer for.
+    # A shard that crashes just leaves its companies to the next wave, and finally to the main job.
     needs: check
     if: needs.check.outputs.skip != 'true'
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 20
     continue-on-error: true
     strategy:
       fail-fast: false
@@ -71,17 +72,128 @@ jobs:
           cache: pip
       - run: pip install -r requirements.txt
       - name: Scan this share of the Workday companies
-        run: python -m scanner.run --shard ${{ matrix.shard }}/8 --shard-out shards/shard-${{ matrix.shard }}.json
+        run: python -m scanner.run --shard ${{ matrix.shard }}/8 --shard-out shards/shard-w1-${{ matrix.shard }}.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: shard-${{ matrix.shard }}
-          path: shards/shard-${{ matrix.shard }}.json
+          name: shard-w1-${{ matrix.shard }}
+          path: shards/shard-w1-${{ matrix.shard }}.json
+          if-no-files-found: ignore
+          retention-days: 1
+
+  workday2:
+    # Workday refuses GitHub runner IPs at random: some requests from a runner get through, most get a 429.
+    # Each job below gets its own runner and IP, so the Workday companies are scanned in up to 4 waves of 8
+    # parallel jobs; wave 2 tries only the companies no earlier wave got an answer for.
+    # A shard that crashes just leaves its companies to the next wave, and finally to the main job.
+    needs: [check, workday1]
+    if: always() && needs.check.outputs.skip != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    continue-on-error: true
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        continue-on-error: true   # earlier waves' results, so only the companies still failing are tried again
+        with:
+          pattern: shard-*
+          merge-multiple: true
+          path: earlier
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Scan this share of the Workday companies
+        run: python -m scanner.run --shard ${{ matrix.shard }}/8 --shard-out shards/shard-w2-${{ matrix.shard }}.json --skip-answered earlier
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: shard-w2-${{ matrix.shard }}
+          path: shards/shard-w2-${{ matrix.shard }}.json
+          if-no-files-found: ignore
+          retention-days: 1
+
+  workday3:
+    # Workday refuses GitHub runner IPs at random: some requests from a runner get through, most get a 429.
+    # Each job below gets its own runner and IP, so the Workday companies are scanned in up to 4 waves of 8
+    # parallel jobs; wave 3 tries only the companies no earlier wave got an answer for.
+    # A shard that crashes just leaves its companies to the next wave, and finally to the main job.
+    needs: [check, workday2]
+    if: always() && needs.check.outputs.skip != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    continue-on-error: true
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        continue-on-error: true   # earlier waves' results, so only the companies still failing are tried again
+        with:
+          pattern: shard-*
+          merge-multiple: true
+          path: earlier
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Scan this share of the Workday companies
+        run: python -m scanner.run --shard ${{ matrix.shard }}/8 --shard-out shards/shard-w3-${{ matrix.shard }}.json --skip-answered earlier
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: shard-w3-${{ matrix.shard }}
+          path: shards/shard-w3-${{ matrix.shard }}.json
+          if-no-files-found: ignore
+          retention-days: 1
+
+  workday4:
+    # Workday refuses GitHub runner IPs at random: some requests from a runner get through, most get a 429.
+    # Each job below gets its own runner and IP, so the Workday companies are scanned in up to 4 waves of 8
+    # parallel jobs; wave 4 tries only the companies no earlier wave got an answer for.
+    # A shard that crashes just leaves its companies to the next wave, and finally to the main job.
+    needs: [check, workday3]
+    if: always() && needs.check.outputs.skip != 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    continue-on-error: true
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        continue-on-error: true   # earlier waves' results, so only the companies still failing are tried again
+        with:
+          pattern: shard-*
+          merge-multiple: true
+          path: earlier
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Scan this share of the Workday companies
+        run: python -m scanner.run --shard ${{ matrix.shard }}/8 --shard-out shards/shard-w4-${{ matrix.shard }}.json --skip-answered earlier
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: shard-w4-${{ matrix.shard }}
+          path: shards/shard-w4-${{ matrix.shard }}.json
           if-no-files-found: ignore
           retention-days: 1
 
   scan:
-    needs: [check, workday]
+    needs: [check, workday4]
     if: always() && needs.check.outputs.skip != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 45

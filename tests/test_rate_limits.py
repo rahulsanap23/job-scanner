@@ -200,3 +200,12 @@ def test_shards_split_the_workday_companies_without_overlap(tmp_path):
     got = run.load_shards(str(tmp_path))
     assert set(got) == {"W0", "W4"} and got["W0"][0][0]["title"] == "x"
     assert run.load_shards(str(tmp_path / "missing")) == {}
+
+
+def test_a_later_wave_only_replaces_a_failure(tmp_path):
+    import json as j
+    fail, good = [[], {"company": "A", "status": "error"}], [[{"title": "t"}], {"company": "A", "status": "ok"}]
+    (tmp_path / "shard-w1-0.json").write_text(j.dumps({"A": fail, "B": good}))
+    (tmp_path / "shard-w2-0.json").write_text(j.dumps({"A": good, "B": fail}))
+    got = run.load_shards(str(tmp_path))
+    assert got["A"][1]["status"] == "ok" and got["B"][1]["status"] == "ok"

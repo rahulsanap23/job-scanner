@@ -127,13 +127,16 @@ def load_shards(folder):
     out = {}
     if not folder or not os.path.isdir(folder):
         return out
+    answered = lambda rep: rep.get("status") != "error"  # noqa: E731
     for name in sorted(os.listdir(folder)):
         if not (name.startswith("shard-") and name.endswith(".json")):
             continue
         try:
             with open(os.path.join(folder, name), encoding="utf-8") as f:
                 for company, (js, rep) in json.load(f).items():
-                    out[company] = (js, rep)
+                    # waves run one after another: a later wave only replaces a failure
+                    if company not in out or (not answered(out[company][1]) and answered(rep)):
+                        out[company] = (js, rep)
         except (ValueError, OSError, TypeError):
             continue
     return out
@@ -402,6 +405,7 @@ def main():
     ap.add_argument("--shard", help="I/N: scan only this share of the Workday companies and save them to --shard-out "
                                     "(run as parallel jobs, each on its own runner IP)")
     ap.add_argument("--shard-out", default="shards/shard.json")
+    ap.add_argument("--skip-answered", help="folder of earlier shard files: companies they already got an answer for are not scanned again")
     ap.add_argument("--preloaded", help="folder of shard-*.json files from the shard jobs; those companies are not scanned again")
     args = ap.parse_args()
 
@@ -414,10 +418,10 @@ def main():
     log = lambda m: print(m, flush=True)  # noqa: E731
     if args.shard:
         i, n = (int(x) for x in args.shard.split("/"))
-        mine = shard_companies(companies, i, n)
+        answered = {k for k, (_, rep) in load_shards(args.skip_answered).items() if rep.get("status") != "error"}
+        mine = shard_companies([c for c in companies if c["name"] not in answered], i, n)
         log(f"shard {i}/{n}: {len(mine)} Workday companies: " + ", ".join(c["name"] for c in mine))
-        results = scan_all(mine, today, args.workers, args.debug, log)
-        retry_failed(mine, results, today, args.debug, log)
+        results = scan_all(mine, today, args.workers, args.debug, log)  # no second try: the next wave runs on a new IP
         save_shard(args.shard_out, mine, results)
         log(f"shard {i}/{n}: {sum(1 for r in results.values() if r[1]['status'] != 'error')} of {len(mine)} answered")
         return
