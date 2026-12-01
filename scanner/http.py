@@ -19,7 +19,7 @@ POLITE_429_WAITS = (15,)     # polite mode: one short wait before retrying a 429
                              # a 24 Nov test run waited 3 min per 429 and most sites still refused
 
 
-RELAYED = (".myworkdayjobs.com/", "//apply.careers.microsoft.com/api/pcsx/", ".icims.com/jobs/search")
+RELAYED = (".myworkdayjobs.com/", "//apply.careers.microsoft.com/api/pcsx/")
 
 
 def _relay(url):
