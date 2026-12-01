@@ -102,6 +102,9 @@ class Http:
 
     def _send(self, method, url, **kw):
         kw.setdefault("timeout", TIMEOUT)
+        if kw.get("params") and _relay(url)[1]:
+            # the relay takes the whole target address in ?u=, so the query string must be inside it
+            url = requests.Request(method, url, params=kw.pop("params")).prepare().url
         url, extra = _relay(url)
         if extra:
             kw["headers"] = {**kw.get("headers", {}), **extra}

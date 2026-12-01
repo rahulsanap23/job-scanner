@@ -250,3 +250,15 @@ def test_microsoft_goes_through_the_relay_and_linkedin_does_not(monkeypatch):
     assert seen[0][0].startswith("https://r.example.workers.dev/?u=https%3A%2F%2Fapply.careers.microsoft.com")
     assert "query%3Ddata" in seen[0][0] and seen[0][1]["X-Proxy-Key"] == "k"
     assert seen[1][0].startswith("https://www.linkedin.com/") and not seen[1][1]  # LinkedIn stays direct
+
+
+def test_query_parameters_end_up_inside_the_relayed_address(no_sleep, monkeypatch):
+    monkeypatch.setenv("WORKDAY_PROXY_URL", "https://r.example.workers.dev")
+    monkeypatch.setenv("WORKDAY_PROXY_KEY", "k")
+    h = http_mod.Http()
+    seen = []
+    monkeypatch.setattr(h.s, "request", lambda m, url, **kw: seen.append((url, kw)) or Resp(200))
+    h.get("https://apply.careers.microsoft.com/api/pcsx/search", params={"domain": "microsoft.com", "start": 0})
+    url, kw = seen[0]
+    assert "params" not in kw and url.count("?") == 1
+    assert "domain%3Dmicrosoft.com" in url and "start%3D0" in url
