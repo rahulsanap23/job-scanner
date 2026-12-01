@@ -498,7 +498,7 @@ def main():
         checked, added = 0, []
         for c in companies:
             name = c["name"]
-            if name in fallback or c.get("skip_linkedin"):
+            if name in fallback or c.get("skip_linkedin") or c.get("skip_crosscheck"):
                 continue
             own = linkedin.fresh_entry(cache, name, now)
             cards = linkedin.add_unique((own or {}).get("jobs"), remote.get(name))
