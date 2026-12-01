@@ -27,16 +27,23 @@ jobs:
           npx --yes wrangler@3 deploy
           printf '%s' "$PROXY_KEY" | npx --yes wrangler@3 secret put PROXY_KEY
       - name: Check the relay
-        # Prints the HTTP status Workday gives through the relay: 200 = working, 429 = Cloudflare is throttled too.
+        # Prints the HTTP status each site gives through the relay: 200 = working, 429/999 = that site throttles Cloudflare too.
         env:
           URL: ${{ secrets.WORKDAY_PROXY_URL }}
           KEY: ${{ secrets.WORKDAY_PROXY_KEY }}
         run: |
           if [ -z "$URL" ]; then echo "WORKDAY_PROXY_URL secret not set yet: add it, then run this again"; exit 0; fi
           sleep 5
-          for host in citi.wd5.myworkdayjobs.com/wday/cxs/citi/2 mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers; do
-            code=$(curl -s -D /tmp/h.txt -o /tmp/out.json -w '%{http_code}' -X POST "$URL/?u=https%3A%2F%2F$(printf %s "$host" | sed 's#/#%2F#g')%2Fjobs" \
-              -H "X-Proxy-Key: $KEY" -H 'Content-Type: application/json' -d '{"appliedFacets":{},"limit":1,"offset":0,"searchText":""}')
+          check() {  # name method target [body]
+            enc=$(python3 -c 'import sys,urllib.parse;print(urllib.parse.quote(sys.argv[1],safe=""))' "$3")
+            if [ "$2" = POST ]; then args=(-X POST -H 'Content-Type: application/json' -d "$4"); else args=(); fi
+            code=$(curl -s -D /tmp/h.txt -o /tmp/out.txt -w '%{http_code}' "${args[@]}" "$URL/?u=$enc" -H "X-Proxy-Key: $KEY")
             if grep -qi '^x-relayed-by: cloudflare-worker' /tmp/h.txt; then who="relay answered"; else who="NOT OUR RELAY (WORKDAY_PROXY_URL points at another Worker)"; fi
-            echo "$host -> HTTP $code, $who: $(head -c 100 /tmp/out.json)"
-          done
+            echo "$1 -> HTTP $code, $who: $(head -c 90 /tmp/out.txt | tr '\n' ' ')"
+          }
+          body='{"appliedFacets":{},"limit":1,"offset":0,"searchText":""}'
+          check Citi POST "https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs" "$body"
+          check Mastercard POST "https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jobs" "$body"
+          check Microsoft GET "https://apply.careers.microsoft.com/api/pcsx/search?domain=microsoft.com&query=data&start=0&location=India"
+          check LinkedIn GET "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=data%20engineer&location=India&start=0"
+          check LinkedIn2 GET "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=data%20engineer%20Barclays&location=Pune&start=0"

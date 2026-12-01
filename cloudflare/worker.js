@@ -1,11 +1,14 @@
-// Relay for Workday's public careers API (the same JSON the careers pages load).
-// GitHub's shared runner IPs are refused (429) by Workday; this Worker sends the request from
-// Cloudflare's network instead. Free plan: 100,000 requests/day, no server to keep running.
+// Relay for public careers APIs that refuse GitHub's shared runner IPs (429): Workday, Microsoft's
+// careers search and LinkedIn's public job search. The Worker sends the request from Cloudflare's network instead. Free plan: 100,000 requests/day, no server to keep running.
 //
 //   POST https://<worker>/?u=<url-encoded Workday URL>      header X-Proxy-Key: <PROXY_KEY>
 //
-// Only https://<tenant>.wd<N>.myworkdayjobs.com/wday/cxs/... is relayed, and only with the key.
-const ALLOWED = /^https:\/\/[a-z0-9-]+\.wd\d+\.myworkdayjobs\.com\/(wday\/cxs\/|[^?]*\/job\/)/i;
+// Only the addresses below are relayed, and only with the key.
+const ALLOWED = [
+  /^https:\/\/[a-z0-9-]+\.wd\d+\.myworkdayjobs\.com\/(wday\/cxs\/|[^?]*\/job\/)/i,
+  /^https:\/\/apply\.careers\.microsoft\.com\/api\/pcsx\//i,
+  /^https:\/\/www\.linkedin\.com\/jobs-guest\/jobs\/api\//i,
+];
 const UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/129.0 Safari/537.36";
 
 export default {
@@ -14,7 +17,7 @@ export default {
       return new Response("forbidden", { status: 403 });
     }
     const target = new URL(request.url).searchParams.get("u") || "";
-    if (!ALLOWED.test(target)) return new Response("target not allowed", { status: 400 });
+    if (!ALLOWED.some((re) => re.test(target))) return new Response("target not allowed", { status: 400 });
     if (!["GET", "POST"].includes(request.method)) return new Response("method not allowed", { status: 405 });
 
     const headers = {

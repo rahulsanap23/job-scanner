@@ -52,6 +52,9 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Search LinkedIn for the next batch
+        env:
+          WORKDAY_PROXY_URL: ${{ secrets.WORKDAY_PROXY_URL }}   # Cloudflare relay, docs/cloudflare-relay.md
+          WORKDAY_PROXY_KEY: ${{ secrets.WORKDAY_PROXY_KEY }}
         # GitHub's schedule and the external cron (docs/scheduling.md) both start this; --min-gap
         # makes the second one in the same hour skip itself. A manual run always searches.
         run: |

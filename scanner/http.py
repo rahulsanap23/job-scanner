@@ -19,13 +19,27 @@ POLITE_429_WAITS = (15,)     # polite mode: one short wait before retrying a 429
                              # a 24 Nov test run waited 3 min per 429 and most sites still refused
 
 
+RELAYED = (".myworkdayjobs.com/", "//apply.careers.microsoft.com/api/pcsx/", "//www.linkedin.com/jobs-guest/jobs/api/")
+
+
 def _relay(url):
-    """Workday requests go through the Cloudflare Worker in cloudflare/ when WORKDAY_PROXY_URL is set
-    (GitHub's runner IPs are refused by Workday). Returns (url, extra headers)."""
+    """Requests to Workday, Microsoft's careers search and LinkedIn's public job search go through the
+    Cloudflare Worker in cloudflare/ when WORKDAY_PROXY_URL is set (these sites refuse GitHub's runner
+    IPs). Returns (url, extra headers)."""
     base = os.environ.get("WORKDAY_PROXY_URL", "").strip()
-    if base and ".myworkdayjobs.com/" in url:
+    if base and any(x in url for x in RELAYED):
         return base.rstrip("/") + "/?u=" + quote(url, safe=""), {"X-Proxy-Key": os.environ.get("WORKDAY_PROXY_KEY", "")}
     return url, {}
+
+
+def relayed_get(sess, url, params=None, **kw):
+    """sess.get() for a URL with query parameters, through the relay when it applies."""
+    if params:
+        url = requests.Request("GET", url, params=params).prepare().url
+    url, extra = _relay(url)
+    if extra:
+        kw["headers"] = {**kw.get("headers", {}), **extra}
+    return sess.get(url, **kw)
 
 
 class RequestBudgetExceeded(Exception):

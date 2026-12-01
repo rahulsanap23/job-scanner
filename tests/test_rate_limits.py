@@ -234,3 +234,22 @@ def test_workday_requests_go_through_the_cloudflare_relay(no_sleep, monkeypatch)
     monkeypatch.delenv("WORKDAY_PROXY_URL")
     h.get("https://citi.wd5.myworkdayjobs.com/x/job/y")
     assert seen[2][1].startswith("https://citi.wd5.myworkdayjobs.com/")
+
+
+def test_microsoft_and_linkedin_go_through_the_relay_too(monkeypatch):
+    monkeypatch.setenv("WORKDAY_PROXY_URL", "https://r.example.workers.dev")
+    monkeypatch.setenv("WORKDAY_PROXY_KEY", "k")
+    seen = []
+
+    class S:
+        def get(self, url, **kw):
+            seen.append((url, kw.get("headers", {})))
+
+    http_mod.relayed_get(S(), "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search",
+                         params={"keywords": "data engineer", "start": 0}, timeout=5)
+    http_mod.relayed_get(S(), "https://apply.careers.microsoft.com/api/pcsx/search?query=data")
+    http_mod.relayed_get(S(), "https://example.com/x")
+    assert seen[0][0].startswith("https://r.example.workers.dev/?u=https%3A%2F%2Fwww.linkedin.com%2Fjobs-guest")
+    assert "keywords%253Ddata" in seen[0][0] or "keywords%3Ddata" in seen[0][0]
+    assert seen[0][1]["X-Proxy-Key"] == "k" and "workers.dev" in seen[1][0]
+    assert seen[2][0] == "https://example.com/x" and not seen[2][1]

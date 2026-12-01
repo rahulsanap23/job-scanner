@@ -22,6 +22,7 @@ from difflib import SequenceMatcher
 import requests
 
 from .filters import RECENCY_DAYS
+from .http import relayed_get
 
 API = "https://www.linkedin.com/jobs-guest/jobs/api/seeMoreJobPostings/search"
 PAUSE_SECS = 4.0   # plus up to 4 s of jitter between requests
@@ -105,7 +106,7 @@ def fetch_page(sess, params, http):
     """One search page, paced; raises RateLimited at the first 429 (see BACKOFF)."""
     for wait in (0,) + BACKOFF:
         time.sleep(wait or PAUSE_SECS + random.random() * 4)
-        r = sess.get(API, params=params, timeout=20)
+        r = relayed_get(sess, API, params=params, timeout=20)
         http.count += 1
         if r.status_code not in (429, 999):
             break
