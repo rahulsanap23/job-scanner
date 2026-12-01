@@ -12,7 +12,7 @@ on:
         description: "manual = always run; cron = skip if a scan finished in the last 100 minutes"
         default: manual
   push:
-    branches: [dev]          # test runs while changing the scanner
+    branches: [dev, verify-run]          # test runs while changing the scanner
     paths: ["scanner/**", "config/**", "board/template.html", ".github/workflows/scan.yml"]
 
 permissions:
