@@ -1,9 +1,7 @@
 """Shared HTTP session with retries and a browser-like User-Agent."""
-import os
 import random
 import threading
 import time
-from urllib.parse import quote
 
 import requests
 from requests.adapters import HTTPAdapter
@@ -17,15 +15,6 @@ TIMEOUT = 30
 POLITE_GAP = 0.8             # polite mode: at least this many seconds between requests (all polite sessions together)
 POLITE_429_WAITS = (15,)     # polite mode: one short wait before retrying a 429. Longer waits don't help:
                              # a 24 Nov test run waited 3 min per 429 and most sites still refused
-
-
-def _relay(url):
-    """Workday requests go through the Cloudflare Worker in cloudflare/ when WORKDAY_PROXY_URL is set
-    (GitHub's runner IPs are refused by Workday). Returns (url, extra headers)."""
-    base = os.environ.get("WORKDAY_PROXY_URL", "").strip()
-    if base and ".myworkdayjobs.com/" in url:
-        return base.rstrip("/") + "/?u=" + quote(url, safe=""), {"X-Proxy-Key": os.environ.get("WORKDAY_PROXY_KEY", "")}
-    return url, {}
 
 
 class RequestBudgetExceeded(Exception):
@@ -88,9 +77,6 @@ class Http:
 
     def _send(self, method, url, **kw):
         kw.setdefault("timeout", TIMEOUT)
-        url, extra = _relay(url)
-        if extra:
-            kw["headers"] = {**kw.get("headers", {}), **extra}
         if not self.polite:
             self._tick()
             r = self.s.request(method, url, **kw)
