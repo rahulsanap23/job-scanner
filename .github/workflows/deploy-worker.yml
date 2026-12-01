@@ -1,0 +1,41 @@
+name: deploy-workday-relay
+
+# Deploys cloudflare/worker.js to Cloudflare Workers (free plan) when it changes, or by hand.
+# One-time setup: docs/cloudflare-relay.md
+on:
+  push:
+    branches: [main]
+    paths: ["cloudflare/**", ".github/workflows/deploy-worker.yml"]
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Deploy the Worker
+        working-directory: cloudflare
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          PROXY_KEY: ${{ secrets.WORKDAY_PROXY_KEY }}
+        run: |
+          npx --yes wrangler@3 deploy
+          printf '%s' "$PROXY_KEY" | npx --yes wrangler@3 secret put PROXY_KEY
+      - name: Check the relay
+        # Prints the HTTP status Workday gives through the relay: 200 = working, 429 = Cloudflare is throttled too.
+        env:
+          URL: ${{ secrets.WORKDAY_PROXY_URL }}
+          KEY: ${{ secrets.WORKDAY_PROXY_KEY }}
+        run: |
+          if [ -z "$URL" ]; then echo "WORKDAY_PROXY_URL secret not set yet: add it, then run this again"; exit 0; fi
+          sleep 5
+          for host in citi.wd5.myworkdayjobs.com/wday/cxs/citi/2 mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers; do
+            code=$(curl -s -o /tmp/out.json -w '%{http_code}' -X POST "$URL/?u=https%3A%2F%2F$(printf %s "$host" | sed 's#/#%2F#g')%2Fjobs" \
+              -H "X-Proxy-Key: $KEY" -H 'Content-Type: application/json' -d '{"appliedFacets":{},"limit":1,"offset":0,"searchText":""}')
+            echo "$host -> HTTP $code $(head -c 120 /tmp/out.json)"
+          done
