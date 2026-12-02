@@ -1,14 +1,16 @@
 {
  "meta": {
-  "generated_at": "2026-12-02T00:41:04+00:00",
+  "generated_at": "2026-12-02T07:20:09+00:00",
   "date": "2026-12-02",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 170,
+  "companies_scanned_ok": 168,
   "companies_failed": [
-   "Ecolab",
-   "Nvidia",
-   "Salesforce"
+   "Deutsche Bank",
+   "LSEG",
+   "Maersk",
+   "Salesforce",
+   "Wolters Kluwer"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -78,13 +80,15 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
-   "Nvidia"
+   "Deutsche Bank",
+   "Maersk",
+   "Wolters Kluwer"
   ],
-  "jobs": 195,
-  "companies_with_jobs": 59,
-  "uncertain": 26,
-  "fresh": 13,
-  "linkedin": "43 of 73 companies checked in the last 24 h; not checked in 24 h: Nvidia, SBI, Mizuho, HDFC Bank, Salesforce, BNY, ICICI Bank, Axis Bank and 22 more (this scan: stopped after 0 of 6 companies: LinkedIn answered 429)",
+  "jobs": 190,
+  "companies_with_jobs": 58,
+  "uncertain": 24,
+  "fresh": 1,
+  "linkedin": "70 of 75 companies checked in the last 24 h; not checked in 24 h: Deutsche Bank, Maersk, LSEG, Federal Bank, Wolters Kluwer (this scan: stopped after 0 of 5 companies: LinkedIn answered 429)",
   "companies_checked_on_linkedin": [
    "3Pillar Global",
    "Amdocs",
@@ -104,9 +108,9 @@
    "Confluent",
    "CrelioHealth",
    "Dassault Systèmes",
+   "Deutsche Bank",
    "Dream Sports",
    "ESTECO",
-   "Ecolab",
    "Emirates NBD",
    "Eruditus",
    "FORVIA",
@@ -124,31 +128,48 @@
    "Jio",
    "JioHotstar",
    "Kotak Mahindra Bank",
+   "LSEG",
    "Lentra",
+   "Maersk",
    "Media.net",
    "Mitsubishi Electric India",
    "Mizuho",
    "NPCI",
    "Netcore Cloud",
-   "Nvidia",
    "Nykaa",
    "PhonePe",
    "Postman",
+   "ProMobi Technologies",
    "RBL Bank",
    "Rapid7",
+   "SBI",
    "Salesforce",
+   "Sciative",
    "Shopify",
    "Société Générale",
+   "Softlink Global",
+   "Sonny's Enterprises",
+   "Synopsys",
    "TeamViewer",
    "Tesla",
    "Tietoevry",
+   "Trajector",
+   "Truein",
    "UBS",
-   "Yes Bank"
+   "Upstox",
+   "Vector Informatik",
+   "Veritas Technologies",
+   "Volkswagen Group Digital Solutions",
+   "WACKER Chemie",
+   "Wolters Kluwer",
+   "Yes Bank",
+   "eClinicalWorks",
+   "thyssenkrupp Automotive Technology"
   ],
-  "linkedin_crosscheck": "97 of 165 scanned companies cross-checked on LinkedIn in the last 4 days; 8 roles the careers sites missed",
-  "missed_by_site": 8,
+  "linkedin_crosscheck": "96 of 163 scanned companies cross-checked on LinkedIn in the last 4 days; 10 roles the careers sites missed",
+  "missed_by_site": 10,
   "scanner_alerts": [],
-  "rejected": 605
+  "rejected": 602
  },
  "jobs": [
   {
@@ -382,6 +403,23 @@
   },
   {
    "company": "BNP Paribas",
+   "title": "Python Data Engineer",
+   "location": "Mumbai, Maharashtra, India",
+   "location_tags": [
+    "Mumbai"
+   ],
+   "posted": "2026-11-13",
+   "days_ago": 19,
+   "url": "https://in.linkedin.com/jobs/view/python-data-engineer-at-bnp-paribas-4490745382",
+   "source": "linkedin",
+   "match": "title",
+   "flags": [],
+   "fresh": false,
+   "first_seen": "2026-11-14",
+   "new": false
+  },
+  {
+   "company": "BNP Paribas",
    "title": "Assistant Manager - Data Engineer",
    "location": "Mumbai, Maharashtra, India",
    "location_tags": [
@@ -506,31 +544,13 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-10-13",
-   "days_ago": 50,
+   "posted": "2026-10-15",
+   "days_ago": 48,
    "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/IFC---Cloud-Data-Engineer_JR-0000133706-1",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "date_source": "posting page",
-   "fresh": false,
-   "first_seen": "2026-10-24",
-   "new": false
-  },
-  {
-   "company": "Barclays",
-   "title": "Cloud Data Engineer",
-   "location": "Pune, Gera Commerzone SEZ",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": "2026-09-28",
-   "days_ago": 65,
-   "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Cloud-Data-Engineer_JR-0000118605-1",
-   "source": "workday",
-   "match": "title",
-   "flags": [],
-   "date_source": "posting page",
+   "date_source": "LinkedIn",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -570,6 +590,24 @@
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
+  },
+  {
+   "company": "Barclays",
+   "title": "Cloud Data Engineer",
+   "location": "Pune, Gera Commerzone SEZ",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-08-20",
+   "days_ago": 104,
+   "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Cloud-Data-Engineer_JR-0000118605-1",
+   "source": "workday",
+   "match": "title",
+   "flags": [],
+   "date_source": "LinkedIn",
+   "fresh": false,
+   "first_seen": "2026-10-24",
+   "new": false
   },
   {
    "company": "Baxter Planning",
@@ -730,18 +768,19 @@
   {
    "company": "Cisco",
    "title": "Data Engineer",
-   "location": "Mumbai, India; Bangalore, India",
+   "location": "Mumbai, Maharashtra, India",
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-09-15",
-   "days_ago": 78,
-   "url": "https://cisco.wd5.myworkdayjobs.com/en-US/Cisco_Careers/job/Mumbai-India/Data-Engineer_2015732-1",
-   "source": "workday",
+   "posted": "2026-11-17",
+   "days_ago": 15,
+   "url": "https://in.linkedin.com/jobs/view/data-engineer-at-cisco-4467704802",
+   "source": "linkedin",
    "match": "title",
    "flags": [],
+   "crosscheck": true,
    "fresh": false,
-   "first_seen": "2026-11-13",
+   "first_seen": "2026-11-14",
    "new": false
   },
   {
@@ -774,42 +813,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "fresh": false,
-   "first_seen": "2026-11-27",
-   "new": false
-  },
-  {
-   "company": "Citi",
-   "title": "Lead Data Engineer - Assistant Vice President",
-   "location": "Pune Maharashtra India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": "2026-11-27",
-   "days_ago": 5,
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Lead-Data-Engineer--Big-Data--Hadoop--Hive--Python--Spark----Assistant-Vice-President---C12---Pune_25877329-1",
-   "source": "workday",
-   "match": "title",
-   "flags": [],
-   "date_source": "LinkedIn",
-   "fresh": false,
-   "first_seen": "2026-11-27",
-   "new": false
-  },
-  {
-   "company": "Citi",
-   "title": "Senior Databricks Engineer, Apache Spark and AWS - Vice President",
-   "location": "Pune Maharashtra India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": "2026-11-27",
-   "days_ago": 5,
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Senior-Databricks-Engineer--Apache-Spark-and-AWS---Vice-President_26988514",
-   "source": "workday",
-   "match": "keyword:spark",
-   "flags": [],
-   "date_source": "LinkedIn",
    "fresh": false,
    "first_seen": "2026-11-27",
    "new": false
@@ -986,24 +989,6 @@
   },
   {
    "company": "Citi",
-   "title": "Data Engineer",
-   "location": "Pune Maharashtra India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": "2026-11-12",
-   "days_ago": 20,
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Data-Engineer_261000770",
-   "source": "workday",
-   "match": "title",
-   "flags": [],
-   "date_source": "LinkedIn",
-   "fresh": false,
-   "first_seen": "2026-11-05",
-   "new": false
-  },
-  {
-   "company": "Citi",
    "title": "Big Data pyspark developer",
    "location": "Pune Maharashtra India",
    "location_tags": [
@@ -1141,6 +1126,96 @@
   },
   {
    "company": "Citi",
+   "title": "Data Engineer",
+   "location": "Pune Maharashtra India",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-10-26",
+   "days_ago": 37,
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Data-Engineer_261000770",
+   "source": "workday",
+   "match": "title",
+   "flags": [],
+   "date_source": "posting page",
+   "fresh": false,
+   "first_seen": "2026-11-05",
+   "new": false
+  },
+  {
+   "company": "Citi",
+   "title": "Java Spark AngularJS App Development Manager AVP",
+   "location": "Pune Maharashtra India",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-10-22",
+   "days_ago": 41,
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Applications-Development-Manager-Java---C12---PUNE_26964351",
+   "source": "workday",
+   "match": "keyword:spark",
+   "flags": [],
+   "date_source": "posting page",
+   "fresh": false,
+   "first_seen": "2026-10-24",
+   "new": false
+  },
+  {
+   "company": "Citi",
+   "title": "Senior PySpark Python Data Engineer - Assistant Vice President",
+   "location": "Pune Maharashtra India",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-10-21",
+   "days_ago": 42,
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Senior-PySpark-Python-Data-Engineer---Assistant-Vice-President_261000757",
+   "source": "workday",
+   "match": "title",
+   "flags": [],
+   "date_source": "posting page",
+   "fresh": false,
+   "first_seen": "2026-11-13",
+   "new": false
+  },
+  {
+   "company": "Citi",
+   "title": "Data Engineer - Python, AI",
+   "location": "Pune Maharashtra India",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-10-09",
+   "days_ago": 54,
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Data-Engineer---Python--AI_26965263",
+   "source": "workday",
+   "match": "title",
+   "flags": [],
+   "date_source": "posting page",
+   "fresh": false,
+   "first_seen": "2026-10-24",
+   "new": false
+  },
+  {
+   "company": "Citi",
+   "title": "Senior Databricks Engineer, Apache Spark and AWS - Vice President",
+   "location": "Pune Maharashtra India",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-08-25",
+   "days_ago": 99,
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Senior-Databricks-Engineer--Apache-Spark-and-AWS---Vice-President_26988514",
+   "source": "workday",
+   "match": "keyword:spark",
+   "flags": [],
+   "date_source": "posting page",
+   "fresh": false,
+   "first_seen": "2026-11-27",
+   "new": false
+  },
+  {
+   "company": "Citi",
    "title": "Application Developer - Java Spark Big Data - Assistant Vice President - C12 - Pune",
    "location": "Pune Maharashtra India",
    "location_tags": [
@@ -1148,7 +1223,7 @@
    ],
    "posted": null,
    "days_ago": null,
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Application-Developer---Java-Spark-Big-Data---Assistant-Vice-President---C12---Pune_25842781-1",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Application-Developer---Java-Spark-Big-Data---Assistant-Vice-President---C12---Pune_25842776-1",
    "source": "workday",
    "match": "title",
    "flags": [],
@@ -1159,16 +1234,16 @@
   },
   {
    "company": "Citi",
-   "title": "Data Architect (Hadoop, Spark) -VP-C13 - PUNE",
+   "title": "Application Developer - Java Spark Big Data - Assistant Vice President - C12 - Pune",
    "location": "Pune Maharashtra India",
    "location_tags": [
     "Pune"
    ],
    "posted": null,
    "days_ago": null,
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Data-Architect--Hadoop--Spark---VP-C13---PUNE_25884304",
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Application-Developer---Java-Spark-Big-Data---Assistant-Vice-President---C12---Pune_25842781-1",
    "source": "workday",
-   "match": "keyword:spark",
+   "match": "title",
    "flags": [],
    "date_note": "site only says Posted 30+ Days Ago",
    "fresh": false,
@@ -1189,137 +1264,9 @@
    "match": "title",
    "flags": [],
    "date_note": "site only says Posted 30+ Days Ago",
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-02",
    "new": true
-  },
-  {
-   "company": "Citi",
-   "title": "Data Engineer - C11",
-   "location": "Pune Maharashtra India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": null,
-   "days_ago": null,
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Data-Engineer---C11_25840727",
-   "source": "workday",
-   "match": "title",
-   "flags": [],
-   "date_note": "site only says Posted 30+ Days Ago",
-   "fresh": true,
-   "first_seen": "2026-12-02",
-   "new": true
-  },
-  {
-   "company": "Citi",
-   "title": "Data Engineer - Python, AI",
-   "location": "Pune Maharashtra India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": null,
-   "days_ago": null,
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Data-Engineer---Python--AI_26965263",
-   "source": "workday",
-   "match": "title",
-   "flags": [],
-   "date_note": "site only says Posted 30+ Days Ago",
-   "fresh": false,
-   "first_seen": "2026-10-24",
-   "new": false
-  },
-  {
-   "company": "Citi",
-   "title": "Java Spark AngularJS App Development Manager AVP",
-   "location": "Pune Maharashtra India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": null,
-   "days_ago": null,
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Applications-Development-Manager-Java---C12---PUNE_26964351",
-   "source": "workday",
-   "match": "keyword:spark",
-   "flags": [],
-   "date_note": "site only says Posted 30+ Days Ago",
-   "fresh": false,
-   "first_seen": "2026-10-24",
-   "new": false
-  },
-  {
-   "company": "Citi",
-   "title": "Officer - Data Engineer (Big Data, Python, PySpark)",
-   "location": "Pune Maharashtra India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": null,
-   "days_ago": null,
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Officer---Data-Engineer--Big-Data--Python--PySpark-_25909874",
-   "source": "workday",
-   "match": "title",
-   "flags": [],
-   "date_note": "site only says Posted 30+ Days Ago",
-   "fresh": true,
-   "first_seen": "2026-12-02",
-   "new": true
-  },
-  {
-   "company": "Citi",
-   "title": "Officer- ETL Automation tester -QA - C10 -Hybrid- PUNE",
-   "location": "Pune Maharashtra India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": null,
-   "days_ago": null,
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Officer--ETL-Automation-tester--QA---C10--Hybrid--PUNE_25883567",
-   "source": "workday",
-   "match": "keyword:etl",
-   "flags": [
-    "title borderline"
-   ],
-   "date_note": "site only says Posted 30+ Days Ago",
-   "fresh": false,
-   "first_seen": "2026-11-27",
-   "new": false
-  },
-  {
-   "company": "Citi",
-   "title": "Senior Big Data Developer",
-   "location": "Pune Maharashtra India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": null,
-   "days_ago": null,
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Senior-Big-Data-Developer_24760472",
-   "source": "workday",
-   "match": "title",
-   "flags": [],
-   "date_note": "site only says Posted 30+ Days Ago",
-   "fresh": true,
-   "first_seen": "2026-12-02",
-   "new": true
-  },
-  {
-   "company": "Citi",
-   "title": "Senior PySpark Python Data Engineer - Assistant Vice President",
-   "location": "Pune Maharashtra India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": null,
-   "days_ago": null,
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Senior-PySpark-Python-Data-Engineer---Assistant-Vice-President_261000757",
-   "source": "workday",
-   "match": "title",
-   "flags": [],
-   "date_note": "site only says Posted 30+ Days Ago",
-   "fresh": false,
-   "first_seen": "2026-11-13",
-   "new": false
   },
   {
    "company": "Coinbase",
@@ -1504,6 +1451,7 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
+   "carried_from": "2026-12-02T00:41:04+00:00",
    "fresh": false,
    "first_seen": "2026-10-30",
    "new": false
@@ -1522,6 +1470,7 @@
    "match": "keyword:hadoop",
    "flags": [],
    "date_source": "LinkedIn",
+   "carried_from": "2026-12-02T00:41:04+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -1971,23 +1920,6 @@
   },
   {
    "company": "General Mills",
-   "title": "Sr. Infrastructure Engineer – Data Platforms",
-   "location": "Powai, Mumbai, MH",
-   "location_tags": [
-    "Mumbai"
-   ],
-   "posted": "2026-10-15",
-   "days_ago": 48,
-   "url": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Powai-Mumbai-MH/Sr-Infra-Engineer---Data-Platforms--SQL-DBA---Cloud-_10127268",
-   "source": "workday",
-   "match": "pattern",
-   "flags": [],
-   "fresh": false,
-   "first_seen": "2026-10-24",
-   "new": false
-  },
-  {
-   "company": "General Mills",
    "title": "CPW Data Engineer II",
    "location": "Powai, Mumbai, MH",
    "location_tags": [
@@ -1999,25 +1931,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "fresh": false,
-   "first_seen": "2026-10-24",
-   "new": false
-  },
-  {
-   "company": "General Mills",
-   "title": "Consultant - OT Data Operations Engineering",
-   "location": "Mumbai Spectra Office",
-   "location_tags": [
-    "Mumbai"
-   ],
-   "posted": "2026-09-30",
-   "days_ago": 63,
-   "url": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Mumbai-Spectra-Office/Consultant---OT-Data-Operations-Engineering_10130625",
-   "source": "workday",
-   "match": "pattern",
-   "flags": [
-    "title borderline"
-   ],
+   "date_source": "posting page",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -2035,25 +1949,9 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
+   "date_source": "posting page",
    "fresh": false,
    "first_seen": "2026-10-24",
-   "new": false
-  },
-  {
-   "company": "General Mills",
-   "title": "Sr. Infrastructure Engineer – Data Platforms",
-   "location": "Powai, Mumbai, MH",
-   "location_tags": [
-    "Mumbai"
-   ],
-   "posted": "2026-09-21",
-   "days_ago": 72,
-   "url": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Powai-Mumbai-MH/Sr-Infrastructure-Engineer---Data-Platforms--SQL-DBA-_10129203",
-   "source": "workday",
-   "match": "pattern",
-   "flags": [],
-   "fresh": false,
-   "first_seen": "2026-11-13",
    "new": false
   },
   {
@@ -2069,6 +1967,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "date_source": "posting page",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
@@ -2088,6 +1987,7 @@
    "flags": [
     "title borderline"
    ],
+   "date_source": "posting page",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
@@ -2105,6 +2005,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "date_source": "posting page",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
@@ -2122,6 +2023,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "date_source": "posting page",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
@@ -2139,6 +2041,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "date_source": "posting page",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
@@ -2156,9 +2059,66 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "date_source": "posting page",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
+  },
+  {
+   "company": "General Mills",
+   "title": "Consultant - OT Data Operations Engineering",
+   "location": "Mumbai Spectra Office",
+   "location_tags": [
+    "Mumbai"
+   ],
+   "posted": null,
+   "days_ago": null,
+   "url": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Mumbai-Spectra-Office/Consultant---OT-Data-Operations-Engineering_10130625",
+   "source": "workday",
+   "match": "pattern",
+   "flags": [
+    "title borderline"
+   ],
+   "date_note": "site only says Posted 30+ Days Ago",
+   "fresh": false,
+   "first_seen": "2026-10-24",
+   "new": false
+  },
+  {
+   "company": "General Mills",
+   "title": "Sr. Infrastructure Engineer – Data Platforms",
+   "location": "Powai, Mumbai, MH",
+   "location_tags": [
+    "Mumbai"
+   ],
+   "posted": null,
+   "days_ago": null,
+   "url": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Powai-Mumbai-MH/Sr-Infra-Engineer---Data-Platforms--SQL-DBA---Cloud-_10127268",
+   "source": "workday",
+   "match": "pattern",
+   "flags": [],
+   "date_note": "site only says Posted 30+ Days Ago",
+   "fresh": false,
+   "first_seen": "2026-10-24",
+   "new": false
+  },
+  {
+   "company": "General Mills",
+   "title": "Sr. Infrastructure Engineer – Data Platforms",
+   "location": "Powai, Mumbai, MH",
+   "location_tags": [
+    "Mumbai"
+   ],
+   "posted": null,
+   "days_ago": null,
+   "url": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Powai-Mumbai-MH/Sr-Infrastructure-Engineer---Data-Platforms--SQL-DBA-_10129203",
+   "source": "workday",
+   "match": "pattern",
+   "flags": [],
+   "date_note": "site only says Posted 30+ Days Ago",
+   "fresh": false,
+   "first_seen": "2026-11-13",
+   "new": false
   },
   {
    "company": "Google",
@@ -2299,7 +2259,7 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-02",
    "new": true
   },
@@ -2316,7 +2276,7 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-02",
    "new": true
   },
@@ -2333,7 +2293,7 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-02",
    "new": true
   },
@@ -2350,7 +2310,7 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-02",
    "new": true
   },
@@ -2367,7 +2327,7 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-02",
    "new": true
   },
@@ -2384,7 +2344,7 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-02",
    "new": true
   },
@@ -2401,7 +2361,7 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-02",
    "new": true
   },
@@ -2418,26 +2378,9 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-02",
    "new": true
-  },
-  {
-   "company": "Jefferies",
-   "title": "VP - Snowflake Data Engineer - Risk Technology",
-   "location": "Pune Division, Maharashtra, India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": "2026-11-15",
-   "days_ago": 17,
-   "url": "https://in.linkedin.com/jobs/view/vp-snowflake-data-engineer-risk-technology-at-jefferies-4387299334",
-   "source": "linkedin",
-   "match": "title",
-   "flags": [],
-   "fresh": false,
-   "first_seen": "2026-10-24",
-   "new": false
   },
   {
    "company": "JioHotstar",
@@ -2503,6 +2446,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "date_source": "posting page",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
@@ -2592,6 +2536,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-02T00:41:04+00:00",
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
@@ -2609,6 +2554,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-02T00:41:04+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -2649,40 +2595,39 @@
   },
   {
    "company": "Mastercard",
-   "title": "Sr Data Engineer",
-   "location": "Pune, India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": "2026-11-27",
-   "days_ago": 5,
-   "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Sr-Tester-Data-Engineer_R-271045",
-   "source": "workday",
-   "match": "title",
-   "flags": [],
-   "date_source": "LinkedIn",
-   "fresh": false,
-   "first_seen": "2026-11-27",
-   "new": false
-  },
-  {
-   "company": "Mastercard",
    "title": "Lead Data Scientist (AI/ML, Python, Langchain, GenAI, Pyspark, SQL)",
    "location": "Pune, India",
    "location_tags": [
     "Pune"
    ],
-   "posted": null,
-   "days_ago": null,
+   "posted": "2026-10-29",
+   "days_ago": 34,
    "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Lead-Data-Scientist--AI-ML--Python--Langchain--GenAI--Pyspark--SQL-_R-293966",
    "source": "workday",
    "match": "keyword:pyspark",
    "flags": [
     "title borderline"
    ],
-   "date_note": "site only says Posted 30+ Days Ago",
    "fresh": false,
    "first_seen": "2026-10-29",
+   "new": false
+  },
+  {
+   "company": "Mastercard",
+   "title": "Sr Data Engineer",
+   "location": "Pune, India",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-07-21",
+   "days_ago": 134,
+   "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Sr-Tester-Data-Engineer_R-271045",
+   "source": "workday",
+   "match": "title",
+   "flags": [],
+   "date_source": "posting page",
+   "fresh": false,
+   "first_seen": "2026-11-27",
    "new": false
   },
   {
@@ -2721,7 +2666,7 @@
     "title borderline"
    ],
    "date_note": "site only says Posted 30+ Days Ago",
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-02",
    "new": true
   },
@@ -3099,7 +3044,6 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
-   "carried_from": "2026-12-01T19:45:36+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
@@ -3117,7 +3061,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-01T19:45:36+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -3142,6 +3085,23 @@
   },
   {
    "company": "P&G",
+   "title": "Data Engineer",
+   "location": "MUMBAI GENERAL OFFICE",
+   "location_tags": [
+    "Mumbai"
+   ],
+   "posted": "2026-12-02",
+   "days_ago": 0,
+   "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/MUMBAI-GENERAL-OFFICE/Data-Engineer_R000163861",
+   "source": "workday",
+   "match": "title",
+   "flags": [],
+   "fresh": true,
+   "first_seen": "2026-12-02",
+   "new": true
+  },
+  {
+   "company": "P&G",
    "title": "Senior Data Engineer",
    "location": "MUMBAI GENERAL OFFICE",
    "location_tags": [
@@ -3153,6 +3113,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "date_source": "posting page",
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
@@ -3176,24 +3137,6 @@
   },
   {
    "company": "Priceline (Booking Holdings)",
-   "title": "Senior Data Engineer",
-   "location": "Mumbai",
-   "location_tags": [
-    "Mumbai"
-   ],
-   "posted": "2026-11-20",
-   "days_ago": 12,
-   "url": "https://priceline.wd1.myworkdayjobs.com/en-US/Priceline/job/Mumbai/Senior-Data-Engineer_R5797",
-   "source": "workday",
-   "match": "title",
-   "flags": [],
-   "date_source": "LinkedIn",
-   "fresh": false,
-   "first_seen": "2026-10-24",
-   "new": false
-  },
-  {
-   "company": "Priceline (Booking Holdings)",
    "title": "Staff Data Engineer",
    "location": "Mumbai, Maharashtra, India",
    "location_tags": [
@@ -3208,6 +3151,23 @@
    "crosscheck": true,
    "fresh": false,
    "first_seen": "2026-11-14",
+   "new": false
+  },
+  {
+   "company": "Priceline (Booking Holdings)",
+   "title": "Senior Data Engineer",
+   "location": "Mumbai",
+   "location_tags": [
+    "Mumbai"
+   ],
+   "posted": "2026-09-30",
+   "days_ago": 63,
+   "url": "https://priceline.wd1.myworkdayjobs.com/en-US/Priceline/job/Mumbai/Senior-Data-Engineer_R5797",
+   "source": "workday",
+   "match": "title",
+   "flags": [],
+   "fresh": false,
+   "first_seen": "2026-10-24",
    "new": false
   },
   {
@@ -3263,41 +3223,23 @@
   },
   {
    "company": "Rockwell Automation",
-   "title": "Senior Data Migration Engineer- Windchill",
-   "location": "Bengaluru, India; Pune, India; India New Delhi (Noida)",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": "2026-11-27",
-   "days_ago": 5,
-   "url": "https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/Bengaluru-India/Senior-Data-Migration-Engineer--Windchill_R26-8969",
-   "source": "workday",
-   "match": "pattern",
-   "flags": [
-    "title borderline"
-   ],
-   "fresh": false,
-   "first_seen": "2026-12-01",
-   "new": true
-  },
-  {
-   "company": "Rockwell Automation",
    "title": "Windchill Data Migration Engineer",
-   "location": "Pune, India; India New Delhi (Noida); Bengaluru, India",
+   "location": "Pune Division, Maharashtra, India",
    "location_tags": [
     "Pune"
    ],
    "posted": "2026-11-27",
    "days_ago": 5,
-   "url": "https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/Pune-India/Windchill-Data-Migration-Engineer_R26-8968",
-   "source": "workday",
+   "url": "https://in.linkedin.com/jobs/view/windchill-data-migration-engineer-at-rockwell-automation-4495816252",
+   "source": "linkedin",
    "match": "pattern",
    "flags": [
     "title borderline"
    ],
+   "crosscheck": true,
    "fresh": false,
-   "first_seen": "2026-12-01",
-   "new": true
+   "first_seen": "2026-11-29",
+   "new": false
   },
   {
    "company": "Siemens Digital Industries Software",
@@ -3518,6 +3460,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-02T00:41:04+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -3535,6 +3478,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-02T00:41:04+00:00",
    "fresh": false,
    "first_seen": "2026-10-31",
    "new": false
@@ -3552,6 +3496,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-02T00:41:04+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": true
