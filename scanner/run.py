@@ -16,7 +16,7 @@ from datetime import datetime, timedelta, timezone
 import yaml
 
 from .adapters import ADAPTERS
-from .filters import RECENCY_DAYS, is_recent, location_tags, norm, parse_posted, title_match, today_utc
+from .filters import RECENCY_DAYS, is_recent, location_tags, norm, parse_posted, posting_locations, title_match, today_utc
 from . import dates, linkedin
 from .http import Http
 
@@ -375,6 +375,46 @@ def scanner_alerts(reports, history, stamp):
     return alerts
 
 
+def recheck_multi_locations(jobs, descriptions, rejected):
+    """A role whose careers site only says "Multiple Locations" is checked against the locations on its
+    posting page (from data/descriptions.json, once its description has been fetched): it gets the real
+    city tags, or is dropped when none of its locations is Pune, Mumbai, Navi Mumbai or remote India."""
+    out = []
+    for j in jobs:
+        if "multiple locations - check" not in (j.get("flags") or []):
+            out.append(j)
+            continue
+        d = descriptions.get(j.get("url")) or {}
+        locs = posting_locations(d.get("text")) if d.get("status") == "ok" else []
+        if not locs:
+            out.append(j)
+            continue
+        tags, _ = location_tags(locs)
+        if not tags:
+            rejected.append(reject(j["company"], {"title": j["title"], "locations": locs, "url": j.get("url"),
+                                                  "posted": j.get("posted")},
+                                   "posting page lists no Pune, Mumbai or remote India location", j.get("source")))
+            continue
+        j["location_tags"] = [t for t in ("Pune", "Mumbai", "Navi Mumbai", "Remote") if t in tags]
+        j["location"] = "; ".join(locs)[:120]
+        j["flags"] = [f for f in j["flags"] if f != "multiple locations - check"]
+        out.append(j)
+    return out
+
+
+def write_csv(jobs, path):
+    with open(path, "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["company", "title", "location", "location_tags", "posted", "days_ago",
+                    "new", "flags", "url", "via"])
+        for j in jobs:
+            w.writerow([j["company"], j["title"], j["location"], "|".join(j["location_tags"]),
+                        j["posted"] or "", "" if j["days_ago"] is None else j["days_ago"],
+                        "Y" if j["new"] else "", "; ".join(j["flags"]), j["url"],
+                        "LinkedIn (missed by careers site)" if j.get("crosscheck") else
+                        "LinkedIn" if j["source"] == "linkedin" else "careers site"])
+
+
 def load_json(path, default):
     try:
         with open(path, encoding="utf-8") as f:
@@ -532,6 +572,7 @@ def main():
         print(f"LinkedIn cross-check: {crosscheck_note}", flush=True)
 
     jobs = dedupe(jobs)
+    jobs = recheck_multi_locations(jobs, load_json(os.path.join(DATA, "descriptions.json"), {}), rejected)
 
     # first-seen tracking -> NEW badge
     seen_path = os.path.join(DATA, "seen.json")
@@ -598,16 +639,7 @@ def main():
     if not args.only:
         with open(history_path, "w", encoding="utf-8") as f:
             json.dump(dict(sorted(history.items())), f, separators=(",", ":"), ensure_ascii=False)
-    with open(os.path.join(DATA, "jobs.csv"), "w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f)
-        w.writerow(["company", "title", "location", "location_tags", "posted", "days_ago",
-                    "new", "flags", "url", "via"])
-        for j in jobs:
-            w.writerow([j["company"], j["title"], j["location"], "|".join(j["location_tags"]),
-                        j["posted"] or "", "" if j["days_ago"] is None else j["days_ago"],
-                        "Y" if j["new"] else "", "; ".join(j["flags"]), j["url"],
-                        "LinkedIn (missed by careers site)" if j.get("crosscheck") else
-                        "LinkedIn" if j["source"] == "linkedin" else "careers site"])
+    write_csv(jobs, os.path.join(DATA, "jobs.csv"))
     print(json.dumps(meta, indent=1))
 
 

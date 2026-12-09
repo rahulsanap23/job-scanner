@@ -163,3 +163,29 @@ def test_alert_for_repeated_site_failures():
     assert [a["company"] for a in alerts] == ["A", "B"]
     assert "3 scans in a row" in alerts[0]["why"] and "last verified 2026-11-20" in alerts[0]["why"]
     assert alerts[1]["why"].endswith("no roles kept")
+
+
+SIEMENS_TEXT = "Senior Data Engineer\nJob ID\n1\nLocation(s)\n-\nGuadalajara - Jalisco - Mexico\n-\nZapopan - Jalisco - Mexico\nTurn complex challenges into solutions."
+
+
+def test_posting_locations_parses_the_location_block():
+    from scanner.filters import posting_locations
+    text = SIEMENS_TEXT.replace("\\\n", "\n")
+    assert posting_locations(text) == ["Guadalajara - Jalisco - Mexico", "Zapopan - Jalisco - Mexico"]
+    assert posting_locations("no block here") == []
+
+
+def test_recheck_multi_locations_drops_foreign_and_retags_india():
+    from scanner.run import recheck_multi_locations
+    mexico = "Location(s)\n-\nGuadalajara - Jalisco - Mexico\nText"
+    both = "Location(s)\n-\nAmadora - Lisboa - Portugal\n-\nPune - Maharashtra - India\nText"
+    jobs = [{"company": "S", "title": "A", "url": "u1", "flags": ["multiple locations - check"], "location": "Multiple Locations", "location_tags": []},
+            {"company": "S", "title": "B", "url": "u2", "flags": ["multiple locations - check"], "location": "Multiple Locations", "location_tags": []},
+            {"company": "S", "title": "C", "url": "u3", "flags": ["multiple locations - check"], "location": "Multiple Locations", "location_tags": []}]
+    desc = {"u1": {"status": "ok", "text": mexico}, "u2": {"status": "ok", "text": both}}
+    rejected = []
+    out = recheck_multi_locations(jobs, desc, rejected)
+    assert [j["title"] for j in out] == ["B", "C"]          # A dropped; C has no description yet, so it stays
+    assert out[0]["location_tags"] == ["Pune"] and out[0]["flags"] == [] and "Pune" in out[0]["location"]
+    assert out[1]["flags"] == ["multiple locations - check"]
+    assert rejected[0]["title"] == "A" and "no Pune" in rejected[0]["reason"]

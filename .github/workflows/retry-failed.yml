@@ -1,0 +1,82 @@
+name: retry-failed
+
+# Between the daily scans, scans again the careers sites that failed in the last scan (mostly Workday
+# 429s), a few at a time, longest-failing first (see scanner/retry_failed.py). A site that answers
+# replaces its carried or missing roles in data/jobs.json and data/scan_report.json. The scan time
+# (meta.generated_at) is not changed. Runs on its own runner, so it has a fresh IP.
+on:
+  schedule:                 # hourly, clear of the scans at 00:30-01:30 and 09:30-10:00 UTC
+    - cron: "40 2-8,11-23 * * *"
+  workflow_dispatch:
+    inputs:
+      batch:
+        description: "failed sites to retry"
+        default: "6"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-job-scan-${{ github.ref }}   # same group as the scan: never writes data/ at the same time
+  cancel-in-progress: false
+
+jobs:
+  retry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Start from the latest data
+        run: |
+          git fetch -q --depth=1 origin "$GITHUB_REF_NAME"
+          git reset -q --hard FETCH_HEAD
+          git log -1 --format="data as of %cI (%s)"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Retry the failed sites
+        env:
+          WORKDAY_PROXY_URL: ${{ secrets.WORKDAY_PROXY_URL }}
+          WORKDAY_PROXY_KEY: ${{ secrets.WORKDAY_PROXY_KEY }}
+        run: |
+          python -m scanner.relay_check || true
+          python -m scanner.retry_failed --batch "${{ github.event.inputs.batch || '6' }}"
+
+      - name: Fetch job descriptions (new roles only)
+        continue-on-error: true
+        timeout-minutes: 10
+        env:
+          WORKDAY_PROXY_URL: ${{ secrets.WORKDAY_PROXY_URL }}
+          WORKDAY_PROXY_KEY: ${{ secrets.WORKDAY_PROXY_KEY }}
+        run: python -m scanner.descriptions
+
+      - name: Build board page
+        run: python -m scanner.board
+
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p /tmp/out && cp -r data /tmp/out/ && cp board/index.html /tmp/out/index.html
+          for attempt in 1 2 3; do
+            git fetch -q origin "$GITHUB_REF_NAME"
+            git reset -q --hard "origin/$GITHUB_REF_NAME"
+            for f in /tmp/out/data/*; do
+              case "$(basename "$f")" in linkedin_cache.json|descriptions.json) ;; *) cp "$f" data/ ;; esac
+            done
+            cp /tmp/out/index.html board/index.html
+            if [ -f /tmp/out/data/descriptions.json ]; then python -m scanner.descriptions --merge /tmp/out/data/descriptions.json; fi
+            git add data board/index.html
+            if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+            git commit -q -m "retry failed sites $(TZ=Asia/Kolkata date '+%F %H:%M')"
+            if git push -q origin "HEAD:$GITHUB_REF_NAME"; then exit 0; fi
+            echo "push failed (attempt $attempt); retrying"; sleep 10
+          done
+          exit 1

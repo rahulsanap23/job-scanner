@@ -39,7 +39,16 @@ def relayed_get(sess, url, params=None, **kw):
     url, extra = _relay(url)
     if extra:
         kw["headers"] = {**kw.get("headers", {}), **extra}
+        try:
+            return sess.get(url, **kw)
+        except requests.RequestException as e:
+            raise RelayUnreachable(f"relay unreachable: {type(e).__name__}: {str(e)[:120]}") from e
     return sess.get(url, **kw)
+
+
+class RelayUnreachable(requests.ConnectionError):
+    """The Cloudflare relay itself could not be reached (down, blocked or misconfigured), as opposed to
+    the careers site refusing the request."""
 
 
 class RequestBudgetExceeded(Exception):
@@ -100,6 +109,14 @@ class Http:
         with cls._gate:
             cls._next_at = max(cls._next_at, time.monotonic() + secs)
 
+    def _do(self, method, url, relayed, **kw):
+        try:
+            return self.s.request(method, url, **kw)
+        except requests.RequestException as e:
+            if relayed:
+                raise RelayUnreachable(f"relay unreachable: {type(e).__name__}: {str(e)[:120]}") from e
+            raise
+
     def _send(self, method, url, **kw):
         kw.setdefault("timeout", TIMEOUT)
         if kw.get("params") and _relay(url)[1]:
@@ -110,7 +127,7 @@ class Http:
             kw["headers"] = {**kw.get("headers", {}), **extra}
         if not self.polite:
             self._tick()
-            r = self.s.request(method, url, **kw)
+            r = self._do(method, url, bool(extra), **kw)
             r.raise_for_status()
             return r
         after = 0
@@ -121,7 +138,7 @@ class Http:
             self._pace()
             if Http._deadline is not None and time.monotonic() > Http._deadline:
                 raise RateLimited("429: not tried, the time allowed for this platform was used up")
-            r = self.s.request(method, url, **kw)
+            r = self._do(method, url, bool(extra), **kw)
             if r.status_code != 429:
                 r.raise_for_status()
                 return r

@@ -37,6 +37,16 @@ jobs:
         run: |
           git fetch -q --depth=1 origin "$GITHUB_REF_NAME"
           git reset -q --hard FETCH_HEAD
+      - name: Check the Workday relay
+        # a dead or mis-keyed relay makes every Workday site fail; this says so in the run's summary
+        # instead of leaving 20 "429" errors to decode. Never blocks the scan.
+        continue-on-error: true
+        env:
+          WORKDAY_PROXY_URL: ${{ secrets.WORKDAY_PROXY_URL }}
+          WORKDAY_PROXY_KEY: ${{ secrets.WORKDAY_PROXY_KEY }}
+        run: |
+          pip install -q requests
+          python -m scanner.relay_check | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Skip a retry if the scan it backs up already finished
         id: check
         run: |
