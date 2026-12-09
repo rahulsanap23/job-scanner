@@ -64,3 +64,17 @@ URL. A company with no `sources` is still listed on the board under "not scanned
 link, so it is never silently skipped. Check `data/scan_report.json` after the next run: `fetched` is
 how many India postings were read, `title_matches` how many had a data title, and
 `rejected_examples` shows near misses (wrong city or older than 365 days); `data/rejected.json` has all of them.
+
+## Retrying failed sites, relay check, multi-location roles
+
+- `retry-failed` workflow (hourly, between the scans): `python -m scanner.retry_failed` scans again the sites that
+  failed in the last scan (longest-failing first, 6 at a time). A site that answers replaces its carried or missing
+  roles in `data/jobs.json` and `data/scan_report.json`; `meta.retried_at` / `meta.retried_ok` say what it did and
+  `meta.generated_at` (the scan time) is left alone.
+- `python -m scanner.relay_check` calls the Cloudflare relay without a target: 400 = healthy, 403 = key mismatch,
+  connection error / 5xx = relay down. The scan runs it first (warning in the run summary) and relay failures are
+  recorded in `scan_report.json` as `relay unreachable: ...` instead of a bare retry error.
+- A role whose site only says "Multiple Locations" is checked against the "Location(s)" list on its posting page
+  (once `data/descriptions.json` has it): it gets the real city tags, or is dropped when none is Pune, Mumbai,
+  Navi Mumbai or remote India.
+

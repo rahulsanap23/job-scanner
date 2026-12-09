@@ -282,3 +282,48 @@ def test_parallel_slices_split_the_queue_without_overlap(monkeypatch):
     flat = [n for q in seen for n in q]
     assert len(seen) == 3 and len(flat) == 12 and set(flat) == set(names)
     assert lr.parse_slice("2/3") == (1, 3)
+
+
+def test_relay_check_tells_the_failure_modes_apart():
+    import requests
+    from scanner import relay_check
+
+    class R:
+        def __init__(self, c):
+            self.status_code = c
+
+    ok, msg = relay_check.check("https://w", "k", get=lambda *a, **k: R(400))
+    assert ok
+    assert not relay_check.check("https://w", "k", get=lambda *a, **k: R(403))[0]
+    assert "PROXY_KEY" in relay_check.check("https://w", "k", get=lambda *a, **k: R(403))[1]
+    assert not relay_check.check("https://w", "k", get=lambda *a, **k: R(530))[0]
+
+    def boom(*a, **k):
+        raise requests.ConnectionError("nope")
+    assert "unreachable" in relay_check.check("https://w", "k", get=boom)[1]
+
+
+def test_relayed_get_names_an_unreachable_relay(monkeypatch):
+    import requests
+    from scanner import http
+    monkeypatch.setenv("WORKDAY_PROXY_URL", "https://relay.example")
+
+    class S:
+        def get(self, *a, **k):
+            raise requests.ConnectionError("refused")
+    with pytest.raises(http.RelayUnreachable):
+        http.relayed_get(S(), "https://acme.wd1.myworkdayjobs.com/wday/cxs/x")
+
+
+def test_http_names_an_unreachable_relay(monkeypatch):
+    import requests
+    from scanner import http
+    monkeypatch.setenv("WORKDAY_PROXY_URL", "https://relay.example")
+    h = http.Http()
+    monkeypatch.setattr(h.s, "request", lambda *a, **k: (_ for _ in ()).throw(requests.ConnectionError("refused")))
+    with pytest.raises(http.RelayUnreachable):
+        h.get("https://acme.wd1.myworkdayjobs.com/wday/cxs/x")
+    monkeypatch.delenv("WORKDAY_PROXY_URL")
+    with pytest.raises(requests.ConnectionError) as e:
+        h.get("https://example.com/")
+    assert not isinstance(e.value, http.RelayUnreachable)

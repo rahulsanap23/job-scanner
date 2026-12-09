@@ -193,6 +193,25 @@ def location_tags(locations, remote_flag=None, country=None):
     return tags, notes
 
 
+def posting_locations(text):
+    """Locations a posting page lists under "Location(s)" (Siemens-style: one "City - State - Country"
+    line per location, each after a "-" line). Returns [] when the text has no such block."""
+    lines = [l.strip() for l in (text or "").splitlines()]
+    try:
+        i = next(n for n, l in enumerate(lines) if l.lower() in ("location(s)", "locations"))
+    except StopIteration:
+        return []
+    out = []
+    for l in lines[i + 1:i + 60]:
+        if l == "-" or not l:
+            continue
+        if " - " in l and len(l) <= 90:
+            out.append(l)
+        else:
+            break
+    return out
+
+
 # ---------------------------------------------------------------- posting dates
 
 _MONTHS = {m: i for i, m in enumerate(
