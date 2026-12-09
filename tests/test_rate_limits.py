@@ -122,10 +122,10 @@ def test_carry_forward_keeps_recent_site_roles_only(monkeypatch):
             {"company": "A", "title": "Old", "source": "workday", "posted": "2026-08-01", "location_tags": ["Pune"]},
             {"company": "A", "title": "From LinkedIn", "source": "linkedin", "posted": "2026-11-20"},
             {"company": "B", "title": "Data Engineer", "source": "workday", "posted": "2026-11-20"}]
-    history = {"A": [["2026-11-23T10:00:00+00:00", 40]], "B": [["2026-11-20T10:00:00+00:00", 40]]}
+    history = {"A": [["2026-11-23T10:00:00+00:00", 40]], "B": [["2026-11-10T10:00:00+00:00", 40]]}
     reports = [{"company": "A", "status": "error", "notes": []}, {"company": "B", "status": "error", "notes": []}]
     carried = run.carry_forward(reports, prev, history, TODAY, NOW, log=lambda m: None)
-    assert list(carried) == ["A"]  # B's last good scan is older than CARRY_HOURS
+    assert list(carried) == ["A"]  # B's last good scan is older than CARRY_HOURS (7 days)
     assert [j["title"] for j in carried["A"]] == ["Data Engineer", "Old"]  # 2026-08-01 is within 365 days
     from scanner import filters
     monkeypatch.setattr(filters, "RECENCY_DAYS", 60)  # with a 60-day limit, the old role goes

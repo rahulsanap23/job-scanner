@@ -153,3 +153,13 @@ def test_dedupe_keeps_two_openings_with_the_same_title():
     b = {**site("Data Engineer"), "posted": "2026-10-05", "url": "https://site/2"}
     c = {**a, "url": "https://site/1?again"}  # the same opening reached twice
     assert [j["url"] for j in dedupe([a, b, c])] == ["https://site/1", "https://site/2"]
+
+
+def test_alert_for_repeated_site_failures():
+    reports = [{"company": "A", "status": "error", "fail_streak": 3, "carried": {"from": "2026-11-20T10:00:00+00:00", "roles": 4}},
+               {"company": "B", "status": "error", "fail_streak": 2},
+               {"company": "C", "status": "error", "fail_streak": 1}]
+    alerts = scanner_alerts(reports, {}, "2026-11-24T00:00:00+00:00")
+    assert [a["company"] for a in alerts] == ["A", "B"]
+    assert "3 scans in a row" in alerts[0]["why"] and "last verified 2026-11-20" in alerts[0]["why"]
+    assert alerts[1]["why"].endswith("no roles kept")
