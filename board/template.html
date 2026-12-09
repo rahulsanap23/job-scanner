@@ -81,6 +81,7 @@ h1 { font-family: var(--serif); font-weight: 600; font-size: clamp(32px, 6vw, 48
 .flag { font: 500 11px var(--mono); color: var(--flag); background: var(--flag-soft); border-radius: 4px; padding: 1px 6px; }
 .via { font: 500 11px var(--mono); color: var(--ink-soft); border: 1px solid var(--line); border-radius: 4px; padding: 0 6px; }
 .via.missed { color: var(--ochre); border-color: var(--ochre); }
+.via.stale { color: var(--flag); border-color: var(--flag); }
 .cov .li { font-family: var(--mono); font-size: 11.5px; margin-left: 4px; }
 .empty { padding: 28px; text-align: center; color: var(--ink-soft); background: var(--surface); border: 1px dashed var(--line); border-radius: 10px; }
 
@@ -132,7 +133,7 @@ footer p { margin: 0; max-width: 72ch; }
   <footer>
     <h2>How this list is made</h2>
     <p>A scraper runs at 6 AM and 3 PM IST against each company's own careers site (Workday, Greenhouse, Lever, Oracle and similar). Titles match on data-engineering roles (Data Engineer, Analytics Engineer, Big Data, Software Engineer – Data and the reverse word order) or a skill word in the title (Spark, PySpark, Hadoop, ETL, Databricks, Airflow, dbt, Snowflake, data warehouse or pipeline). Abbreviations such as Sr., Eng. and Dev are expanded first. Locations include neighbourhoods (Hinjewadi, Kharadi, Powai, Goregaon, Airoli and others) and remote roles open in India. Internships, data-centre, data-entry and data-scientist roles are left out.</p>
-    <p>Job titles link to the posting itself. The list is rebuilt twice a day, so links are fresh; a role that closes drops off at the next scan. For companies without a usable careers feed, or whose site failed that day, roles come from LinkedIn's public job search, checked about twice a day, and are marked <span class="via">via LinkedIn</span>. Every other company is also searched on LinkedIn every day or two; a role LinkedIn shows that the careers-site scan didn't give is added and marked <span class="via missed">via LinkedIn · missed by careers site</span>. Roles with no date on the careers site take the date from the posting page or LinkedIn where possible. Rows marked <span class="flag">check</span> passed the filters on a judgement call, such as a remote role that doesn't name a country.</p>
+    <p>Job titles link to the posting itself. The list is rebuilt twice a day, so links are fresh; a role that closes drops off at the next scan. For companies without a usable careers feed, or whose site failed that day, roles come from LinkedIn's public job search, checked about twice a day, and are marked <span class="via">via LinkedIn</span>. Every other company is also searched on LinkedIn every day or two; a role LinkedIn shows that the careers-site scan didn't give is added and marked <span class="via missed">via LinkedIn · missed by careers site</span>. Roles with no date on the careers site take the date from the posting page or LinkedIn where possible. When a careers site cannot be read, its roles from the last good scan stay on the board for up to 7 days and are marked <span class="via stale">last verified &lt;date&gt;</span>. Rows marked <span class="flag">check</span> passed the filters on a judgement call, such as a remote role that doesn't name a country.</p>
     <div id="coverage"></div>
   </footer>
 </div>
@@ -205,6 +206,7 @@ footer p { margin: 0; max-width: 72ch; }
           var pills = (j.new ? '<span class="new">NEW</span>' : "") +
             (j.crosscheck ? '<span class="via missed" title="On LinkedIn but not given by the company\'s careers site scan">via LinkedIn · missed by careers site</span>'
               : j.source === "linkedin" ? '<span class="via">via LinkedIn</span>' : "") +
+            (j.carried_from ? '<span class="via stale" title="The careers site could not be read in the latest scan; this role is kept from the scan at ' + esc(j.carried_from) + '">last verified ' + esc(String(j.carried_from).slice(0, 10)) + "</span>" : "") +
             (j.flags || []).map(function (f) { return '<span class="flag" title="' + esc(f) + '">check: ' + esc(f) + "</span>"; }).join("");
           return '<li class="job"><span><a href="' + esc(j.url) + '" target="_blank" rel="noopener">' + esc(j.title) + ext + "</a>" +
             (pills ? '<span class="pills">' + pills + "</span>" : "") + "</span>" +

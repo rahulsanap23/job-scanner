@@ -32,7 +32,9 @@ WORKDAY_BUDGET = 600  # seconds for all Workday sites in the first pass; the res
                       # their last good roles, see carry_forward) so blocked sites can't stretch the run
 RETRY_WAIT = 90       # seconds to wait before a second try at the sites that failed
 RETRY_BUDGET = 300    # seconds for the second try
-CARRY_HOURS = 48      # a site that fails keeps its roles from a successful scan up to this old
+FAIL_ALERT = 2         # alert when a site has failed this many scans in a row
+CARRY_HOURS = 168     # a site that fails keeps its roles from a successful scan up to this old (7 days);
+                      # carried roles show "last verified <date>" on the board
 
 
 def load_companies():
@@ -355,7 +357,11 @@ def scanner_alerts(reports, history, stamp):
         past = [n for _, n in history.get(name, [])][-7:]
         n = r.get("fetched", 0)
         if r.get("status") == "error":
-            pass  # already shown as "couldn't be reached"
+            # already shown as "couldn't be reached"; flag it once it keeps failing
+            if r.get("fail_streak", 0) >= FAIL_ALERT:
+                kept = (r.get("carried") or {}).get("roles")
+                alerts.append({"company": name, "why": f"site failed {r['fail_streak']} scans in a row; " + (
+                    f"showing {kept} roles last verified {r['carried']['from'][:10]}" if kept else "no roles kept")})
         elif len(past) >= 3:
             avg = sum(past) / len(past)
             if avg >= DROP_MIN_AVG and n < DROP_SHARE * avg:
@@ -440,6 +446,11 @@ def main():
 
     carried = {}
     if not args.only:
+        # how many scans in a row each site has failed (0 = answered today)
+        old = {r["company"]: r.get("fail_streak", 1 if r.get("status") == "error" else 0)
+               for r in load_json(os.path.join(DATA, "scan_report.json"), {}).get("companies") or []}
+        for rep in reports:
+            rep["fail_streak"] = old.get(rep["company"], 0) + 1 if rep.get("status") == "error" else 0
         prev = load_json(os.path.join(DATA, "jobs.json"), {}).get("jobs") or []
         carried = carry_forward(reports, prev, load_json(os.path.join(DATA, "history.json"), {}),
                                 today, datetime.now(timezone.utc), log)
