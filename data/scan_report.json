@@ -4,13 +4,12 @@
   "date": "2026-12-09",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 165,
+  "companies_scanned_ok": 166,
   "companies_failed": [
    "Chamberlain Group",
    "General Mills",
    "Marsh McLennan",
    "Northern Trust",
-   "Priceline (Booking Holdings)",
    "Rockwell Automation",
    "TIAA",
    "Zendesk"
@@ -84,8 +83,7 @@
   ],
   "companies_carried": [
    "General Mills",
-   "Northern Trust",
-   "Priceline (Booking Holdings)"
+   "Northern Trust"
   ],
   "jobs": 194,
   "companies_with_jobs": 60,
@@ -174,7 +172,11 @@
   "linkedin_crosscheck": "89 of 161 scanned companies cross-checked on LinkedIn in the last 4 days; 12 roles the careers sites missed",
   "missed_by_site": 12,
   "scanner_alerts": [],
-  "rejected": 640
+  "rejected": 640,
+  "retried_at": "2026-12-09T10:49:11+00:00",
+  "retried_ok": [
+   "Priceline (Booking Holdings)"
+  ]
  },
  "companies": [
   {
@@ -3747,24 +3749,20 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 9,
+   "title_matches": 2,
    "matched": 2,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 2 roles from the scan at 2026-12-09T00:41:55+00:00"
+    "workday: locationHierarchy1=India; read all 9 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
    "rejected_examples": [],
-   "requests": 3,
-   "secs": 21.4,
-   "carried": {
-    "from": "2026-12-09T00:41:55+00:00",
-    "roles": 2
-   },
+   "requests": 6,
+   "secs": 60.5,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-08T14:51:42+00:00",
     "fetched": 1,
