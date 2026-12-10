@@ -87,6 +87,15 @@ Step 0e — Logs that explain a missing role
   `meta.scanner_alerts` (and its scan_report entry's `alerts`) when it reads under 40% of its average
   over the last 7 scans (average at least 5), or when a Workday search stopped paging before the site's
   total. The board footer lists these as "Scan may be missing roles".
+- `meta.blind_spots` (recomputed by every scan and every retry-failed run): companies that neither
+  their careers site (last successful read in `data/history.json`) nor LinkedIn (`checked_at` in
+  `data/linkedin_cache.json`) has been read for in 36 hours, each with a reason. A site that failed in
+  today's scan but was read within 36 hours is not a blind spot (its roles are carried forward and
+  retry-failed keeps trying it, about hourly). This, not `meta.companies_failed`, is the list to report
+  as coverage that needs attention.
+- `data/workday_cache.json`: per Workday site, the filter the scan uses (India, or Pune/Mumbai/remote
+  India for long India lists), and per posting its exact date and cities once opened, so Workday is
+  asked as little as possible. `meta.workday_requests` is the Workday request total per scan.
 
 ═══════════════════════════════════════════
 PART 1 — DATA PROCESSING (done by the scanner; Claude reviews)

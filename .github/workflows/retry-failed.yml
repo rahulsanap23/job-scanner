@@ -4,24 +4,52 @@ name: retry-failed
 # 429s), a few at a time, longest-failing first (see scanner/retry_failed.py). A site that answers
 # replaces its carried or missing roles in data/jobs.json and data/scan_report.json. The scan time
 # (meta.generated_at) is not changed. Runs on its own runner, so it has a fresh IP.
+#
+# Started about once an hour by the linkedin-refresh workflow (job retry-sites), which the external
+# cron starts on time. GitHub's own schedule below is only a backup: it is often dropped, and a
+# scheduled run skips itself when another retry started in the last 40 minutes.
 on:
-  schedule:                 # hourly, clear of the scans at 00:30-01:30 and 09:30-10:00 UTC
+  schedule:                 # backup: hourly, clear of the scans at 00:30-01:30 and 09:30-10:00 UTC
     - cron: "40 2-8,11-23 * * *"
   workflow_dispatch:
     inputs:
       batch:
         description: "failed sites to retry"
-        default: "6"
+        default: "15"
 
 permissions:
   contents: write
+  actions: read              # the skip check below lists this workflow's recent runs
 
 concurrency:
   group: daily-job-scan-${{ github.ref }}   # same group as the scan: never writes data/ at the same time
   cancel-in-progress: false
 
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    outputs:
+      skip: ${{ steps.gap.outputs.skip }}
+    steps:
+      - name: Skip a scheduled run when a retry started in the last 40 minutes
+        id: gap
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          skip=false
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            since=$(date -u -d '-40 min' +%Y-%m-%dT%H:%M:%SZ)
+            n=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/retry-failed.yml/runs?created=%3E$since&per_page=20" \
+                  --jq '[.workflow_runs[] | select(.id != ${{ github.run_id }})] | length') || n=0
+            [ "$n" != "0" ] && skip=true
+          fi
+          echo "skip=$skip" >> "$GITHUB_OUTPUT"
+          echo "skip=$skip"
+
   retry:
+    needs: check
+    if: needs.check.outputs.skip != 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
@@ -47,7 +75,7 @@ jobs:
           WORKDAY_PROXY_KEY: ${{ secrets.WORKDAY_PROXY_KEY }}
         run: |
           python -m scanner.relay_check || true
-          python -m scanner.retry_failed --batch "${{ github.event.inputs.batch || '6' }}"
+          python -m scanner.retry_failed --batch "${{ github.event.inputs.batch || '15' }}"
 
       - name: Fetch job descriptions (new roles only)
         continue-on-error: true

@@ -1,10 +1,14 @@
 """Retry the careers sites that failed in the last scan, a few at a time, between the daily scans.
 
-    python -m scanner.retry_failed [--batch 6]
+    python -m scanner.retry_failed [--batch 15]
 
 Sites that fail (most often a Workday 429) are scanned again; each one that answers replaces its
 carried or missing roles in data/jobs.json and its entry in data/scan_report.json. The scan time
 (meta.generated_at) is left alone: this is a patch to the last scan, not a new scan.
+
+Started about once an hour by the linkedin-refresh workflow (which the external cron starts on time),
+with GitHub's own schedule as a backup. A site that answers is also logged in data/history.json as a
+successful read, and what its Workday scan learned goes to data/workday_cache.json.
 """
 import argparse
 import json
@@ -13,7 +17,8 @@ from datetime import datetime, timezone
 
 from . import linkedin
 from .filters import today_utc
-from .run import NEW_DAYS, DATA, crosscheck, dedupe, job_key, load_companies, load_json, scan_all, write_csv
+from .run import (HISTORY_KEEP, NEW_DAYS, DATA, blind_spots, crosscheck, dedupe, history_entry, job_key, load_companies,
+                  load_json, merge_workday_cache, scan_all, write_csv)
 
 
 def failed_companies(reports, companies, batch):
@@ -64,7 +69,17 @@ def apply_results(data, report, results, seen, cache, today, now):
     return recovered
 
 
-def update_meta(meta, jobs, reports, recovered, stamp):
+def log_history(history, results, recovered, stamp):
+    """A recovered site counts as a successful read in history.json (its last good read, used by the
+    blind-spot check and by carry_forward)."""
+    for name in recovered:
+        rep = results[name][1]
+        history[name] = (history.get(name, []) + [history_entry(stamp, rep.get("fetched", 0), rep)])[-HISTORY_KEEP:]
+
+
+def update_meta(meta, jobs, reports, recovered, stamp, blind=None):
+    if blind is not None:
+        meta["blind_spots"] = blind
     meta.update({
         "jobs": len(jobs), "companies_with_jobs": len({j["company"] for j in jobs}),
         "uncertain": sum(1 for j in jobs if j["flags"]), "fresh": sum(1 for j in jobs if j.get("fresh")),
@@ -79,7 +94,7 @@ def update_meta(meta, jobs, reports, recovered, stamp):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--batch", type=int, default=6)
+    ap.add_argument("--batch", type=int, default=15)
     ap.add_argument("--workers", type=int, default=6)
     args = ap.parse_args()
     jobs_path, rep_path = os.path.join(DATA, "jobs.json"), os.path.join(DATA, "scan_report.json")
@@ -94,6 +109,7 @@ def main():
     print("retrying: " + ", ".join(c["name"] for c in todo), flush=True)
     today, now = today_utc(), datetime.now(timezone.utc)
     results = scan_all(todo, today, args.workers)
+    merge_workday_cache([rep for _, rep in results.values()], today=today)  # kept even when nothing recovered
     seen = load_json(os.path.join(DATA, "seen.json"), {})
     cache = linkedin.load_cache(os.path.join(DATA, "linkedin_cache.json"))
     recovered = apply_results(data, report, results, seen, cache, today, now)
@@ -101,8 +117,14 @@ def main():
     if not recovered:
         return
     stamp = now.isoformat(timespec="seconds")
+    history_path = os.path.join(DATA, "history.json")
+    history = load_json(history_path, {})
+    log_history(history, results, recovered, stamp)
+    with open(history_path, "w", encoding="utf-8") as f:
+        json.dump(dict(sorted(history.items())), f, separators=(",", ":"), ensure_ascii=False)
+    blind = blind_spots(load_companies(), report["companies"], history, cache, now)
     for obj in (data, report):
-        update_meta(obj["meta"], data["jobs"], report["companies"], recovered, stamp)
+        update_meta(obj["meta"], data["jobs"], report["companies"], recovered, stamp, blind)
     report["companies"].sort(key=lambda r: r["company"])
     for path, obj in ((jobs_path, data), (rep_path, report)):
         with open(path, "w", encoding="utf-8") as f:
