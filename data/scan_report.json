@@ -1,13 +1,25 @@
 {
  "meta": {
-  "generated_at": "2026-12-10T00:32:59+00:00",
+  "generated_at": "2026-12-10T09:44:39+00:00",
   "date": "2026-12-10",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 171,
+  "companies_scanned_ok": 159,
   "companies_failed": [
    "AIG",
-   "General Mills"
+   "Chamberlain Group",
+   "Cisco",
+   "Ecolab",
+   "Equinix",
+   "General Mills",
+   "Hitachi (Vantara, Payment Services)",
+   "Marsh McLennan",
+   "Marvell",
+   "Mastercard",
+   "Northern Trust",
+   "Pfizer",
+   "Rockwell Automation",
+   "TIAA"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -77,13 +89,15 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
-   "General Mills"
+   "General Mills",
+   "Mastercard",
+   "Northern Trust"
   ],
   "jobs": 189,
-  "companies_with_jobs": 60,
-  "uncertain": 21,
-  "fresh": 5,
-  "linkedin": "73 of 73 companies checked in the last 24 h (this scan: searched 3 companies)",
+  "companies_with_jobs": 59,
+  "uncertain": 22,
+  "fresh": 3,
+  "linkedin": "79 of 83 companies checked in the last 24 h; not checked in 24 h: Cisco, Mastercard, Equinix, Chamberlain Group (this scan: stopped after 1 of 5 companies: LinkedIn answered 429)",
   "companies_checked_on_linkedin": [
    "3Pillar Global",
    "AIG",
@@ -98,14 +112,18 @@
    "BillDesk",
    "Biz2Credit",
    "BookMyShow",
+   "Chamberlain Group",
    "Cimpress",
    "Circle",
+   "Cisco",
    "Claroda",
    "Confluent",
    "CrelioHealth",
    "Dassault Systèmes",
    "Dream Sports",
    "ESTECO",
+   "Ecolab",
+   "Equinix",
    "Eruditus",
    "FORVIA",
    "FedEx",
@@ -125,6 +143,9 @@
    "JioHotstar",
    "Kotak Mahindra Bank",
    "Lentra",
+   "Marsh McLennan",
+   "Marvell",
+   "Mastercard",
    "Media.net",
    "Mitsubishi Electric India",
    "Mizuho",
@@ -132,11 +153,13 @@
    "Netcore Cloud",
    "Northern Trust",
    "Nykaa",
+   "Pfizer",
    "PhonePe",
    "Postman",
    "ProMobi Technologies",
    "RBL Bank",
    "Rapid7",
+   "Rockwell Automation",
    "SBI",
    "Sciative",
    "Shopify",
@@ -144,6 +167,7 @@
    "Softlink Global",
    "Sonny's Enterprises",
    "Synopsys",
+   "TIAA",
    "TeamViewer",
    "Tesla",
    "Tietoevry",
@@ -159,28 +183,23 @@
    "eClinicalWorks",
    "thyssenkrupp Automotive Technology"
   ],
-  "linkedin_crosscheck": "69 of 165 scanned companies cross-checked on LinkedIn in the last 4 days; 13 roles the careers sites missed",
-  "missed_by_site": 15,
+  "linkedin_crosscheck": "58 of 155 scanned companies cross-checked on LinkedIn in the last 4 days; 12 roles the careers sites missed",
+  "missed_by_site": 13,
   "scanner_alerts": [
    {
     "company": "AIG",
-    "why": "site failed 2 scans in a row; no roles kept"
+    "why": "site failed 3 scans in a row; no roles kept"
    },
    {
     "company": "Abbott",
-    "why": "read 41 postings, usually about 130"
+    "why": "read 42 postings, usually about 115"
    },
    {
     "company": "General Mills",
-    "why": "site failed 3 scans in a row; showing 12 roles last verified 2026-12-09"
+    "why": "site failed 4 scans in a row; showing 12 roles last verified 2026-12-09"
    }
   ],
-  "rejected": 636,
-  "retried_at": "2026-12-10T01:45:30+00:00",
-  "retried_ok": [
-   "Hitachi (Vantara, Payment Services)",
-   "Northern Trust"
-  ]
+  "rejected": 566
  },
  "companies": [
   {
@@ -218,17 +237,17 @@
    "notes": [],
    "careers_url": null,
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 20.3,
-   "fail_streak": 2,
+   "requests": 4,
+   "secs": 42.5,
+   "fail_streak": 3,
    "linkedin": {
-    "checked_at": "2026-12-09T14:51:13+00:00",
+    "checked_at": "2026-12-10T04:51:11+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
    },
    "alerts": [
-    "site failed 2 scans in a row; no roles kept"
+    "site failed 3 scans in a row; no roles kept"
    ]
   },
   {
@@ -237,7 +256,7 @@
     "workday"
    ],
    "status": "ok",
-   "fetched": 41,
+   "fetched": 42,
    "title_matches": 0,
    "matched": 1,
    "errors": [],
@@ -247,7 +266,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 13,
-   "secs": 56.6,
+   "secs": 36.9,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-08T14:51:19+00:00",
@@ -255,7 +274,7 @@
     "missed_by_site": 1
    },
    "alerts": [
-    "read 41 postings, usually about 130"
+    "read 42 postings, usually about 115"
    ]
   },
   {
@@ -312,7 +331,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 2,
-   "secs": 19.7,
+   "secs": 3.6,
    "fail_streak": 0
   },
   {
@@ -321,7 +340,7 @@
     "greenhouse"
    ],
    "status": "ok",
-   "fetched": 183,
+   "fetched": 182,
    "title_matches": 3,
    "matched": 0,
    "errors": [],
@@ -357,7 +376,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 4,
-   "secs": 40.4,
+   "secs": 40.6,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-08T16:51:31+00:00",
@@ -405,7 +424,7 @@
    "careers_url": "https://amadeus.wd502.myworkdayjobs.com/jobs",
    "rejected_examples": [],
    "requests": 2,
-   "secs": 18.1,
+   "secs": 39.1,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-07T10:33:50+00:00",
@@ -419,27 +438,27 @@
     "amazon"
    ],
    "status": "ok",
-   "fetched": 1472,
+   "fetched": 1466,
    "title_matches": 50,
    "matched": 2,
    "errors": [],
    "notes": [],
    "careers_url": "https://www.amazon.jobs/en/search?country=IND",
    "rejected_examples": [
+    "location: Data Engineer I, Data Engineer I | Bengaluru, Karnataka, IND; IN, KA, Bengaluru",
     "location: Data Engineer I, ISS Central Science and Analytics | Bengaluru, Karnataka, IND; IN, KA, Bengaluru",
     "location: Business Intelligence Engineer, eCS Data Engineering and Analytics | Bengaluru, Karnataka, IND; IN, KA, Bengaluru",
+    "location: Data Engineer, Amazon Ads Sales Analytics (DIGI) | Bengaluru, Karnataka, IND; IN, KA, Bengaluru",
     "location: Data Engineer I | Hyderabad, Telangana, IND; IN, TS, Hyderabad",
     "location: Data Engineering Manager, Alexa Shopping | Bengaluru, Karnataka, IND; IN, KA, Bengaluru",
     "location: Data Engineer II, , GFS (Global Finance Solution) | Bengaluru, Karnataka, IND; IN, KA, Bengaluru",
-    "location: Data Engineer, IN Data Engineering & Analytics | Bengaluru, Karnataka, IND; IN, KA, Bengaluru",
-    "location: Data Engineer, FinOps FP&A | Bengaluru, Karnataka, IND; IN, KA, Bengaluru",
-    "location: Data Engineer I, Translation Services Data and Analytics | Hyderabad, Telangana, IND; IN, TS, Hyderabad"
+    "location: Data Engineer, IN Data Engineering & Analytics | Bengaluru, Karnataka, IND; IN, KA, Bengaluru"
    ],
    "requests": 24,
-   "secs": 10.9,
+   "secs": 11.8,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-09T15:51:27+00:00",
+    "checked_at": "2026-12-10T02:51:21+00:00",
     "fetched": 2,
     "missed_by_site": 2
    }
@@ -480,7 +499,7 @@
    "careers_url": "https://amgbt.arcelormittal.com/explore-opportunities/",
    "rejected_examples": [],
    "requests": 10,
-   "secs": 4.2,
+   "secs": 6.3,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-09T07:51:11+00:00",
@@ -494,7 +513,7 @@
     "smartrecruiters"
    ],
    "status": "ok",
-   "fetched": 23,
+   "fetched": 22,
    "title_matches": 0,
    "matched": 0,
    "errors": [],
@@ -531,7 +550,7 @@
     "atlassian"
    ],
    "status": "ok",
-   "fetched": 208,
+   "fetched": 209,
    "title_matches": 7,
    "matched": 3,
    "errors": [],
@@ -544,7 +563,7 @@
     "location: Senior Backend Software Engineer, Core Data Platform | San Francisco - United States -   San Francisco, California 94104 United States;"
    ],
    "requests": 1,
-   "secs": 0.3,
+   "secs": 0.2,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-06T11:51:21+00:00",
@@ -567,8 +586,8 @@
    ],
    "careers_url": null,
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 3.5,
+   "requests": 3,
+   "secs": 20.4,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-09T14:51:00+00:00",
@@ -590,10 +609,10 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 1,
-   "secs": 0.1,
+   "secs": 0.2,
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-09T15:51:16+00:00",
+    "checked_at": "2026-12-10T01:50:56+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -613,7 +632,7 @@
    "careers_url": "https://careers.avalara.com/",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-09T14:51:00+00:00",
+    "checked_at": "2026-12-10T08:50:36+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -633,7 +652,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 1,
-   "secs": 0.3,
+   "secs": 0.2,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-07T15:51:12+00:00",
@@ -677,7 +696,7 @@
     "location: Senior AI Data Architect / Solution Engineer - Flexible across Portugal, Spain, Ireland, India | Lisbon, Portugal"
    ],
    "requests": 10,
-   "secs": 10.1,
+   "secs": 9.8,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-07T16:51:16+00:00",
@@ -699,7 +718,7 @@
    "careers_url": "https://www.bmwgroup.jobs/in/en.html",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-09T11:51:49+00:00",
+    "checked_at": "2026-12-10T07:50:39+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -763,7 +782,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 2,
-   "secs": 4.5,
+   "secs": 3.9,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-08T14:51:19+00:00",
@@ -774,20 +793,23 @@
   {
    "company": "Bank of America",
    "platforms": [
-    "workday"
+    "workday",
+    "jobsyn"
    ],
-   "status": "ok",
-   "fetched": 88,
+   "status": "partial",
+   "fetched": 49,
    "title_matches": 0,
    "matched": 0,
-   "errors": [],
+   "errors": [
+    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   ],
    "notes": [
-    "workday: locations in [Mumbai, Mumbai, Mumbai, Mumbai]; read all 88 India postings"
+    "used fallback source jobsyn"
    ],
    "careers_url": null,
    "rejected_examples": [],
-   "requests": 6,
-   "secs": 24.6,
+   "requests": 29,
+   "secs": 157.6,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-07T10:33:50+00:00",
@@ -801,17 +823,17 @@
     "workday"
    ],
    "status": "ok",
-   "fetched": 122,
-   "title_matches": 7,
-   "matched": 7,
+   "fetched": 129,
+   "title_matches": 10,
+   "matched": 10,
    "errors": [],
    "notes": [
-    "workday: locations in [Ceejay House, Mumbai, Mumbai, Altimus, Mumbai, Nirlon Knowledge Park (BX) 9th & 11-12 floor, Mumbai, Nirlon Knowledge Park (IB) , 9th floor, Pune, Gera Commerzone SEZ]; read all 122 India postings"
+    "workday: locations in [Ceejay House, Mumbai, Mumbai, Altimus, Mumbai, Nirlon Knowledge Park (BX) 9th & 11-12 floor, Mumbai, Nirlon Knowledge Park (IB) , 9th floor, Pune, Gera Commerzone SEZ]; read all 129 India postings"
    ],
    "careers_url": null,
    "rejected_examples": [],
    "requests": 9,
-   "secs": 62.5,
+   "secs": 28.0,
    "fail_streak": 0
   },
   {
@@ -828,7 +850,7 @@
    "careers_url": "https://baxterplanning.applytojob.com/apply",
    "rejected_examples": [],
    "requests": 2,
-   "secs": 2.4,
+   "secs": 2.5,
    "fail_streak": 0
   },
   {
@@ -865,7 +887,7 @@
    "careers_url": "https://www.biz2credit.com/careers",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-09T07:51:11+00:00",
+    "checked_at": "2026-12-10T04:51:11+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -877,12 +899,12 @@
     "workday"
    ],
    "status": "ok",
-   "fetched": 46,
+   "fetched": 47,
    "title_matches": 12,
    "matched": 6,
    "errors": [],
    "notes": [
-    "workday: locations in [Bengaluru, India, Gurugram, India, Mumbai, India]; read all 46 India postings"
+    "workday: locations in [Bengaluru, India, Gurugram, India, Mumbai, India]; read all 47 India postings"
    ],
    "careers_url": null,
    "rejected_examples": [
@@ -895,8 +917,8 @@
     "location: AI/ML Engineer, Aladdin Data, Associate | 2 Locations",
     "location: Client Data Ops - Aladdin Data, Director | Gurugram, India"
    ],
-   "requests": 8,
-   "secs": 74.0,
+   "requests": 9,
+   "secs": 91.3,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-08T21:51:38+00:00",
@@ -910,29 +932,29 @@
     "avature"
    ],
    "status": "ok",
-   "fetched": 100,
-   "title_matches": 12,
+   "fetched": 98,
+   "title_matches": 10,
    "matched": 1,
    "errors": [],
    "notes": [],
    "careers_url": null,
    "rejected_examples": [
+    "location: Senior Data Management Professional - Automation Engineer - Economics News | Princeton, New Jersey, United States of America",
+    "location: Senior Data Management Professional – Metadata, Data Engineering & Automation - Knowledge Graph Group | Dublin, Ireland",
+    "location: Senior Software Engineer - Data License Plus | Dublin, Ireland",
+    "location: Team Leader - Data Engineering & Integration - Commodities Data | London, United Kingdom",
     "location: Senior Software Engineer – Data and Platform Tools – Bloomberg Connects | New York, New York, United States of America",
     "location: Senior Data Management Professional – Automation Engineer - Economics News | New York, New York, United States of America",
-    "location: Senior Data Management Professional – Metadata, Data Engineering & Automation - Knowledge Graph Group | Dublin, Ireland",
-    "location: Senior Data Management Professional - Data Automation Engineer - People Data | New York, New York, United States of America",
     "location: Senior Data Management Professional - Data Engineer - Commodities Data | Princeton, New Jersey, United States of America",
-    "location: Senior Data Management Professional - Data Engineering - Entities | New York, New York, United States of America",
-    "location: Product Manager, Unstructured Data Platform MCP, Enterprise Data | London, United Kingdom",
-    "location: Senior Data Management Professional - Automation Engineer - Economics News | Princeton, New Jersey, United States of America"
+    "location: Senior Data Management Professional - Data Engineering - OTC Composites & Instruments | Dublin, Ireland"
    ],
-   "requests": 15,
-   "secs": 18.6,
+   "requests": 14,
+   "secs": 17.3,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-07T17:51:09+00:00",
     "fetched": 2,
-    "missed_by_site": 0
+    "missed_by_site": 1
    }
   },
   {
@@ -969,7 +991,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 1,
-   "secs": 0.1,
+   "secs": 4.2,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-07T15:51:12+00:00",
@@ -983,17 +1005,17 @@
     "workday"
    ],
    "status": "ok",
-   "fetched": 37,
+   "fetched": 39,
    "title_matches": 0,
    "matched": 0,
    "errors": [],
    "notes": [
-    "workday: locations in [India Remote, Mumbai Remote, Mumbai - WFO, Mumbai - Work From Office]; read all 37 India postings"
+    "workday: locations in [India Remote, Mumbai Remote, Mumbai - WFO, Mumbai - Work From Office]; read all 39 India postings"
    ],
    "careers_url": null,
    "rejected_examples": [],
    "requests": 3,
-   "secs": 5.2,
+   "secs": 20.6,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-09T15:51:16+00:00",
@@ -1007,7 +1029,7 @@
     "lever"
    ],
    "status": "ok",
-   "fetched": 11,
+   "fetched": 8,
    "title_matches": 1,
    "matched": 0,
    "errors": [],
@@ -1017,7 +1039,7 @@
     "location: fraud analytics engineer | bengaluru; bengaluru"
    ],
    "requests": 1,
-   "secs": 2.7,
+   "secs": 0.2,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-07T10:33:50+00:00",
@@ -1046,7 +1068,7 @@
     "location: Software Engineer - Data Infrastructure - OpenSearch/ElasticSearch | Home based - EMEA"
    ],
    "requests": 1,
-   "secs": 0.2,
+   "secs": 0.1,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-08T16:51:56+00:00",
@@ -1059,27 +1081,24 @@
    "platforms": [
     "workday"
    ],
-   "status": "ok",
-   "fetched": 36,
-   "title_matches": 3,
+   "status": "error",
+   "fetched": 0,
+   "title_matches": 0,
    "matched": 0,
-   "errors": [],
-   "notes": [
-    "workday: no India facet"
+   "errors": [
+    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
    ],
+   "notes": [],
    "careers_url": "https://chamberlain.wd1.myworkdayjobs.com/Chamberlain_Group",
-   "rejected_examples": [
-    "location: Lead Analytics Engineer | Oak Brook, IL",
-    "location: Lead Analytics Engineer | Oak Brook, IL",
-    "location: Lead Analytics Engineer | Oak Brook, IL"
-   ],
-   "requests": 17,
-   "secs": 123.6,
-   "fail_streak": 0,
-   "linkedin_crosscheck": {
+   "rejected_examples": [],
+   "requests": 6,
+   "secs": 44.1,
+   "fail_streak": 1,
+   "linkedin": {
     "checked_at": "2026-12-09T02:51:09+00:00",
     "fetched": 0,
-    "missed_by_site": 0
+    "matched": 0,
+    "rejected_examples": []
    }
   },
   {
@@ -1096,7 +1115,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 9,
-   "secs": 2.2,
+   "secs": 2.1,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-08T23:50:58+00:00",
@@ -1118,7 +1137,7 @@
    "careers_url": "https://careers.cimpress.com/",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-09T06:51:41+00:00",
+    "checked_at": "2026-12-10T03:50:37+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -1149,32 +1168,24 @@
    "platforms": [
     "workday"
    ],
-   "status": "ok",
-   "fetched": 370,
-   "title_matches": 8,
+   "status": "error",
+   "fetched": 0,
+   "title_matches": 0,
    "matched": 0,
-   "errors": [],
-   "notes": [
-    "workday: locations in [Ahmedabad, India, Bangalore, India, Chennai, India, Gurgaon, India, Hyderabad, India, Kolkata, India…]"
+   "errors": [
+    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
    ],
+   "notes": [],
    "careers_url": null,
-   "rejected_examples": [
-    "location: Software Engineer | C/C++, L2/L3 Protocols, Data Plane | 4-8 years | Bangalore, India",
-    "location: Software Data Engineer Application Development - Python/SQL/AWS/API - Redshift/Snowflake/Postgres - React/Angular - 8 to 11 years - Bangalore | Bangalore, India",
-    "location: Software Engineer - Python, RAG, LLM, AI/Gen AI, Snowflake | Bangalore, India",
-    "location: Data Engineer | 2 Locations",
-    "location: Software Engineer | C/C++, L2/L3 Protocols, Data Plane | 4-8 years | Bangalore, India",
-    "location: Software Engineer | C/C++, L2/L3 Protocols, Data Plane | 8-12 years | Bangalore, India",
-    "location: Data Engineer | Bangalore, India",
-    "location: Data Engineer | Bangalore, India"
-   ],
-   "requests": 50,
-   "secs": 93.6,
-   "fail_streak": 0,
-   "linkedin_crosscheck": {
+   "rejected_examples": [],
+   "requests": 41,
+   "secs": 214.7,
+   "fail_streak": 1,
+   "linkedin": {
     "checked_at": "2026-12-08T16:51:56+00:00",
     "fetched": 0,
-    "missed_by_site": 0
+    "matched": 0,
+    "rejected_examples": []
    }
   },
   {
@@ -1183,26 +1194,26 @@
     "workday"
    ],
    "status": "ok",
-   "fetched": 604,
-   "title_matches": 55,
-   "matched": 39,
+   "fetched": 618,
+   "title_matches": 56,
+   "matched": 40,
    "errors": [],
    "notes": [
     "workday: Country_and_Jurisdiction=India"
    ],
    "careers_url": null,
    "rejected_examples": [
-    "location: Data Engineer | 1/124, SHIVAJI GARDENS, MOONLI",
     "location: Data Engineer | 2 Locations",
     "location: Data Engineer - Big Data, Spark, Python, and Scala | Gurugram Haryana India",
     "location: Data Engineer Pyspark | DLF CYBERCITY 12B",
     "location: Data Engineer Python Developer | 2 Locations",
     "location: Senior Data Platform Engineer | 2 Locations",
     "location: Data Engineer -Bigdata or Databricks | 1/124, SHIVAJI GARDENS, MOONLI",
+    "location: Senior Data Developer - Assistant Vice President | Chennai Tamil Nadu India",
     "location: AVP C12- Data Engineering (Pyspark, Cloud, Hive, Scala)- Bangalore | 2 Locations"
    ],
-   "requests": 87,
-   "secs": 425.5,
+   "requests": 92,
+   "secs": 604.9,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-08T22:51:11+00:00",
@@ -1236,7 +1247,7 @@
     "kula"
    ],
    "status": "ok",
-   "fetched": 25,
+   "fetched": 26,
    "title_matches": 0,
    "matched": 0,
    "errors": [],
@@ -1258,7 +1269,7 @@
     "greenhouse"
    ],
    "status": "ok",
-   "fetched": 544,
+   "fetched": 547,
    "title_matches": 9,
    "matched": 0,
    "errors": [],
@@ -1294,7 +1305,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 2,
-   "secs": 20.2,
+   "secs": 2.4,
    "fail_streak": 0
   },
   {
@@ -1303,7 +1314,7 @@
     "greenhouse"
    ],
    "status": "ok",
-   "fetched": 255,
+   "fetched": 254,
    "title_matches": 8,
    "matched": 1,
    "errors": [],
@@ -1344,7 +1355,7 @@
    "secs": 0.0,
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-09T13:42:23+00:00",
+    "checked_at": "2026-12-10T01:50:38+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -1356,7 +1367,7 @@
     "lever"
    ],
    "status": "ok",
-   "fetched": 36,
+   "fetched": 35,
    "title_matches": 0,
    "matched": 0,
    "errors": [],
@@ -1364,7 +1375,7 @@
    "careers_url": "https://jobs.lever.co/coupa",
    "rejected_examples": [],
    "requests": 1,
-   "secs": 15.1,
+   "secs": 0.4,
    "fail_streak": 0
   },
   {
@@ -1373,7 +1384,7 @@
     "greenhouse"
    ],
    "status": "ok",
-   "fetched": 45,
+   "fetched": 47,
    "title_matches": 0,
    "matched": 0,
    "errors": [],
@@ -1403,7 +1414,7 @@
    "careers_url": "https://creliohealth.com/careers/",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-09T05:50:46+00:00",
+    "checked_at": "2026-12-10T01:50:56+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -1426,7 +1437,12 @@
    "rejected_examples": [],
    "requests": 3,
    "secs": 5.2,
-   "fail_streak": 0
+   "fail_streak": 0,
+   "linkedin_crosscheck": {
+    "checked_at": "2026-12-10T02:51:21+00:00",
+    "fetched": 0,
+    "missed_by_site": 0
+   }
   },
   {
    "company": "Cummins",
@@ -1434,7 +1450,7 @@
     "jobsyn"
    ],
    "status": "ok",
-   "fetched": 93,
+   "fetched": 92,
    "title_matches": 9,
    "matched": 9,
    "errors": [],
@@ -1442,7 +1458,7 @@
    "careers_url": "https://cummins.jobs/",
    "rejected_examples": [],
    "requests": 33,
-   "secs": 122.2,
+   "secs": 5.3,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-08T15:51:47+00:00",
@@ -1456,7 +1472,7 @@
     "workday"
    ],
    "status": "ok",
-   "fetched": 132,
+   "fetched": 131,
    "title_matches": 0,
    "matched": 0,
    "errors": [],
@@ -1466,7 +1482,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 17,
-   "secs": 42.4,
+   "secs": 42.8,
    "fail_streak": 0
   },
   {
@@ -1507,7 +1523,7 @@
    "careers_url": "https://jobs.dnv.com/locations/india",
    "rejected_examples": [],
    "requests": 10,
-   "secs": 5.0,
+   "secs": 5.3,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-09T11:51:49+00:00",
@@ -1529,7 +1545,7 @@
    "careers_url": "https://www.3ds.com/careers/jobs?location=Pune",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-09T14:51:13+00:00",
+    "checked_at": "2026-12-10T08:50:41+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -1541,7 +1557,7 @@
     "greenhouse"
    ],
    "status": "ok",
-   "fetched": 820,
+   "fetched": 819,
    "title_matches": 41,
    "matched": 0,
    "errors": [],
@@ -1552,10 +1568,10 @@
     "location: Director of Engineering (Data Infrastructure) | Bengaluru, India",
     "location: Engineering Manager - Databricks SQL Control Plane | Mountain View, California",
     "location: Senior Manager - Technical Solutions (Big Data / AI) | Bengaluru, India",
-    "location: Senior Software Engineer - Distributed Data Systems | San Francisco, California",
     "location: Senior Software Engineer - Distributed Data Systems | Mountain View, California",
+    "location: Senior Software Engineer - Distributed Data Systems | Belgrade, Serbia",
     "location: Senior Software Engineer - Distributed Data Systems | Bellevue, Washington",
-    "location: Senior Software Engineer - Distributed Data Systems | Belgrade, Serbia"
+    "location: Senior Software Engineer - Distributed Data Systems | San Francisco, California"
    ],
    "requests": 1,
    "secs": 0.3,
@@ -1572,7 +1588,7 @@
     "workday"
    ],
    "status": "ok",
-   "fetched": 326,
+   "fetched": 322,
    "title_matches": 3,
    "matched": 2,
    "errors": [],
@@ -1584,7 +1600,7 @@
     "location: Data Engineer, AVP | Bangalore Velankani ISC"
    ],
    "requests": 31,
-   "secs": 66.4,
+   "secs": 148.6,
    "fail_streak": 0
   },
   {
@@ -1604,7 +1620,12 @@
    ],
    "requests": 1,
    "secs": 0.2,
-   "fail_streak": 0
+   "fail_streak": 0,
+   "linkedin_crosscheck": {
+    "checked_at": "2026-12-10T02:51:21+00:00",
+    "fetched": 0,
+    "missed_by_site": 0
+   }
   },
   {
    "company": "Dow",
@@ -1621,8 +1642,8 @@
    ],
    "careers_url": null,
    "rejected_examples": [],
-   "requests": 3,
-   "secs": 38.5,
+   "requests": 2,
+   "secs": 4.5,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-08T19:51:22+00:00",
@@ -1667,7 +1688,7 @@
     "older than 365 days: Software Engineer (Data Engineering) | 2022-12-24"
    ],
    "requests": 1,
-   "secs": 0.2,
+   "secs": 0.3,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-08T16:51:56+00:00",
@@ -1681,7 +1702,7 @@
     "greenhouse"
    ],
    "status": "ok",
-   "fetched": 15,
+   "fetched": 16,
    "title_matches": 0,
    "matched": 0,
    "errors": [],
@@ -1722,26 +1743,26 @@
     "epam"
    ],
    "status": "ok",
-   "fetched": 150,
+   "fetched": 111,
    "title_matches": 11,
-   "matched": 11,
+   "matched": 10,
    "errors": [],
    "notes": [],
    "careers_url": "https://careers.epam.com/en/jobs/india",
    "rejected_examples": [
     "location: Senior Snowflake Data Engineer | Coimbatore, India; Chennai, India",
-    "location: Senior Software Engineer - Java with Data Structure & Algorithm | Hyderabad, India; Bangalore, India",
-    "location: Lead Software Engineer - Data | Bangalore, India",
-    "location: Lead Snowflake Data Engineer | Coimbatore, India; Chennai, India",
+    "location: Senior Data Software Engineer | Chennai, India; Coimbatore, India",
+    "location: Senior Palantir Data Software Engineer | Coimbatore, India",
+    "location: Software Engineer - Java with Data Structures & Algorithms | Bangalore, India; Hyderabad, India",
     "location: Lead Palantir Data Software Engineer | Coimbatore, India"
    ],
    "requests": 27,
-   "secs": 11.5,
+   "secs": 10.4,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-09T07:51:11+00:00",
     "fetched": 5,
-    "missed_by_site": 5
+    "missed_by_site": 4
    }
   },
   {
@@ -1770,7 +1791,7 @@
     "eightfold"
    ],
    "status": "ok",
-   "fetched": 100,
+   "fetched": 97,
    "title_matches": 1,
    "matched": 1,
    "errors": [],
@@ -1778,7 +1799,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 19,
-   "secs": 4.0,
+   "secs": 4.7,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-09T07:51:11+00:00",
@@ -1791,32 +1812,24 @@
    "platforms": [
     "workday"
    ],
-   "status": "ok",
-   "fetched": 143,
-   "title_matches": 9,
+   "status": "error",
+   "fetched": 0,
+   "title_matches": 0,
    "matched": 0,
-   "errors": [],
-   "notes": [
-    "workday: locations in [IND - Haryana - Gurgaon, IND - Jharkhand - Jamshedpur, IND - Karnataka - Bangalore - EDC, IND - Maharashtra - Mumbai, IND - Maharashtra - Pune, IND - Tamil Nadu - Chennai]"
+   "errors": [
+    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
    ],
+   "notes": [],
    "careers_url": null,
-   "rejected_examples": [
-    "location: Senior Data Engineer | IND - Karnataka - Bangalore - EDC",
-    "location: Lead Data Engineer | IND - Karnataka - Bangalore - EDC",
-    "location: Data Engineer | IND - Karnataka - Bangalore - EDC",
-    "location: AI engineer-Databricks Data Platform | IND - Karnataka - Bangalore - EDC",
-    "location: Microsoft Fabric Data Engineer | IND - Karnataka - Bangalore - EDC",
-    "location: Principal AI Engineer — AI & Data Platform | IND - Karnataka - Bangalore - EDC",
-    "location: AI Engineer-Data Databricks Pltform | IND - Karnataka - Bangalore - EDC",
-    "location: Principal AI Engineer — AI & Data Platform | IND - Karnataka - Bangalore - EDC"
-   ],
-   "requests": 20,
-   "secs": 63.0,
-   "fail_streak": 0,
-   "linkedin_crosscheck": {
+   "rejected_examples": [],
+   "requests": 4,
+   "secs": 37.2,
+   "fail_streak": 1,
+   "linkedin": {
     "checked_at": "2026-12-09T12:51:18+00:00",
     "fetched": 0,
-    "missed_by_site": 0
+    "matched": 0,
+    "rejected_examples": []
    }
   },
   {
@@ -1825,7 +1838,7 @@
     "oracle"
    ],
    "status": "ok",
-   "fetched": 168,
+   "fetched": 167,
    "title_matches": 0,
    "matched": 0,
    "errors": [],
@@ -1835,7 +1848,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 18,
-   "secs": 10.6,
+   "secs": 11.2,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-08T16:51:56+00:00",
@@ -1872,26 +1885,24 @@
    "platforms": [
     "workday"
    ],
-   "status": "ok",
-   "fetched": 24,
-   "title_matches": 2,
+   "status": "error",
+   "fetched": 0,
+   "title_matches": 0,
    "matched": 0,
-   "errors": [],
-   "notes": [
-    "workday: Location_Country=India; read all 24 India postings"
+   "errors": [
+    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
    ],
+   "notes": [],
    "careers_url": null,
-   "rejected_examples": [
-    "location: Staff - GCP Data Engineer | Bangalore Office BLS2",
-    "location: Senior Staff Engineer - Network Telemetry & Data Platforms | Bangalore Office BLS2"
-   ],
-   "requests": 4,
-   "secs": 24.6,
-   "fail_streak": 0,
-   "linkedin_crosscheck": {
+   "rejected_examples": [],
+   "requests": 2,
+   "secs": 19.1,
+   "fail_streak": 1,
+   "linkedin": {
     "checked_at": "2026-12-09T04:50:59+00:00",
     "fetched": 0,
-    "missed_by_site": 0
+    "matched": 0,
+    "rejected_examples": []
    }
   },
   {
@@ -1920,19 +1931,19 @@
     "workday"
    ],
    "status": "ok",
-   "fetched": 95,
+   "fetched": 98,
    "title_matches": 1,
    "matched": 0,
    "errors": [],
    "notes": [
-    "workday: locations in [IND BNGL FL2-3 TWR 3, IND CHNN 32 A&B 3FL STE C-D, IND HRYN 402, IND HYDB 18-23 OB3, IND MUMB FL3, IND NOID C-25 SEC-62 TWR 1…]; read all 95 India postings"
+    "workday: locations in [IND BNGL FL2-3 TWR 3, IND CHNN 32 A&B 3FL STE C-D, IND HRYN 402, IND HYDB 18-23 OB3, IND MUMB FL3, IND NOID C-25 SEC-62 TWR 1…]; read all 98 India postings"
    ],
    "careers_url": null,
    "rejected_examples": [
     "location: Data Engineer – Analytics Engineering (DBT, Airflow, AWS & SQL) | 3 Locations"
    ],
    "requests": 8,
-   "secs": 28.2,
+   "secs": 28.1,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-08T12:51:10+00:00",
@@ -1974,7 +1985,7 @@
    "careers_url": "https://job-boards.greenhouse.io/fanaticsinc",
    "rejected_examples": [],
    "requests": 1,
-   "secs": 0.2,
+   "secs": 0.1,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-09T07:51:11+00:00",
@@ -1996,7 +2007,7 @@
    "careers_url": "https://careers.fedex.com/jobs",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-09T07:51:11+00:00",
+    "checked_at": "2026-12-10T02:51:21+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -2070,17 +2081,17 @@
     "workday"
    ],
    "status": "ok",
-   "fetched": 28,
+   "fetched": 30,
    "title_matches": 0,
    "matched": 0,
    "errors": [],
    "notes": [
-    "workday: locations in [Bengaluru - GS, India, Chennai, India, Noida, India, Pune - Trion Business Park, India, Thane, India]; read all 28 India postings"
+    "workday: locations in [Bengaluru - GS, India, Chennai, India, Noida, India, Pune - Trion Business Park, India, Thane, India]; read all 30 India postings"
    ],
    "careers_url": null,
    "rejected_examples": [],
    "requests": 3,
-   "secs": 4.4,
+   "secs": 4.1,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-08T16:51:31+00:00",
@@ -2094,7 +2105,7 @@
     "greenhouse"
    ],
    "status": "ok",
-   "fetched": 179,
+   "fetched": 178,
    "title_matches": 7,
    "matched": 0,
    "errors": [],
@@ -2110,7 +2121,7 @@
     "location: Staff Software Engineer, dbt core | Bangalore, India"
    ],
    "requests": 1,
-   "secs": 0.1,
+   "secs": 0.2,
    "fail_streak": 0
   },
   {
@@ -2119,7 +2130,7 @@
     "lever"
    ],
    "status": "ok",
-   "fetched": 36,
+   "fetched": 37,
    "title_matches": 6,
    "matched": 2,
    "errors": [],
@@ -2132,7 +2143,7 @@
     "location: Software Engineer, Data | San Jose, California; San Jose, California"
    ],
    "requests": 1,
-   "secs": 0.2,
+   "secs": 0.3,
    "fail_streak": 0
   },
   {
@@ -2141,7 +2152,7 @@
     "rippling"
    ],
    "status": "ok",
-   "fetched": 73,
+   "fetched": 72,
    "title_matches": 6,
    "matched": 6,
    "errors": [],
@@ -2192,9 +2203,9 @@
     "jibe"
    ],
    "status": "ok",
-   "fetched": 184,
-   "title_matches": 18,
-   "matched": 10,
+   "fetched": 185,
+   "title_matches": 17,
+   "matched": 9,
    "errors": [],
    "notes": [],
    "careers_url": null,
@@ -2209,7 +2220,7 @@
     "location: Data Engineer | Kochi, India; Kochi, Kerala, India"
    ],
    "requests": 56,
-   "secs": 18.6,
+   "secs": 18.9,
    "fail_streak": 0
   },
   {
@@ -2228,13 +2239,13 @@
    "careers_url": "https://careers.generac.com/en/brands/gbtc/",
    "rejected_examples": [
     "location: Manager, Data Engineering | Toronto, Canada",
-    "location: Applications Engineer - Data Centers | Sussex, WI - USA; Milwaukee, WI - USA",
-    "location: Field Project Engineer-Data Centers | Houston, TX - USA; Richardson, TX - USA; Lubbock, TX - USA; El Paso, TX - USA; A",
-    "location: Field Project Engineer-Data Centers | Houston, TX - USA; Lubbock, TX - USA; Richardson, TX - USA; USA - TX Houston; El",
-    "location: Senior Software Engineer, Data Platform (CDP) | Toronto, Canada; Vancouver, Canada"
+    "location: Applications Engineer - Data Centers | 2 Locations",
+    "location: Field Project Engineer-Data Centers | 7 Locations",
+    "location: Field Project Engineer-Data Centers | 8 Locations",
+    "location: Senior Software Engineer, Data Platform (CDP) | 2 Locations"
    ],
-   "requests": 33,
-   "secs": 28.5,
+   "requests": 32,
+   "secs": 58.9,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-08T21:51:30+00:00",
@@ -2260,20 +2271,20 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 4,
-   "secs": 39.3,
-   "fail_streak": 3,
+   "secs": 35.8,
+   "fail_streak": 4,
    "carried": {
     "from": "2026-12-09T00:41:55+00:00",
     "roles": 12
    },
    "linkedin": {
-    "checked_at": "2026-12-09T13:42:21+00:00",
+    "checked_at": "2026-12-10T02:51:34+00:00",
     "fetched": 6,
     "matched": 0,
     "rejected_examples": []
    },
    "alerts": [
-    "site failed 3 scans in a row; showing 12 roles last verified 2026-12-09"
+    "site failed 4 scans in a row; showing 12 roles last verified 2026-12-09"
    ]
   },
   {
@@ -2282,7 +2293,7 @@
     "greenhouse"
    ],
    "status": "ok",
-   "fetched": 233,
+   "fetched": 231,
    "title_matches": 1,
    "matched": 0,
    "errors": [],
@@ -2301,7 +2312,7 @@
     "greenhouse"
    ],
    "status": "ok",
-   "fetched": 21,
+   "fetched": 20,
    "title_matches": 0,
    "matched": 0,
    "errors": [],
@@ -2309,7 +2320,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 1,
-   "secs": 0.1,
+   "secs": 0.2,
    "fail_streak": 0
   },
   {
@@ -2318,7 +2329,7 @@
     "goldman"
    ],
    "status": "ok",
-   "fetched": 487,
+   "fetched": 495,
    "title_matches": 8,
    "matched": 0,
    "errors": [],
@@ -2335,7 +2346,7 @@
     "location: The Core Engineering - NFR & Controls Data Eng - Associate - Bengaluru | Bengaluru, Karnataka, India"
    ],
    "requests": 14,
-   "secs": 4.0,
+   "secs": 5.0,
    "fail_streak": 0
   },
   {
@@ -2352,7 +2363,7 @@
    "careers_url": "https://www.google.com/about/careers/applications/jobs/results?location=India",
    "rejected_examples": [],
    "requests": 24,
-   "secs": 125.0,
+   "secs": 4.6,
    "fail_streak": 0
   },
   {
@@ -2389,7 +2400,7 @@
    "careers_url": "https://careers.here.com/jobs?location=India",
    "rejected_examples": [],
    "requests": 11,
-   "secs": 3.0,
+   "secs": 2.7,
    "fail_streak": 0
   },
   {
@@ -2406,7 +2417,7 @@
    "careers_url": "https://mycareer.hsbc.com/en_GB/external/SearchJobs",
    "rejected_examples": [],
    "requests": 24,
-   "secs": 78.2,
+   "secs": 4.3,
    "fail_streak": 0
   },
   {
@@ -2423,7 +2434,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 1,
-   "secs": 0.3,
+   "secs": 0.6,
    "fail_streak": 0
   },
   {
@@ -2431,28 +2442,19 @@
    "platforms": [
     "workday"
    ],
-   "status": "ok",
-   "fetched": 800,
-   "title_matches": 7,
+   "status": "error",
+   "fetched": 0,
+   "title_matches": 0,
    "matched": 1,
-   "errors": [],
-   "notes": [
-    "workday: locationCountry=India",
-    "answered on a later retry"
+   "errors": [
+    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
    ],
+   "notes": [],
    "careers_url": null,
-   "rejected_examples": [
-    "location: Data Engineer-65175 | Hyderabad, Telangana, India",
-    "location: Celonis Data Engineer | 2 Locations",
-    "location: Data Architecture Engineering Senior Professional | Hyderabad, Telangana, India",
-    "location: Enterprise Solutions Engineer (Data & Infrastructure) | 2 Locations",
-    "location: Azure Databricks & AI Solutions Specialist | Chennai, Tamil Nadu, India",
-    "location: Service Manager - Databricks platform, AICC | Bengaluru, Karnataka, India",
-    "location: Legal & Integrity Operations Developer & Data Analyst | Bengaluru, Karnataka, India"
-   ],
-   "requests": 54,
-   "secs": 133.4,
-   "fail_streak": 0,
+   "rejected_examples": [],
+   "requests": 6,
+   "secs": 54.4,
+   "fail_streak": 1,
    "linkedin": {
     "checked_at": "2026-12-10T00:32:41+00:00",
     "fetched": 1,
@@ -2466,7 +2468,7 @@
     "oracle"
    ],
    "status": "ok",
-   "fetched": 131,
+   "fetched": 128,
    "title_matches": 0,
    "matched": 0,
    "errors": [],
@@ -2476,7 +2478,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 16,
-   "secs": 11.5,
+   "secs": 9.4,
    "fail_streak": 0
   },
   {
@@ -2505,7 +2507,7 @@
     "jibe"
    ],
    "status": "ok",
-   "fetched": 32,
+   "fetched": 36,
    "title_matches": 3,
    "matched": 0,
    "errors": [],
@@ -2516,7 +2518,7 @@
     "location: Senior ETL QA Analyst | Hyderabad, India; Hyderabad, India",
     "location: Senior Developer, Data Engineer | Hyderabad, India; Hyderabad, India"
    ],
-   "requests": 17,
+   "requests": 18,
    "secs": 4.8,
    "fail_streak": 0
   },
@@ -2534,7 +2536,7 @@
    "careers_url": "https://careers.icici.bank.in/",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-09T13:42:21+00:00",
+    "checked_at": "2026-12-10T07:50:47+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -2554,7 +2556,7 @@
    "careers_url": "https://www.idfcfirstbank.com/careers",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-09T07:51:11+00:00",
+    "checked_at": "2026-12-10T06:50:34+00:00",
     "fetched": 1,
     "matched": 0,
     "rejected_examples": [
@@ -2576,13 +2578,8 @@
    "careers_url": "https://jobs.lever.co/idt",
    "rejected_examples": [],
    "requests": 1,
-   "secs": 0.2,
-   "fail_streak": 0,
-   "linkedin_crosscheck": {
-    "checked_at": "2026-12-06T02:22:26+00:00",
-    "fetched": 0,
-    "missed_by_site": 0
-   }
+   "secs": 0.3,
+   "fail_streak": 0
   },
   {
    "company": "IDeaS Revenue Solutions",
@@ -2598,7 +2595,7 @@
    "careers_url": "https://ideas-sas.icims.com/jobs/intro",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-09T07:51:11+00:00",
+    "checked_at": "2026-12-10T05:43:23+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -2620,13 +2617,8 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 10,
-   "secs": 5.7,
-   "fail_streak": 0,
-   "linkedin_crosscheck": {
-    "checked_at": "2026-12-06T06:51:02+00:00",
-    "fetched": 0,
-    "missed_by_site": 0
-   }
+   "secs": 6.2,
+   "fail_streak": 0
   },
   {
    "company": "IndusInd Bank",
@@ -2642,7 +2634,7 @@
    "careers_url": "https://www.indusind.com/in/en/careers.html",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-09T07:51:11+00:00",
+    "checked_at": "2026-12-10T02:51:21+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -2662,7 +2654,7 @@
    "careers_url": "https://www.infiniteelectronics.com/",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-09T05:50:46+00:00",
+    "checked_at": "2026-12-10T02:51:34+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -2684,7 +2676,7 @@
    "careers_url": "https://jobs.jobvite.com/infoblox",
    "rejected_examples": [],
    "requests": 10,
-   "secs": 5.3,
+   "secs": 5.8,
    "fail_streak": 0
   },
   {
@@ -2693,8 +2685,8 @@
     "oracle"
    ],
    "status": "ok",
-   "fetched": 220,
-   "title_matches": 11,
+   "fetched": 218,
+   "title_matches": 8,
    "matched": 1,
    "errors": [],
    "notes": [
@@ -2703,16 +2695,15 @@
    "careers_url": "https://careers.jpmorgan.com/",
    "rejected_examples": [
     "location: Director of Software Engineering - Data Engineering & Transformation | Bengaluru, Karnataka, India",
-    "location: Data Engineer III | Bengaluru, Karnataka, India",
     "location: Data Engineer III - Databricks, Pyspark, Python, AWS | Bengaluru, Karnataka, India",
     "location: Lead Software Engineer- Analytics Engineering & Migration, Qlik Sigma | Bengaluru, Karnataka, India",
-    "location: Senior Lead Site Reliability Engineer - Cloud Data & Databricks | Hyderabad, Telangana, India",
     "location: Lead Architect- Backend AND Databricks/Data Platform | Bengaluru, Karnataka, India",
-    "location: Lead Software Engineer- Backend AND Databricks/Data Platform | Bengaluru, Karnataka, India",
-    "location: Sr Lead Software Engineer - Data Engineering & Data Platform | Bengaluru, Karnataka, India"
+    "location: Sr Lead Software Engineer - Data Engineering & Data Platform | Bengaluru, Karnataka, India",
+    "location: Senior Lead Software Engineer - Big Data, Databricks, Spark, Python, AI/Agentic | Bengaluru, Karnataka, India",
+    "location: Senior Lead Software Engineer Data Platform Python or Java, big data | Bengaluru, Karnataka, India"
    ],
    "requests": 20,
-   "secs": 8.8,
+   "secs": 8.1,
    "fail_streak": 0
   },
   {
@@ -2749,7 +2740,7 @@
    "careers_url": "https://careers.jio.com/",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-09T15:50:38+00:00",
+    "checked_at": "2026-12-10T08:50:41+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -2791,13 +2782,8 @@
     "location: Analytics Data Engineer - Campinas/SP | Campinas,Sao Paulo,Brazil"
    ],
    "requests": 23,
-   "secs": 7.3,
-   "fail_streak": 0,
-   "linkedin_crosscheck": {
-    "checked_at": "2026-12-06T04:51:07+00:00",
-    "fetched": 0,
-    "missed_by_site": 0
-   }
+   "secs": 6.6,
+   "fail_streak": 0
   },
   {
    "company": "Johnson & Johnson",
@@ -2805,12 +2791,12 @@
     "workday"
    ],
    "status": "ok",
-   "fetched": 76,
+   "fetched": 77,
    "title_matches": 0,
    "matched": 0,
    "errors": [],
    "notes": [
-    "workday: locations in [Ahmedabad, Gujarat, India, Aurangabad, Maharashtra, India, Bangalore, Karnataka, India, Chandigarh, Chandigarh, India, Chennai, Tamil Nadu, India, Delhi, Delhi, India…]; read all 76 India postings"
+    "workday: locations in [Ahmedabad, Gujarat, India, Aurangabad, Maharashtra, India, Bangalore, Karnataka, India, Chandigarh, Chandigarh, India, Chennai, Tamil Nadu, India, Delhi, Delhi, India…]; read all 77 India postings"
    ],
    "careers_url": null,
    "rejected_examples": [],
@@ -2824,9 +2810,9 @@
     "workday"
    ],
    "status": "ok",
-   "fetched": 90,
-   "title_matches": 1,
-   "matched": 1,
+   "fetched": 89,
+   "title_matches": 0,
+   "matched": 0,
    "errors": [],
    "notes": [
     "workday: locations in [Ahmedabad-Gujarat-India, Andheri(East), Mumbai-Maharashtra-India, Bangalore-Karnataka-India, Bengaluru-Karnataka-India, Chennai-Tamil Nadu-India, Gurgaon-Haryana-India…]"
@@ -2834,7 +2820,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 15,
-   "secs": 17.4,
+   "secs": 16.3,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-08T21:51:30+00:00",
@@ -2858,7 +2844,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 3,
-   "secs": 4.9,
+   "secs": 5.3,
    "fail_streak": 0
   },
   {
@@ -2875,7 +2861,7 @@
    "careers_url": "https://www.kotak.bank.in/en/about-us/careers.html",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-09T07:51:11+00:00",
+    "checked_at": "2026-12-10T05:43:22+00:00",
     "fetched": 1,
     "matched": 1,
     "rejected_examples": []
@@ -2887,7 +2873,7 @@
     "workday"
    ],
    "status": "ok",
-   "fetched": 218,
+   "fetched": 219,
    "title_matches": 8,
    "matched": 0,
    "errors": [],
@@ -2900,13 +2886,13 @@
     "location: Senior Data Engineer | IND-Bangalore-TowerE,RMZ Infin",
     "location: Data Engineer(Python/AWS/SQL) | IND-BLR-Divyasree Technopolis",
     "location: Sr. Data Engineer | IND-BLR-Divyasree Technopolis",
-    "location: Senior Data Platform Administrator | 2 Locations",
+    "location: Senior Data Platform Administrator | IND-BLR-Divyasree Technopolis; IND-Bangalore-A, RMZ Infinity",
     "location: FTSE Software Engineering & Data Engineering Opportunities | IND-BLR-Divyasree Technopolis",
     "location: Senior Data Engineer | IND-BLR-Divyasree Technopolis",
     "location: Data Platform Administrator | IND-Bangalore-TowerE,RMZ Infin"
    ],
-   "requests": 28,
-   "secs": 177.7,
+   "requests": 27,
+   "secs": 87.8,
    "fail_streak": 0
   },
   {
@@ -2986,17 +2972,17 @@
     "workday"
    ],
    "status": "ok",
-   "fetched": 57,
+   "fetched": 58,
    "title_matches": 2,
    "matched": 2,
    "errors": [],
    "notes": [
-    "workday: Location_Country=India; read all 57 India postings"
+    "workday: Location_Country=India; read all 58 India postings"
    ],
    "careers_url": null,
    "rejected_examples": [],
    "requests": 4,
-   "secs": 5.6,
+   "secs": 4.8,
    "fail_streak": 0
   },
   {
@@ -3005,12 +2991,12 @@
     "workday"
    ],
    "status": "ok",
-   "fetched": 57,
+   "fetched": 62,
    "title_matches": 3,
    "matched": 0,
    "errors": [],
    "notes": [
-    "workday: locations in [IND - Haryana - Gurgaon (Vatika Towers), IND - Maharashtra - Pune (Wework), IND - Orissa - Bhubaneshwar, IND - Telangana - Hyderabad, IND - Telangana - Hyderabad, IND - Telangana - Hyderabad (Hitec City Raidurg)]; read all 57 India postings"
+    "workday: locations in [IND - Haryana - Gurgaon (Vatika Towers), IND - Maharashtra - Pune (Wework), IND - Orissa - Bhubaneshwar, IND - Telangana - Hyderabad, IND - Telangana - Hyderabad, IND - Telangana - Hyderabad (Hitec City Raidurg)]; read all 62 India postings"
    ],
    "careers_url": null,
    "rejected_examples": [
@@ -3018,8 +3004,8 @@
     "location: Specialist, Analytics Engineer | IND - Telangana - Hyderabad (Hitec City Raidurg)",
     "location: Lead Analytics Engineer | IND - Telangana - Hyderabad (Hitec City Raidurg)"
    ],
-   "requests": 4,
-   "secs": 5.1,
+   "requests": 5,
+   "secs": 6.7,
    "fail_streak": 0
   },
   {
@@ -3028,7 +3014,7 @@
     "workday"
    ],
    "status": "ok",
-   "fetched": 123,
+   "fetched": 126,
    "title_matches": 4,
    "matched": 1,
    "errors": [],
@@ -3041,8 +3027,8 @@
     "location: AI/ML Engineer (Data Engineering + AI Focus) | India, Bengaluru, 560064",
     "location: Lead Engineer - Data & AI | India, Bengaluru, 560064"
    ],
-   "requests": 19,
-   "secs": 107.5,
+   "requests": 18,
+   "secs": 106.9,
    "fail_streak": 0
   },
   {
@@ -3051,17 +3037,17 @@
     "workday"
    ],
    "status": "ok",
-   "fetched": 29,
+   "fetched": 30,
    "title_matches": 0,
    "matched": 0,
    "errors": [],
    "notes": [
-    "workday: location_Country=India; read all 29 India postings"
+    "workday: location_Country=India; read all 30 India postings"
    ],
    "careers_url": "https://tmicc.wd502.myworkdayjobs.com/Magnum_External_Career_Site",
    "rejected_examples": [],
    "requests": 3,
-   "secs": 3.4,
+   "secs": 3.8,
    "fail_streak": 0
   },
   {
@@ -3069,26 +3055,24 @@
    "platforms": [
     "workday"
    ],
-   "status": "ok",
-   "fetched": 90,
-   "title_matches": 2,
+   "status": "error",
+   "fetched": 0,
+   "title_matches": 0,
    "matched": 0,
-   "errors": [],
-   "notes": [
-    "workday: Location_Country=India; read all 90 India postings"
+   "errors": [
+    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
    ],
+   "notes": [],
    "careers_url": null,
-   "rejected_examples": [
-    "location: Oliver Wyman - Lead Data Engineer - Data and Analytics (DNA) - Gurugram, India | Gurugram - Horizon",
-    "location: Oliver Wyman - Data Engineer / Senior Data Engineer - Data and Analytics (DNA) - Gurugram, India | Gurugram - Horizon"
-   ],
-   "requests": 6,
-   "secs": 9.7,
-   "fail_streak": 0,
-   "linkedin_crosscheck": {
+   "rejected_examples": [],
+   "requests": 8,
+   "secs": 78.4,
+   "fail_streak": 1,
+   "linkedin": {
     "checked_at": "2026-12-09T12:51:18+00:00",
     "fetched": 0,
-    "missed_by_site": 0
+    "matched": 0,
+    "rejected_examples": []
    }
   },
   {
@@ -3096,23 +3080,24 @@
    "platforms": [
     "workday"
    ],
-   "status": "ok",
-   "fetched": 55,
+   "status": "error",
+   "fetched": 0,
    "title_matches": 0,
    "matched": 0,
-   "errors": [],
-   "notes": [
-    "workday: Country=India; read all 55 India postings"
+   "errors": [
+    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
    ],
+   "notes": [],
    "careers_url": null,
    "rejected_examples": [],
-   "requests": 4,
-   "secs": 23.0,
-   "fail_streak": 0,
-   "linkedin_crosscheck": {
+   "requests": 2,
+   "secs": 18.7,
+   "fail_streak": 1,
+   "linkedin": {
     "checked_at": "2026-12-09T13:42:23+00:00",
     "fetched": 0,
-    "missed_by_site": 0
+    "matched": 0,
+    "rejected_examples": []
    }
   },
   {
@@ -3120,28 +3105,30 @@
    "platforms": [
     "workday"
    ],
-   "status": "ok",
-   "fetched": 109,
-   "title_matches": 10,
+   "status": "error",
+   "fetched": 0,
+   "title_matches": 0,
    "matched": 6,
-   "errors": [],
+   "errors": [
+    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   ],
    "notes": [
-    "workday: locations in [Gurgaon, India, Hyderabad, India, Pune, India, Pune, India, Vadodara, India]; read all 109 India postings"
+    "site failed today; showing 6 roles from the scan at 2026-12-10T00:32:59+00:00"
    ],
    "careers_url": null,
-   "rejected_examples": [
-    "location: Lead Data Engineer | Hyderabad, India",
-    "location: Lead Data Engineer | Hyderabad, India",
-    "location: Senior Data Engineer-4 | Hyderabad, India",
-    "location: Vice President, Data Engineering | Hyderabad, India"
-   ],
-   "requests": 19,
-   "secs": 160.9,
-   "fail_streak": 0,
-   "linkedin_crosscheck": {
+   "rejected_examples": [],
+   "requests": 8,
+   "secs": 60.6,
+   "fail_streak": 1,
+   "carried": {
+    "from": "2026-12-10T00:32:59+00:00",
+    "roles": 6
+   },
+   "linkedin": {
     "checked_at": "2026-12-08T17:51:12+00:00",
     "fetched": 3,
-    "missed_by_site": 0
+    "matched": 0,
+    "rejected_examples": []
    }
   },
   {
@@ -3180,7 +3167,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 5,
-   "secs": 23.1,
+   "secs": 23.4,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-08T10:51:18+00:00",
@@ -3204,7 +3191,7 @@
     "location: Software Development Engineer III Data | Bangalore, Karnataka; Bangalore, Karnataka"
    ],
    "requests": 1,
-   "secs": 0.4,
+   "secs": 0.8,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-06T16:51:57+00:00",
@@ -3218,14 +3205,13 @@
     "avature"
    ],
    "status": "ok",
-   "fetched": 12,
-   "title_matches": 7,
+   "fetched": 11,
+   "title_matches": 6,
    "matched": 4,
    "errors": [],
    "notes": [],
    "careers_url": null,
    "rejected_examples": [
-    "location: Principal Data Engineer | Tampa, United States",
     "location: Principal Infrastructure Engineer - ETL | Cary, United States",
     "location: Lead Data Engineer | Cary, United States"
    ],
@@ -3275,7 +3261,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 2,
-   "secs": 17.7,
+   "secs": 2.9,
    "fail_streak": 0
   },
   {
@@ -3288,13 +3274,11 @@
    "title_matches": 0,
    "matched": 0,
    "errors": [],
-   "notes": [
-    "answered on the second try"
-   ],
+   "notes": [],
    "careers_url": "https://apply.careers.microsoft.com/careers?location=India",
    "rejected_examples": [],
    "requests": 26,
-   "secs": 14.6,
+   "secs": 9.8,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-08T07:51:04+00:00",
@@ -3316,7 +3300,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 1,
-   "secs": 3.7,
+   "secs": 0.2,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-06T10:51:33+00:00",
@@ -3370,17 +3354,17 @@
     "workday"
    ],
    "status": "ok",
-   "fetched": 61,
+   "fetched": 64,
    "title_matches": 1,
    "matched": 1,
    "errors": [],
    "notes": [
-    "workday: locationCountry=India; read all 61 India postings"
+    "workday: locationCountry=India; read all 64 India postings"
    ],
    "careers_url": null,
    "rejected_examples": [],
-   "requests": 5,
-   "secs": 9.4,
+   "requests": 6,
+   "secs": 46.1,
    "fail_streak": 0
   },
   {
@@ -3389,7 +3373,7 @@
     "greenhouse"
    ],
    "status": "ok",
-   "fetched": 441,
+   "fetched": 442,
    "title_matches": 0,
    "matched": 0,
    "errors": [],
@@ -3397,7 +3381,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 1,
-   "secs": 0.2,
+   "secs": 0.1,
    "fail_streak": 0
   },
   {
@@ -3406,7 +3390,7 @@
     "eightfold"
    ],
    "status": "ok",
-   "fetched": 61,
+   "fetched": 63,
    "title_matches": 2,
    "matched": 2,
    "errors": [],
@@ -3415,12 +3399,7 @@
    "rejected_examples": [],
    "requests": 15,
    "secs": 2.9,
-   "fail_streak": 0,
-   "linkedin_crosscheck": {
-    "checked_at": "2026-12-06T04:51:07+00:00",
-    "fetched": 0,
-    "missed_by_site": 0
-   }
+   "fail_streak": 0
   },
   {
    "company": "Mrsool",
@@ -3472,7 +3451,7 @@
     "greenhouse"
    ],
    "status": "ok",
-   "fetched": 152,
+   "fetched": 154,
    "title_matches": 0,
    "matched": 0,
    "errors": [],
@@ -3502,7 +3481,7 @@
    "careers_url": "https://www.npci.org.in/careers",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-09T05:50:41+00:00",
+    "checked_at": "2026-12-10T02:51:21+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -3542,7 +3521,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 1,
-   "secs": 0.1,
+   "secs": 0.4,
    "fail_streak": 0
   },
   {
@@ -3551,7 +3530,7 @@
     "csb"
    ],
    "status": "ok",
-   "fetched": 238,
+   "fetched": 237,
    "title_matches": 0,
    "matched": 0,
    "errors": [],
@@ -3559,7 +3538,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 26,
-   "secs": 7.9,
+   "secs": 9.9,
    "fail_streak": 0
   },
   {
@@ -3567,26 +3546,29 @@
    "platforms": [
     "workday"
    ],
-   "status": "ok",
-   "fetched": 92,
-   "title_matches": 5,
+   "status": "error",
+   "fetched": 0,
+   "title_matches": 0,
    "matched": 5,
-   "errors": [],
+   "errors": [
+    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   ],
    "notes": [
-    "workday: locationCountry=India; read all 92 India postings",
-    "answered on a later retry"
+    "site failed today; showing 4 roles from the scan at 2026-12-09T12:02:29+00:00"
    ],
    "careers_url": null,
-   "rejected_examples": [
-    "location: Lead Azure Data Engineer | 2 Locations"
-   ],
-   "requests": 10,
-   "secs": 64.5,
-   "fail_streak": 0,
+   "rejected_examples": [],
+   "requests": 2,
+   "secs": 19.4,
+   "fail_streak": 1,
+   "carried": {
+    "from": "2026-12-09T12:02:29+00:00",
+    "roles": 4
+   },
    "linkedin": {
     "checked_at": "2026-12-09T11:51:49+00:00",
     "fetched": 4,
-    "matched": 0,
+    "matched": 1,
     "rejected_examples": []
    }
   },
@@ -3596,20 +3578,20 @@
     "workday"
    ],
    "status": "ok",
-   "fetched": 126,
+   "fetched": 131,
    "title_matches": 2,
    "matched": 0,
    "errors": [],
    "notes": [
-    "workday: locationCountry=India; read all 126 India postings"
+    "workday: locationCountry=India; read all 131 India postings"
    ],
    "careers_url": null,
    "rejected_examples": [
     "location: Team Lead Data Engineering | Hyderabad (Office)",
     "location: Data Engineer | Hyderabad (Office)"
    ],
-   "requests": 8,
-   "secs": 47.7,
+   "requests": 9,
+   "secs": 64.0,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-06T21:51:44+00:00",
@@ -3635,7 +3617,7 @@
     "location: Sr. Manager, Analytics Engineering | San Jose, California"
    ],
    "requests": 1,
-   "secs": 1.1,
+   "secs": 0.7,
    "fail_streak": 0
   },
   {
@@ -3644,7 +3626,7 @@
     "workday"
    ],
    "status": "ok",
-   "fetched": 148,
+   "fetched": 146,
    "title_matches": 2,
    "matched": 1,
    "errors": [],
@@ -3655,8 +3637,8 @@
    "rejected_examples": [
     "location: SAP MM/PP Master Data Engineer - Enterprise Data Management | 2 Locations"
    ],
-   "requests": 23,
-   "secs": 99.0,
+   "requests": 21,
+   "secs": 64.1,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-08T22:51:10+00:00",
@@ -3690,7 +3672,7 @@
     "ashby"
    ],
    "status": "ok",
-   "fetched": 84,
+   "fetched": 79,
    "title_matches": 0,
    "matched": 0,
    "errors": [],
@@ -3707,8 +3689,8 @@
     "oracle"
    ],
    "status": "ok",
-   "fetched": 317,
-   "title_matches": 13,
+   "fetched": 316,
+   "title_matches": 11,
    "matched": 1,
    "errors": [],
    "notes": [
@@ -3719,14 +3701,14 @@
     "location: Senior Data Systems Software Engineer | BENGALURU, KARNATAKA, India",
     "location: Senior Data Systems Software Engineer | BENGALURU, KARNATAKA, India",
     "location: Principal Data Systems Software Engineer | India",
-    "location: Principal Data Systems Software Engineer | BENGALURU, KARNATAKA, India; HYDERABAD, TELANGANA, India",
-    "location: Senior Data Systems Software Engineer | BENGALURU, KARNATAKA, India",
     "location: Senior Data Systems Software Engineer | BENGALURU, KARNATAKA, India",
     "location: Data Systems Software Engineer 2 | BENGALURU, KARNATAKA, India",
-    "location: Senior Data Systems Software Engineer | BENGALURU, KARNATAKA, India"
+    "location: Senior Data Systems Software Engineer | BENGALURU, KARNATAKA, India",
+    "location: Senior Data Systems Software Engineer | BENGALURU, KARNATAKA, India",
+    "location: Principal Data Systems Engineer | India"
    ],
    "requests": 22,
-   "secs": 16.9,
+   "secs": 18.0,
    "fail_streak": 0
   },
   {
@@ -3735,12 +3717,12 @@
     "workday"
    ],
    "status": "ok",
-   "fetched": 33,
+   "fetched": 31,
    "title_matches": 5,
    "matched": 2,
    "errors": [],
    "notes": [
-    "workday: locationCountry=India; read all 33 India postings"
+    "workday: locationCountry=India; read all 31 India postings"
    ],
    "careers_url": null,
    "rejected_examples": [
@@ -3749,7 +3731,7 @@
     "location: Senior Data Engineer | HYDERABAD OFFICE APAC PSC GDOP"
    ],
    "requests": 7,
-   "secs": 44.8,
+   "secs": 60.4,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-08T21:51:38+00:00",
@@ -3763,7 +3745,7 @@
     "jobsyn"
    ],
    "status": "ok",
-   "fetched": 8,
+   "fetched": 7,
    "title_matches": 0,
    "matched": 0,
    "errors": [],
@@ -3771,7 +3753,7 @@
    "careers_url": "https://www.panasonic.aero/join-us",
    "rejected_examples": [],
    "requests": 21,
-   "secs": 34.5,
+   "secs": 3.3,
    "fail_streak": 0
   },
   {
@@ -3779,27 +3761,24 @@
    "platforms": [
     "workday"
    ],
-   "status": "ok",
-   "fetched": 22,
-   "title_matches": 3,
+   "status": "error",
+   "fetched": 0,
+   "title_matches": 0,
    "matched": 0,
-   "errors": [],
-   "notes": [
-    "workday: Location_Country=India; read all 22 India postings"
+   "errors": [
+    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
    ],
+   "notes": [],
    "careers_url": null,
-   "rejected_examples": [
-    "location: Sr. Associate – Data and AI Engineering | India - Chennai",
-    "location: Sr. Associate – Data and Analytics Engineer | India - Chennai",
-    "location: Manager – Data Analytics and AI Engineer | India - Chennai"
-   ],
+   "rejected_examples": [],
    "requests": 4,
-   "secs": 37.7,
-   "fail_streak": 0,
-   "linkedin_crosscheck": {
-    "checked_at": "2026-12-06T16:51:57+00:00",
+   "secs": 56.5,
+   "fail_streak": 1,
+   "linkedin": {
+    "checked_at": "2026-12-10T09:44:27+00:00",
     "fetched": 0,
-    "missed_by_site": 0
+    "matched": 0,
+    "rejected_examples": []
    }
   },
   {
@@ -3808,17 +3787,17 @@
     "workday"
    ],
    "status": "ok",
-   "fetched": 75,
+   "fetched": 71,
    "title_matches": 0,
    "matched": 0,
    "errors": [],
    "notes": [
-    "workday: locationHierarchy1=India; read all 75 India postings"
+    "workday: locationHierarchy1=India; read all 72 India postings"
    ],
    "careers_url": null,
    "rejected_examples": [],
    "requests": 5,
-   "secs": 81.0,
+   "secs": 96.5,
    "fail_streak": 0
   },
   {
@@ -3835,7 +3814,7 @@
    "careers_url": "https://www.phonepe.com/careers/",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-09T06:51:41+00:00",
+    "checked_at": "2026-12-10T02:51:21+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -3867,22 +3846,22 @@
     "workday"
    ],
    "status": "ok",
-   "fetched": 10,
-   "title_matches": 2,
+   "fetched": 9,
+   "title_matches": 1,
    "matched": 2,
    "errors": [],
    "notes": [
-    "workday: locationHierarchy1=India; read all 10 India postings"
+    "workday: locationHierarchy1=India; read all 9 India postings"
    ],
    "careers_url": null,
    "rejected_examples": [],
-   "requests": 3,
-   "secs": 5.1,
+   "requests": 2,
+   "secs": 2.7,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-09T10:50:58+00:00",
     "fetched": 1,
-    "missed_by_site": 0
+    "missed_by_site": 1
    }
   },
   {
@@ -3891,7 +3870,7 @@
     "jibe"
    ],
    "status": "ok",
-   "fetched": 47,
+   "fetched": 46,
    "title_matches": 1,
    "matched": 0,
    "errors": [],
@@ -3901,7 +3880,7 @@
     "location: Consultant - Data Engineer | Hyderabad, India; Hyderabad, Telangana, India"
    ],
    "requests": 16,
-   "secs": 5.2,
+   "secs": 4.5,
    "fail_streak": 0
   },
   {
@@ -3930,7 +3909,7 @@
     "greenhouse"
    ],
    "status": "ok",
-   "fetched": 81,
+   "fetched": 80,
    "title_matches": 2,
    "matched": 1,
    "errors": [],
@@ -3994,7 +3973,7 @@
     "greenhouse"
    ],
    "status": "ok",
-   "fetched": 17,
+   "fetched": 21,
    "title_matches": 0,
    "matched": 0,
    "errors": [],
@@ -4030,7 +4009,7 @@
     "greenhouse"
    ],
    "status": "ok",
-   "fetched": 173,
+   "fetched": 172,
    "title_matches": 2,
    "matched": 0,
    "errors": [],
@@ -4060,7 +4039,7 @@
    "careers_url": "https://www.reliaquest.com/careers/",
    "rejected_examples": [],
    "requests": 2,
-   "secs": 19.0,
+   "secs": 20.2,
    "fail_streak": 0
   },
   {
@@ -4077,7 +4056,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 1,
-   "secs": 0.1,
+   "secs": 2.6,
    "fail_streak": 0
   },
   {
@@ -4085,27 +4064,24 @@
    "platforms": [
     "workday"
    ],
-   "status": "ok",
-   "fetched": 63,
-   "title_matches": 3,
+   "status": "error",
+   "fetched": 0,
+   "title_matches": 0,
    "matched": 2,
-   "errors": [],
-   "notes": [
-    "workday: locationCountry=India; read all 63 India postings"
+   "errors": [
+    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
    ],
+   "notes": [],
    "careers_url": null,
-   "rejected_examples": [
-    "location: Senior Data Migration Engineer- Windchill | 3 Locations",
-    "location: Data Engineer | 3 Locations",
-    "location: Windchill Data Migration Engineer | 3 Locations"
-   ],
-   "requests": 9,
-   "secs": 80.1,
-   "fail_streak": 0,
-   "linkedin_crosscheck": {
+   "rejected_examples": [],
+   "requests": 6,
+   "secs": 62.2,
+   "fail_streak": 1,
+   "linkedin": {
     "checked_at": "2026-12-09T12:51:18+00:00",
     "fetched": 2,
-    "missed_by_site": 2
+    "matched": 2,
+    "rejected_examples": []
    }
   },
   {
@@ -4114,7 +4090,7 @@
     "greenhouse"
    ],
    "status": "ok",
-   "fetched": 234,
+   "fetched": 233,
    "title_matches": 0,
    "matched": 0,
    "errors": [],
@@ -4122,7 +4098,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 1,
-   "secs": 0.2,
+   "secs": 0.1,
    "fail_streak": 0
   },
   {
@@ -4131,7 +4107,7 @@
     "workday"
    ],
    "status": "ok",
-   "fetched": 56,
+   "fetched": 55,
    "title_matches": 4,
    "matched": 0,
    "errors": [],
@@ -4146,7 +4122,7 @@
     "location: Director, Data Platform Engineering {Individual Contributor} | Hyderabad, Telangana"
    ],
    "requests": 4,
-   "secs": 6.8,
+   "secs": 41.2,
    "fail_streak": 0
   },
   {
@@ -4163,7 +4139,7 @@
    "careers_url": "https://jobs.sap.com/",
    "rejected_examples": [],
    "requests": 21,
-   "secs": 66.5,
+   "secs": 2.2,
    "fail_streak": 0
   },
   {
@@ -4202,7 +4178,7 @@
    "careers_url": "https://www.sailpoint.com/careers/",
    "rejected_examples": [],
    "requests": 2,
-   "secs": 3.6,
+   "secs": 2.9,
    "fail_streak": 0
   },
   {
@@ -4211,20 +4187,21 @@
     "workday"
    ],
    "status": "ok",
-   "fetched": 100,
-   "title_matches": 2,
+   "fetched": 101,
+   "title_matches": 3,
    "matched": 0,
    "errors": [],
    "notes": [
-    "workday: CF_-_REC_-_LRV_-_Job_Posting_Anchor_-_Country_from_Job_Posting_Location_Extended=India; read all 100 India postings"
+    "workday: CF_-_REC_-_LRV_-_Job_Posting_Anchor_-_Country_from_Job_Posting_Location_Extended=India; read all 101 India postings"
    ],
    "careers_url": null,
    "rejected_examples": [
+    "location: Data Engineering LMTS | India - Hyderabad",
     "location: Director, Enterprise Data Platform Reliability (Triage and Sev 0/1) | India - Hyderabad",
     "location: Customer Success Manager – Informatica Implementation Experience (CDI / Data Governance/ MDM) | India - Bangalore"
    ],
-   "requests": 6,
-   "secs": 26.5,
+   "requests": 7,
+   "secs": 29.0,
    "fail_streak": 0
   },
   {
@@ -4245,7 +4222,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 4,
-   "secs": 6.4,
+   "secs": 6.5,
    "fail_streak": 0
   },
   {
@@ -4262,7 +4239,7 @@
    "careers_url": "https://sciative.com/careers",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-09T00:41:29+00:00",
+    "checked_at": "2026-12-10T02:51:21+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -4282,7 +4259,7 @@
    "careers_url": "https://www.shopify.com/careers",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-09T06:51:41+00:00",
+    "checked_at": "2026-12-10T04:50:32+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -4294,23 +4271,23 @@
     "avature"
    ],
    "status": "ok",
-   "fetched": 35,
-   "title_matches": 12,
-   "matched": 5,
+   "fetched": 42,
+   "title_matches": 14,
+   "matched": 7,
    "errors": [],
    "notes": [],
    "careers_url": null,
    "rejected_examples": [
-    "location: Data Engineer (w/m/d) | Frankfurt am Main",
-    "location: Data Platform Ops Engineer | Bangalore",
     "location: Senior Data Engineer - AI Solutions | Bangalore",
+    "location: Data Platform Ops Engineer | Bangalore",
     "location: Senior Analytics Engineer | Bangalore",
     "location: Senior Analytics Engineer | Bangalore",
     "location: Senior Analytics Engineer - Anaplan | Bangalore",
-    "location: Data and Analytics Engineer - Global Manufacturing | Wendell"
+    "location: Data and Analytics Engineer - Global Manufacturing | Wendell",
+    "location: Data Engineer (w/m/d) | Frankfurt am Main"
    ],
-   "requests": 21,
-   "secs": 35.5,
+   "requests": 23,
+   "secs": 47.0,
    "fail_streak": 0
   },
   {
@@ -4319,7 +4296,7 @@
     "ashby"
    ],
    "status": "ok",
-   "fetched": 413,
+   "fetched": 411,
    "title_matches": 17,
    "matched": 1,
    "errors": [],
@@ -4336,7 +4313,7 @@
     "location: Staff/Principal AI Software Engineer - Snowflake CoWork | US-CA-Menlo Park"
    ],
    "requests": 1,
-   "secs": 0.4,
+   "secs": 0.3,
    "fail_streak": 0
   },
   {
@@ -4353,7 +4330,7 @@
    "careers_url": "https://careers.societegenerale.com/en/search?refinementList%5BjobLocation%5D%5B0%5D=India",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-09T08:51:00+00:00",
+    "checked_at": "2026-12-10T07:50:39+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -4385,7 +4362,7 @@
     "greenhouse"
    ],
    "status": "ok",
-   "fetched": 42,
+   "fetched": 43,
    "title_matches": 1,
    "matched": 1,
    "errors": [],
@@ -4422,7 +4399,7 @@
     "csb_unify"
    ],
    "status": "ok",
-   "fetched": 143,
+   "fetched": 147,
    "title_matches": 0,
    "matched": 0,
    "errors": [],
@@ -4430,7 +4407,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 36,
-   "secs": 9.7,
+   "secs": 9.5,
    "fail_streak": 0
   },
   {
@@ -4447,7 +4424,7 @@
    "careers_url": "https://careers.synopsys.com/",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-09T03:50:40+00:00",
+    "checked_at": "2026-12-10T04:50:35+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -4458,23 +4435,27 @@
    "platforms": [
     "workday"
    ],
-   "status": "ok",
-   "fetched": 67,
+   "status": "error",
+   "fetched": 0,
    "title_matches": 0,
    "matched": 0,
-   "errors": [],
-   "notes": [
-    "workday: Country=India; read all 67 India postings"
+   "errors": [
+    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
    ],
+   "notes": [],
    "careers_url": null,
    "rejected_examples": [],
-   "requests": 8,
-   "secs": 78.6,
-   "fail_streak": 0,
-   "linkedin_crosscheck": {
+   "requests": 3,
+   "secs": 18.7,
+   "fail_streak": 1,
+   "linkedin": {
     "checked_at": "2026-12-09T13:42:23+00:00",
     "fetched": 5,
-    "missed_by_site": 0
+    "matched": 0,
+    "rejected_examples": [
+     "title not a data-engineering role: Associate - RADaR – Data & Analytics, R&C | 2026-11-20",
+     "title not a data-engineering role: Associate - RADaR – Data & Analytics, R&C | 2026-11-20"
+    ]
    }
   },
   {
@@ -4494,7 +4475,7 @@
    "secs": 0.2,
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-09T12:51:18+00:00",
+    "checked_at": "2026-12-10T01:50:38+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -4535,7 +4516,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 2,
-   "secs": 3.5,
+   "secs": 23.0,
    "fail_streak": 0
   },
   {
@@ -4552,7 +4533,7 @@
    "careers_url": "https://careers.teradata.com/jobs",
    "rejected_examples": [],
    "requests": 21,
-   "secs": 32.9,
+   "secs": 3.7,
    "fail_streak": 0
   },
   {
@@ -4569,7 +4550,7 @@
    "careers_url": "https://www.tesla.com/careers/search/?country=IN",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-09T07:51:11+00:00",
+    "checked_at": "2026-12-10T07:50:39+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -4589,7 +4570,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 9,
-   "secs": 4.3,
+   "secs": 4.1,
    "fail_streak": 0
   },
   {
@@ -4598,7 +4579,7 @@
     "workday"
    ],
    "status": "ok",
-   "fetched": 191,
+   "fetched": 189,
    "title_matches": 12,
    "matched": 0,
    "errors": [],
@@ -4617,7 +4598,7 @@
     "location: AWS Data Platform Architect (AI & Graph) | Bangalore, India"
    ],
    "requests": 21,
-   "secs": 32.8,
+   "secs": 31.6,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-08T16:51:56+00:00",
@@ -4639,10 +4620,10 @@
    "careers_url": "https://www.tietoevry.com/en/careers/",
    "rejected_examples": [],
    "requests": 1,
-   "secs": 0.2,
+   "secs": 0.3,
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-09T13:42:21+00:00",
+    "checked_at": "2026-12-10T01:50:56+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -4717,17 +4698,17 @@
     "workday"
    ],
    "status": "ok",
-   "fetched": 18,
+   "fetched": 17,
    "title_matches": 0,
    "matched": 0,
    "errors": [],
    "notes": [
-    "workday: locationCountry=India; read all 18 India postings"
+    "workday: locationCountry=India; read all 17 India postings"
    ],
    "careers_url": "https://transunion.wd5.myworkdayjobs.com/TransUnion",
    "rejected_examples": [],
    "requests": 2,
-   "secs": 3.1,
+   "secs": 3.4,
    "fail_streak": 0
   },
   {
@@ -4736,7 +4717,7 @@
     "greenhouse"
    ],
    "status": "ok",
-   "fetched": 37,
+   "fetched": 36,
    "title_matches": 3,
    "matched": 0,
    "errors": [],
@@ -4789,7 +4770,7 @@
     "location: Staff Software Engineer (L4) Data Platform | Remote - US"
    ],
    "requests": 1,
-   "secs": 0.2,
+   "secs": 0.1,
    "fail_streak": 0
   },
   {
@@ -4818,21 +4799,21 @@
     "eightfold"
    ],
    "status": "ok",
-   "fetched": 69,
+   "fetched": 71,
    "title_matches": 5,
    "matched": 0,
    "errors": [],
    "notes": [],
    "careers_url": "https://ukg.eightfold.ai/careers",
    "rejected_examples": [
-    "location: Principal Data Engineer – Finance Business Partnership | Bangalore,INKA,India",
-    "location: Software Engineer III- Eng - Data Engineering, Python, SQL and BigQuery | Noida,UP,India",
     "location: Staff Software Engineer- Eng - Data Engineering, Python, GCP, SQL & BigQuery | Noida,UP,India",
-    "location: AI Data Engineer II | Bangalore,INKA,India",
-    "location: Sr Data Engineer | Bangalore,INKA,India"
+    "location: Sr Data Engineer | Bangalore,INKA,India",
+    "location: Software Engineer III- Eng - Data Engineering, Python, SQL and BigQuery | Noida,UP,India",
+    "location: Principal Data Engineer – Finance Business Partnership | Bangalore,INKA,India",
+    "location: AI Data Engineer II | Bangalore,INKA,India"
    ],
    "requests": 16,
-   "secs": 3.4,
+   "secs": 3.7,
    "fail_streak": 0
   },
   {
@@ -4849,7 +4830,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 1,
-   "secs": 0.2,
+   "secs": 0.3,
    "fail_streak": 0
   },
   {
@@ -4887,8 +4868,8 @@
    ],
    "careers_url": null,
    "rejected_examples": [],
-   "requests": 7,
-   "secs": 24.2,
+   "requests": 8,
+   "secs": 55.2,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-08T22:52:03+00:00",
@@ -4936,7 +4917,7 @@
     "location: Senior Sales Engineer - Data & AI Security | North Sydney, Australia"
    ],
    "requests": 1,
-   "secs": 0.2,
+   "secs": 0.1,
    "fail_streak": 0
   },
   {
@@ -4953,7 +4934,7 @@
    "careers_url": "https://www.veritas.com/company/careers",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-09T02:51:09+00:00",
+    "checked_at": "2026-12-10T01:50:56+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -4977,7 +4958,7 @@
     "location: Operations Data Developer | Ambernath, India"
    ],
    "requests": 17,
-   "secs": 9.0,
+   "secs": 9.2,
    "fail_streak": 0
   },
   {
@@ -4994,7 +4975,7 @@
    "careers_url": "https://corporate.visa.com/en/jobs/",
    "rejected_examples": [],
    "requests": 5,
-   "secs": 1.4,
+   "secs": 0.9,
    "fail_streak": 0
   },
   {
@@ -5010,16 +4991,16 @@
    "notes": [],
    "careers_url": null,
    "rejected_examples": [
-    "location: Manager_Data Core Engineer | Bangalore, Karnataka, India",
-    "location: Manager_Data Core Engineer_BLR | Bangalore, Karnataka, India",
     "location: Voice & Data Core NOC Engineer - VOIS | Bangalore, Karnataka, India",
+    "location: Voice & Data Core NOC Engineer - VOIS | Bangalore, Karnataka, India",
+    "location: Voice & Data Core Network Operations Engineer - VOIS | Bangalore, Karnataka, India",
     "location: Voice & Data Core NOC Engineer - VOIS | Bangalore, Karnataka, India",
     "location: Data Core Engineer_Manager | Bangalore, Karnataka, India",
-    "location: Voice & Data Core Network Operations Engineer - VOIS | Bangalore, Karnataka, India",
-    "location: Voice & Data Core NOC Engineer - VOIS | Bangalore, Karnataka, India"
+    "location: Manager_Data Core Engineer | Bangalore, Karnataka, India",
+    "location: Manager_Data Core Engineer_BLR | Bangalore, Karnataka, India"
    ],
    "requests": 25,
-   "secs": 9.4,
+   "secs": 12.9,
    "fail_streak": 0
   },
   {
@@ -5036,7 +5017,7 @@
    "careers_url": "https://www.vwgds.in/careers/",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-09T01:51:08+00:00",
+    "checked_at": "2026-12-10T02:51:34+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -5058,7 +5039,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 16,
-   "secs": 179.5,
+   "secs": 88.2,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-08T15:51:47+00:00",
@@ -5092,15 +5073,15 @@
     "eightfold"
    ],
    "status": "ok",
-   "fetched": 18,
+   "fetched": 23,
    "title_matches": 0,
    "matched": 0,
    "errors": [],
    "notes": [],
    "careers_url": null,
    "rejected_examples": [],
-   "requests": 10,
-   "secs": 2.1,
+   "requests": 11,
+   "secs": 2.3,
    "fail_streak": 0
   },
   {
@@ -5121,7 +5102,7 @@
     "location: Lead Data Engineer (10+ years with MS Fabric, Azure, ADF, Data Platforms only) | IND - Chennai, Neville Towers"
    ],
    "requests": 6,
-   "secs": 27.1,
+   "secs": 12.7,
    "fail_streak": 0
   },
   {
@@ -5140,7 +5121,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 2,
-   "secs": 23.5,
+   "secs": 6.0,
    "fail_streak": 0
   },
   {
@@ -5149,7 +5130,7 @@
     "csb_unify"
    ],
    "status": "ok",
-   "fetched": 15,
+   "fetched": 13,
    "title_matches": 0,
    "matched": 0,
    "errors": [],
@@ -5157,7 +5138,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 11,
-   "secs": 3.5,
+   "secs": 4.5,
    "fail_streak": 0
   },
   {
@@ -5174,7 +5155,7 @@
    "careers_url": "https://careers.wartsila.com/search/?locationsearch=India",
    "rejected_examples": [],
    "requests": 9,
-   "secs": 4.5,
+   "secs": 5.2,
    "fail_streak": 0
   },
   {
@@ -5191,7 +5172,7 @@
    "careers_url": "https://www.yesbank.in/about-us/careers",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-09T07:51:11+00:00",
+    "checked_at": "2026-12-10T07:50:47+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -5203,7 +5184,7 @@
     "greenhouse"
    ],
    "status": "ok",
-   "fetched": 41,
+   "fetched": 42,
    "title_matches": 1,
    "matched": 0,
    "errors": [],
@@ -5230,7 +5211,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 1,
-   "secs": 0.1,
+   "secs": 0.0,
    "fail_streak": 0
   },
   {
@@ -5249,7 +5230,7 @@
    "careers_url": "https://zendesk.wd1.myworkdayjobs.com/zendesk",
    "rejected_examples": [],
    "requests": 2,
-   "secs": 19.7,
+   "secs": 3.3,
    "fail_streak": 0
   },
   {
@@ -5258,7 +5239,7 @@
     "greenhouse"
    ],
    "status": "ok",
-   "fetched": 62,
+   "fetched": 64,
    "title_matches": 3,
    "matched": 1,
    "errors": [],
@@ -5278,7 +5259,7 @@
     "greenhouse"
    ],
    "status": "ok",
-   "fetched": 357,
+   "fetched": 355,
    "title_matches": 2,
    "matched": 0,
    "errors": [],
@@ -5289,7 +5270,7 @@
     "location: Sr. Software Development Engineer - Java/ Agentic AI/ Big Data | Bangalore, IND"
    ],
    "requests": 1,
-   "secs": 0.2,
+   "secs": 0.1,
    "fail_streak": 0
   },
   {
@@ -5308,7 +5289,7 @@
    "careers_url": "https://www.bp.com/en/global/corporate/careers.html",
    "rejected_examples": [],
    "requests": 2,
-   "secs": 3.2,
+   "secs": 3.4,
    "fail_streak": 0
   },
   {
