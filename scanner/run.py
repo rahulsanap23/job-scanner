@@ -5,6 +5,7 @@
 """
 import argparse
 import csv
+import hashlib
 import json
 import os
 import re
@@ -35,6 +36,9 @@ RETRY_BUDGET = 300    # seconds for the second try
 FAIL_ALERT = 2         # alert when a site has failed this many scans in a row
 CARRY_HOURS = 168     # a site that fails keeps its roles from a successful scan up to this old (7 days);
                       # carried roles show "last verified <date>" on the board
+BLIND_HOURS = 36      # a company is a blind spot when neither its careers site nor LinkedIn has been read this long
+WORKDAY_CACHE = os.path.join(DATA, "workday_cache.json")
+DETAILS_KEEP_DAYS = 400  # a cached posting date/location is dropped after this long (postings older than 365 days are filtered out anyway)
 
 
 def load_companies():
@@ -234,6 +238,41 @@ def date_of(j):
     return datetime.fromisoformat(j["posted"]).date()
 
 
+def wd_key(src):
+    return f"{src.get('host')}/{src.get('tenant')}/{src.get('site')}"
+
+
+_wd_cache = None
+
+
+def workday_cache(path=None):
+    """data/workday_cache.json, loaded once per process: {"plans": {site: filter}, "details": {url: info}}
+    (see scanner/adapters/workday.py). The scan and retry-failed update it; shard jobs only read it."""
+    global _wd_cache
+    if _wd_cache is None or path:
+        got = load_json(path or WORKDAY_CACHE, {})
+        _wd_cache = {"plans": got.get("plans") or {}, "details": got.get("details") or {}}
+    return _wd_cache
+
+
+def merge_workday_cache(reports, path=WORKDAY_CACHE, today=None, write=True):
+    """Fold what each Workday scan learned (rep["_workday"], also present in shard files) into
+    data/workday_cache.json, and drop it from the reports. Returns the merged cache."""
+    cache = load_json(path, {})
+    plans, details = cache.get("plans") or {}, cache.get("details") or {}
+    for rep in reports:
+        got = rep.pop("_workday", None) or {}
+        plans.update(got.get("plans") or {})
+        details.update(got.get("details") or {})
+    cutoff = ((today or today_utc()) - timedelta(days=DETAILS_KEEP_DAYS)).isoformat()
+    details = {u: d for u, d in details.items() if (d.get("at") or "") >= cutoff}
+    out = {"plans": dict(sorted(plans.items())), "details": dict(sorted(details.items()))}
+    if write:
+        with open(path, "w", encoding="utf-8") as f:
+            json.dump(out, f, indent=0, ensure_ascii=False)
+    return out
+
+
 def scan_company(c, today, debug=False):
     started = time.time()
     rep = {"company": c["name"], "platforms": [], "status": "ok", "fetched": 0,
@@ -252,10 +291,23 @@ def scan_company(c, today, debug=False):
             continue  # primary source worked; fallback not needed
         rep["platforms"].append(src["type"])
         s = dict(src)
+        if src["type"] == "workday":
+            wc = workday_cache()
+            s["_cache"], s["_details"] = wc["plans"].get(wd_key(src)), wc["details"]
         try:
             got = ADAPTERS[src["type"]](s, http)
             raw.extend(got)
             ok_sources += 1
+            if src["type"] == "workday":
+                # which filter produced this count: history.json compares counts read the same way only
+                f = src.get("facet") or (s.get("_plan") or {}).get("applied")
+                if f is not None:
+                    rep["filter_id"] = hashlib.sha1(json.dumps(f, sort_keys=True).encode()).hexdigest()[:8]
+            if s.get("_plan") or s.get("_details_new"):
+                learned = rep.setdefault("_workday", {"plans": {}, "details": {}})
+                if s.get("_plan"):
+                    learned["plans"][wd_key(src)] = s["_plan"]
+                learned["details"].update(s.get("_details_new") or {})
             if s.get("_note"):
                 rep["notes"].append(f"{src['type']}: {s['_note']}")
             if s.get("_capped"):  # paging stopped before the site's total: postings were never read
@@ -346,6 +398,17 @@ def fill_dates_from_linkedin(site_jobs, cards, today, jobs, rejected):
                 break
 
 
+def history_entry(stamp, n, rep):
+    """One history.json entry: [when, postings read] plus, for Workday, the id of the filter used."""
+    return [stamp, n] + ([rep["filter_id"]] if rep.get("filter_id") else [])
+
+
+def history_counts(entries, filter_id=None):
+    """Past counts comparable with today's: with a filter id, only counts read with that same filter
+    (a site newly narrowed to Pune/Mumbai reads far fewer postings, which is not a drop)."""
+    return [e[1] for e in entries if not filter_id or (len(e) > 2 and e[2] == filter_id)]
+
+
 def scanner_alerts(reports, history, stamp):
     """Flag companies whose scan looks broken: postings far below their recent average, or
     paging that stopped before the site's total. Also appends this scan's counts to history."""
@@ -354,7 +417,7 @@ def scanner_alerts(reports, history, stamp):
         name = r["company"]
         if r.get("status") == "not scanned":
             continue
-        past = [n for _, n in history.get(name, [])][-7:]
+        past = history_counts(history.get(name, []), r.get("filter_id"))[-7:]
         n = r.get("fetched", 0)
         if r.get("status") == "error":
             # already shown as "couldn't be reached"; flag it once it keeps failing
@@ -369,10 +432,39 @@ def scanner_alerts(reports, history, stamp):
         if r.get("capped"):
             alerts.append({"company": name, "why": "stopped paging early: " + "; ".join(r["capped"])[:150]})
         if r.get("status") != "error":
-            history[name] = (history.get(name, []) + [[stamp, n]])[-HISTORY_KEEP:]
+            history[name] = (history.get(name, []) + [history_entry(stamp, n, r)])[-HISTORY_KEEP:]
     for a in alerts:
         next(r for r in reports if r["company"] == a["company"]).setdefault("alerts", []).append(a["why"])
     return alerts
+
+
+def blind_spots(companies, reports, history, cache, now, hours=BLIND_HOURS):
+    """Companies nothing has been read for in `hours`: no successful careers-site read (history.json logs
+    successful scans and retries) and no LinkedIn check (linkedin_cache.json). A site that failed today
+    but answered within `hours` is not a blind spot: its roles are carried forward, and retry-failed
+    keeps trying it. Companies deliberately left out of both (no feed and skip_linkedin) are skipped."""
+    cutoff = (now - timedelta(hours=hours)).isoformat(timespec="seconds")
+    rep_by = {r["company"]: r for r in reports}
+    out = []
+    for c in companies:
+        name = c["name"]
+        rep = rep_by.get(name) or {}
+        status = rep.get("status")
+        if status in ("ok", "partial") or (not c.get("sources") and c.get("skip_linkedin")):
+            continue
+        site = (history.get(name) or [[""]])[-1][0] if c.get("sources") else ""
+        li = "" if c.get("skip_linkedin") else ((cache.get(name) or {}).get("checked_at") or "")
+        if site >= cutoff or li >= cutoff:
+            continue
+        parts = []
+        if c.get("sources"):
+            parts.append(f"careers site failing, last read {site[:10] if site else 'never'}")
+        else:
+            parts.append("no careers feed")
+        parts.append("LinkedIn " + (f"last checked {li[:10]}" if li else "not checked" if not c.get("skip_linkedin")
+                                    else "not used"))
+        out.append({"company": name, "why": "; ".join(parts)})
+    return out
 
 
 def recheck_multi_locations(jobs, descriptions, rejected):
@@ -483,6 +575,8 @@ def main():
         js, rep = results[c["name"]]
         jobs.extend(js)
         reports.append(rep)
+    workday_requests = sum(r.get("requests", 0) for r in reports if "workday" in (r.get("platforms") or []))
+    merge_workday_cache(reports, today=today, write=not args.no_write)
 
     carried = {}
     if not args.only:
@@ -601,6 +695,8 @@ def main():
     history_path = os.path.join(DATA, "history.json")
     history = load_json(history_path, {})
     alerts = scanner_alerts(reports, history, generated_at) if not args.only else []
+    blind = blind_spots(companies, reports, history, linkedin.load_cache(os.path.join(DATA, "linkedin_cache.json")),
+                        datetime.now(timezone.utc)) if not args.only else []
     meta = {
         "generated_at": generated_at,
         "date": today.isoformat(), "recency_days": RECENCY_DAYS,
@@ -617,6 +713,8 @@ def main():
         "linkedin_crosscheck": crosscheck_note,
         "missed_by_site": sum(1 for j in jobs if j.get("crosscheck")),
         "scanner_alerts": alerts,
+        "blind_spots": blind,
+        "workday_requests": workday_requests,
         "rejected": len(rejected),
     }
     if args.no_write:

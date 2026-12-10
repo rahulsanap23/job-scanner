@@ -77,3 +77,8 @@ repository's **Actions** tab within a minute, started by "workflow_dispatch".
   into both jobs' `Authorization` headers.
 - All of this is free: cron-job.org's free plan, GitHub Actions on a public repository, and a
   fine-grained token.
+- The **retry-failed** workflow (careers sites that failed in the last scan) needs no job here:
+  every linkedin-refresh run starts it when sites are still failing (outside 00:00-01:45 and
+  09:00-10:45 UTC, around the scans), so it inherits this cron's timing. GitHub's own hourly
+  schedule for it stays as a backup; a scheduled run skips itself when a retry started in the
+  last 40 minutes.

@@ -7,6 +7,10 @@ name: linkedin-refresh
 # batches rarely hit LinkedIn's rate limit. Writes data/linkedin_cache.json, which the next
 # daily scan reads, and data/descriptions.json (descriptions for a few roles whose careers
 # site didn't give one, looked up on LinkedIn by company and title).
+#
+# It also starts the retry-failed workflow when careers sites are still failing (job retry-sites):
+# this workflow is started on time every hour by the external cron (docs/scheduling.md), while
+# GitHub's own schedule for retry-failed is often dropped, so the retries ride on this one.
 on:
   schedule:                 # every hour (22 runs a day), clear of the scans at 00:30-01:30 and 09:30-10:00 UTC
     - cron: "15 2-8,11-23 * * *"   # 7:45 AM to 1:45 PM and 4:45 PM to 4:45 AM IST
@@ -22,6 +26,7 @@ on:
 
 permissions:
   contents: write
+  actions: write             # lets the retry-sites job start the retry-failed workflow
 
 concurrency:
   group: linkedin-refresh
@@ -116,3 +121,32 @@ jobs:
             echo "push failed (attempt $attempt); retrying"; sleep 10
           done
           exit 1
+
+  retry-sites:
+    # Start retry-failed when the latest scan still has careers sites that failed (mostly Workday 429s),
+    # about once an hour. Not between 00:00-01:45 and 09:00-10:45 UTC (the scans and their retries): a
+    # retry queued behind a scan could otherwise push a waiting scan out of their shared queue.
+    # Skipped when a retry already started in the last 40 minutes (GitHub's own schedule is the backup).
+    needs: commit
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Start retry-failed if sites are still failing
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git fetch -q --depth=1 origin "$GITHUB_REF_NAME"
+          git reset -q --hard FETCH_HEAD
+          hm=$(date -u +%H%M)
+          if { [ "$hm" -ge 0000 ] && [ "$hm" -lt 0145 ]; } || { [ "$hm" -ge 0900 ] && [ "$hm" -lt 1045 ]; }; then
+            echo "scan window ($hm UTC): not starting a retry"; exit 0
+          fi
+          failed=$(python3 -c "import json;print(len(json.load(open('data/scan_report.json'))['meta'].get('companies_failed') or []))")
+          if [ "$failed" = "0" ]; then echo "no failed sites"; exit 0; fi
+          since=$(date -u -d '-40 min' +%Y-%m-%dT%H:%M:%SZ)
+          recent=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/retry-failed.yml/runs?created=%3E$since&per_page=10" --jq '.total_count')
+          if [ "$recent" != "0" ]; then echo "a retry already started since $since"; exit 0; fi
+          gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/retry-failed.yml/dispatches" -f ref="$GITHUB_REF_NAME"
+          echo "started retry-failed for $failed failed sites" | tee -a "$GITHUB_STEP_SUMMARY"
