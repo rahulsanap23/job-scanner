@@ -4,21 +4,17 @@
   "date": "2026-12-10",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 158,
+  "companies_scanned_ok": 162,
   "companies_failed": [
    "AIG",
-   "BlackRock",
    "Ecolab",
    "Equinix",
    "General Mills",
    "Hitachi (Vantara, Payment Services)",
    "Marsh McLennan",
-   "Marvell",
    "Mastercard",
    "Northern Trust",
-   "Pfizer",
-   "Rockwell Automation",
-   "VMware (Broadcom)"
+   "Pfizer"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -90,11 +86,9 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
-   "BlackRock",
    "General Mills",
    "Mastercard",
-   "Northern Trust",
-   "Rockwell Automation"
+   "Northern Trust"
   ],
   "jobs": 193,
   "companies_with_jobs": 62,
@@ -209,7 +203,14 @@
   ],
   "blind_spots": [],
   "workday_requests": 308,
-  "rejected": 517
+  "rejected": 517,
+  "retried_at": "2026-12-10T14:51:13+00:00",
+  "retried_ok": [
+   "BlackRock",
+   "Marvell",
+   "Rockwell Automation",
+   "VMware (Broadcom)"
+  ]
  },
  "jobs": [
   {
@@ -574,7 +575,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-10T14:00:23+00:00",
    "fresh": false,
    "first_seen": "2026-12-08",
    "new": false
@@ -592,7 +592,6 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
-   "carried_from": "2026-12-10T14:00:23+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -610,7 +609,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-10T14:00:23+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -628,7 +626,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-10T14:00:23+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -646,7 +643,6 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
-   "carried_from": "2026-12-10T14:00:23+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -664,7 +660,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-10T14:00:23+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -682,7 +677,6 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
-   "carried_from": "2026-12-10T14:00:23+00:00",
    "fresh": false,
    "first_seen": "2026-11-20",
    "new": false
@@ -700,7 +694,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-10T14:00:23+00:00",
    "fresh": false,
    "first_seen": "2026-11-12",
    "new": false
@@ -3316,7 +3309,6 @@
    "flags": [
     "title borderline"
    ],
-   "carried_from": "2026-12-10T14:00:23+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -3334,7 +3326,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-10T14:00:23+00:00",
    "fresh": false,
    "first_seen": "2026-10-30",
    "new": false
@@ -3354,7 +3345,6 @@
    "flags": [
     "title borderline"
    ],
-   "carried_from": "2026-12-10T14:00:23+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
