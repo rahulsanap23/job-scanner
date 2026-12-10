@@ -4,9 +4,8 @@
   "date": "2026-12-10",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 169,
+  "companies_scanned_ok": 170,
   "companies_failed": [
-   "AIG",
    "Ecolab"
   ],
   "companies_not_scanned": [
@@ -174,10 +173,6 @@
   "missed_by_site": 10,
   "scanner_alerts": [
    {
-    "company": "AIG",
-    "why": "site failed 5 scans in a row; no roles kept"
-   },
-   {
     "company": "Ecolab",
     "why": "site failed 3 scans in a row; no roles kept"
    }
@@ -185,9 +180,9 @@
   "blind_spots": [],
   "workday_requests": 308,
   "rejected": 517,
-  "retried_at": "2026-12-10T19:52:00+00:00",
+  "retried_at": "2026-12-10T21:51:38+00:00",
   "retried_ok": [
-   "Marsh McLennan"
+   "AIG"
   ]
  },
  "companies": [
@@ -216,28 +211,29 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 132,
+   "title_matches": 1,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: no India facet; location filters: locationCountry (35 values), locationRegionStateProvince (91 values), locations (125 values)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 4,
-   "secs": 41.6,
-   "fail_streak": 5,
+   "filter_id": "bf21a9e8",
+   "rejected_examples": [
+    "location: Snowflake Platform Leader | 4 Locations"
+   ],
+   "requests": 24,
+   "secs": 57.2,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-10T04:51:11+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
-   },
-   "alerts": [
-    "site failed 5 scans in a row; no roles kept"
-   ]
+   }
   },
   {
    "company": "Abbott",
