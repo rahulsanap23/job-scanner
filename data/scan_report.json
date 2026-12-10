@@ -4,15 +4,11 @@
   "date": "2026-12-10",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 164,
+  "companies_scanned_ok": 168,
   "companies_failed": [
    "AIG",
    "Ecolab",
-   "Equinix",
-   "General Mills",
-   "Hitachi (Vantara, Payment Services)",
-   "Marsh McLennan",
-   "Pfizer"
+   "Marsh McLennan"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -83,9 +79,7 @@
    "eClinicalWorks",
    "thyssenkrupp Automotive Technology"
   ],
-  "companies_carried": [
-   "General Mills"
-  ],
+  "companies_carried": [],
   "jobs": 193,
   "companies_with_jobs": 62,
   "uncertain": 20,
@@ -178,7 +172,7 @@
    "thyssenkrupp Automotive Technology"
   ],
   "linkedin_crosscheck": "53 of 154 scanned companies cross-checked on LinkedIn in the last 4 days; 9 roles the careers sites missed",
-  "missed_by_site": 9,
+  "missed_by_site": 10,
   "scanner_alerts": [
    {
     "company": "AIG",
@@ -187,23 +181,17 @@
    {
     "company": "Ecolab",
     "why": "site failed 3 scans in a row; no roles kept"
-   },
-   {
-    "company": "Equinix",
-    "why": "site failed 3 scans in a row; no roles kept"
-   },
-   {
-    "company": "General Mills",
-    "why": "site failed 6 scans in a row; showing 12 roles last verified 2026-12-09"
    }
   ],
   "blind_spots": [],
   "workday_requests": 308,
   "rejected": 517,
-  "retried_at": "2026-12-10T16:51:58+00:00",
+  "retried_at": "2026-12-10T18:51:45+00:00",
   "retried_ok": [
-   "Mastercard",
-   "Northern Trust"
+   "Equinix",
+   "General Mills",
+   "Hitachi (Vantara, Payment Services)",
+   "Pfizer"
   ]
  },
  "companies": [
@@ -1897,28 +1885,30 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 24,
+   "title_matches": 2,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: Location_Country=India; read all 24 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 2,
-   "secs": 39.0,
-   "fail_streak": 3,
+   "filter_id": "5dacb87c",
+   "rejected_examples": [
+    "location: Staff - GCP Data Engineer | Bangalore Office BLS2",
+    "location: Senior Staff Engineer - Network Telemetry & Data Platforms | Bangalore Office BLS2"
+   ],
+   "requests": 4,
+   "secs": 23.5,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-10T11:51:49+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
-   },
-   "alerts": [
-    "site failed 3 scans in a row; no roles kept"
-   ]
+   }
   },
   {
    "company": "Eruditus",
@@ -2263,34 +2253,27 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
-   "matched": 12,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "status": "ok",
+   "fetched": 159,
+   "title_matches": 13,
+   "matched": 13,
+   "errors": [],
    "notes": [
-    "site failed today; showing 12 roles from the scan at 2026-12-09T00:41:55+00:00"
+    "workday: locations in [India GBS - Mumbai Ventura Office, India GIC Pune, Mumbai, MH, Mumbai GMI Services, Mumbai R&D Lab, Mumbai Spectra Office…]; read all 159 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "95a6d271",
    "rejected_examples": [],
-   "requests": 6,
-   "secs": 58.6,
-   "fail_streak": 6,
-   "carried": {
-    "from": "2026-12-09T00:41:55+00:00",
-    "roles": 12
-   },
+   "requests": 25,
+   "secs": 220.3,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-10T02:51:34+00:00",
     "fetched": 6,
     "matched": 0,
     "rejected_examples": []
-   },
-   "alerts": [
-    "site failed 6 scans in a row; showing 12 roles last verified 2026-12-09"
-   ]
+   }
   },
   {
    "company": "GitLab",
@@ -2447,19 +2430,29 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 795,
+   "title_matches": 7,
    "matched": 1,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India; 799 India postings, no Pune/Mumbai filter found among: locationCountry (59 values)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 2,
-   "secs": 21.1,
-   "fail_streak": 1,
+   "filter_id": "cf17677d",
+   "rejected_examples": [
+    "location: Data Engineer-65175 | Hyderabad, Telangana, India",
+    "location: Celonis Data Engineer | Bengaluru, Karnataka, India; Krakow, Lesser Poland, Poland",
+    "location: Data Architecture Engineering Senior Professional | Hyderabad, Telangana, India",
+    "location: Enterprise Solutions Engineer (Data & Infrastructure) | Hyderabad, Telangana, India; Kolkata, West Bengal, India",
+    "location: Legal & Integrity Operations Developer & Data Analyst | Bengaluru, Karnataka, India",
+    "location: Azure Databricks & AI Solutions Specialist | Chennai, Tamil Nadu, India",
+    "location: Service Manager - Databricks platform, AICC | Bengaluru, Karnataka, India"
+   ],
+   "requests": 52,
+   "secs": 86.0,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-10T13:51:15+00:00",
     "fetched": 1,
@@ -3749,19 +3742,25 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 25,
+   "title_matches": 3,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: Location_Country=India (cached filter); read all 25 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 4,
-   "secs": 58.0,
-   "fail_streak": 1,
+   "filter_id": "5dacb87c",
+   "rejected_examples": [
+    "location: Sr. Associate – Data and AI Engineering | India - Chennai",
+    "location: Sr. Associate – Data and Analytics Engineer | India - Chennai",
+    "location: Manager – Data Analytics and AI Engineer | India - Chennai"
+   ],
+   "requests": 3,
+   "secs": 22.2,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-10T13:51:09+00:00",
     "fetched": 0,
