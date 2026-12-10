@@ -4,13 +4,12 @@
   "date": "2026-12-10",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 167,
+  "companies_scanned_ok": 168,
   "companies_failed": [
    "AIG",
    "Ecolab",
    "Equinix",
    "General Mills",
-   "Mastercard",
    "TIAA"
   ],
   "companies_not_scanned": [
@@ -81,12 +80,11 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
-   "General Mills",
-   "Mastercard"
+   "General Mills"
   ],
-  "jobs": 193,
+  "jobs": 192,
   "companies_with_jobs": 62,
-  "uncertain": 22,
+  "uncertain": 21,
   "fresh": 1,
   "linkedin": "73 of 75 companies checked in the last 24 h; not checked in 24 h: TIAA, Vector Informatik (this scan: stopped after 0 of 2 companies: LinkedIn answered 429)",
   "companies_checked_on_linkedin": [
@@ -186,17 +184,17 @@
     "why": "site failed 5 scans in a row; showing 12 roles last verified 2026-12-09"
    },
    {
-    "company": "Mastercard",
-    "why": "site failed 2 scans in a row; showing 6 roles last verified 2026-12-10"
-   },
-   {
     "company": "TIAA",
     "why": "site failed 2 scans in a row; no roles kept"
    }
   ],
   "blind_spots": [],
   "workday_requests": 527,
-  "rejected": 541
+  "rejected": 541,
+  "retried_at": "2026-12-10T14:03:14+00:00",
+  "retried_ok": [
+   "Mastercard"
+  ]
  },
  "companies": [
   {
@@ -3118,34 +3116,32 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 110,
+   "title_matches": 10,
    "matched": 6,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 6 roles from the scan at 2026-12-10T00:32:59+00:00"
+    "workday: locations in [Gurgaon, India, Hyderabad, India, Pune, India, Pune, India, Vadodara, India]; read all 110 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 9,
-   "secs": 114.4,
-   "fail_streak": 2,
-   "carried": {
-    "from": "2026-12-10T00:32:59+00:00",
-    "roles": 6
-   },
+   "filter_id": "c68d1bbb",
+   "rejected_examples": [
+    "location: Lead Data Engineer | Hyderabad, India",
+    "location: Lead Data Engineer | Hyderabad, India",
+    "location: Senior Data Engineer-4 | Hyderabad, India",
+    "location: Vice President, Data Engineering | Hyderabad, India"
+   ],
+   "requests": 11,
+   "secs": 46.5,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-10T10:51:44+00:00",
     "fetched": 3,
     "matched": 0,
     "rejected_examples": []
-   },
-   "alerts": [
-    "site failed 2 scans in a row; showing 6 roles last verified 2026-12-10"
-   ]
+   }
   },
   {
    "company": "Media.net",
