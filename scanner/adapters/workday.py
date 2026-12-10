@@ -20,8 +20,10 @@ PAGE = 20
 MAX_PAGES_PER_TERM = 50  # 1,000 postings per search term; a scan that still hits this is flagged
 FULL_LIST_MAX = 150      # India postings: up to this many are all read (no search terms) and filtered here;
                          # above that, the per-term searches usually need fewer requests
-LOCAL_MAX = 300          # Pune/Mumbai/remote-India postings (long India lists only): read them all up to this many
+LOCAL_MAX = 500          # Pune/Mumbai/remote-India postings (long India lists only): read them all up to this many
+                         # (25 requests at most; the 9 term searches took ~70 for Citi's 433)
 FACET_DAYS = 7           # a cached filter is worked out again after this many days
+PLAN_VERSION = 2         # bump when the read-all limits change: cached 'terms' plans of older versions are worked out again
 COUNTRY_RE = re.compile(r"^\s*(india|ind|in)\s*(\(.*\))?\s*$", re.I)
 CITY_RE = re.compile(r"pune|mumbai|bombay|maharashtra|\bindia\b|\bind\b", re.I)
 # Pune, Mumbai, Navi Mumbai and their usual office areas, as Workday location names spell them
@@ -122,6 +124,8 @@ def cache_ok(plan, today=None):
     """A cached filter is used when it has the expected shape and was worked out in the last FACET_DAYS days."""
     try:
         checked = date.fromisoformat(plan["checked"])
+        if plan["mode"] == "terms" and plan.get("v") != PLAN_VERSION:
+            return False  # chosen under older limits: it may now be read in full
         return isinstance(plan["applied"], dict) and plan["mode"] in ("all", "terms") and \
             ((today or _today()) - checked).days < FACET_DAYS
     except (KeyError, TypeError, ValueError):
@@ -138,18 +142,21 @@ def work_out_filter(http, api, today=None):
     if not applied:
         params = location_params(facets)
         return {"applied": {}, "how": how + (f"; location filters: {params}" if params else ""), "mode": "terms",
-                "max": 0, "checked": checked}, None
+                "max": 0, "checked": checked, "v": PLAN_VERSION}, None
     page = http.post_json(api, {"appliedFacets": applied, "limit": PAGE, "offset": 0, "searchText": ""})
     if (page.get("total") or 0) <= FULL_LIST_MAX:
-        return {"applied": applied, "how": how, "mode": "all", "max": FULL_LIST_MAX, "checked": checked}, page
+        return {"applied": applied, "how": how, "mode": "all", "max": FULL_LIST_MAX, "checked": checked, "v": PLAN_VERSION}, page
     local, lhow = local_facets(facets)
     if local and local != applied:
         lpage = http.post_json(api, {"appliedFacets": local, "limit": PAGE, "offset": 0, "searchText": ""})
         lt = lpage.get("total") or 0
         if lt:
             return {"applied": local, "how": lhow, "mode": "all" if lt <= LOCAL_MAX else "terms",
-                    "max": LOCAL_MAX, "checked": checked}, lpage
-    return {"applied": applied, "how": how, "mode": "terms", "max": FULL_LIST_MAX, "checked": checked}, page
+                    "max": LOCAL_MAX, "checked": checked, "v": PLAN_VERSION}, lpage
+    params = location_params(facets)
+    note = f"{page.get('total') or 0} India postings, no Pune/Mumbai filter found" + (f" among: {params}" if params else "")
+    return {"applied": applied, "how": how, "mode": "terms", "max": FULL_LIST_MAX, "checked": checked, "v": PLAN_VERSION,
+            "note": note}, page
 
 
 def scan(src, http, terms=None):
@@ -176,7 +183,8 @@ def scan(src, http, terms=None):
             cached = False
     if not src.get("facet"):
         src["_plan"] = plan  # saved to data/workday_cache.json by the scan
-    applied, how = plan["applied"], plan["how"] + (" (cached filter)" if cached else "")
+    applied, how = plan["applied"], plan["how"] + (f"; {plan['note']}" if plan.get("note") else "") + \
+        (" (cached filter)" if cached else "")
     src["_note"] = how
 
     seen, capped = {}, []

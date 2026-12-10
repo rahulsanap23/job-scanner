@@ -27,7 +27,7 @@ The retry workflow needs no cron of its own: linkedin-refresh starts it. Setup:
   each site's India filter is worked out once and cached (checked again weekly, or at once if it
   suddenly finds nothing), so scans skip that probe request. A company whose India list has at most
   150 postings is read once in full and filtered here. A longer list is narrowed to its Pune, Mumbai
-  and remote-India locations and that short list is read once (up to 300 postings), instead of 9
+  and remote-India locations and that short list is read once (up to 500 postings), instead of 9
   search terms each paged; only if even that is longer, the term searches run inside the city filter.
   A posting's exact date and cities (opened only for data roles that say "30+ Days Ago" or
   "3 Locations") are cached too, so each posting is opened once, not every scan. A filter can also

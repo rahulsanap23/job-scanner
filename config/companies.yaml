@@ -562,11 +562,9 @@ companies:
     tenant: marvell
     site: MarvellCareers
 - name: Voya
-  sources:
-  - type: workday
-    host: godirect.wd5.myworkdayjobs.com
-    tenant: godirect
-    site: voya_jobs
+  sources: []   # Workday godirect.wd5 / voya_jobs lists no India locations (0 India roles in every scan, ~16 requests each); India roles come from LinkedIn
+  careers_url: https://godirect.wd5.myworkdayjobs.com/voya_jobs
+  note: 'Workday site (godirect.wd5, voya_jobs) lists no India locations; checked on LinkedIn'
 - name: Fanatics
   sources:
   - type: greenhouse
@@ -1336,13 +1334,9 @@ companies:
 
 # ---------- Hardware / industrial GCCs 6 ----------
 - name: Generac
-  sources:
-  - type: workday
-    host: generac.wd5.myworkdayjobs.com
-    tenant: generac
-    site: external
+  sources: []   # Workday generac.wd5 / external lists no India locations (0 India roles in every scan, ~31 requests each); India roles come from LinkedIn
   careers_url: https://careers.generac.com/en/brands/gbtc/
-  note: 'Pune GBTC page; also Workday generac.wd5 site external'
+  note: 'Pune GBTC page; Workday site (generac.wd5, external) lists no India locations; checked on LinkedIn'
 - name: Infinite Electronics
   sources: []
   careers_url: https://www.infiniteelectronics.com/
