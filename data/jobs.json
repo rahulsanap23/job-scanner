@@ -4,12 +4,10 @@
   "date": "2026-12-10",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 169,
+  "companies_scanned_ok": 171,
   "companies_failed": [
    "AIG",
-   "General Mills",
-   "Hitachi (Vantara, Payment Services)",
-   "Northern Trust"
+   "General Mills"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -79,8 +77,7 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
-   "General Mills",
-   "Northern Trust"
+   "General Mills"
   ],
   "jobs": 189,
   "companies_with_jobs": 60,
@@ -163,7 +160,7 @@
    "thyssenkrupp Automotive Technology"
   ],
   "linkedin_crosscheck": "69 of 165 scanned companies cross-checked on LinkedIn in the last 4 days; 13 roles the careers sites missed",
-  "missed_by_site": 13,
+  "missed_by_site": 15,
   "scanner_alerts": [
    {
     "company": "AIG",
@@ -178,7 +175,12 @@
     "why": "site failed 3 scans in a row; showing 12 roles last verified 2026-12-09"
    }
   ],
-  "rejected": 636
+  "rejected": 636,
+  "retried_at": "2026-12-10T01:45:30+00:00",
+  "retried_ok": [
+   "Hitachi (Vantara, Payment Services)",
+   "Northern Trust"
+  ]
  },
  "jobs": [
   {
@@ -2249,6 +2251,7 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
+   "crosscheck": true,
    "fresh": false,
    "first_seen": "2026-11-14",
    "new": false
@@ -2991,15 +2994,14 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-01",
-   "days_ago": 9,
+   "posted": "2026-12-02",
+   "days_ago": 8,
    "url": "https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Pune-India/Manager---Cloud-Data-Platform-Operations_R158395",
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [
     "title borderline"
    ],
-   "carried_from": "2026-12-09T12:02:29+00:00",
    "fresh": false,
    "first_seen": "2026-10-30",
    "new": false
@@ -3011,13 +3013,12 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-01",
-   "days_ago": 9,
+   "posted": "2026-12-02",
+   "days_ago": 8,
    "url": "https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Pune-India/Principal--Cloud-Data-Platform-Engineer_R158387-1",
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
-   "carried_from": "2026-12-09T12:02:29+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -3029,13 +3030,12 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-01",
-   "days_ago": 9,
+   "posted": "2026-12-02",
+   "days_ago": 8,
    "url": "https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Pune-India/Sr-Lead--Azure-Data-Engineering-Support_R164296",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-09T12:02:29+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -3047,13 +3047,12 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-11-24",
-   "days_ago": 16,
+   "posted": "2026-11-25",
+   "days_ago": 15,
    "url": "https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Pune-India/Data-Engineer_R162854",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-09T12:02:29+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -3061,19 +3060,19 @@
   {
    "company": "Northern Trust",
    "title": "Lead Azure Data Engineer",
-   "location": "Pune, India; Bangalore, India",
+   "location": "Pune Division, Maharashtra, India",
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-11-23",
-   "days_ago": 17,
-   "url": "https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Pune-India/Azure-Data-Engineer_R158442",
-   "source": "workday",
+   "posted": "2026-11-18",
+   "days_ago": 22,
+   "url": "https://in.linkedin.com/jobs/view/lead-azure-data-engineer-at-northern-trust-4482503205",
+   "source": "linkedin",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-09T12:02:29+00:00",
+   "crosscheck": true,
    "fresh": false,
-   "first_seen": "2026-11-07",
+   "first_seen": "2026-11-14",
    "new": false
   },
   {

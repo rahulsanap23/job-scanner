@@ -4,12 +4,10 @@
   "date": "2026-12-10",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 169,
+  "companies_scanned_ok": 171,
   "companies_failed": [
    "AIG",
-   "General Mills",
-   "Hitachi (Vantara, Payment Services)",
-   "Northern Trust"
+   "General Mills"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -79,8 +77,7 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
-   "General Mills",
-   "Northern Trust"
+   "General Mills"
   ],
   "jobs": 189,
   "companies_with_jobs": 60,
@@ -163,7 +160,7 @@
    "thyssenkrupp Automotive Technology"
   ],
   "linkedin_crosscheck": "69 of 165 scanned companies cross-checked on LinkedIn in the last 4 days; 13 roles the careers sites missed",
-  "missed_by_site": 13,
+  "missed_by_site": 15,
   "scanner_alerts": [
    {
     "company": "AIG",
@@ -178,7 +175,12 @@
     "why": "site failed 3 scans in a row; showing 12 roles last verified 2026-12-09"
    }
   ],
-  "rejected": 636
+  "rejected": 636,
+  "retried_at": "2026-12-10T01:45:30+00:00",
+  "retried_ok": [
+   "Hitachi (Vantara, Payment Services)",
+   "Northern Trust"
+  ]
  },
  "companies": [
   {
@@ -2429,19 +2431,28 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 800,
+   "title_matches": 7,
    "matched": 1,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 2,
-   "secs": 19.9,
-   "fail_streak": 1,
+   "rejected_examples": [
+    "location: Data Engineer-65175 | Hyderabad, Telangana, India",
+    "location: Celonis Data Engineer | 2 Locations",
+    "location: Data Architecture Engineering Senior Professional | Hyderabad, Telangana, India",
+    "location: Enterprise Solutions Engineer (Data & Infrastructure) | 2 Locations",
+    "location: Azure Databricks & AI Solutions Specialist | Chennai, Tamil Nadu, India",
+    "location: Service Manager - Databricks platform, AICC | Bengaluru, Karnataka, India",
+    "location: Legal & Integrity Operations Developer & Data Analyst | Bengaluru, Karnataka, India"
+   ],
+   "requests": 54,
+   "secs": 133.4,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-10T00:32:41+00:00",
     "fetched": 1,
@@ -3556,25 +3567,22 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 92,
+   "title_matches": 5,
    "matched": 5,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 5 roles from the scan at 2026-12-09T12:02:29+00:00"
+    "workday: locationCountry=India; read all 92 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 6,
-   "secs": 60.0,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-09T12:02:29+00:00",
-    "roles": 5
-   },
+   "rejected_examples": [
+    "location: Lead Azure Data Engineer | 2 Locations"
+   ],
+   "requests": 10,
+   "secs": 64.5,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-09T11:51:49+00:00",
     "fetched": 4,
