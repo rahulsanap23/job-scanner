@@ -271,3 +271,32 @@ def test_scan_company_records_which_filter_was_used(monkeypatch):
     _, rep, _ = run.scan_company({"name": "X", "sources": [dict(SRC, type="workday")]}, TODAY)
     _, rep2, _ = run.scan_company({"name": "X", "sources": [dict(SRC, type="workday")]}, TODAY)
     assert rep["filter_id"] and rep["filter_id"] == rep2["filter_id"]
+
+
+def test_a_terms_plan_from_an_older_version_is_worked_out_again():
+    site = Site(10)
+    old = {"applied": COUNTRY, "how": "x", "mode": "terms", "max": 300, "checked": TODAY.isoformat()}
+    src = dict(SRC, _cache=old)
+    workday.scan(src, site)
+    assert len(probes(site)) == 1 and src["_plan"]["v"] == workday.PLAN_VERSION and src["_plan"]["mode"] == "all"
+    site2 = Site(10)
+    workday.scan(dict(SRC, _cache=src["_plan"]), site2)
+    assert probes(site2) == []  # a current plan is used as is
+
+
+def test_long_list_without_a_city_filter_says_which_filters_it_saw():
+    site = Site(workday.FULL_LIST_MAX + 10)
+    real = site.post_json
+
+    def post_json(url, payload):
+        out = real(url, payload)
+        if "facets" in out:
+            out["facets"] = out["facets"][:1] + [{"facetParameter": "locationRegion",
+                                                   "values": [{"id": "a", "descriptor": "APAC"}]}]
+        return out
+
+    site.post_json = post_json
+    src = dict(SRC)
+    workday.scan(src, site, terms=["data"])
+    assert src["_plan"]["mode"] == "terms" and src["_plan"]["how"] == "locationCountry=India"
+    assert "160 India postings, no Pune/Mumbai filter found among: locationCountry (1 values), locationRegion (1 values)" in src["_note"]
