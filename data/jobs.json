@@ -1,16 +1,14 @@
 {
  "meta": {
-  "generated_at": "2026-12-11T00:38:11+00:00",
+  "generated_at": "2026-12-11T03:01:52+00:00",
   "date": "2026-12-11",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 166,
+  "companies_scanned_ok": 168,
   "companies_failed": [
-   "AllianceBernstein (Equitable)",
    "Chamberlain Group",
-   "Hitachi (Vantara, Payment Services)",
-   "Northern Trust",
-   "VMware (Broadcom)"
+   "Citi",
+   "TIAA"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -82,17 +80,15 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
-   "Northern Trust"
+   "Citi"
   ],
   "jobs": 189,
   "companies_with_jobs": 62,
-  "uncertain": 20,
-  "fresh": 2,
-  "linkedin": "77 of 80 companies checked in the last 24 h; not checked in 24 h: TIAA, VMware (Broadcom), Northern Trust (this scan: stopped after 1 of 4 companies: LinkedIn answered 429)",
+  "uncertain": 18,
+  "fresh": 1,
+  "linkedin": "74 of 74 companies checked in the last 24 h (this scan: searched 2 companies)",
   "companies_checked_on_linkedin": [
    "3Pillar Global",
-   "AIG",
-   "AllianceBernstein (Equitable)",
    "Amdocs",
    "Atlas Copco",
    "Automattic",
@@ -103,11 +99,11 @@
    "BNY",
    "BillDesk",
    "Biz2Credit",
-   "BlackRock",
    "BookMyShow",
    "Chamberlain Group",
    "Cimpress",
    "Circle",
+   "Citi",
    "Claroda",
    "Confluent",
    "CrelioHealth",
@@ -121,7 +117,6 @@
    "FirstCry",
    "Generac",
    "HDFC Bank",
-   "Hitachi (Vantara, Payment Services)",
    "IBM",
    "ICICI Bank",
    "IDFC FIRST Bank",
@@ -133,13 +128,11 @@
    "JioHotstar",
    "Kotak Mahindra Bank",
    "Lentra",
-   "Marsh McLennan",
    "Media.net",
    "Mitsubishi Electric India",
    "Mizuho",
    "NPCI",
    "Netcore Cloud",
-   "Northern Trust",
    "Nykaa",
    "PhonePe",
    "Postman",
@@ -161,7 +154,6 @@
    "Truein",
    "UBS",
    "Upstox",
-   "VMware (Broadcom)",
    "Vector Informatik",
    "Veritas Technologies",
    "Volkswagen Group Digital Solutions",
@@ -171,19 +163,21 @@
    "eClinicalWorks",
    "thyssenkrupp Automotive Technology"
   ],
-  "linkedin_crosscheck": "61 of 158 scanned companies cross-checked on LinkedIn in the last 4 days; 12 roles the careers sites missed",
-  "missed_by_site": 12,
-  "scanner_alerts": [],
+  "linkedin_crosscheck": "67 of 164 scanned companies cross-checked on LinkedIn in the last 4 days; 13 roles the careers sites missed",
+  "missed_by_site": 15,
+  "scanner_alerts": [
+   {
+    "company": "Chamberlain Group",
+    "why": "site failed 2 scans in a row; no roles kept"
+   },
+   {
+    "company": "Michelin",
+    "why": "read 3 postings, usually about 8"
+   }
+  ],
   "blind_spots": [],
-  "workday_requests": 287,
-  "rejected": 558,
-  "retried_at": "2026-12-11T01:52:10+00:00",
-  "retried_ok": [
-   "AIG",
-   "BlackRock",
-   "Marsh McLennan",
-   "TIAA"
-  ]
+  "workday_requests": 308,
+  "rejected": 551
  },
  "jobs": [
   {
@@ -220,7 +214,7 @@
     "company listed as 'Amazon Web Services (AWS)'"
    ],
    "crosscheck": true,
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-11",
    "new": true
   },
@@ -704,6 +698,7 @@
    "source": "workday",
    "match": "keyword:spark",
    "flags": [],
+   "carried_from": "2026-12-11T00:38:11+00:00",
    "fresh": false,
    "first_seen": "2026-12-10",
    "new": true
@@ -721,6 +716,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-11T00:38:11+00:00",
    "fresh": false,
    "first_seen": "2026-12-09",
    "new": false
@@ -738,6 +734,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-11T00:38:11+00:00",
    "fresh": false,
    "first_seen": "2026-12-09",
    "new": false
@@ -755,6 +752,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-11T00:38:11+00:00",
    "fresh": false,
    "first_seen": "2026-11-03",
    "new": false
@@ -772,6 +770,7 @@
    "source": "workday",
    "match": "keyword:etl",
    "flags": [],
+   "carried_from": "2026-12-11T00:38:11+00:00",
    "fresh": false,
    "first_seen": "2026-12-09",
    "new": false
@@ -789,6 +788,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-11T00:38:11+00:00",
    "fresh": false,
    "first_seen": "2026-12-09",
    "new": false
@@ -806,6 +806,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-11T00:38:11+00:00",
    "fresh": false,
    "first_seen": "2026-12-09",
    "new": false
@@ -823,6 +824,7 @@
    "source": "workday",
    "match": "keyword:etl",
    "flags": [],
+   "carried_from": "2026-12-11T00:38:11+00:00",
    "fresh": false,
    "first_seen": "2026-12-04",
    "new": false
@@ -840,6 +842,7 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
+   "carried_from": "2026-12-11T00:38:11+00:00",
    "fresh": false,
    "first_seen": "2026-12-04",
    "new": false
@@ -857,6 +860,7 @@
    "source": "workday",
    "match": "keyword:spark",
    "flags": [],
+   "carried_from": "2026-12-11T00:38:11+00:00",
    "fresh": false,
    "first_seen": "2026-11-26",
    "new": false
@@ -874,6 +878,7 @@
    "source": "workday",
    "match": "keyword:pyspark",
    "flags": [],
+   "carried_from": "2026-12-11T00:38:11+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -891,8 +896,27 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-11T00:38:11+00:00",
    "fresh": false,
    "first_seen": "2026-11-27",
+   "new": false
+  },
+  {
+   "company": "Citi",
+   "title": "Lead Data Engineer - Assistant Vice President",
+   "location": "Pune Division, Maharashtra, India",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-11-27",
+   "days_ago": 14,
+   "url": "https://in.linkedin.com/jobs/view/lead-data-engineer-assistant-vice-president-at-citi-4486918603",
+   "source": "linkedin",
+   "match": "title",
+   "flags": [],
+   "crosscheck": true,
+   "fresh": false,
+   "first_seen": "2026-11-14",
    "new": false
   },
   {
@@ -908,6 +932,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-11T00:38:11+00:00",
    "fresh": false,
    "first_seen": "2026-11-26",
    "new": false
@@ -925,9 +950,28 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-11T00:38:11+00:00",
    "fresh": false,
    "first_seen": "2026-11-26",
    "new": false
+  },
+  {
+   "company": "Citi",
+   "title": "Data Engineer_Hadoop, Scala, Java, Spark, Hive",
+   "location": "Pune Division, Maharashtra, India",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-11-24",
+   "days_ago": 17,
+   "url": "https://in.linkedin.com/jobs/view/data-engineer-hadoop-scala-java-spark-hive-at-citi-4494397568",
+   "source": "linkedin",
+   "match": "title",
+   "flags": [],
+   "crosscheck": true,
+   "fresh": true,
+   "first_seen": "2026-12-11",
+   "new": true
   },
   {
    "company": "Citi",
@@ -942,6 +986,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-11T00:38:11+00:00",
    "fresh": false,
    "first_seen": "2026-11-26",
    "new": false
@@ -959,6 +1004,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-11T00:38:11+00:00",
    "fresh": false,
    "first_seen": "2026-11-26",
    "new": false
@@ -976,6 +1022,7 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
+   "carried_from": "2026-12-11T00:38:11+00:00",
    "fresh": false,
    "first_seen": "2026-11-26",
    "new": false
@@ -993,6 +1040,7 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
+   "carried_from": "2026-12-11T00:38:11+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -1010,6 +1058,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-11T00:38:11+00:00",
    "fresh": false,
    "first_seen": "2026-11-26",
    "new": false
@@ -1027,6 +1076,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-11T00:38:11+00:00",
    "fresh": false,
    "first_seen": "2026-11-26",
    "new": false
@@ -1044,6 +1094,7 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
+   "carried_from": "2026-12-11T00:38:11+00:00",
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
@@ -1061,6 +1112,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-11T00:38:11+00:00",
    "fresh": false,
    "first_seen": "2026-11-06",
    "new": false
@@ -1078,6 +1130,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-11T00:38:11+00:00",
    "fresh": false,
    "first_seen": "2026-11-06",
    "new": false
@@ -1095,6 +1148,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-11T00:38:11+00:00",
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
@@ -1112,6 +1166,7 @@
    "source": "workday",
    "match": "keyword:hadoop",
    "flags": [],
+   "carried_from": "2026-12-11T00:38:11+00:00",
    "fresh": false,
    "first_seen": "2026-11-03",
    "new": false
@@ -1129,6 +1184,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-11T00:38:11+00:00",
    "fresh": false,
    "first_seen": "2026-10-30",
    "new": false
@@ -1146,6 +1202,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-11T00:38:11+00:00",
    "fresh": false,
    "first_seen": "2026-11-05",
    "new": false
@@ -1164,6 +1221,7 @@
    "match": "keyword:spark",
    "flags": [],
    "date_source": "posting page",
+   "carried_from": "2026-12-11T00:38:11+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -1181,6 +1239,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-11T00:38:11+00:00",
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
@@ -1198,6 +1257,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-11T00:38:11+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -1215,6 +1275,7 @@
    "source": "workday",
    "match": "keyword:spark",
    "flags": [],
+   "carried_from": "2026-12-11T00:38:11+00:00",
    "fresh": false,
    "first_seen": "2026-11-27",
    "new": false
@@ -1232,6 +1293,7 @@
    "source": "workday",
    "match": "keyword:spark",
    "flags": [],
+   "carried_from": "2026-12-11T00:38:11+00:00",
    "fresh": false,
    "first_seen": "2026-11-29",
    "new": false
@@ -1887,24 +1949,6 @@
   },
   {
    "company": "General Mills",
-   "title": "Data Engineer I (5–8 Years' Experience Required)",
-   "location": "Powai, Mumbai, MH",
-   "location_tags": [
-    "Mumbai"
-   ],
-   "posted": "2026-11-21",
-   "days_ago": 20,
-   "url": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Powai-Mumbai-MH/Data-Engineer-I_10128893",
-   "source": "workday",
-   "match": "title",
-   "flags": [],
-   "date_source": "LinkedIn",
-   "fresh": false,
-   "first_seen": "2026-12-01",
-   "new": false
-  },
-  {
-   "company": "General Mills",
    "title": "CPW Data Engineer II",
    "location": "Powai, Mumbai, MH",
    "location_tags": [
@@ -1941,14 +1985,14 @@
   },
   {
    "company": "General Mills",
-   "title": "Manager/Lead - Data Engineer",
+   "title": "Senior Data Engineer (10–12 Years' Experience Required)",
    "location": "Powai, Mumbai, MH",
    "location_tags": [
     "Mumbai"
    ],
    "posted": "2026-08-07",
    "days_ago": 126,
-   "url": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Powai-Mumbai-MH/Manager---Data-Engineering_10128959",
+   "url": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Powai-Mumbai-MH/Senior-Data-Engineer_10128895",
    "source": "workday",
    "match": "title",
    "flags": [],
@@ -1959,14 +2003,14 @@
   },
   {
    "company": "General Mills",
-   "title": "Senior Data Engineer (10–12 Years' Experience Required)",
+   "title": "Data Engineer I (5–8 Years' Experience Required)",
    "location": "Powai, Mumbai, MH",
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-08-07",
-   "days_ago": 126,
-   "url": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Powai-Mumbai-MH/Senior-Data-Engineer_10128895",
+   "posted": "2026-08-05",
+   "days_ago": 128,
+   "url": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Powai-Mumbai-MH/Data-Engineer-I_10128893",
    "source": "workday",
    "match": "title",
    "flags": [],
@@ -2049,6 +2093,24 @@
    "date_note": "site only says Posted 30+ Days Ago",
    "fresh": false,
    "first_seen": "2026-12-03",
+   "new": false
+  },
+  {
+   "company": "General Mills",
+   "title": "Manager/Lead - Data Engineer",
+   "location": "Powai, Mumbai, MH",
+   "location_tags": [
+    "Mumbai"
+   ],
+   "posted": null,
+   "days_ago": null,
+   "url": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Powai-Mumbai-MH/Manager---Data-Engineering_10128959",
+   "source": "workday",
+   "match": "title",
+   "flags": [],
+   "date_note": "site only says Posted 30+ Days Ago",
+   "fresh": false,
+   "first_seen": "2026-12-01",
    "new": false
   },
   {
@@ -2170,6 +2232,7 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
+   "crosscheck": true,
    "fresh": false,
    "first_seen": "2026-11-14",
    "new": false
@@ -2204,7 +2267,7 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-11",
    "new": true
   },
@@ -2668,12 +2731,12 @@
    ],
    "posted": "2026-11-06",
    "days_ago": 35,
-   "url": "https://www.metlifecareers.com/en_US/ml/JobDetail/Senior-Data-Engineer-Databricks-Data-Modeling-Architecture/21475",
+   "url": "https://www.metlifecareers.com/en_US/ml/JobDetail/Sr-Software-Platform-Engineer-I-Data-Engineer/21474",
    "source": "avature",
    "match": "title",
    "flags": [],
    "fresh": false,
-   "first_seen": "2026-11-08",
+   "first_seen": "2026-11-14",
    "new": false
   },
   {
@@ -2889,15 +2952,14 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-01",
-   "days_ago": 10,
+   "posted": "2026-12-02",
+   "days_ago": 9,
    "url": "https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Pune-India/Manager---Cloud-Data-Platform-Operations_R158395",
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [
     "title borderline"
    ],
-   "carried_from": "2026-12-10T16:51:58+00:00",
    "fresh": false,
    "first_seen": "2026-10-30",
    "new": false
@@ -2909,13 +2971,12 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-01",
-   "days_ago": 10,
+   "posted": "2026-12-02",
+   "days_ago": 9,
    "url": "https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Pune-India/Principal--Cloud-Data-Platform-Engineer_R158387-1",
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
-   "carried_from": "2026-12-10T16:51:58+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2927,13 +2988,12 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-01",
-   "days_ago": 10,
+   "posted": "2026-12-02",
+   "days_ago": 9,
    "url": "https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Pune-India/Sr-Lead--Azure-Data-Engineering-Support_R164296",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-10T16:51:58+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2945,13 +3005,12 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-11-24",
-   "days_ago": 17,
+   "posted": "2026-11-25",
+   "days_ago": 16,
    "url": "https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Pune-India/Data-Engineer_R162854",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-10T16:51:58+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2969,7 +3028,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-10T16:51:58+00:00",
    "fresh": false,
    "first_seen": "2026-11-07",
    "new": false
@@ -3203,23 +3261,6 @@
   },
   {
    "company": "Siemens Digital Industries Software",
-   "title": "Marketing Data Engineer - (m/f/d)",
-   "location": "Multiple Locations",
-   "location_tags": [],
-   "posted": null,
-   "days_ago": null,
-   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/514655",
-   "source": "avature",
-   "match": "title",
-   "flags": [
-    "multiple locations - check"
-   ],
-   "fresh": false,
-   "first_seen": "2026-11-12",
-   "new": false
-  },
-  {
-   "company": "Siemens Digital Industries Software",
    "title": "Senior Analytics Engineer (m/f/d)",
    "location": "Amadora - Lisboa - Portugal; Bangalore - Karnataka - India; Pune - Maharashtra - India",
    "location_tags": [
@@ -3231,23 +3272,6 @@
    "source": "avature",
    "match": "title",
    "flags": [],
-   "fresh": false,
-   "first_seen": "2026-10-24",
-   "new": false
-  },
-  {
-   "company": "Siemens Digital Industries Software",
-   "title": "Senior Data Engineer",
-   "location": "Multiple Locations",
-   "location_tags": [],
-   "posted": null,
-   "days_ago": null,
-   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/524101",
-   "source": "avature",
-   "match": "title",
-   "flags": [
-    "multiple locations - check"
-   ],
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
