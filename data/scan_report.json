@@ -4,10 +4,8 @@
   "date": "2026-12-11",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 170,
-  "companies_failed": [
-   "Chamberlain Group"
-  ],
+  "companies_scanned_ok": 171,
+  "companies_failed": [],
   "companies_not_scanned": [
    "3Pillar Global",
    "Amdocs",
@@ -169,14 +167,9 @@
   "blind_spots": [],
   "workday_requests": 261,
   "rejected": 523,
-  "retried_at": "2026-12-11T10:52:14+00:00",
+  "retried_at": "2026-12-11T11:51:23+00:00",
   "retried_ok": [
-   "Deutsche Bank",
-   "Ecolab",
-   "General Mills",
-   "Hitachi (Vantara, Payment Services)",
-   "Marsh McLennan",
-   "Pfizer"
+   "Chamberlain Group"
   ]
  },
  "companies": [
@@ -1070,19 +1063,25 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 36,
+   "title_matches": 3,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: no India facet; location filters: locationCountry (1 values), locationRegionStateProvince (9 values), locations (14 values) (cached filter)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": "https://chamberlain.wd1.myworkdayjobs.com/Chamberlain_Group",
-   "rejected_examples": [],
-   "requests": 4,
-   "secs": 39.0,
-   "fail_streak": 1,
+   "filter_id": "bf21a9e8",
+   "rejected_examples": [
+    "location: Lead Analytics Engineer | Oak Brook, IL",
+    "location: Lead Analytics Engineer | Oak Brook, IL",
+    "location: Lead Analytics Engineer | Oak Brook, IL"
+   ],
+   "requests": 11,
+   "secs": 25.7,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-10T12:51:17+00:00",
     "fetched": 0,
