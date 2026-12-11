@@ -4,10 +4,8 @@
   "date": "2026-12-11",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 170,
-  "companies_failed": [
-   "Microsoft"
-  ],
+  "companies_scanned_ok": 171,
+  "companies_failed": [],
   "companies_not_scanned": [
    "3Pillar Global",
    "Amdocs",
@@ -162,7 +160,11 @@
   "scanner_alerts": [],
   "blind_spots": [],
   "workday_requests": 327,
-  "rejected": 578
+  "rejected": 578,
+  "retried_at": "2026-12-11T15:51:24+00:00",
+  "retried_ok": [
+   "Microsoft"
+  ]
  },
  "companies": [
   {
@@ -3272,19 +3274,19 @@
    "platforms": [
     "eightfold"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 134,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "eightfold: RelayUnreachable: relay unreachable: RetryError: HTTPSConnectionPool(host='workday-relay.rahulsanap23.workers.dev', port=443): Max retries exceeded with url: /?u=https%3"
+   "errors": [],
+   "notes": [
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": "https://apply.careers.microsoft.com/careers?location=India",
    "rejected_examples": [],
-   "requests": 1,
-   "secs": 10.4,
-   "fail_streak": 1,
+   "requests": 26,
+   "secs": 18.5,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-11T15:43:53+00:00",
     "fetched": 0,
