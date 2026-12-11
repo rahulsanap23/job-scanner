@@ -4,16 +4,12 @@
   "date": "2026-12-11",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 162,
+  "companies_scanned_ok": 166,
   "companies_failed": [
-   "AIG",
    "AllianceBernstein (Equitable)",
-   "BlackRock",
    "Chamberlain Group",
    "Hitachi (Vantara, Payment Services)",
-   "Marsh McLennan",
    "Northern Trust",
-   "TIAA",
    "VMware (Broadcom)"
   ],
   "companies_not_scanned": [
@@ -86,7 +82,6 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
-   "BlackRock",
    "Northern Trust"
   ],
   "jobs": 189,
@@ -181,7 +176,14 @@
   "scanner_alerts": [],
   "blind_spots": [],
   "workday_requests": 287,
-  "rejected": 558
+  "rejected": 558,
+  "retried_at": "2026-12-11T01:52:10+00:00",
+  "retried_ok": [
+   "AIG",
+   "BlackRock",
+   "Marsh McLennan",
+   "TIAA"
+  ]
  },
  "jobs": [
   {
@@ -542,13 +544,12 @@
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-12-08",
-   "days_ago": 3,
+   "posted": "2026-12-09",
+   "days_ago": 2,
    "url": "https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Mumbai-India/VP---Senior-Data-Engineer--Python-Snowflake-Apache-Airflow-_R264460",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-10T14:51:13+00:00",
    "fresh": false,
    "first_seen": "2026-12-08",
    "new": false
@@ -560,13 +561,29 @@
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-12-02",
-   "days_ago": 9,
+   "posted": "2026-12-03",
+   "days_ago": 8,
    "url": "https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Mumbai-India/Full-Stack-Engineer--Aladdin-Data--Vice-President_R267164",
    "source": "workday",
    "match": "pattern",
    "flags": [],
-   "carried_from": "2026-12-10T14:51:13+00:00",
+   "fresh": false,
+   "first_seen": "2026-12-01",
+   "new": false
+  },
+  {
+   "company": "BlackRock",
+   "title": "Lead Data Engineer, Portfolio Management Group, Associate",
+   "location": "Mumbai, India",
+   "location_tags": [
+    "Mumbai"
+   ],
+   "posted": "2026-11-27",
+   "days_ago": 14,
+   "url": "https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Mumbai-India/Lead-Data-Engineer--Portfolio-Management-Group--Associate_R264725",
+   "source": "workday",
+   "match": "title",
+   "flags": [],
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -584,25 +601,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-10T14:51:13+00:00",
-   "fresh": false,
-   "first_seen": "2026-12-01",
-   "new": false
-  },
-  {
-   "company": "BlackRock",
-   "title": "Lead Data Engineer, Portfolio Management Group, Associate",
-   "location": "Mumbai, India",
-   "location_tags": [
-    "Mumbai"
-   ],
-   "posted": "2026-11-26",
-   "days_ago": 15,
-   "url": "https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Mumbai-India/Lead-Data-Engineer--Portfolio-Management-Group--Associate_R264725",
-   "source": "workday",
-   "match": "title",
-   "flags": [],
-   "carried_from": "2026-12-10T14:51:13+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -620,7 +618,6 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
-   "carried_from": "2026-12-10T14:51:13+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -638,7 +635,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-10T14:51:13+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -656,7 +652,6 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
-   "carried_from": "2026-12-10T14:51:13+00:00",
    "fresh": false,
    "first_seen": "2026-11-20",
    "new": false
@@ -674,7 +669,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-10T14:51:13+00:00",
    "fresh": false,
    "first_seen": "2026-11-12",
    "new": false
