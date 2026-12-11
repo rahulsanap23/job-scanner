@@ -4,10 +4,8 @@
   "date": "2026-12-11",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 168,
+  "companies_scanned_ok": 170,
   "companies_failed": [
-   "Chamberlain Group",
-   "Citi",
    "TIAA"
   ],
   "companies_not_scanned": [
@@ -79,13 +77,11 @@
    "eClinicalWorks",
    "thyssenkrupp Automotive Technology"
   ],
-  "companies_carried": [
-   "Citi"
-  ],
-  "jobs": 189,
+  "companies_carried": [],
+  "jobs": 188,
   "companies_with_jobs": 62,
   "uncertain": 18,
-  "fresh": 1,
+  "fresh": 0,
   "linkedin": "74 of 74 companies checked in the last 24 h (this scan: searched 2 companies)",
   "companies_checked_on_linkedin": [
    "3Pillar Global",
@@ -164,12 +160,8 @@
    "thyssenkrupp Automotive Technology"
   ],
   "linkedin_crosscheck": "67 of 164 scanned companies cross-checked on LinkedIn in the last 4 days; 13 roles the careers sites missed",
-  "missed_by_site": 15,
+  "missed_by_site": 14,
   "scanner_alerts": [
-   {
-    "company": "Chamberlain Group",
-    "why": "site failed 2 scans in a row; no roles kept"
-   },
    {
     "company": "Michelin",
     "why": "read 3 postings, usually about 8"
@@ -177,7 +169,12 @@
   ],
   "blind_spots": [],
   "workday_requests": 308,
-  "rejected": 551
+  "rejected": 551,
+  "retried_at": "2026-12-11T03:51:31+00:00",
+  "retried_ok": [
+   "Chamberlain Group",
+   "Citi"
+  ]
  },
  "companies": [
   {
@@ -1069,28 +1066,31 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 36,
+   "title_matches": 3,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: no India facet; location filters: locationCountry (1 values), locationRegionStateProvince (9 values), locations (14 values) (cached filter)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": "https://chamberlain.wd1.myworkdayjobs.com/Chamberlain_Group",
-   "rejected_examples": [],
-   "requests": 2,
-   "secs": 16.9,
-   "fail_streak": 2,
+   "filter_id": "bf21a9e8",
+   "rejected_examples": [
+    "location: Lead Analytics Engineer | Oak Brook, IL",
+    "location: Lead Analytics Engineer | Oak Brook, IL",
+    "location: Lead Analytics Engineer | Oak Brook, IL"
+   ],
+   "requests": 13,
+   "secs": 67.8,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-10T12:51:17+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
-   },
-   "alerts": [
-    "site failed 2 scans in a row; no roles kept"
-   ]
+   }
   },
   {
    "company": "Chargebee",
@@ -1184,25 +1184,30 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 427,
+   "title_matches": 43,
    "matched": 34,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 32 roles from the scan at 2026-12-11T00:38:11+00:00"
+    "workday: locations in [BANDRA KURLA COMPLEX PLOTS C21 & C36, BLOCK G MUMBAI, Mumbai Maharashtra India, Pune Maharashtra India] (cached filter)",
+    "answered on a later retry"
    ],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 16,
-   "secs": 163.1,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-11T00:38:11+00:00",
-    "roles": 32
-   },
+   "filter_id": "3814fc97",
+   "rejected_examples": [
+    "older than 365 days: Officer - Data Engineer (Big Data, Python, PySpark) | 2025-10-07",
+    "older than 365 days: Data Engineer - C11 | 2025-03-04",
+    "older than 365 days: Data Engineer - C10 | 2025-03-04",
+    "older than 365 days: Senior Big Data Developer | 2024-06-18",
+    "older than 365 days: Lead Data Engineer - Assistant Vice President | 2025-09-25",
+    "older than 365 days: Data Architect (Hadoop, Spark) -VP-C13 - PUNE | 2025-07-14",
+    "older than 365 days: Application Developer - Java Spark Big Data - Assistant Vice President - C12 - Pune | 2025-04-16",
+    "older than 365 days: Application Developer - Java Spark Big Data - Assistant Vice President - C12 - Pune | 2025-04-16"
+   ],
+   "requests": 44,
+   "secs": 148.6,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-11T03:01:38+00:00",
     "fetched": 10,
