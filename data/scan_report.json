@@ -4,15 +4,9 @@
   "date": "2026-12-11",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 164,
+  "companies_scanned_ok": 170,
   "companies_failed": [
-   "Chamberlain Group",
-   "Deutsche Bank",
-   "Ecolab",
-   "General Mills",
-   "Hitachi (Vantara, Payment Services)",
-   "Marsh McLennan",
-   "Pfizer"
+   "Chamberlain Group"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -83,13 +77,10 @@
    "eClinicalWorks",
    "thyssenkrupp Automotive Technology"
   ],
-  "companies_carried": [
-   "Deutsche Bank",
-   "General Mills"
-  ],
-  "jobs": 196,
+  "companies_carried": [],
+  "jobs": 195,
   "companies_with_jobs": 66,
-  "uncertain": 22,
+  "uncertain": 21,
   "fresh": 5,
   "linkedin": "77 of 78 companies checked in the last 24 h; not checked in 24 h: Dassault Systèmes (this scan: stopped after 2 of 3 companies: LinkedIn answered 429)",
   "companies_checked_on_linkedin": [
@@ -173,11 +164,20 @@
    "thyssenkrupp Automotive Technology"
   ],
   "linkedin_crosscheck": "66 of 160 scanned companies cross-checked on LinkedIn in the last 4 days; 12 roles the careers sites missed",
-  "missed_by_site": 12,
+  "missed_by_site": 13,
   "scanner_alerts": [],
   "blind_spots": [],
   "workday_requests": 261,
-  "rejected": 523
+  "rejected": 523,
+  "retried_at": "2026-12-11T10:52:14+00:00",
+  "retried_ok": [
+   "Deutsche Bank",
+   "Ecolab",
+   "General Mills",
+   "Hitachi (Vantara, Payment Services)",
+   "Marsh McLennan",
+   "Pfizer"
+  ]
  },
  "companies": [
   {
@@ -1591,25 +1591,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 196,
+   "title_matches": 2,
    "matched": 2,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 2 roles from the scan at 2026-12-11T03:01:52+00:00"
+    "workday: Location in [Pune - Business Bay, Mumbai, Nirlon Knowledge Park, Pune - Margarpatta, (do not use) Mumbai Nirlon Know. Pk B4-B5, (do not use) Mumbai Nirlon Know. Pk B7, (do not use) Mumbai Nirlon Knowledge Pk B1…] (cached filter); read all 196 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "9648c598",
    "rejected_examples": [],
-   "requests": 6,
-   "secs": 42.8,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-11T03:01:52+00:00",
-    "roles": 2
-   },
+   "requests": 10,
+   "secs": 31.2,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-11T09:36:05+00:00",
     "fetched": 6,
@@ -1827,19 +1823,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 101,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [IND - Maharashtra - Mumbai, IND - Maharashtra - Pune] (cached filter); read all 101 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "ee4dfaca",
    "rejected_examples": [],
-   "requests": 5,
-   "secs": 41.4,
-   "fail_streak": 1,
+   "requests": 6,
+   "secs": 9.9,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-10T15:51:05+00:00",
     "fetched": 0,
@@ -2286,25 +2284,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
-   "matched": 13,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "status": "ok",
+   "fetched": 157,
+   "title_matches": 12,
+   "matched": 12,
+   "errors": [],
    "notes": [
-    "site failed today; showing 13 roles from the scan at 2026-12-11T03:01:52+00:00"
+    "workday: locations in [India GBS - Mumbai Ventura Office, India GIC Pune, Mumbai, MH, Mumbai GMI Services, Mumbai R&D Lab, Mumbai Spectra Office…] (cached filter); read all 157 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "95a6d271",
    "rejected_examples": [],
-   "requests": 4,
-   "secs": 38.8,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-11T03:01:52+00:00",
-    "roles": 13
-   },
+   "requests": 27,
+   "secs": 173.5,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-10T15:51:42+00:00",
     "fetched": 6,
@@ -2472,19 +2466,29 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 802,
+   "title_matches": 7,
    "matched": 1,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India; 799 India postings, no Pune/Mumbai filter found among: locationCountry (59 values) (cached filter)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 4,
-   "secs": 38.6,
-   "fail_streak": 1,
+   "filter_id": "cf17677d",
+   "rejected_examples": [
+    "location: Data Engineer-65175 | Hyderabad, Telangana, India",
+    "location: Celonis Data Engineer | Bengaluru, Karnataka, India; Krakow, Lesser Poland, Poland",
+    "location: Data Architecture Engineering Senior Professional | Hyderabad, Telangana, India",
+    "location: Enterprise Solutions Engineer (Data & Infrastructure) | Hyderabad, Telangana, India; Kolkata, West Bengal, India",
+    "location: Legal & Integrity Operations Developer & Data Analyst | Bengaluru, Karnataka, India",
+    "location: Azure Databricks & AI Solutions Specialist | Chennai, Tamil Nadu, India",
+    "location: Service Manager - Databricks platform, AICC | Bengaluru, Karnataka, India"
+   ],
+   "requests": 51,
+   "secs": 199.6,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-11T02:52:01+00:00",
     "fetched": 1,
@@ -3078,19 +3082,24 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 96,
+   "title_matches": 2,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: Location_Country=India (cached filter); read all 96 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 3,
-   "secs": 22.3,
-   "fail_streak": 1,
+   "filter_id": "5dacb87c",
+   "rejected_examples": [
+    "location: Oliver Wyman - Lead Data Engineer - Data and Analytics (DNA) - Gurugram, India | Gurugram - Horizon",
+    "location: Oliver Wyman - Data Engineer / Senior Data Engineer - Data and Analytics (DNA) - Gurugram, India | Gurugram - Horizon"
+   ],
+   "requests": 5,
+   "secs": 8.6,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-10T17:50:58+00:00",
     "fetched": 0,
@@ -3751,19 +3760,25 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 27,
+   "title_matches": 3,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: Location_Country=India (cached filter); read all 27 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
+   "filter_id": "5dacb87c",
+   "rejected_examples": [
+    "location: Sr. Associate – Data and AI Engineering | India - Chennai",
+    "location: Sr. Associate – Data and Analytics Engineer | India - Chennai",
+    "location: Manager – Data Analytics and AI Engineer | India - Chennai"
+   ],
    "requests": 2,
-   "secs": 20.1,
-   "fail_streak": 1,
+   "secs": 3.5,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-10T17:51:24+00:00",
     "fetched": 0,

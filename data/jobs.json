@@ -4,15 +4,9 @@
   "date": "2026-12-11",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 164,
+  "companies_scanned_ok": 170,
   "companies_failed": [
-   "Chamberlain Group",
-   "Deutsche Bank",
-   "Ecolab",
-   "General Mills",
-   "Hitachi (Vantara, Payment Services)",
-   "Marsh McLennan",
-   "Pfizer"
+   "Chamberlain Group"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -83,13 +77,10 @@
    "eClinicalWorks",
    "thyssenkrupp Automotive Technology"
   ],
-  "companies_carried": [
-   "Deutsche Bank",
-   "General Mills"
-  ],
-  "jobs": 196,
+  "companies_carried": [],
+  "jobs": 195,
   "companies_with_jobs": 66,
-  "uncertain": 22,
+  "uncertain": 21,
   "fresh": 5,
   "linkedin": "77 of 78 companies checked in the last 24 h; not checked in 24 h: Dassault Systèmes (this scan: stopped after 2 of 3 companies: LinkedIn answered 429)",
   "companies_checked_on_linkedin": [
@@ -173,11 +164,20 @@
    "thyssenkrupp Automotive Technology"
   ],
   "linkedin_crosscheck": "66 of 160 scanned companies cross-checked on LinkedIn in the last 4 days; 12 roles the careers sites missed",
-  "missed_by_site": 12,
+  "missed_by_site": 13,
   "scanner_alerts": [],
   "blind_spots": [],
   "workday_requests": 261,
-  "rejected": 523
+  "rejected": 523,
+  "retried_at": "2026-12-11T10:52:14+00:00",
+  "retried_ok": [
+   "Deutsche Bank",
+   "Ecolab",
+   "General Mills",
+   "Hitachi (Vantara, Payment Services)",
+   "Marsh McLennan",
+   "Pfizer"
+  ]
  },
  "jobs": [
   {
@@ -1481,7 +1481,6 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
-   "carried_from": "2026-12-11T03:01:52+00:00",
    "fresh": false,
    "first_seen": "2026-10-30",
    "new": false
@@ -1499,7 +1498,6 @@
    "source": "workday",
    "match": "keyword:hadoop",
    "flags": [],
-   "carried_from": "2026-12-11T03:01:52+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -1941,13 +1939,12 @@
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-12-09",
-   "days_ago": 2,
+   "posted": "2026-12-08",
+   "days_ago": 3,
    "url": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Powai-Mumbai-MH/Data-Engineer-II_10128894",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-11T03:01:52+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1959,13 +1956,12 @@
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-12-09",
-   "days_ago": 2,
+   "posted": "2026-12-08",
+   "days_ago": 3,
    "url": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Powai-Mumbai-MH/Lead-Data-Engineer_10128222",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-11T03:01:52+00:00",
    "fresh": false,
    "first_seen": "2026-11-06",
    "new": false
@@ -1977,35 +1973,51 @@
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-11-20",
-   "days_ago": 21,
+   "posted": "2026-10-13",
+   "days_ago": 59,
    "url": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Powai-Mumbai-MH/CPW-Data-Engineer-II_10126069",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "date_source": "LinkedIn",
-   "carried_from": "2026-12-11T03:01:52+00:00",
+   "date_source": "posting page",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
   },
   {
    "company": "General Mills",
-   "title": "Senior Data Engineer (10–12 Years' Experience Required)",
+   "title": "Infrastructure Engineer II – Data Platforms",
    "location": "Powai, Mumbai, MH",
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-11-20",
-   "days_ago": 21,
-   "url": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Powai-Mumbai-MH/Senior-Data-Engineer--10-12-Years--Experience-Required-_10128292",
+   "posted": "2026-09-29",
+   "days_ago": 73,
+   "url": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Powai-Mumbai-MH/Infrastructure-Engineer-II---Data-Platforms--SQL-DBA-_10129207",
    "source": "workday",
-   "match": "title",
+   "match": "pattern",
    "flags": [],
-   "date_source": "LinkedIn",
-   "carried_from": "2026-12-11T03:01:52+00:00",
+   "date_source": "posting page",
    "fresh": false,
-   "first_seen": "2026-12-01",
+   "first_seen": "2026-12-03",
+   "new": false
+  },
+  {
+   "company": "General Mills",
+   "title": "Sr. Infrastructure Engineer – Data Platforms",
+   "location": "Powai, Mumbai, MH",
+   "location_tags": [
+    "Mumbai"
+   ],
+   "posted": "2026-09-21",
+   "days_ago": 81,
+   "url": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Powai-Mumbai-MH/Sr-Infrastructure-Engineer---Data-Platforms--SQL-DBA-_10129203",
+   "source": "workday",
+   "match": "pattern",
+   "flags": [],
+   "date_source": "posting page",
+   "fresh": false,
+   "first_seen": "2026-11-13",
    "new": false
   },
   {
@@ -2022,7 +2034,6 @@
    "match": "title",
    "flags": [],
    "date_source": "posting page",
-   "carried_from": "2026-12-11T03:01:52+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2034,37 +2045,15 @@
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-08-05",
-   "days_ago": 128,
+   "posted": null,
+   "days_ago": null,
    "url": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Powai-Mumbai-MH/Data-Engineer-I_10128893",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "date_source": "posting page",
-   "carried_from": "2026-12-11T03:01:52+00:00",
+   "date_note": "site only says Posted 30+ Days Ago",
    "fresh": false,
    "first_seen": "2026-12-01",
-   "new": false
-  },
-  {
-   "company": "General Mills",
-   "title": "Consultant - OT Data Operations Engineering",
-   "location": "Mumbai Spectra Office",
-   "location_tags": [
-    "Mumbai"
-   ],
-   "posted": null,
-   "days_ago": null,
-   "url": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Mumbai-Spectra-Office/Consultant---OT-Data-Operations-Engineering_10130625",
-   "source": "workday",
-   "match": "pattern",
-   "flags": [
-    "title borderline"
-   ],
-   "date_note": "site only says Posted 30+ Days Ago",
-   "carried_from": "2026-12-11T03:01:52+00:00",
-   "fresh": false,
-   "first_seen": "2026-10-24",
    "new": false
   },
   {
@@ -2083,7 +2072,6 @@
     "title borderline"
    ],
    "date_note": "site only says Posted 30+ Days Ago",
-   "carried_from": "2026-12-11T03:01:52+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2102,28 +2090,8 @@
    "match": "pattern",
    "flags": [],
    "date_note": "site only says Posted 30+ Days Ago",
-   "carried_from": "2026-12-11T03:01:52+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
-   "new": false
-  },
-  {
-   "company": "General Mills",
-   "title": "Infrastructure Engineer II – Data Platforms",
-   "location": "Powai, Mumbai, MH",
-   "location_tags": [
-    "Mumbai"
-   ],
-   "posted": null,
-   "days_ago": null,
-   "url": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Powai-Mumbai-MH/Infrastructure-Engineer-II---Data-Platforms--SQL-DBA-_10129207",
-   "source": "workday",
-   "match": "pattern",
-   "flags": [],
-   "date_note": "site only says Posted 30+ Days Ago",
-   "carried_from": "2026-12-11T03:01:52+00:00",
-   "fresh": false,
-   "first_seen": "2026-12-03",
    "new": false
   },
   {
@@ -2140,7 +2108,24 @@
    "match": "title",
    "flags": [],
    "date_note": "site only says Posted 30+ Days Ago",
-   "carried_from": "2026-12-11T03:01:52+00:00",
+   "fresh": false,
+   "first_seen": "2026-12-01",
+   "new": false
+  },
+  {
+   "company": "General Mills",
+   "title": "Senior Data Engineer (10–12 Years' Experience Required)",
+   "location": "Powai, Mumbai, MH",
+   "location_tags": [
+    "Mumbai"
+   ],
+   "posted": null,
+   "days_ago": null,
+   "url": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Powai-Mumbai-MH/Senior-Data-Engineer--10-12-Years--Experience-Required-_10128292",
+   "source": "workday",
+   "match": "title",
+   "flags": [],
+   "date_note": "site only says Posted 30+ Days Ago",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2159,28 +2144,8 @@
    "match": "pattern",
    "flags": [],
    "date_note": "site only says Posted 30+ Days Ago",
-   "carried_from": "2026-12-11T03:01:52+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
-   "new": false
-  },
-  {
-   "company": "General Mills",
-   "title": "Sr. Infrastructure Engineer – Data Platforms",
-   "location": "Powai, Mumbai, MH",
-   "location_tags": [
-    "Mumbai"
-   ],
-   "posted": null,
-   "days_ago": null,
-   "url": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Powai-Mumbai-MH/Sr-Infrastructure-Engineer---Data-Platforms--SQL-DBA-_10129203",
-   "source": "workday",
-   "match": "pattern",
-   "flags": [],
-   "date_note": "site only says Posted 30+ Days Ago",
-   "carried_from": "2026-12-11T03:01:52+00:00",
-   "fresh": false,
-   "first_seen": "2026-11-13",
    "new": false
   },
   {
@@ -2249,6 +2214,7 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
+   "crosscheck": true,
    "fresh": false,
    "first_seen": "2026-11-14",
    "new": false
