@@ -1,11 +1,19 @@
 {
  "meta": {
-  "generated_at": "2026-12-11T03:01:52+00:00",
+  "generated_at": "2026-12-11T09:36:26+00:00",
   "date": "2026-12-11",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 171,
-  "companies_failed": [],
+  "companies_scanned_ok": 164,
+  "companies_failed": [
+   "Chamberlain Group",
+   "Deutsche Bank",
+   "Ecolab",
+   "General Mills",
+   "Hitachi (Vantara, Payment Services)",
+   "Marsh McLennan",
+   "Pfizer"
+  ],
   "companies_not_scanned": [
    "3Pillar Global",
    "Amdocs",
@@ -75,12 +83,15 @@
    "eClinicalWorks",
    "thyssenkrupp Automotive Technology"
   ],
-  "companies_carried": [],
-  "jobs": 188,
-  "companies_with_jobs": 62,
-  "uncertain": 18,
-  "fresh": 0,
-  "linkedin": "74 of 74 companies checked in the last 24 h (this scan: searched 2 companies)",
+  "companies_carried": [
+   "Deutsche Bank",
+   "General Mills"
+  ],
+  "jobs": 196,
+  "companies_with_jobs": 66,
+  "uncertain": 22,
+  "fresh": 5,
+  "linkedin": "77 of 78 companies checked in the last 24 h; not checked in 24 h: Dassault Systèmes (this scan: stopped after 2 of 3 companies: LinkedIn answered 429)",
   "companies_checked_on_linkedin": [
    "3Pillar Global",
    "Amdocs",
@@ -97,20 +108,23 @@
    "Chamberlain Group",
    "Cimpress",
    "Circle",
-   "Citi",
    "Claroda",
    "Confluent",
    "CrelioHealth",
    "Dassault Systèmes",
+   "Deutsche Bank",
    "Dream Sports",
    "ESTECO",
+   "Ecolab",
    "Eruditus",
    "FORVIA",
    "FedEx",
    "Federal Bank",
    "FirstCry",
    "Generac",
+   "General Mills",
    "HDFC Bank",
+   "Hitachi (Vantara, Payment Services)",
    "IBM",
    "ICICI Bank",
    "IDFC FIRST Bank",
@@ -122,12 +136,14 @@
    "JioHotstar",
    "Kotak Mahindra Bank",
    "Lentra",
+   "Marsh McLennan",
    "Media.net",
    "Mitsubishi Electric India",
    "Mizuho",
    "NPCI",
    "Netcore Cloud",
    "Nykaa",
+   "Pfizer",
    "PhonePe",
    "Postman",
    "ProMobi Technologies",
@@ -140,7 +156,6 @@
    "Softlink Global",
    "Sonny's Enterprises",
    "Synopsys",
-   "TIAA",
    "TeamViewer",
    "Tesla",
    "Tietoevry",
@@ -157,21 +172,12 @@
    "eClinicalWorks",
    "thyssenkrupp Automotive Technology"
   ],
-  "linkedin_crosscheck": "67 of 164 scanned companies cross-checked on LinkedIn in the last 4 days; 13 roles the careers sites missed",
-  "missed_by_site": 14,
-  "scanner_alerts": [
-   {
-    "company": "Michelin",
-    "why": "read 3 postings, usually about 8"
-   }
-  ],
+  "linkedin_crosscheck": "66 of 160 scanned companies cross-checked on LinkedIn in the last 4 days; 12 roles the careers sites missed",
+  "missed_by_site": 12,
+  "scanner_alerts": [],
   "blind_spots": [],
-  "workday_requests": 308,
-  "rejected": 551,
-  "retried_at": "2026-12-11T04:52:16+00:00",
-  "retried_ok": [
-   "TIAA"
-  ]
+  "workday_requests": 261,
+  "rejected": 523
  },
  "jobs": [
   {
@@ -267,20 +273,20 @@
   },
   {
    "company": "Atlassian",
-   "title": "Senior Data Platform Engineer",
+   "title": "Senior Software Engineer, Data Platform",
    "location": "Bengaluru - India -   Bengaluru,  560071 India; Remote - Remote",
    "location_tags": [
     "Remote"
    ],
-   "posted": "2026-12-10",
-   "days_ago": 1,
-   "url": "https://careers-apac-atlassian.icims.com/jobs/27230/senior-data-platform-engineer/job",
+   "posted": "2026-12-11",
+   "days_ago": 0,
+   "url": "https://careers-apac-atlassian.icims.com/jobs/27230/senior-software-engineer%2c-data-platform/job",
    "source": "atlassian",
-   "match": "keyword:data platform",
+   "match": "title",
    "flags": [],
-   "fresh": false,
-   "first_seen": "2026-10-30",
-   "new": false
+   "fresh": true,
+   "first_seen": "2026-12-11",
+   "new": true
   },
   {
    "company": "Atlassian",
@@ -387,14 +393,31 @@
    "new": false
   },
   {
+   "company": "Baker Hughes",
+   "title": "Databricks Data Engineering Lead",
+   "location": "IN-KA-BANGALORE-NEON BUILDING WEST TOWER; IN-TG-HYDERABAD-SKYVIEW BUILDING; IN-MH-MUMBAI-HIRANANDANI BUSINESS PARK POWAI",
+   "location_tags": [
+    "Mumbai"
+   ],
+   "posted": "2026-12-11",
+   "days_ago": 0,
+   "url": "https://bakerhughes.wd5.myworkdayjobs.com/en-US/BakerHughes/job/IN-KA-BANGALORE-NEON-BUILDING-WEST-TOWER/Databricks-Data-Engineering-Lead_R170564",
+   "source": "workday",
+   "match": "title",
+   "flags": [],
+   "fresh": false,
+   "first_seen": "2026-10-24",
+   "new": false
+  },
+  {
    "company": "Barclays",
    "title": "Data Developer",
    "location": "Pune, Gera Commerzone SEZ",
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-11",
-   "days_ago": 0,
+   "posted": "2026-12-10",
+   "days_ago": 1,
    "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Data-Developer_JR-0000111744-1",
    "source": "workday",
    "match": "pattern",
@@ -405,30 +428,13 @@
   },
   {
    "company": "Barclays",
-   "title": "Data Engineer",
-   "location": "Pune, Gera Commerzone SEZ",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": "2026-12-11",
-   "days_ago": 0,
-   "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Data-Engineer_JR-0000124687",
-   "source": "workday",
-   "match": "title",
-   "flags": [],
-   "fresh": false,
-   "first_seen": "2026-12-03",
-   "new": false
-  },
-  {
-   "company": "Barclays",
    "title": "Data/ETL Designer",
    "location": "Pune, Gera Commerzone SEZ",
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-11",
-   "days_ago": 0,
+   "posted": "2026-12-10",
+   "days_ago": 1,
    "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Data-ETL-Designer_JR-0000111720-1",
    "source": "workday",
    "match": "keyword:etl",
@@ -444,8 +450,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-09",
-   "days_ago": 2,
+   "posted": "2026-12-08",
+   "days_ago": 3,
    "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Data-Engineer_JR-0000123045",
    "source": "workday",
    "match": "title",
@@ -461,8 +467,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-04",
-   "days_ago": 7,
+   "posted": "2026-12-03",
+   "days_ago": 8,
    "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Data-Platform---Engineering-Lead_JR-0000123093",
    "source": "workday",
    "match": "keyword:data platform",
@@ -478,8 +484,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-11-26",
-   "days_ago": 15,
+   "posted": "2026-11-25",
+   "days_ago": 16,
    "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Senior-Abinitio---Big-data-Dev_JR-0000120205",
    "source": "workday",
    "match": "title",
@@ -532,8 +538,8 @@
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-12-09",
-   "days_ago": 2,
+   "posted": "2026-12-08",
+   "days_ago": 3,
    "url": "https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Mumbai-India/VP---Senior-Data-Engineer--Python-Snowflake-Apache-Airflow-_R264460",
    "source": "workday",
    "match": "title",
@@ -549,28 +555,11 @@
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-12-03",
-   "days_ago": 8,
+   "posted": "2026-12-02",
+   "days_ago": 9,
    "url": "https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Mumbai-India/Full-Stack-Engineer--Aladdin-Data--Vice-President_R267164",
    "source": "workday",
    "match": "pattern",
-   "flags": [],
-   "fresh": false,
-   "first_seen": "2026-12-01",
-   "new": false
-  },
-  {
-   "company": "BlackRock",
-   "title": "Lead Data Engineer, Portfolio Management Group, Associate",
-   "location": "Mumbai, India",
-   "location_tags": [
-    "Mumbai"
-   ],
-   "posted": "2026-11-27",
-   "days_ago": 14,
-   "url": "https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Mumbai-India/Lead-Data-Engineer--Portfolio-Management-Group--Associate_R264725",
-   "source": "workday",
-   "match": "title",
    "flags": [],
    "fresh": false,
    "first_seen": "2026-12-01",
@@ -586,6 +575,23 @@
    "posted": "2026-11-26",
    "days_ago": 15,
    "url": "https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Mumbai-India/Data-Engineer--Vice-President_R267165",
+   "source": "workday",
+   "match": "title",
+   "flags": [],
+   "fresh": false,
+   "first_seen": "2026-12-01",
+   "new": false
+  },
+  {
+   "company": "BlackRock",
+   "title": "Lead Data Engineer, Portfolio Management Group, Associate",
+   "location": "Mumbai, India",
+   "location_tags": [
+    "Mumbai"
+   ],
+   "posted": "2026-11-26",
+   "days_ago": 15,
+   "url": "https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Mumbai-India/Lead-Data-Engineer--Portfolio-Management-Group--Associate_R264725",
    "source": "workday",
    "match": "title",
    "flags": [],
@@ -681,13 +687,81 @@
   },
   {
    "company": "Citi",
-   "title": "Java Spark and SQL Developer",
+   "title": "Big Data Developer",
    "location": "Pune Maharashtra India",
    "location_tags": [
     "Pune"
    ],
    "posted": "2026-12-11",
    "days_ago": 0,
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Big-Data-Developer_261010846",
+   "source": "workday",
+   "match": "title",
+   "flags": [],
+   "fresh": true,
+   "first_seen": "2026-12-11",
+   "new": true
+  },
+  {
+   "company": "Citi",
+   "title": "Big Data Engineer",
+   "location": "Pune Maharashtra India",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-12-11",
+   "days_ago": 0,
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Big-Data-Engineer_261010206",
+   "source": "workday",
+   "match": "title",
+   "flags": [],
+   "fresh": false,
+   "first_seen": "2026-12-09",
+   "new": false
+  },
+  {
+   "company": "Citi",
+   "title": "Data Engineer_Hadoop, Scala, Java, Spark, Hive",
+   "location": "Pune Maharashtra India",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-12-11",
+   "days_ago": 0,
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Data-Engineer-Hadoop--Scala--Java--Spark--Hive_261002598",
+   "source": "workday",
+   "match": "title",
+   "flags": [],
+   "fresh": false,
+   "first_seen": "2026-11-26",
+   "new": false
+  },
+  {
+   "company": "Citi",
+   "title": "Data Engineering Technical Lead - Vice President",
+   "location": "Pune Maharashtra India",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-12-11",
+   "days_ago": 0,
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Data-Engineering-Technical-Lead---Vice-President_261011226",
+   "source": "workday",
+   "match": "title",
+   "flags": [],
+   "fresh": true,
+   "first_seen": "2026-12-11",
+   "new": true
+  },
+  {
+   "company": "Citi",
+   "title": "Java Spark and SQL Developer",
+   "location": "Pune Maharashtra India",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-12-10",
+   "days_ago": 1,
    "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Java-Spark-and-SQL-Developer_261010108",
    "source": "workday",
    "match": "keyword:spark",
@@ -703,62 +777,11 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-10",
-   "days_ago": 1,
+   "posted": "2026-12-09",
+   "days_ago": 2,
    "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Senior-Python-Data-Engineer_261014538",
    "source": "workday",
    "match": "title",
-   "flags": [],
-   "fresh": false,
-   "first_seen": "2026-12-09",
-   "new": false
-  },
-  {
-   "company": "Citi",
-   "title": "Data Engineer",
-   "location": "Pune Maharashtra India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": "2026-12-09",
-   "days_ago": 2,
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Data-Engineer_261008286",
-   "source": "workday",
-   "match": "title",
-   "flags": [],
-   "fresh": false,
-   "first_seen": "2026-12-09",
-   "new": false
-  },
-  {
-   "company": "Citi",
-   "title": "Big Data Engineering AVP",
-   "location": "Pune Maharashtra India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": "2026-12-08",
-   "days_ago": 3,
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Big-Data-Engineering-AVP_261004212",
-   "source": "workday",
-   "match": "title",
-   "flags": [],
-   "fresh": false,
-   "first_seen": "2026-11-03",
-   "new": false
-  },
-  {
-   "company": "Citi",
-   "title": "C12-AVP -AbInitio ETL Tech Lead",
-   "location": "Pune Maharashtra India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": "2026-12-08",
-   "days_ago": 3,
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/C12-AVP--AbInitio-ETL-Tech-Lead_261009026",
-   "source": "workday",
-   "match": "keyword:etl",
    "flags": [],
    "fresh": false,
    "first_seen": "2026-12-09",
@@ -783,13 +806,64 @@
   },
   {
    "company": "Citi",
-   "title": "Senior Data Engineer",
+   "title": "Data Engineer",
    "location": "Pune Maharashtra India",
    "location_tags": [
     "Pune"
    ],
    "posted": "2026-12-08",
    "days_ago": 3,
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Data-Engineer_261008286",
+   "source": "workday",
+   "match": "title",
+   "flags": [],
+   "fresh": false,
+   "first_seen": "2026-12-09",
+   "new": false
+  },
+  {
+   "company": "Citi",
+   "title": "Big Data Engineering AVP",
+   "location": "Pune Maharashtra India",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-12-07",
+   "days_ago": 4,
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Big-Data-Engineering-AVP_261004212",
+   "source": "workday",
+   "match": "title",
+   "flags": [],
+   "fresh": false,
+   "first_seen": "2026-11-03",
+   "new": false
+  },
+  {
+   "company": "Citi",
+   "title": "C12-AVP -AbInitio ETL Tech Lead",
+   "location": "Pune Maharashtra India",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-12-07",
+   "days_ago": 4,
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/C12-AVP--AbInitio-ETL-Tech-Lead_261009026",
+   "source": "workday",
+   "match": "keyword:etl",
+   "flags": [],
+   "fresh": false,
+   "first_seen": "2026-12-09",
+   "new": false
+  },
+  {
+   "company": "Citi",
+   "title": "Senior Data Engineer",
+   "location": "Pune Maharashtra India",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-12-07",
+   "days_ago": 4,
    "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Senior-Data-Engineer_26999994",
    "source": "workday",
    "match": "title",
@@ -805,8 +879,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-05",
-   "days_ago": 6,
+   "posted": "2026-12-04",
+   "days_ago": 7,
    "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Senior-Ab-Initio-ETL-Developer---Assistant-Vice-President_261012588",
    "source": "workday",
    "match": "keyword:etl",
@@ -822,8 +896,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-05",
-   "days_ago": 6,
+   "posted": "2026-12-04",
+   "days_ago": 7,
    "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Senior-Full-Stack-Engineer--AI--Data---Analytics----Assistant-Vice-President_261012574",
    "source": "workday",
    "match": "pattern",
@@ -839,8 +913,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-04",
-   "days_ago": 7,
+   "posted": "2026-12-03",
+   "days_ago": 8,
    "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Senior-Java-Spark-Developer---Assistant-Vice-President_261002413",
    "source": "workday",
    "match": "keyword:spark",
@@ -856,8 +930,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-01",
-   "days_ago": 10,
+   "posted": "2026-11-30",
+   "days_ago": 11,
    "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Application-Developer--Pyspark--Talend--Assistant-Vice-President_261009182",
    "source": "workday",
    "match": "keyword:pyspark",
@@ -873,8 +947,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-11-27",
-   "days_ago": 14,
+   "posted": "2026-11-26",
+   "days_ago": 15,
    "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Java-and-Data-Engineering-Technology-Lead---Vice-President_26988320",
    "source": "workday",
    "match": "title",
@@ -890,8 +964,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-11-26",
-   "days_ago": 15,
+   "posted": "2026-11-25",
+   "days_ago": 16,
    "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Senior-Data-Engineer---Vice-President_261008814",
    "source": "workday",
    "match": "title",
@@ -907,8 +981,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-11-25",
-   "days_ago": 16,
+   "posted": "2026-11-24",
+   "days_ago": 17,
    "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Senior-Data-Engineer---Vice-President_261007213",
    "source": "workday",
    "match": "title",
@@ -919,31 +993,13 @@
   },
   {
    "company": "Citi",
-   "title": "Data Engineer_Hadoop, Scala, Java, Spark, Hive",
-   "location": "Pune Division, Maharashtra, India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": "2026-11-24",
-   "days_ago": 17,
-   "url": "https://in.linkedin.com/jobs/view/data-engineer-hadoop-scala-java-spark-hive-at-citi-4494397568",
-   "source": "linkedin",
-   "match": "title",
-   "flags": [],
-   "crosscheck": true,
-   "fresh": false,
-   "first_seen": "2026-12-11",
-   "new": true
-  },
-  {
-   "company": "Citi",
    "title": "Gen AI and Data Engineer - Assistant Vice President",
    "location": "Pune Maharashtra India",
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-11-24",
-   "days_ago": 17,
+   "posted": "2026-11-23",
+   "days_ago": 18,
    "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Gen-AI-and-Data-Engineer---Assistant-Vice-President_261009329",
    "source": "workday",
    "match": "title",
@@ -959,8 +1015,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-11-21",
-   "days_ago": 20,
+   "posted": "2026-11-20",
+   "days_ago": 21,
    "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Apps-Dev-Intmd-Programmer-Analyst---C11---PUNE_261006940",
    "source": "workday",
    "match": "title",
@@ -988,40 +1044,6 @@
   },
   {
    "company": "Citi",
-   "title": "Senior Data Platform Engineer - Vice President",
-   "location": "Pune Maharashtra India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": "2026-11-18",
-   "days_ago": 23,
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Senior-Data-Platform-Engineer---Vice-President_26984967",
-   "source": "workday",
-   "match": "keyword:data platform",
-   "flags": [],
-   "fresh": false,
-   "first_seen": "2026-10-24",
-   "new": false
-  },
-  {
-   "company": "Citi",
-   "title": "Technical Delivery Lead (Java / Big Data and AI)",
-   "location": "Pune Maharashtra India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": "2026-11-18",
-   "days_ago": 23,
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Technical-Delivery-Lead--Java---Big-Data-and-AI-_261002702",
-   "source": "workday",
-   "match": "title",
-   "flags": [],
-   "fresh": false,
-   "first_seen": "2026-11-26",
-   "new": false
-  },
-  {
-   "company": "Citi",
    "title": "Data Engineer Python Developer",
    "location": "Pune Maharashtra India; 1/124, SHIVAJI GARDENS, MOONLI",
    "location_tags": [
@@ -1039,13 +1061,47 @@
   },
   {
    "company": "Citi",
+   "title": "Senior Data Platform Engineer - Vice President",
+   "location": "Pune Maharashtra India",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-11-17",
+   "days_ago": 24,
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Senior-Data-Platform-Engineer---Vice-President_26984967",
+   "source": "workday",
+   "match": "keyword:data platform",
+   "flags": [],
+   "fresh": false,
+   "first_seen": "2026-10-24",
+   "new": false
+  },
+  {
+   "company": "Citi",
+   "title": "Technical Delivery Lead (Java / Big Data and AI)",
+   "location": "Pune Maharashtra India",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-11-17",
+   "days_ago": 24,
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Technical-Delivery-Lead--Java---Big-Data-and-AI-_261002702",
+   "source": "workday",
+   "match": "title",
+   "flags": [],
+   "fresh": false,
+   "first_seen": "2026-11-26",
+   "new": false
+  },
+  {
+   "company": "Citi",
    "title": "Data Platform Engineer - Assistant Vice President",
    "location": "Pune Maharashtra India",
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-11-13",
-   "days_ago": 28,
+   "posted": "2026-11-12",
+   "days_ago": 29,
    "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Data-Platform-Engineer---Assistant-Vice-President_261005014",
    "source": "workday",
    "match": "keyword:data platform",
@@ -1425,6 +1481,7 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
+   "carried_from": "2026-12-11T03:01:52+00:00",
    "fresh": false,
    "first_seen": "2026-10-30",
    "new": false
@@ -1442,8 +1499,28 @@
    "source": "workday",
    "match": "keyword:hadoop",
    "flags": [],
+   "carried_from": "2026-12-11T03:01:52+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
+   "new": false
+  },
+  {
+   "company": "EPAM Systems",
+   "title": "Data Quality Engineer",
+   "location": "Gurgaon, India; Hyderabad, India; Bangalore, India; Pune, India; Chennai, India; Coimbatore, India",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-12-11",
+   "days_ago": 0,
+   "url": "https://careers.epam.com/en/vacancy/data-quality-engineer-blt06hk69sc08xdo078_en",
+   "source": "epam",
+   "match": "pattern",
+   "flags": [
+    "title borderline"
+   ],
+   "fresh": false,
+   "first_seen": "2026-11-13",
    "new": false
   },
   {
@@ -1453,8 +1530,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-11-09",
-   "days_ago": 32,
+   "posted": "2026-12-11",
+   "days_ago": 0,
    "url": "https://careers.epam.com/en/vacancy/middle-data-quality-engineer-bltipuzdbv1wnv2qol6_en",
    "source": "epam",
    "match": "pattern",
@@ -1467,30 +1544,13 @@
   },
   {
    "company": "EPAM Systems",
-   "title": "Senior Palantir Data Software Engineer",
-   "location": "Hyderabad, India; Bangalore, India; Pune, India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": "2026-11-06",
-   "days_ago": 35,
-   "url": "https://careers.epam.com/en/vacancy/senior-palantir-data-software-engineer-bltp37cttltre4txqro_en",
-   "source": "epam",
-   "match": "pattern",
-   "flags": [],
-   "fresh": false,
-   "first_seen": "2026-11-17",
-   "new": false
-  },
-  {
-   "company": "EPAM Systems",
    "title": "Senior Data Quality Engineer",
    "location": "Hyderabad, India; Bangalore, India; Pune, India; Coimbatore, India; Chennai, India; Gurgaon, India",
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-10-30",
-   "days_ago": 42,
+   "posted": "2026-12-11",
+   "days_ago": 0,
    "url": "https://careers.epam.com/en/vacancy/senior-data-quality-engineer-blt0h7rslhs5rrvx5dd_en",
    "source": "epam",
    "match": "pattern",
@@ -1503,38 +1563,36 @@
   },
   {
    "company": "EPAM Systems",
+   "title": "Senior Palantir Data Software Engineer",
+   "location": "Hyderabad, India; Bangalore, India; Pune, India",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-12-11",
+   "days_ago": 0,
+   "url": "https://careers.epam.com/en/vacancy/senior-palantir-data-software-engineer-bltp37cttltre4txqro_en",
+   "source": "epam",
+   "match": "pattern",
+   "flags": [],
+   "fresh": false,
+   "first_seen": "2026-11-17",
+   "new": false
+  },
+  {
+   "company": "EPAM Systems",
    "title": "Senior Systems Engineer - Data DevOps/MLOps",
    "location": "Coimbatore, India; Bangalore, India; Hyderabad, India; Chennai, India; Pune, India; Gurgaon, India",
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-10-30",
-   "days_ago": 42,
+   "posted": "2026-12-11",
+   "days_ago": 0,
    "url": "https://careers.epam.com/en/vacancy/senior-systems-engineer-data-devops-mlops-bltoi6v8qcfto2tjf30_en",
    "source": "epam",
    "match": "pattern",
    "flags": [],
    "fresh": false,
    "first_seen": "2026-11-14",
-   "new": false
-  },
-  {
-   "company": "EPAM Systems",
-   "title": "Data Quality Engineer",
-   "location": "Gurgaon, India; Hyderabad, India; Bangalore, India; Pune, India; Chennai, India; Coimbatore, India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": "2026-09-16",
-   "days_ago": 86,
-   "url": "https://careers.epam.com/en/vacancy/data-quality-engineer-blt06hk69sc08xdo078_en",
-   "source": "epam",
-   "match": "pattern",
-   "flags": [
-    "title borderline"
-   ],
-   "fresh": false,
-   "first_seen": "2026-11-13",
    "new": false
   },
   {
@@ -1659,6 +1717,25 @@
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
+  },
+  {
+   "company": "Fivetran",
+   "title": "Sr. Analytics Engineer - R&D",
+   "location": "PHL - Remote",
+   "location_tags": [
+    "Remote"
+   ],
+   "posted": "2026-12-11",
+   "days_ago": 0,
+   "url": "https://www.fivetran.com/careers/job?gh_jid=8221933003",
+   "source": "greenhouse",
+   "match": "title",
+   "flags": [
+    "remote - country not stated"
+   ],
+   "fresh": true,
+   "first_seen": "2026-12-11",
+   "new": true
   },
   {
    "company": "FloQast",
@@ -1870,6 +1947,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-11T03:01:52+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1887,6 +1965,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-11T03:01:52+00:00",
    "fresh": false,
    "first_seen": "2026-11-06",
    "new": false
@@ -1905,6 +1984,7 @@
    "match": "title",
    "flags": [],
    "date_source": "LinkedIn",
+   "carried_from": "2026-12-11T03:01:52+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -1923,6 +2003,7 @@
    "match": "title",
    "flags": [],
    "date_source": "LinkedIn",
+   "carried_from": "2026-12-11T03:01:52+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1941,6 +2022,7 @@
    "match": "title",
    "flags": [],
    "date_source": "posting page",
+   "carried_from": "2026-12-11T03:01:52+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1959,6 +2041,7 @@
    "match": "title",
    "flags": [],
    "date_source": "posting page",
+   "carried_from": "2026-12-11T03:01:52+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1979,6 +2062,7 @@
     "title borderline"
    ],
    "date_note": "site only says Posted 30+ Days Ago",
+   "carried_from": "2026-12-11T03:01:52+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -1999,6 +2083,7 @@
     "title borderline"
    ],
    "date_note": "site only says Posted 30+ Days Ago",
+   "carried_from": "2026-12-11T03:01:52+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2017,6 +2102,7 @@
    "match": "pattern",
    "flags": [],
    "date_note": "site only says Posted 30+ Days Ago",
+   "carried_from": "2026-12-11T03:01:52+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -2035,6 +2121,7 @@
    "match": "pattern",
    "flags": [],
    "date_note": "site only says Posted 30+ Days Ago",
+   "carried_from": "2026-12-11T03:01:52+00:00",
    "fresh": false,
    "first_seen": "2026-12-03",
    "new": false
@@ -2053,6 +2140,7 @@
    "match": "title",
    "flags": [],
    "date_note": "site only says Posted 30+ Days Ago",
+   "carried_from": "2026-12-11T03:01:52+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2071,6 +2159,7 @@
    "match": "pattern",
    "flags": [],
    "date_note": "site only says Posted 30+ Days Ago",
+   "carried_from": "2026-12-11T03:01:52+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -2089,6 +2178,7 @@
    "match": "pattern",
    "flags": [],
    "date_note": "site only says Posted 30+ Days Ago",
+   "carried_from": "2026-12-11T03:01:52+00:00",
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
@@ -2147,23 +2237,6 @@
    "new": false
   },
   {
-   "company": "HighLevel",
-   "title": "Sr. Product Manager - Custom Objects & CRM Data Platform",
-   "location": "India",
-   "location_tags": [
-    "Remote"
-   ],
-   "posted": "2026-09-10",
-   "days_ago": 92,
-   "url": "https://jobs.lever.co/gohighlevel/ffc2572e-12ce-4ad2-a0cd-7e8eca60a185",
-   "source": "lever",
-   "match": "keyword:data platform",
-   "flags": [],
-   "fresh": false,
-   "first_seen": "2026-11-27",
-   "new": false
-  },
-  {
    "company": "Hitachi (Vantara, Payment Services)",
    "title": "Databricks Data Engineer",
    "location": "Pune Division, Maharashtra, India",
@@ -2176,7 +2249,6 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
-   "crosscheck": true,
    "fresh": false,
    "first_seen": "2026-11-14",
    "new": false
@@ -2421,6 +2493,23 @@
    "new": false
   },
   {
+   "company": "Johnson Controls",
+   "title": "Data Platform Engineer",
+   "location": "Pune-Maharashtra-India",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-12-11",
+   "days_ago": 0,
+   "url": "https://jci.wd5.myworkdayjobs.com/en-US/JCI/job/Pune-Maharashtra-India/Data-Platform-Engineer_WD30283124",
+   "source": "workday",
+   "match": "keyword:data platform",
+   "flags": [],
+   "fresh": false,
+   "first_seen": "2026-12-01",
+   "new": false
+  },
+  {
    "company": "Kotak Mahindra Bank",
    "title": "Data Engineering – Data Platform and Data Products",
    "location": "Mumbai, Maharashtra, India",
@@ -2465,8 +2554,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-04",
-   "days_ago": 7,
+   "posted": "2026-12-03",
+   "days_ago": 8,
    "url": "https://mgpru.wd3.myworkdayjobs.com/en-US/mandgprudential/job/Pune/Senior-Engineer---Data_R17133-1",
    "source": "workday",
    "match": "pattern",
@@ -2482,8 +2571,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-02",
-   "days_ago": 9,
+   "posted": "2026-12-01",
+   "days_ago": 10,
    "url": "https://mgpru.wd3.myworkdayjobs.com/en-US/mandgprudential/job/Pune/Senior-Engineer---Data_R19785",
    "source": "workday",
    "match": "pattern",
@@ -2516,8 +2605,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-10",
-   "days_ago": 1,
+   "posted": "2026-12-09",
+   "days_ago": 2,
    "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Data-Engineer-II_R-278643",
    "source": "workday",
    "match": "title",
@@ -2533,8 +2622,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-01",
-   "days_ago": 10,
+   "posted": "2026-11-30",
+   "days_ago": 11,
    "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Lead-Data-Engineer_R-291934",
    "source": "workday",
    "match": "title",
@@ -2622,8 +2711,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-10",
-   "days_ago": 1,
+   "posted": "2026-12-09",
+   "days_ago": 2,
    "url": "https://medline.wd5.myworkdayjobs.com/en-US/Medline/job/Pune/Sr-Developer-Fabric-Data-Engineer_R2624440-1",
    "source": "workday",
    "match": "title",
@@ -2639,8 +2728,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-04",
-   "days_ago": 7,
+   "posted": "2026-12-03",
+   "days_ago": 8,
    "url": "https://medline.wd5.myworkdayjobs.com/en-US/Medline/job/Pune/Analyst-Business-Intelligence_R2615681",
    "source": "workday",
    "match": "title",
@@ -2707,8 +2796,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-08",
-   "days_ago": 3,
+   "posted": "2026-12-07",
+   "days_ago": 4,
    "url": "https://michelinhr.wd3.myworkdayjobs.com/en-US/Michelin/job/Pune/Software-Engineer_R-2026030198",
    "source": "workday",
    "match": "title",
@@ -2792,8 +2881,8 @@
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-11-21",
-   "days_ago": 20,
+   "posted": "2026-11-20",
+   "days_ago": 21,
    "url": "https://mdlz.wd3.myworkdayjobs.com/en-US/External/job/Mumbai-India/Data-Intelligence-Agentic-Engineer_R-181997",
    "source": "workday",
    "match": "pattern",
@@ -2896,8 +2985,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-02",
-   "days_ago": 9,
+   "posted": "2026-12-01",
+   "days_ago": 10,
    "url": "https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Pune-India/Manager---Cloud-Data-Platform-Operations_R158395",
    "source": "workday",
    "match": "keyword:data platform",
@@ -2915,8 +3004,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-02",
-   "days_ago": 9,
+   "posted": "2026-12-01",
+   "days_ago": 10,
    "url": "https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Pune-India/Principal--Cloud-Data-Platform-Engineer_R158387-1",
    "source": "workday",
    "match": "keyword:data platform",
@@ -2932,8 +3021,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-02",
-   "days_ago": 9,
+   "posted": "2026-12-01",
+   "days_ago": 10,
    "url": "https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Pune-India/Sr-Lead--Azure-Data-Engineering-Support_R164296",
    "source": "workday",
    "match": "title",
@@ -2949,8 +3038,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-11-25",
-   "days_ago": 16,
+   "posted": "2026-11-24",
+   "days_ago": 17,
    "url": "https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Pune-India/Data-Engineer_R162854",
    "source": "workday",
    "match": "title",
@@ -2983,8 +3072,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-02",
-   "days_ago": 9,
+   "posted": "2026-12-01",
+   "days_ago": 10,
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Pune/Senior-Data-Platform-Engineer_JR2030586",
    "source": "workday",
    "match": "keyword:data platform",
@@ -3034,8 +3123,8 @@
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-12-02",
-   "days_ago": 9,
+   "posted": "2026-12-01",
+   "days_ago": 10,
    "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/MUMBAI-GENERAL-OFFICE/Data-Engineer_R000163861",
    "source": "workday",
    "match": "title",
@@ -3068,8 +3157,8 @@
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-12-02",
-   "days_ago": 9,
+   "posted": "2026-12-01",
+   "days_ago": 10,
    "url": "https://priceline.wd1.myworkdayjobs.com/en-US/Priceline/job/Mumbai/Principal-Data-Platform-Architect_R5942",
    "source": "workday",
    "match": "keyword:data platform",
@@ -3188,6 +3277,23 @@
   },
   {
    "company": "Siemens Digital Industries Software",
+   "title": "Data Engineer",
+   "location": "Multiple Locations",
+   "location_tags": [],
+   "posted": null,
+   "days_ago": null,
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/525786",
+   "source": "avature",
+   "match": "title",
+   "flags": [
+    "multiple locations - check"
+   ],
+   "fresh": false,
+   "first_seen": "2026-10-24",
+   "new": false
+  },
+  {
+   "company": "Siemens Digital Industries Software",
    "title": "Data Engineer ( 2 to 5 Years)",
    "location": "Pune",
    "location_tags": [
@@ -3205,6 +3311,23 @@
   },
   {
    "company": "Siemens Digital Industries Software",
+   "title": "Marketing Data Engineer - (m/f/d)",
+   "location": "Multiple Locations",
+   "location_tags": [],
+   "posted": null,
+   "days_ago": null,
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/514655",
+   "source": "avature",
+   "match": "title",
+   "flags": [
+    "multiple locations - check"
+   ],
+   "fresh": false,
+   "first_seen": "2026-11-12",
+   "new": false
+  },
+  {
+   "company": "Siemens Digital Industries Software",
    "title": "Senior Analytics Engineer (m/f/d)",
    "location": "Amadora - Lisboa - Portugal; Bangalore - Karnataka - India; Pune - Maharashtra - India",
    "location_tags": [
@@ -3216,6 +3339,23 @@
    "source": "avature",
    "match": "title",
    "flags": [],
+   "fresh": false,
+   "first_seen": "2026-10-24",
+   "new": false
+  },
+  {
+   "company": "Siemens Digital Industries Software",
+   "title": "Senior Data Engineer",
+   "location": "Multiple Locations",
+   "location_tags": [],
+   "posted": null,
+   "days_ago": null,
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/524101",
+   "source": "avature",
+   "match": "title",
+   "flags": [
+    "multiple locations - check"
+   ],
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -3325,6 +3465,23 @@
    "new": false
   },
   {
+   "company": "TransUnion",
+   "title": "Associate Data Engineer",
+   "location": "Pune",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-12-11",
+   "days_ago": 0,
+   "url": "https://transunion.wd5.myworkdayjobs.com/en-US/TransUnion/job/Pune/Associate-Data-Engineer_19043015",
+   "source": "workday",
+   "match": "title",
+   "flags": [],
+   "fresh": true,
+   "first_seen": "2026-12-11",
+   "new": true
+  },
+  {
    "company": "Vodafone (VOIS)",
    "title": "Big Data Platform Administrator - VOIS",
    "location": "Pune, Maharashtra, India",
@@ -3365,8 +3522,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-11-24",
-   "days_ago": 17,
+   "posted": "2026-11-23",
+   "days_ago": 18,
    "url": "https://wk.wd3.myworkdayjobs.com/en-US/External/job/IND-Pune-Smartworks/Senior-Data-Analytics-Engineer--5--years-only-with-Python--Power-BI--SQL-_R0058610",
    "source": "workday",
    "match": "title",
@@ -3433,8 +3590,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-09",
-   "days_ago": 2,
+   "posted": "2026-12-08",
+   "days_ago": 3,
    "url": "https://bpinternational.wd3.myworkdayjobs.com/en-US/bpCareers/job/India---Pune/GBS-Data-Operations---Document-and-Engineering-Data-Team-Lead_RQ115224",
    "source": "workday",
    "match": "pattern",
