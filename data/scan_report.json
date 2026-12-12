@@ -4,23 +4,8 @@
   "date": "2026-12-12",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 127,
+  "companies_scanned_ok": 142,
   "companies_failed": [
-   "DBS Bank",
-   "Deutsche Bank",
-   "Dow",
-   "Ecolab",
-   "Equinix",
-   "FIS",
-   "Fiserv",
-   "General Mills",
-   "Hitachi (Vantara, Payment Services)",
-   "Johnson & Johnson",
-   "Johnson Controls",
-   "KONE",
-   "LSEG",
-   "M&G",
-   "MSD (Merck & Co.)",
    "Maersk",
    "Marsh McLennan",
    "Marvell",
@@ -121,10 +106,6 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
-   "Deutsche Bank",
-   "FIS",
-   "General Mills",
-   "M&G",
    "Maersk",
    "Mastercard",
    "Medline",
@@ -256,28 +237,28 @@
    "thyssenkrupp Automotive Technology"
   ],
   "linkedin_crosscheck": "29 of 108 scanned companies cross-checked on LinkedIn in the last 4 days; 5 roles the careers sites missed",
-  "missed_by_site": 10,
+  "missed_by_site": 11,
   "scanner_alerts": [],
   "blind_spots": [],
   "workday_requests": 92,
   "rejected": 429,
-  "retried_at": "2026-12-12T10:51:59+00:00",
+  "retried_at": "2026-12-12T11:51:58+00:00",
   "retried_ok": [
-   "AIG",
-   "Abbott",
-   "Air Products",
-   "AllianceBernstein (Equitable)",
-   "Allstate",
-   "Autodesk",
-   "Baker Hughes",
-   "Barclays",
-   "BlackRock",
-   "BrowserStack",
-   "Chamberlain Group",
-   "Cisco",
-   "Citi",
-   "Cohesity",
-   "CrowdStrike"
+   "DBS Bank",
+   "Deutsche Bank",
+   "Dow",
+   "Ecolab",
+   "Equinix",
+   "FIS",
+   "Fiserv",
+   "General Mills",
+   "Hitachi (Vantara, Payment Services)",
+   "Johnson & Johnson",
+   "Johnson Controls",
+   "KONE",
+   "LSEG",
+   "M&G",
+   "MSD (Merck & Co.)"
   ]
  },
  "companies": [
@@ -1574,19 +1555,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 110,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "errors": [],
+   "notes": [
+    "workday: primaryLocation in [Andheri, Mumbai, Borivli, Mumbai, Kalyan, Mumbai, Khar - Mumbai, Mumbai, Mumbai…] (cached filter); read all 110 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "0d776433",
    "rejected_examples": [],
-   "requests": 1,
-   "secs": 1.7,
-   "fail_streak": 1,
+   "requests": 6,
+   "secs": 8.5,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-10T19:51:11+00:00",
     "fetched": 0,
@@ -1686,25 +1669,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 195,
+   "title_matches": 2,
    "matched": 2,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 2 roles from the scan at 2026-12-12T02:52:40+00:00"
+    "workday: Location in [Pune - Business Bay, Mumbai, Nirlon Knowledge Park, Pune - Margarpatta, (do not use) Mumbai Nirlon Know. Pk B4-B5, (do not use) Mumbai Nirlon Know. Pk B7, (do not use) Mumbai Nirlon Knowledge Pk B1…] (cached filter); read all 195 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "9648c598",
    "rejected_examples": [],
-   "requests": 1,
-   "secs": 0.7,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-12T02:52:40+00:00",
-    "roles": 2
-   },
+   "requests": 10,
+   "secs": 15.8,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-11T09:36:05+00:00",
     "fetched": 6,
@@ -1741,19 +1720,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 18,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "errors": [],
+   "notes": [
+    "workday: Location_Country=India (cached filter); read all 18 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "5dacb87c",
    "rejected_examples": [],
    "requests": 1,
-   "secs": 1.6,
-   "fail_streak": 1,
+   "secs": 1.7,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-08T19:51:22+00:00",
     "fetched": 1,
@@ -1922,19 +1903,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 100,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "errors": [],
+   "notes": [
+    "workday: locations in [IND - Maharashtra - Mumbai, IND - Maharashtra - Pune] (cached filter); read all 100 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "ee4dfaca",
    "rejected_examples": [],
-   "requests": 1,
-   "secs": 1.6,
-   "fail_streak": 1,
+   "requests": 5,
+   "secs": 7.7,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-10T15:51:05+00:00",
     "fetched": 0,
@@ -1995,19 +1978,24 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 23,
+   "title_matches": 2,
    "matched": 0,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "errors": [],
+   "notes": [
+    "workday: Location_Country=India (cached filter); read all 23 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 1,
-   "secs": 1.5,
-   "fail_streak": 1,
+   "filter_id": "5dacb87c",
+   "rejected_examples": [
+    "location: Staff - GCP Data Engineer | Bangalore Office BLS2",
+    "location: Senior Staff Engineer - Network Telemetry & Data Platforms | Bangalore Office BLS2"
+   ],
+   "requests": 2,
+   "secs": 3.0,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-12T02:52:04+00:00",
     "fetched": 0,
@@ -2040,25 +2028,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 95,
+   "title_matches": 1,
    "matched": 1,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 1 roles from the scan at 2026-12-12T02:52:40+00:00"
+    "workday: locations in [IND BNGL FL2-3 TWR 3, IND CHNN 32 A&B 3FL STE C-D, IND HRYN 402, IND HYDB 18-23 OB3, IND MUMB FL3, IND NOID C-25 SEC-62 TWR 1…] (cached filter); read all 95 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "82834e4e",
    "rejected_examples": [],
-   "requests": 1,
-   "secs": 1.6,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-12T02:52:40+00:00",
-    "roles": 1
-   },
+   "requests": 6,
+   "secs": 28.1,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-08T12:51:10+00:00",
     "fetched": 0,
@@ -2195,19 +2179,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 30,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "errors": [],
+   "notes": [
+    "workday: locations in [Bengaluru - GS, India, Chennai, India, Noida, India, Pune - Trion Business Park, India, Thane, India] (cached filter); read all 30 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "618d8e7e",
    "rejected_examples": [],
-   "requests": 1,
-   "secs": 1.7,
-   "fail_streak": 1,
+   "requests": 2,
+   "secs": 21.7,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-08T16:51:31+00:00",
     "fetched": 0,
@@ -2384,25 +2370,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
-   "matched": 11,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
-   ],
+   "status": "ok",
+   "fetched": 158,
+   "title_matches": 12,
+   "matched": 12,
+   "errors": [],
    "notes": [
-    "site failed today; showing 11 roles from the scan at 2026-12-12T02:52:40+00:00"
+    "workday: locations in [India GBS - Mumbai Ventura Office, India GIC Pune, Mumbai, MH, Mumbai GMI Services, Mumbai R&D Lab, Mumbai Spectra Office…] (cached filter); read all 158 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "95a6d271",
    "rejected_examples": [],
-   "requests": 1,
-   "secs": 1.4,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-12T02:52:40+00:00",
-    "roles": 11
-   },
+   "requests": 8,
+   "secs": 12.9,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-11T10:51:32+00:00",
     "fetched": 5,
@@ -2575,19 +2557,29 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 804,
+   "title_matches": 7,
    "matched": 1,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India; 799 India postings, no Pune/Mumbai filter found among: locationCountry (59 values) (cached filter)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 1,
-   "secs": 1.8,
-   "fail_streak": 1,
+   "filter_id": "cf17677d",
+   "rejected_examples": [
+    "location: Data Engineer-65175 | Hyderabad, Telangana, India",
+    "location: Celonis Data Engineer | Bengaluru, Karnataka, India; Krakow, Lesser Poland, Poland",
+    "location: Data Architecture Engineering Senior Professional | Hyderabad, Telangana, India",
+    "location: Enterprise Solutions Engineer (Data & Infrastructure) | Hyderabad, Telangana, India; Kolkata, West Bengal, India",
+    "location: Legal & Integrity Operations Developer & Data Analyst | Bengaluru, Karnataka, India",
+    "location: Azure Databricks & AI Solutions Specialist | Chennai, Tamil Nadu, India",
+    "location: Service Manager - Databricks platform, AICC | Bengaluru, Karnataka, India"
+   ],
+   "requests": 51,
+   "secs": 60.8,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-12T02:51:01+00:00",
     "fetched": 1,
@@ -2926,38 +2918,42 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 84,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "errors": [],
+   "notes": [
+    "workday: locations in [Ahmedabad, Gujarat, India, Aurangabad, Maharashtra, India, Bangalore, Karnataka, India, Chandigarh, Chandigarh, India, Chennai, Tamil Nadu, India, Coimbatore, Tamil Nadu, India…] (cached filter); read all 84 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "a0b85c3d",
    "rejected_examples": [],
-   "requests": 1,
-   "secs": 0.4,
-   "fail_streak": 1
+   "requests": 5,
+   "secs": 8.1,
+   "fail_streak": 0
   },
   {
    "company": "Johnson Controls",
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 88,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "errors": [],
+   "notes": [
+    "workday: locations in [Andheri(East), Mumbai-Maharashtra-India, IND Mumbai Ashar IT Park, IND Mumbai Godrej Coliseu, Mumbai-Maharashtra-India, Pune CoE, Pune-Maharashtra-India] (cached filter); read all 88 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "390afb26",
    "rejected_examples": [],
-   "requests": 1,
-   "secs": 1.9,
-   "fail_streak": 1,
+   "requests": 5,
+   "secs": 7.9,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-08T21:51:30+00:00",
     "fetched": 0,
@@ -2970,19 +2966,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 37,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "errors": [],
+   "notes": [
+    "workday: Country=India (cached filter); read all 37 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "82005d75",
    "rejected_examples": [],
-   "requests": 1,
-   "secs": 1.9,
-   "fail_streak": 1
+   "requests": 2,
+   "secs": 3.3,
+   "fail_streak": 0
   },
   {
    "company": "Kotak Mahindra Bank",
@@ -3009,19 +3007,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 11,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "errors": [],
+   "notes": [
+    "workday: primaryLocation in [IND-Mumbai-One World Center] (cached filter); read all 11 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "9954333d",
    "rejected_examples": [],
    "requests": 1,
-   "secs": 1.6,
-   "fail_streak": 1
+   "secs": 2.3,
+   "fail_streak": 0
   },
   {
    "company": "Lentra",
@@ -3099,44 +3099,46 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 57,
+   "title_matches": 2,
    "matched": 2,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 2 roles from the scan at 2026-12-12T02:52:40+00:00"
+    "workday: Location_Country=India (cached filter); read all 57 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "5dacb87c",
    "rejected_examples": [],
-   "requests": 1,
-   "secs": 1.9,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-12T02:52:40+00:00",
-    "roles": 2
-   }
+   "requests": 3,
+   "secs": 4.2,
+   "fail_streak": 0
   },
   {
    "company": "MSD (Merck & Co.)",
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 53,
+   "title_matches": 3,
    "matched": 0,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "errors": [],
+   "notes": [
+    "workday: locations in [IND - Haryana - Gurgaon (Vatika Towers), IND - Maharashtra - Pune (Wework), IND - Orissa - Bhubaneshwar, IND - Telangana - Hyderabad, IND - Telangana - Hyderabad, IND - Telangana - Hyderabad (Hitec City Raidurg)] (cached filter); read all 53 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 1,
-   "secs": 1.0,
-   "fail_streak": 1
+   "filter_id": "8f77d412",
+   "rejected_examples": [
+    "location: Junior Analytics Engineer | IND - Telangana - Hyderabad (Hitec City Raidurg)",
+    "location: Specialist, Analytics Engineer | IND - Telangana - Hyderabad (Hitec City Raidurg)",
+    "location: Lead Analytics Engineer | IND - Telangana - Hyderabad (Hitec City Raidurg)"
+   ],
+   "requests": 3,
+   "secs": 4.5,
+   "fail_streak": 0
   },
   {
    "company": "Maersk",
