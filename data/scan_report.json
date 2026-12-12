@@ -4,23 +4,8 @@
   "date": "2026-12-12",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 142,
+  "companies_scanned_ok": 157,
   "companies_failed": [
-   "Maersk",
-   "Marsh McLennan",
-   "Marvell",
-   "Mastercard",
-   "Medline",
-   "Michelin",
-   "Mondelez",
-   "Northern Trust",
-   "Novartis",
-   "Nvidia",
-   "P&G",
-   "Pfizer",
-   "Philips",
-   "Priceline (Booking Holdings)",
-   "Red Hat",
    "ReliaQuest",
    "Rockwell Automation",
    "S&P Global",
@@ -106,15 +91,6 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
-   "Maersk",
-   "Mastercard",
-   "Medline",
-   "Michelin",
-   "Mondelez",
-   "Northern Trust",
-   "Nvidia",
-   "P&G",
-   "Priceline (Booking Holdings)",
    "Rockwell Automation",
    "Wolters Kluwer",
    "bp"
@@ -242,23 +218,23 @@
   "blind_spots": [],
   "workday_requests": 92,
   "rejected": 429,
-  "retried_at": "2026-12-12T11:51:58+00:00",
+  "retried_at": "2026-12-12T12:52:04+00:00",
   "retried_ok": [
-   "DBS Bank",
-   "Deutsche Bank",
-   "Dow",
-   "Ecolab",
-   "Equinix",
-   "FIS",
-   "Fiserv",
-   "General Mills",
-   "Hitachi (Vantara, Payment Services)",
-   "Johnson & Johnson",
-   "Johnson Controls",
-   "KONE",
-   "LSEG",
-   "M&G",
-   "MSD (Merck & Co.)"
+   "Maersk",
+   "Marsh McLennan",
+   "Marvell",
+   "Mastercard",
+   "Medline",
+   "Michelin",
+   "Mondelez",
+   "Northern Trust",
+   "Novartis",
+   "Nvidia",
+   "P&G",
+   "Pfizer",
+   "Philips",
+   "Priceline (Booking Holdings)",
+   "Red Hat"
   ]
  },
  "companies": [
@@ -3145,25 +3121,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 132,
+   "title_matches": 1,
    "matched": 1,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 1 roles from the scan at 2026-12-12T02:52:40+00:00"
+    "workday: locations in [INBOM23 - Mumbai - Unit No. 403, India, Airoli, 400708, India,Maharashtra,Pune,411014, India,Maharashtra,Thane,421101, India, Maharashtra, Thane, 421101, India, Maharashtra, Thane, 421302…] (cached filter); read all 132 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "48599808",
    "rejected_examples": [],
-   "requests": 1,
-   "secs": 1.2,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-12T02:52:40+00:00",
-    "roles": 1
-   }
+   "requests": 7,
+   "secs": 10.0,
+   "fail_streak": 0
   },
   {
    "company": "Magnum Ice Cream Company",
@@ -3190,19 +3162,24 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 90,
+   "title_matches": 2,
    "matched": 0,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "errors": [],
+   "notes": [
+    "workday: Location_Country=India (cached filter); read all 90 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 1,
-   "secs": 1.5,
-   "fail_streak": 1,
+   "filter_id": "5dacb87c",
+   "rejected_examples": [
+    "location: Oliver Wyman - Lead Data Engineer - Data and Analytics (DNA) - Gurugram, India | Gurugram - Horizon",
+    "location: Oliver Wyman - Data Engineer / Senior Data Engineer - Data and Analytics (DNA) - Gurugram, India | Gurugram - Horizon"
+   ],
+   "requests": 5,
+   "secs": 7.8,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-11T10:51:28+00:00",
     "fetched": 0,
@@ -3215,19 +3192,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 52,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "errors": [],
+   "notes": [
+    "workday: Country=India (cached filter); read all 52 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "82005d75",
    "rejected_examples": [],
-   "requests": 1,
-   "secs": 1.6,
-   "fail_streak": 1,
+   "requests": 3,
+   "secs": 4.6,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-12T01:51:26+00:00",
     "fetched": 0,
@@ -3240,25 +3219,25 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
-   "matched": 5,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
-   ],
+   "status": "ok",
+   "fetched": 107,
+   "title_matches": 9,
+   "matched": 6,
+   "errors": [],
    "notes": [
-    "site failed today; showing 5 roles from the scan at 2026-12-12T02:52:40+00:00"
+    "workday: locations in [Gurgaon, India, Hyderabad, India, Pune, India, Pune, India, Vadodara, India] (cached filter); read all 107 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 1,
-   "secs": 1.7,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-12T02:52:40+00:00",
-    "roles": 5
-   },
+   "filter_id": "c68d1bbb",
+   "rejected_examples": [
+    "location: Lead Data Engineer | Hyderabad, India",
+    "location: Lead Data Engineer | Hyderabad, India",
+    "location: Senior Data Engineer-4 | Hyderabad, India"
+   ],
+   "requests": 6,
+   "secs": 9.9,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-10T15:51:42+00:00",
     "fetched": 3,
@@ -3291,25 +3270,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 77,
+   "title_matches": 2,
    "matched": 2,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 2 roles from the scan at 2026-12-12T02:52:40+00:00"
+    "workday: Country=India (cached filter); read all 77 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "82005d75",
    "rejected_examples": [],
-   "requests": 1,
-   "secs": 1.3,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-12T02:52:40+00:00",
-    "roles": 2
-   },
+   "requests": 4,
+   "secs": 6.5,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-08T10:51:18+00:00",
     "fetched": 1,
@@ -3383,25 +3358,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 6,
+   "title_matches": 1,
    "matched": 1,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 1 roles from the scan at 2026-12-12T02:52:40+00:00"
+    "workday: Location_Country=India (cached filter); read all 6 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "5dacb87c",
    "rejected_examples": [],
    "requests": 1,
-   "secs": 1.7,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-12T02:52:40+00:00",
-    "roles": 1
-   }
+   "secs": 1.9,
+   "fail_streak": 0
   },
   {
    "company": "Microsoft",
@@ -3487,25 +3458,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 61,
+   "title_matches": 1,
    "matched": 1,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 1 roles from the scan at 2026-12-12T02:52:40+00:00"
+    "workday: locationCountry=India (cached filter); read all 61 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 1,
-   "secs": 2.2,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-12T02:52:40+00:00",
-    "roles": 1
-   }
+   "requests": 4,
+   "secs": 6.4,
+   "fail_streak": 0
   },
   {
    "company": "MongoDB",
@@ -3671,25 +3638,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 78,
+   "title_matches": 5,
    "matched": 5,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 5 roles from the scan at 2026-12-12T02:53:03+00:00"
+    "workday: locationCountry=India (cached filter); read all 78 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 1,
-   "secs": 1.6,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-12T02:53:03+00:00",
-    "roles": 5
-   },
+   "requests": 4,
+   "secs": 6.2,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-11T02:51:18+00:00",
     "fetched": 4,
@@ -3702,19 +3665,26 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 128,
+   "title_matches": 4,
    "matched": 0,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India (cached filter); read all 128 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 1,
-   "secs": 1.4,
-   "fail_streak": 1
+   "filter_id": "cf17677d",
+   "rejected_examples": [
+    "location: Associate Director, Cloud Data Platform Architecture | Hyderabad (Office)",
+    "location: Data Platform Engineering Lead | Hyderabad (Office)",
+    "location: Team Lead Data Engineering | Hyderabad (Office)",
+    "location: Data Engineer | Hyderabad (Office)"
+   ],
+   "requests": 8,
+   "secs": 27.2,
+   "fail_streak": 0
   },
   {
    "company": "Nutanix",
@@ -3741,25 +3711,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 73,
+   "title_matches": 2,
    "matched": 2,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 2 roles from the scan at 2026-12-12T02:52:40+00:00"
+    "workday: locations in [India, Mumbai, India, Pune, India, Remote] (cached filter); read all 73 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "681d828e",
    "rejected_examples": [],
-   "requests": 1,
-   "secs": 0.5,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-12T02:52:40+00:00",
-    "roles": 2
-   },
+   "requests": 4,
+   "secs": 21.1,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-08T22:51:10+00:00",
     "fetched": 1,
@@ -3837,25 +3803,25 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 33,
+   "title_matches": 5,
    "matched": 2,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 2 roles from the scan at 2026-12-12T02:52:40+00:00"
+    "workday: locationCountry=India (cached filter); read all 33 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 1,
-   "secs": 0.6,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-12T02:52:40+00:00",
-    "roles": 2
-   },
+   "filter_id": "cf17677d",
+   "rejected_examples": [
+    "location: Data Engineer (Databricks) | HYDERABAD OFFICE INDIA PSC PGH",
+    "location: Senior Data Engineer (TOP Organization) | HYDERABAD OFFICE APAC PSC GDOP",
+    "location: Senior Data Engineer | HYDERABAD OFFICE APAC PSC GDOP"
+   ],
+   "requests": 2,
+   "secs": 3.2,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-08T21:51:38+00:00",
     "fetched": 2,
@@ -3885,19 +3851,25 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 31,
+   "title_matches": 3,
    "matched": 0,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "errors": [],
+   "notes": [
+    "workday: Location_Country=India (cached filter); read all 31 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 1,
-   "secs": 1.2,
-   "fail_streak": 1,
+   "filter_id": "5dacb87c",
+   "rejected_examples": [
+    "location: Sr. Associate – Data and AI Engineering | India - Chennai",
+    "location: Sr. Associate – Data and Analytics Engineer | India - Chennai",
+    "location: Manager – Data Analytics and AI Engineer | India - Chennai"
+   ],
+   "requests": 2,
+   "secs": 3.2,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-10T17:51:24+00:00",
     "fetched": 0,
@@ -3910,19 +3882,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 79,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "errors": [],
+   "notes": [
+    "workday: locationHierarchy1=India (cached filter); read all 79 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "7f0c061c",
    "rejected_examples": [],
-   "requests": 1,
-   "secs": 1.8,
-   "fail_streak": 1
+   "requests": 4,
+   "secs": 7.2,
+   "fail_streak": 0
   },
   {
    "company": "PhonePe",
@@ -3969,25 +3943,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 8,
+   "title_matches": 1,
    "matched": 2,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 1 roles from the scan at 2026-12-12T02:52:40+00:00"
+    "workday: locationHierarchy1=India (cached filter); read all 8 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "52e8edaa",
    "rejected_examples": [],
    "requests": 1,
-   "secs": 1.8,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-12T02:52:40+00:00",
-    "roles": 1
-   },
+   "secs": 1.6,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-09T10:50:58+00:00",
     "fetched": 1,
@@ -4113,19 +4083,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 7,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "errors": [],
+   "notes": [
+    "workday: a=India (cached filter); read all 7 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "421246d8",
    "rejected_examples": [],
    "requests": 1,
-   "secs": 1.5,
-   "fail_streak": 1
+   "secs": 0.5,
+   "fail_streak": 0
   },
   {
    "company": "Reddit",
