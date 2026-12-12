@@ -4,23 +4,8 @@
   "date": "2026-12-12",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 157,
-  "companies_failed": [
-   "ReliaQuest",
-   "Rockwell Automation",
-   "S&P Global",
-   "SailPoint",
-   "Sandvik",
-   "TIAA",
-   "Telstra",
-   "Thermo Fisher Scientific",
-   "TransUnion",
-   "VMware (Broadcom)",
-   "Wolters Kluwer",
-   "Workday",
-   "Zendesk",
-   "bp"
-  ],
+  "companies_scanned_ok": 171,
+  "companies_failed": [],
   "companies_not_scanned": [
    "3Pillar Global",
    "Amdocs",
@@ -90,11 +75,7 @@
    "eClinicalWorks",
    "thyssenkrupp Automotive Technology"
   ],
-  "companies_carried": [
-   "Rockwell Automation",
-   "Wolters Kluwer",
-   "bp"
-  ],
+  "companies_carried": [],
   "jobs": 187,
   "companies_with_jobs": 61,
   "uncertain": 18,
@@ -218,23 +199,22 @@
   "blind_spots": [],
   "workday_requests": 92,
   "rejected": 429,
-  "retried_at": "2026-12-12T12:52:04+00:00",
+  "retried_at": "2026-12-12T13:51:51+00:00",
   "retried_ok": [
-   "Maersk",
-   "Marsh McLennan",
-   "Marvell",
-   "Mastercard",
-   "Medline",
-   "Michelin",
-   "Mondelez",
-   "Northern Trust",
-   "Novartis",
-   "Nvidia",
-   "P&G",
-   "Pfizer",
-   "Philips",
-   "Priceline (Booking Holdings)",
-   "Red Hat"
+   "ReliaQuest",
+   "Rockwell Automation",
+   "S&P Global",
+   "SailPoint",
+   "Sandvik",
+   "TIAA",
+   "Telstra",
+   "Thermo Fisher Scientific",
+   "TransUnion",
+   "VMware (Broadcom)",
+   "Wolters Kluwer",
+   "Workday",
+   "Zendesk",
+   "bp"
   ]
  },
  "companies": [
@@ -4124,19 +4104,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 3,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "errors": [],
+   "notes": [
+    "workday: locations in [Pune India Office] (cached filter); read all 3 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": "https://www.reliaquest.com/careers/",
+   "filter_id": "c9f10b34",
    "rejected_examples": [],
    "requests": 1,
-   "secs": 1.6,
-   "fail_streak": 1
+   "secs": 1.9,
+   "fail_streak": 0
   },
   {
    "company": "Resilinc",
@@ -4160,25 +4142,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 61,
+   "title_matches": 2,
    "matched": 3,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 2 roles from the scan at 2026-12-12T02:52:40+00:00"
+    "workday: locationCountry=India (cached filter); read all 61 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 1,
-   "secs": 1.8,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-12T02:52:40+00:00",
-    "roles": 2
-   },
+   "requests": 4,
+   "secs": 4.7,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-10T11:51:49+00:00",
     "fetched": 2,
@@ -4208,19 +4186,26 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 57,
+   "title_matches": 4,
    "matched": 0,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "errors": [],
+   "notes": [
+    "workday: Location_Country=India (cached filter); read all 57 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 1,
-   "secs": 1.3,
-   "fail_streak": 1
+   "filter_id": "5dacb87c",
+   "rejected_examples": [
+    "location: Lead Data Engineer- Databricks | Hyderabad, Telangana",
+    "location: Data Engineer, Data Platforms | IN - HYDERABAD ORION",
+    "location: Lead, Data Engineering | IN - HYDERABAD ORION",
+    "location: Director, Data Platform Engineering {Individual Contributor} | Hyderabad, Telangana"
+   ],
+   "requests": 3,
+   "secs": 5.4,
+   "fail_streak": 0
   },
   {
    "company": "SAP",
@@ -4264,19 +4249,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 17,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India (cached filter); read all 17 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": "https://www.sailpoint.com/careers/",
+   "filter_id": "cf17677d",
    "rejected_examples": [],
    "requests": 1,
-   "secs": 1.4,
-   "fail_streak": 1,
+   "secs": 1.8,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-09T02:51:56+00:00",
     "fetched": 0,
@@ -4313,20 +4300,22 @@
     "workday",
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 3,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "errors": [],
+   "notes": [
+    "workday: Country=India (cached filter); read all 2 India postings",
+    "workday: Country=India (cached filter); read all 1 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "82005d75",
    "rejected_examples": [],
    "requests": 2,
    "secs": 3.0,
-   "fail_streak": 1
+   "fail_streak": 0
   },
   {
    "company": "Sciative",
@@ -4538,19 +4527,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 68,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "errors": [],
+   "notes": [
+    "workday: Country=India (cached filter); read all 68 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "82005d75",
    "rejected_examples": [],
-   "requests": 1,
-   "secs": 1.2,
-   "fail_streak": 1,
+   "requests": 4,
+   "secs": 6.3,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-11T04:51:33+00:00",
     "fetched": 4,
@@ -4607,19 +4598,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 1,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "errors": [],
+   "notes": [
+    "workday: Location_Country=India (cached filter); read all 1 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "5dacb87c",
    "rejected_examples": [],
    "requests": 1,
-   "secs": 1.8,
-   "fail_streak": 1
+   "secs": 2.2,
+   "fail_streak": 0
   },
   {
    "company": "Teradata",
@@ -4680,19 +4673,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 40,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "errors": [],
+   "notes": [
+    "workday: locations in [Mumbai, India, Pune, India, Remote, India] (cached filter); read all 40 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "593ce166",
    "rejected_examples": [],
-   "requests": 1,
-   "secs": 1.3,
-   "fail_streak": 1,
+   "requests": 2,
+   "secs": 2.5,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-08T16:51:56+00:00",
     "fetched": 0,
@@ -4791,19 +4786,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 12,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India (cached filter); read all 12 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": "https://transunion.wd5.myworkdayjobs.com/TransUnion",
+   "filter_id": "cf17677d",
    "rejected_examples": [],
    "requests": 1,
-   "secs": 1.8,
-   "fail_streak": 1
+   "secs": 2.2,
+   "fail_streak": 0
   },
   {
    "company": "Truecaller",
@@ -4953,19 +4950,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 78,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "errors": [],
+   "notes": [
+    "workday: locations in [IND-Bangalore Electronic City - S1, IND-Bangalore-Kalyani Vista II, IND-Hyderabad 115 IT Park Area, IND-Hyderabad 115 IT Park Area (Chennai Service Office), IND-Pune EON Kharadi Infrastructure] (cached filter); read all 78 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "c0c34365",
    "rejected_examples": [],
-   "requests": 1,
-   "secs": 1.5,
-   "fail_streak": 1,
+   "requests": 4,
+   "secs": 5.5,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-12T03:51:08+00:00",
     "fetched": 0,
@@ -5180,44 +5179,42 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 53,
+   "title_matches": 3,
    "matched": 3,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 3 roles from the scan at 2026-12-12T02:52:40+00:00"
+    "workday: locationCountry=India (cached filter); read all 53 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 1,
-   "secs": 1.8,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-12T02:52:40+00:00",
-    "roles": 3
-   }
+   "requests": 3,
+   "secs": 5.2,
+   "fail_streak": 0
   },
   {
    "company": "Workday",
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 16,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "errors": [],
+   "notes": [
+    "workday: Location_Country=India (cached filter); read all 16 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "5dacb87c",
    "rejected_examples": [],
    "requests": 1,
-   "secs": 1.4,
-   "fail_streak": 1
+   "secs": 3.4,
+   "fail_streak": 0
   },
   {
    "company": "Worldline",
@@ -5316,19 +5313,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 12,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India (cached filter); read all 12 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": "https://zendesk.wd1.myworkdayjobs.com/zendesk",
+   "filter_id": "cf17677d",
    "rejected_examples": [],
    "requests": 1,
-   "secs": 1.9,
-   "fail_streak": 1
+   "secs": 1.7,
+   "fail_streak": 0
   },
   {
    "company": "Zocdoc",
@@ -5375,25 +5374,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 18,
+   "title_matches": 1,
    "matched": 1,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 1 roles from the scan at 2026-12-12T02:52:40+00:00"
+    "workday: locationCountry=India (cached filter); read all 18 India postings",
+    "answered on a later retry"
    ],
    "careers_url": "https://www.bp.com/en/global/corporate/careers.html",
+   "filter_id": "cf17677d",
    "rejected_examples": [],
    "requests": 1,
-   "secs": 1.0,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-12T02:52:40+00:00",
-    "roles": 1
-   }
+   "secs": 1.1,
+   "fail_streak": 0
   },
   {
    "company": "eClinicalWorks",
