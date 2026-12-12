@@ -4,13 +4,11 @@
   "date": "2026-12-12",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 165,
+  "companies_scanned_ok": 167,
   "companies_failed": [
    "AIG",
    "Chamberlain Group",
-   "Equinix",
    "JPMorgan Chase",
-   "Northern Trust",
    "VMware (Broadcom)"
   ],
   "companies_not_scanned": [
@@ -83,8 +81,7 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
-   "JPMorgan Chase",
-   "Northern Trust"
+   "JPMorgan Chase"
   ],
   "jobs": 191,
   "companies_with_jobs": 62,
@@ -184,7 +181,12 @@
   ],
   "blind_spots": [],
   "workday_requests": 290,
-  "rejected": 556
+  "rejected": 556,
+  "retried_at": "2026-12-12T02:53:03+00:00",
+  "retried_ok": [
+   "Equinix",
+   "Northern Trust"
+  ]
  },
  "companies": [
   {
@@ -1850,19 +1852,24 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 23,
+   "title_matches": 2,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: Location_Country=India (cached filter); read all 23 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
+   "filter_id": "5dacb87c",
+   "rejected_examples": [
+    "location: Staff - GCP Data Engineer | Bangalore Office BLS2",
+    "location: Senior Staff Engineer - Network Telemetry & Data Platforms | Bangalore Office BLS2"
+   ],
    "requests": 2,
-   "secs": 36.3,
-   "fail_streak": 1,
+   "secs": 3.6,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-12T02:52:04+00:00",
     "fetched": 0,
@@ -3514,25 +3521,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 78,
+   "title_matches": 5,
    "matched": 5,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 5 roles from the scan at 2026-12-12T01:52:11+00:00"
+    "workday: locationCountry=India (cached filter); read all 78 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 37.2,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-12T01:52:11+00:00",
-    "roles": 5
-   },
+   "requests": 4,
+   "secs": 41.0,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-11T02:51:18+00:00",
     "fetched": 4,

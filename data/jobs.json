@@ -4,13 +4,11 @@
   "date": "2026-12-12",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 165,
+  "companies_scanned_ok": 167,
   "companies_failed": [
    "AIG",
    "Chamberlain Group",
-   "Equinix",
    "JPMorgan Chase",
-   "Northern Trust",
    "VMware (Broadcom)"
   ],
   "companies_not_scanned": [
@@ -83,8 +81,7 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
-   "JPMorgan Chase",
-   "Northern Trust"
+   "JPMorgan Chase"
   ],
   "jobs": 191,
   "companies_with_jobs": 62,
@@ -184,7 +181,12 @@
   ],
   "blind_spots": [],
   "workday_requests": 290,
-  "rejected": 556
+  "rejected": 556,
+  "retried_at": "2026-12-12T02:53:03+00:00",
+  "retried_ok": [
+   "Equinix",
+   "Northern Trust"
+  ]
  },
  "jobs": [
   {
@@ -2921,7 +2923,6 @@
    "flags": [
     "title borderline"
    ],
-   "carried_from": "2026-12-12T01:52:11+00:00",
    "fresh": false,
    "first_seen": "2026-10-30",
    "new": false
@@ -2939,7 +2940,6 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
-   "carried_from": "2026-12-12T01:52:11+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2957,7 +2957,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-12T01:52:11+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2975,7 +2974,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-12T01:52:11+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2993,7 +2991,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-12T01:52:11+00:00",
    "fresh": false,
    "first_seen": "2026-11-07",
    "new": false
