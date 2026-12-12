@@ -4,12 +4,11 @@
   "date": "2026-12-12",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 167,
+  "companies_scanned_ok": 168,
   "companies_failed": [
    "AIG",
    "Chamberlain Group",
-   "JPMorgan Chase",
-   "VMware (Broadcom)"
+   "JPMorgan Chase"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -182,10 +181,9 @@
   "blind_spots": [],
   "workday_requests": 290,
   "rejected": 556,
-  "retried_at": "2026-12-12T02:53:03+00:00",
+  "retried_at": "2026-12-12T03:52:19+00:00",
   "retried_ok": [
-   "Equinix",
-   "Northern Trust"
+   "VMware (Broadcom)"
   ]
  },
  "companies": [
@@ -4822,19 +4820,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 78,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [IND-Bangalore Electronic City - S1, IND-Bangalore-Kalyani Vista II, IND-Hyderabad 115 IT Park Area, IND-Hyderabad 115 IT Park Area (Chennai Service Office), IND-Pune EON Kharadi Infrastructure] (cached filter); read all 78 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "c0c34365",
    "rejected_examples": [],
-   "requests": 5,
-   "secs": 62.7,
-   "fail_streak": 1,
+   "requests": 4,
+   "secs": 39.8,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-12T01:51:26+00:00",
     "fetched": 0,
