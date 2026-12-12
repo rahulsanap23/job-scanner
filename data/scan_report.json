@@ -4,12 +4,8 @@
   "date": "2026-12-12",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 168,
-  "companies_failed": [
-   "AIG",
-   "Chamberlain Group",
-   "JPMorgan Chase"
-  ],
+  "companies_scanned_ok": 171,
+  "companies_failed": [],
   "companies_not_scanned": [
    "3Pillar Global",
    "Amdocs",
@@ -79,9 +75,7 @@
    "eClinicalWorks",
    "thyssenkrupp Automotive Technology"
   ],
-  "companies_carried": [
-   "JPMorgan Chase"
-  ],
+  "companies_carried": [],
   "jobs": 191,
   "companies_with_jobs": 62,
   "uncertain": 20,
@@ -168,22 +162,15 @@
   ],
   "linkedin_crosscheck": "59 of 161 scanned companies cross-checked on LinkedIn in the last 4 days; 12 roles the careers sites missed",
   "missed_by_site": 12,
-  "scanner_alerts": [
-   {
-    "company": "Chamberlain Group",
-    "why": "site failed 2 scans in a row; no roles kept"
-   },
-   {
-    "company": "JPMorgan Chase",
-    "why": "site failed 2 scans in a row; showing 1 roles last verified 2026-12-11"
-   }
-  ],
+  "scanner_alerts": [],
   "blind_spots": [],
   "workday_requests": 290,
   "rejected": 556,
-  "retried_at": "2026-12-12T03:52:19+00:00",
+  "retried_at": "2026-12-12T05:52:02+00:00",
   "retried_ok": [
-   "VMware (Broadcom)"
+   "AIG",
+   "Chamberlain Group",
+   "JPMorgan Chase"
   ]
  },
  "companies": [
@@ -212,19 +199,23 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 134,
+   "title_matches": 1,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: no India facet; location filters: locationCountry (35 values), locationRegionStateProvince (91 values), locations (125 values) (cached filter)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 2,
-   "secs": 18.0,
-   "fail_streak": 1,
+   "filter_id": "bf21a9e8",
+   "rejected_examples": [
+    "location: Snowflake Platform Leader | NJ-Jersey City; NJ-Parsippany; NY-New York; NC-Charlotte"
+   ],
+   "requests": 23,
+   "secs": 81.6,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-12T02:52:04+00:00",
     "fetched": 0,
@@ -1050,28 +1041,31 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 36,
+   "title_matches": 3,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: no India facet; location filters: locationCountry (1 values), locationRegionStateProvince (9 values), locations (14 values) (cached filter)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": "https://chamberlain.wd1.myworkdayjobs.com/Chamberlain_Group",
-   "rejected_examples": [],
-   "requests": 4,
-   "secs": 38.1,
-   "fail_streak": 2,
+   "filter_id": "bf21a9e8",
+   "rejected_examples": [
+    "location: Lead Analytics Engineer | Oak Brook, IL",
+    "location: Lead Analytics Engineer | Oak Brook, IL",
+    "location: Lead Analytics Engineer | Oak Brook, IL"
+   ],
+   "requests": 11,
+   "secs": 50.2,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-11T10:51:28+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
-   },
-   "alerts": [
-    "site failed 2 scans in a row; no roles kept"
-   ]
+   }
   },
   {
    "company": "Chargebee",
@@ -2673,34 +2667,32 @@
    "platforms": [
     "oracle"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 200,
+   "title_matches": 6,
    "matched": 1,
-   "errors": [
-    "oracle: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 1 roles from the scan at 2026-12-11T15:44:00+00:00"
+    "oracle: locationId=India",
+    "answered on a later retry"
    ],
    "careers_url": "https://careers.jpmorgan.com/",
-   "rejected_examples": [],
-   "requests": 1,
-   "secs": 0.3,
-   "fail_streak": 2,
-   "carried": {
-    "from": "2026-12-11T15:44:00+00:00",
-    "roles": 1
-   },
+   "rejected_examples": [
+    "location: Data Engineer III | Bengaluru, Karnataka, India",
+    "location: Director of Software Engineering - Data Engineering & Transformation | Bengaluru, Karnataka, India",
+    "location: Sr Lead Software Engineer - Data Engineering & Data Platform | Bengaluru, Karnataka, India",
+    "location: Senior Lead Software Engineer - Big Data, Databricks, Spark, Python, AI/Agentic | Bengaluru, Karnataka, India",
+    "location: Senior Lead Software Engineer Data Platform Python or Java, big data | Bengaluru, Karnataka, India"
+   ],
+   "requests": 18,
+   "secs": 8.0,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-12T00:38:25+00:00",
     "fetched": 1,
     "matched": 0,
     "rejected_examples": []
-   },
-   "alerts": [
-    "site failed 2 scans in a row; showing 1 roles last verified 2026-12-11"
-   ]
+   }
   },
   {
    "company": "Jefferies",

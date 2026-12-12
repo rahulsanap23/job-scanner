@@ -4,12 +4,8 @@
   "date": "2026-12-12",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 168,
-  "companies_failed": [
-   "AIG",
-   "Chamberlain Group",
-   "JPMorgan Chase"
-  ],
+  "companies_scanned_ok": 171,
+  "companies_failed": [],
   "companies_not_scanned": [
    "3Pillar Global",
    "Amdocs",
@@ -79,9 +75,7 @@
    "eClinicalWorks",
    "thyssenkrupp Automotive Technology"
   ],
-  "companies_carried": [
-   "JPMorgan Chase"
-  ],
+  "companies_carried": [],
   "jobs": 191,
   "companies_with_jobs": 62,
   "uncertain": 20,
@@ -168,22 +162,15 @@
   ],
   "linkedin_crosscheck": "59 of 161 scanned companies cross-checked on LinkedIn in the last 4 days; 12 roles the careers sites missed",
   "missed_by_site": 12,
-  "scanner_alerts": [
-   {
-    "company": "Chamberlain Group",
-    "why": "site failed 2 scans in a row; no roles kept"
-   },
-   {
-    "company": "JPMorgan Chase",
-    "why": "site failed 2 scans in a row; showing 1 roles last verified 2026-12-11"
-   }
-  ],
+  "scanner_alerts": [],
   "blind_spots": [],
   "workday_requests": 290,
   "rejected": 556,
-  "retried_at": "2026-12-12T03:52:19+00:00",
+  "retried_at": "2026-12-12T05:52:02+00:00",
   "retried_ok": [
-   "VMware (Broadcom)"
+   "AIG",
+   "Chamberlain Group",
+   "JPMorgan Chase"
   ]
  },
  "jobs": [
@@ -2398,7 +2385,6 @@
    "source": "oracle",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-11T15:44:00+00:00",
    "fresh": false,
    "first_seen": "2026-12-10",
    "new": false
