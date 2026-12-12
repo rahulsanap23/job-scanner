@@ -4,23 +4,8 @@
   "date": "2026-12-12",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 112,
+  "companies_scanned_ok": 127,
   "companies_failed": [
-   "AIG",
-   "Abbott",
-   "Air Products",
-   "AllianceBernstein (Equitable)",
-   "Allstate",
-   "Autodesk",
-   "Baker Hughes",
-   "Barclays",
-   "BlackRock",
-   "BrowserStack",
-   "Chamberlain Group",
-   "Cisco",
-   "Citi",
-   "Cohesity",
-   "CrowdStrike",
    "DBS Bank",
    "Deutsche Bank",
    "Dow",
@@ -136,11 +121,6 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
-   "Allstate",
-   "Baker Hughes",
-   "Barclays",
-   "BlackRock",
-   "Citi",
    "Deutsche Bank",
    "FIS",
    "General Mills",
@@ -158,7 +138,7 @@
    "Wolters Kluwer",
    "bp"
   ],
-  "jobs": 188,
+  "jobs": 187,
   "companies_with_jobs": 61,
   "uncertain": 18,
   "fresh": 0,
@@ -280,7 +260,25 @@
   "scanner_alerts": [],
   "blind_spots": [],
   "workday_requests": 92,
-  "rejected": 429
+  "rejected": 429,
+  "retried_at": "2026-12-12T10:51:59+00:00",
+  "retried_ok": [
+   "AIG",
+   "Abbott",
+   "Air Products",
+   "AllianceBernstein (Equitable)",
+   "Allstate",
+   "Autodesk",
+   "Baker Hughes",
+   "Barclays",
+   "BlackRock",
+   "BrowserStack",
+   "Chamberlain Group",
+   "Cisco",
+   "Citi",
+   "Cohesity",
+   "CrowdStrike"
+  ]
  },
  "companies": [
   {
@@ -308,19 +306,23 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 134,
+   "title_matches": 1,
    "matched": 0,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "errors": [],
+   "notes": [
+    "workday: no India facet; location filters: locationCountry (35 values), locationRegionStateProvince (91 values), locations (125 values) (cached filter)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 1,
-   "secs": 1.9,
-   "fail_streak": 1,
+   "filter_id": "bf21a9e8",
+   "rejected_examples": [
+    "location: Snowflake Platform Leader | NJ-Jersey City; NJ-Parsippany; NY-New York; NC-Charlotte"
+   ],
+   "requests": 21,
+   "secs": 32.6,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-12T04:51:23+00:00",
     "fetched": 0,
@@ -333,19 +335,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 58,
    "title_matches": 0,
    "matched": 1,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "errors": [],
+   "notes": [
+    "workday: locations in [INDIA > ASSAM > GUWAHATI : Remote, India > Mumbai : BKC Building, India > Mumbai : Mumbai Development Center - EPD, INDIA > RAJASTHAN > JHUNJHUNU : Remote, INDIA > UTTAR PRADESH > LUCKNOW : Remote, INDIA > WEST BENGAL > KOLKATA : Remote…] (cached filter); read all 58 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "99c03c02",
    "rejected_examples": [],
-   "requests": 1,
-   "secs": 1.5,
-   "fail_streak": 1,
+   "requests": 3,
+   "secs": 6.7,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-08T14:51:19+00:00",
     "fetched": 1,
@@ -396,19 +400,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 2,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India (cached filter); read all 2 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
    "requests": 1,
-   "secs": 1.0,
-   "fail_streak": 1,
+   "secs": 1.5,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-10T19:51:04+00:00",
     "fetched": 0,
@@ -448,19 +454,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 22,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India (cached filter); read all 22 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 1,
-   "secs": 1.5,
-   "fail_streak": 1,
+   "requests": 2,
+   "secs": 3.1,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-11T00:38:00+00:00",
     "fetched": 0,
@@ -473,25 +481,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 7,
+   "title_matches": 1,
    "matched": 1,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 1 roles from the scan at 2026-12-12T02:52:40+00:00"
+    "workday: Country=India (cached filter); read all 7 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "82005d75",
    "rejected_examples": [],
    "requests": 1,
-   "secs": 1.2,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-12T02:52:40+00:00",
-    "roles": 1
-   },
+   "secs": 1.7,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-09T07:51:11+00:00",
     "fetched": 0,
@@ -668,19 +672,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 1,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India (cached filter); read all 1 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
    "requests": 1,
-   "secs": 1.5,
-   "fail_streak": 1,
+   "secs": 1.9,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-09T14:51:00+00:00",
     "fetched": 0,
@@ -859,25 +865,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 25,
+   "title_matches": 1,
    "matched": 1,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 1 roles from the scan at 2026-12-12T02:52:40+00:00"
+    "workday: locationHierarchy in [Mumbai, Pune] (cached filter); read all 25 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "b9a7fe3f",
    "rejected_examples": [],
-   "requests": 1,
-   "secs": 1.5,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-12T02:52:40+00:00",
-    "roles": 1
-   },
+   "requests": 2,
+   "secs": 2.9,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-08T14:51:19+00:00",
     "fetched": 0,
@@ -917,25 +919,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
-   "matched": 6,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
-   ],
+   "status": "ok",
+   "fetched": 139,
+   "title_matches": 9,
+   "matched": 9,
+   "errors": [],
    "notes": [
-    "site failed today; showing 6 roles from the scan at 2026-12-12T02:52:40+00:00"
+    "workday: locations in [Ceejay House, Mumbai, Mumbai, Altimus, Mumbai, Nirlon Knowledge Park (BX) 9th & 11-12 floor, Mumbai, Nirlon Knowledge Park (IB) , 9th floor, Pune, Gera Commerzone SEZ] (cached filter); read all 139 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "1d5bbdf9",
    "rejected_examples": [],
-   "requests": 1,
-   "secs": 0.6,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-12T02:52:40+00:00",
-    "roles": 6
-   },
+   "requests": 7,
+   "secs": 11.2,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-10T23:51:08+00:00",
     "fetched": 10,
@@ -1005,25 +1003,26 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 45,
+   "title_matches": 11,
    "matched": 8,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 7 roles from the scan at 2026-12-12T02:52:40+00:00"
+    "workday: locations in [Bengaluru, India, Gurugram, India, Mumbai, India] (cached filter); read all 45 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 1,
-   "secs": 1.4,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-12T02:52:40+00:00",
-    "roles": 7
-   },
+   "filter_id": "9b6b886a",
+   "rejected_examples": [
+    "location: Associate - Analytics Engineer, Workplace Data & Insights | Gurugram, India",
+    "location: Python Developer & Enterprise Reporting (Snowflake/Power BI/SQL), BlackRock Global Markets, Associate | Gurugram, India",
+    "location: Data Engineering, Director | Gurugram, India",
+    "location: Client Data Ops - Aladdin Data, Director | Gurugram, India"
+   ],
+   "requests": 3,
+   "secs": 3.9,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-10T14:17:19+00:00",
     "fetched": 5,
@@ -1099,19 +1098,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 19,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "errors": [],
+   "notes": [
+    "workday: locations in [India Remote, Mumbai Remote, Mumbai - WFO, Mumbai - Work From Office] (cached filter); read all 32 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "14e374a5",
    "rejected_examples": [],
-   "requests": 1,
-   "secs": 1.7,
-   "fail_streak": 1,
+   "requests": 2,
+   "secs": 2.7,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-09T15:51:16+00:00",
     "fetched": 0,
@@ -1177,19 +1178,25 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 36,
+   "title_matches": 3,
    "matched": 0,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "errors": [],
+   "notes": [
+    "workday: no India facet; location filters: locationCountry (1 values), locationRegionStateProvince (9 values), locations (14 values) (cached filter)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": "https://chamberlain.wd1.myworkdayjobs.com/Chamberlain_Group",
-   "rejected_examples": [],
-   "requests": 1,
-   "secs": 1.6,
-   "fail_streak": 1,
+   "filter_id": "bf21a9e8",
+   "rejected_examples": [
+    "location: Lead Analytics Engineer | Oak Brook, IL",
+    "location: Lead Analytics Engineer | Oak Brook, IL",
+    "location: Lead Analytics Engineer | Oak Brook, IL"
+   ],
+   "requests": 10,
+   "secs": 16.2,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-12T03:51:24+00:00",
     "fetched": 0,
@@ -1264,19 +1271,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 32,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "errors": [],
+   "notes": [
+    "workday: locations in [Mumbai, India, Pune, India] (cached filter); read all 32 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "ae37a651",
    "rejected_examples": [],
-   "requests": 1,
-   "secs": 1.0,
-   "fail_streak": 1,
+   "requests": 2,
+   "secs": 3.0,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-10T10:51:41+00:00",
     "fetched": 0,
@@ -1289,25 +1298,30 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
-   "matched": 36,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
-   ],
+   "status": "ok",
+   "fetched": 426,
+   "title_matches": 43,
+   "matched": 35,
+   "errors": [],
    "notes": [
-    "site failed today; showing 34 roles from the scan at 2026-12-12T02:52:40+00:00"
+    "workday: locations in [BANDRA KURLA COMPLEX PLOTS C21 & C36, BLOCK G MUMBAI, Mumbai Maharashtra India, Pune Maharashtra India] (cached filter)",
+    "answered on a later retry"
    ],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 1,
-   "secs": 0.3,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-12T02:52:40+00:00",
-    "roles": 34
-   },
+   "filter_id": "3814fc97",
+   "rejected_examples": [
+    "older than 365 days: Officer - Data Engineer (Big Data, Python, PySpark) | 2025-10-07",
+    "older than 365 days: Data Engineer - C11 | 2025-03-04",
+    "older than 365 days: Data Engineer - C10 | 2025-03-04",
+    "older than 365 days: Senior Big Data Developer | 2024-06-18",
+    "older than 365 days: Lead Data Engineer - Assistant Vice President | 2025-09-25",
+    "older than 365 days: Data Architect (Hadoop, Spark) -VP-C13 - PUNE | 2025-07-14",
+    "older than 365 days: Application Developer - Java Spark Big Data - Assistant Vice President - C12 - Pune | 2025-04-16",
+    "older than 365 days: Application Developer - Java Spark Big Data - Assistant Vice President - C12 - Pune | 2025-04-16"
+   ],
+   "requests": 40,
+   "secs": 42.4,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-11T03:01:38+00:00",
     "fetched": 10,
@@ -1382,19 +1396,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 20,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India (cached filter); read all 20 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
    "requests": 1,
-   "secs": 1.5,
-   "fail_streak": 1,
+   "secs": 1.6,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-10T23:51:04+00:00",
     "fetched": 0,
@@ -1509,19 +1525,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 33,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India (cached filter); read all 33 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 1,
-   "secs": 1.5,
-   "fail_streak": 1,
+   "requests": 2,
+   "secs": 3.1,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-10T02:51:21+00:00",
     "fetched": 0,
