@@ -1,14 +1,17 @@
 {
  "meta": {
-  "generated_at": "2026-12-12T00:38:38+00:00",
+  "generated_at": "2026-12-12T02:52:40+00:00",
   "date": "2026-12-12",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 168,
+  "companies_scanned_ok": 165,
   "companies_failed": [
+   "AIG",
    "Chamberlain Group",
-   "Hitachi (Vantara, Payment Services)",
-   "JPMorgan Chase"
+   "Equinix",
+   "JPMorgan Chase",
+   "Northern Trust",
+   "VMware (Broadcom)"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -80,16 +83,17 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
-   "JPMorgan Chase"
+   "JPMorgan Chase",
+   "Northern Trust"
   ],
   "jobs": 191,
   "companies_with_jobs": 62,
-  "uncertain": 22,
+  "uncertain": 20,
   "fresh": 0,
-  "linkedin": "54 of 80 companies checked in the last 24 h; not checked in 24 h: BNP Paribas, FedEx, SBI, HDFC Bank, BNY, AllianceBernstein (Equitable), Jefferies, Marvell and 18 more (this scan: stopped after 1 of 6 companies: LinkedIn answered 429)",
+  "linkedin": "52 of 77 companies checked in the last 24 h; not checked in 24 h: PhonePe, BNP Paribas, FedEx, SBI, HDFC Bank, BNY, Northern Trust, Jefferies and 17 more (this scan: stopped after 4 of 6 companies: LinkedIn answered 429)",
   "companies_checked_on_linkedin": [
    "3Pillar Global",
-   "AllianceBernstein (Equitable)",
+   "AIG",
    "Amdocs",
    "Atlas Copco",
    "Automattic",
@@ -110,6 +114,7 @@
    "Dassault Systèmes",
    "Dream Sports",
    "ESTECO",
+   "Equinix",
    "Eruditus",
    "FORVIA",
    "FedEx",
@@ -117,7 +122,6 @@
    "FirstCry",
    "Generac",
    "HDFC Bank",
-   "Hitachi (Vantara, Payment Services)",
    "IBM",
    "ICICI Bank",
    "IDFC FIRST Bank",
@@ -130,10 +134,7 @@
    "JioHotstar",
    "Kotak Mahindra Bank",
    "Lentra",
-   "Marsh McLennan",
-   "Marvell",
    "Media.net",
-   "Microsoft",
    "Mitsubishi Electric India",
    "Mizuho",
    "NPCI",
@@ -169,21 +170,21 @@
    "eClinicalWorks",
    "thyssenkrupp Automotive Technology"
   ],
-  "linkedin_crosscheck": "56 of 158 scanned companies cross-checked on LinkedIn in the last 4 days; 11 roles the careers sites missed",
-  "missed_by_site": 11,
-  "scanner_alerts": [],
+  "linkedin_crosscheck": "59 of 161 scanned companies cross-checked on LinkedIn in the last 4 days; 12 roles the careers sites missed",
+  "missed_by_site": 12,
+  "scanner_alerts": [
+   {
+    "company": "Chamberlain Group",
+    "why": "site failed 2 scans in a row; no roles kept"
+   },
+   {
+    "company": "JPMorgan Chase",
+    "why": "site failed 2 scans in a row; showing 1 roles last verified 2026-12-11"
+   }
+  ],
   "blind_spots": [],
-  "workday_requests": 274,
-  "rejected": 548,
-  "retried_at": "2026-12-12T01:52:11+00:00",
-  "retried_ok": [
-   "AllianceBernstein (Equitable)",
-   "Marsh McLennan",
-   "Marvell",
-   "Microsoft",
-   "Northern Trust",
-   "VMware (Broadcom)"
-  ]
+  "workday_requests": 290,
+  "rejected": 556
  },
  "jobs": [
   {
@@ -2191,6 +2192,7 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
+   "crosscheck": true,
    "fresh": false,
    "first_seen": "2026-11-14",
    "new": false
@@ -2272,12 +2274,12 @@
    ],
    "posted": "2026-12-01",
    "days_ago": 11,
-   "url": "https://in.linkedin.com/jobs/view/data-engineer-data-integration-at-ibm-4494823920",
+   "url": "https://in.linkedin.com/jobs/view/data-engineer-data-integration-at-ibm-4494804986",
    "source": "linkedin",
    "match": "title",
    "flags": [],
    "fresh": false,
-   "first_seen": "2026-12-02",
+   "first_seen": "2026-12-10",
    "new": false
   },
   {
@@ -2346,6 +2348,23 @@
    "flags": [],
    "fresh": false,
    "first_seen": "2026-12-03",
+   "new": false
+  },
+  {
+   "company": "IBM",
+   "title": "Data Engineer-Data Integration",
+   "location": "Pune Division, Maharashtra, India",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-11-21",
+   "days_ago": 21,
+   "url": "https://in.linkedin.com/jobs/view/data-engineer-data-integration-at-ibm-4491994880",
+   "source": "linkedin",
+   "match": "title",
+   "flags": [],
+   "fresh": false,
+   "first_seen": "2026-12-02",
    "new": false
   },
   {
@@ -2637,8 +2656,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-10",
-   "days_ago": 2,
+   "posted": "2026-12-12",
+   "days_ago": 0,
    "url": "https://medline.wd5.myworkdayjobs.com/en-US/Medline/job/Pune/Sr-Developer-Fabric-Data-Engineer_R2624440-1",
    "source": "workday",
    "match": "title",
@@ -2902,6 +2921,7 @@
    "flags": [
     "title borderline"
    ],
+   "carried_from": "2026-12-12T01:52:11+00:00",
    "fresh": false,
    "first_seen": "2026-10-30",
    "new": false
@@ -2919,6 +2939,7 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
+   "carried_from": "2026-12-12T01:52:11+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2936,6 +2957,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-12T01:52:11+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2953,6 +2975,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-12T01:52:11+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2970,6 +2993,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-12T01:52:11+00:00",
    "fresh": false,
    "first_seen": "2026-11-07",
    "new": false
@@ -3170,16 +3194,16 @@
   {
    "company": "Siemens Digital Industries Software",
    "title": "Data Engineer",
-   "location": "Multiple Locations",
-   "location_tags": [],
+   "location": "Bangalore - Karnataka - India; Pune - Maharashtra - India",
+   "location_tags": [
+    "Pune"
+   ],
    "posted": null,
    "days_ago": null,
    "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/525786",
    "source": "avature",
    "match": "title",
-   "flags": [
-    "multiple locations - check"
-   ],
+   "flags": [],
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -3203,20 +3227,20 @@
   },
   {
    "company": "Siemens Digital Industries Software",
-   "title": "Marketing Data Engineer - (m/f/d)",
+   "title": "Data Engineer (m/f/d)",
    "location": "Multiple Locations",
    "location_tags": [],
    "posted": null,
    "days_ago": null,
-   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/514655",
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532465",
    "source": "avature",
    "match": "title",
    "flags": [
     "multiple locations - check"
    ],
    "fresh": false,
-   "first_seen": "2026-11-12",
-   "new": false
+   "first_seen": "2026-12-11",
+   "new": true
   },
   {
    "company": "Siemens Digital Industries Software",
@@ -3249,23 +3273,6 @@
    "source": "avature",
    "match": "title",
    "flags": [],
-   "fresh": false,
-   "first_seen": "2026-10-24",
-   "new": false
-  },
-  {
-   "company": "Siemens Digital Industries Software",
-   "title": "Senior Data Engineer",
-   "location": "Multiple Locations",
-   "location_tags": [],
-   "posted": null,
-   "days_ago": null,
-   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/524101",
-   "source": "avature",
-   "match": "title",
-   "flags": [
-    "multiple locations - check"
-   ],
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
