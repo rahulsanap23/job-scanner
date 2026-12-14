@@ -1,11 +1,14 @@
 {
  "meta": {
-  "generated_at": "2026-12-14T09:40:47+00:00",
+  "generated_at": "2026-12-14T14:54:05+00:00",
   "date": "2026-12-14",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 171,
-  "companies_failed": [],
+  "companies_scanned_ok": 169,
+  "companies_failed": [
+   "AIG",
+   "Microsoft"
+  ],
   "companies_not_scanned": [
    "3Pillar Global",
    "Amdocs",
@@ -76,13 +79,14 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [],
-  "jobs": 178,
-  "companies_with_jobs": 57,
-  "uncertain": 20,
-  "fresh": 2,
-  "linkedin": "64 of 74 companies checked in the last 24 h; not checked in 24 h: UBS, Société Générale, ICICI Bank, Jio, Equinix, Voya, JioHotstar, IDeaS Revenue Solutions and 2 more (this scan: stopped after 2 of 6 companies: LinkedIn answered 429)",
+  "jobs": 177,
+  "companies_with_jobs": 58,
+  "uncertain": 19,
+  "fresh": 5,
+  "linkedin": "64 of 73 companies checked in the last 24 h; not checked in 24 h: Mizuho, Voya, Dassault Systèmes, BillDesk, Eruditus, Amdocs, Avalara, Biz2Credit and 1 more (this scan: stopped after 2 of 6 companies: LinkedIn answered 429)",
   "companies_checked_on_linkedin": [
    "3Pillar Global",
+   "AIG",
    "Amdocs",
    "Atlas Copco",
    "Automattic",
@@ -102,7 +106,6 @@
    "Dassault Systèmes",
    "Dream Sports",
    "ESTECO",
-   "Equinix",
    "Eruditus",
    "FORVIA",
    "FedEx",
@@ -121,7 +124,6 @@
    "JioHotstar",
    "Kotak Mahindra Bank",
    "Lentra",
-   "Marsh McLennan",
    "Media.net",
    "Microsoft",
    "Mitsubishi Electric India",
@@ -157,18 +159,12 @@
    "eClinicalWorks",
    "thyssenkrupp Automotive Technology"
   ],
-  "linkedin_crosscheck": "52 of 164 scanned companies cross-checked on LinkedIn in the last 4 days; 9 roles the careers sites missed",
-  "missed_by_site": 9,
+  "linkedin_crosscheck": "52 of 165 scanned companies cross-checked on LinkedIn in the last 4 days; 7 roles the careers sites missed",
+  "missed_by_site": 7,
   "scanner_alerts": [],
   "blind_spots": [],
-  "workday_requests": 331,
-  "rejected": 561,
-  "retried_at": "2026-12-14T10:52:02+00:00",
-  "retried_ok": [
-   "Equinix",
-   "Marsh McLennan",
-   "Microsoft"
-  ]
+  "workday_requests": 335,
+  "rejected": 570
  },
  "jobs": [
   {
@@ -266,8 +262,8 @@
    "location_tags": [
     "Remote"
    ],
-   "posted": "2026-12-11",
-   "days_ago": 3,
+   "posted": "2026-12-14",
+   "days_ago": 0,
    "url": "https://careers-apac-atlassian.icims.com/jobs/27230/senior-software-engineer%2c-data-platform/job",
    "source": "atlassian",
    "match": "title",
@@ -418,6 +414,23 @@
   },
   {
    "company": "Barclays",
+   "title": "Data Engineer",
+   "location": "Pune, Gera Commerzone SEZ",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-12-14",
+   "days_ago": 0,
+   "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Data-Analyst_JR-0000089715-1",
+   "source": "workday",
+   "match": "title",
+   "flags": [],
+   "fresh": true,
+   "first_seen": "2026-12-14",
+   "new": true
+  },
+  {
+   "company": "Barclays",
    "title": "Data Developer",
    "location": "Pune, Gera Commerzone SEZ",
    "location_tags": [
@@ -504,19 +517,20 @@
   {
    "company": "Barclays",
    "title": "VP - Data Engineering Lead - IDL Technology",
-   "location": "Pune, Gera Commerzone SEZ",
+   "location": "Pune Division, Maharashtra, India",
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-09-03",
-   "days_ago": 102,
-   "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/VP---Data-Engineering-Lead---IDL-Technology_JR-0000107424",
-   "source": "workday",
+   "posted": "2026-09-04",
+   "days_ago": 101,
+   "url": "https://in.linkedin.com/jobs/view/vp-data-engineering-lead-idl-technology-at-barclays-4461154180",
+   "source": "linkedin",
    "match": "title",
    "flags": [],
-   "fresh": false,
-   "first_seen": "2026-12-01",
-   "new": false
+   "crosscheck": true,
+   "fresh": true,
+   "first_seen": "2026-12-14",
+   "new": true
   },
   {
    "company": "Baxter Planning",
@@ -557,24 +571,6 @@
   },
   {
    "company": "BlackRock",
-   "title": "Data Engineer, Aladdin Data, Associate",
-   "location": "Mumbai, Maharashtra, India",
-   "location_tags": [
-    "Mumbai"
-   ],
-   "posted": "2026-12-05",
-   "days_ago": 9,
-   "url": "https://in.linkedin.com/jobs/view/data-engineer-aladdin-data-associate-at-blackrock-4490795129",
-   "source": "linkedin",
-   "match": "title",
-   "flags": [],
-   "crosscheck": true,
-   "fresh": false,
-   "first_seen": "2026-11-14",
-   "new": false
-  },
-  {
-   "company": "BlackRock",
    "title": "Full Stack Engineer, Aladdin Data, Vice President",
    "location": "Mumbai, India",
    "location_tags": [
@@ -588,24 +584,6 @@
    "flags": [],
    "fresh": false,
    "first_seen": "2026-12-01",
-   "new": false
-  },
-  {
-   "company": "BlackRock",
-   "title": "Lead Data Engineer, Portfolio Management Group, Associate",
-   "location": "Mumbai, Maharashtra, India",
-   "location_tags": [
-    "Mumbai"
-   ],
-   "posted": "2026-11-27",
-   "days_ago": 17,
-   "url": "https://in.linkedin.com/jobs/view/lead-data-engineer-portfolio-management-group-associate-at-blackrock-4495591669",
-   "source": "linkedin",
-   "match": "title",
-   "flags": [],
-   "crosscheck": true,
-   "fresh": false,
-   "first_seen": "2026-11-28",
    "new": false
   },
   {
@@ -678,6 +656,40 @@
   },
   {
    "company": "Citi",
+   "title": "Big Data Development and NuraRec Lead",
+   "location": "Pune Maharashtra India",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-12-14",
+   "days_ago": 0,
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Big-Data-Development-and-NuraRec-Lead_261012833-1",
+   "source": "workday",
+   "match": "title",
+   "flags": [],
+   "fresh": true,
+   "first_seen": "2026-12-14",
+   "new": true
+  },
+  {
+   "company": "Citi",
+   "title": "Data Platform Engineer with AI",
+   "location": "Pune Maharashtra India",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-12-14",
+   "days_ago": 0,
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Data-Platform-Engineer-with-AI_261009609",
+   "source": "workday",
+   "match": "keyword:data platform",
+   "flags": [],
+   "fresh": true,
+   "first_seen": "2026-12-14",
+   "new": true
+  },
+  {
+   "company": "Citi",
    "title": "Data Platform Lead (AI Enabled) - Senior Vice President",
    "location": "Pune Maharashtra India",
    "location_tags": [
@@ -688,6 +700,23 @@
    "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Data-Platform-Lead--AI-Enabled----Senior-Vice-President_261010099",
    "source": "workday",
    "match": "keyword:data platform",
+   "flags": [],
+   "fresh": false,
+   "first_seen": "2026-12-14",
+   "new": true
+  },
+  {
+   "company": "Citi",
+   "title": "Java Scala Developer_ Apache Spark & SQL",
+   "location": "Pune Maharashtra India",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-12-14",
+   "days_ago": 0,
+   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Java-Scala-Developer--Apache-Spark---SQL_261000406-1",
+   "source": "workday",
+   "match": "keyword:spark",
    "flags": [],
    "fresh": true,
    "first_seen": "2026-12-14",
@@ -1598,7 +1627,7 @@
    "source": "lever",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-14",
    "new": true
   },
@@ -2316,6 +2345,23 @@
    "new": false
   },
   {
+   "company": "Johnson Controls",
+   "title": "Data Platform Engineering Manager",
+   "location": "Pune-Maharashtra-India",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-12-14",
+   "days_ago": 0,
+   "url": "https://jci.wd5.myworkdayjobs.com/en-US/JCI/job/Pune-Maharashtra-India/Data-Platform-Engineering-Manager_WD30283125",
+   "source": "workday",
+   "match": "keyword:data platform",
+   "flags": [],
+   "fresh": false,
+   "first_seen": "2026-10-29",
+   "new": false
+  },
+  {
    "company": "Kotak Mahindra Bank",
    "title": "Data Engineering – Data Platform and Data Products",
    "location": "Mumbai, Maharashtra, India",
@@ -2542,23 +2588,6 @@
    "flags": [],
    "fresh": false,
    "first_seen": "2026-11-23",
-   "new": false
-  },
-  {
-   "company": "MetLife",
-   "title": "Data Engineer",
-   "location": "Pune, India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": "2026-11-06",
-   "days_ago": 38,
-   "url": "https://www.metlifecareers.com/en_US/ml/JobDetail/Senior-Data-Engineer-Databricks-Data-Modeling-Architecture/21475",
-   "source": "avature",
-   "match": "title",
-   "flags": [],
-   "fresh": false,
-   "first_seen": "2026-11-08",
    "new": false
   },
   {
@@ -2979,24 +3008,6 @@
    "new": false
   },
   {
-   "company": "Rockwell Automation",
-   "title": "Data Engineer",
-   "location": "Pune Division, Maharashtra, India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": "2026-11-18",
-   "days_ago": 26,
-   "url": "https://in.linkedin.com/jobs/view/data-engineer-at-rockwell-automation-4472058107",
-   "source": "linkedin",
-   "match": "title",
-   "flags": [],
-   "crosscheck": true,
-   "fresh": false,
-   "first_seen": "2026-11-18",
-   "new": false
-  },
-  {
    "company": "Siemens Digital Industries Software",
    "title": "Data Engineer ( 2 to 5 Years)",
    "location": "Pune",
@@ -3015,19 +3026,19 @@
   },
   {
    "company": "Siemens Digital Industries Software",
-   "title": "Marketing Data Engineer - (m/f/d)",
+   "title": "Data Engineer (m/f/d)",
    "location": "Multiple Locations",
    "location_tags": [],
    "posted": null,
    "days_ago": null,
-   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/514655",
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532465",
    "source": "avature",
    "match": "title",
    "flags": [
     "multiple locations - check"
    ],
    "fresh": false,
-   "first_seen": "2026-11-12",
+   "first_seen": "2026-12-11",
    "new": false
   },
   {
@@ -3045,40 +3056,6 @@
    "flags": [],
    "fresh": false,
    "first_seen": "2026-10-24",
-   "new": false
-  },
-  {
-   "company": "Siemens Digital Industries Software",
-   "title": "Snowflake Platform Senior Developer",
-   "location": "Multiple Locations",
-   "location_tags": [],
-   "posted": null,
-   "days_ago": null,
-   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/507816",
-   "source": "avature",
-   "match": "keyword:snowflake",
-   "flags": [
-    "multiple locations - check"
-   ],
-   "fresh": false,
-   "first_seen": "2026-10-24",
-   "new": false
-  },
-  {
-   "company": "Siemens Digital Industries Software",
-   "title": "Technical Marketing Engineer - Data Analytics & AI",
-   "location": "Barcelona - Barcelona - Spain; Brasov - Brasov - Romania; Bucharest - Bucuresti - Romania; Leuven - - Belgium; Liège - L",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": null,
-   "days_ago": null,
-   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/513445",
-   "source": "avature",
-   "match": "pattern",
-   "flags": [],
-   "fresh": false,
-   "first_seen": "2026-12-01",
    "new": false
   },
   {
