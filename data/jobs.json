@@ -4,11 +4,8 @@
   "date": "2026-12-14",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 169,
-  "companies_failed": [
-   "AIG",
-   "Microsoft"
-  ],
+  "companies_scanned_ok": 171,
+  "companies_failed": [],
   "companies_not_scanned": [
    "3Pillar Global",
    "Amdocs",
@@ -164,7 +161,12 @@
   "scanner_alerts": [],
   "blind_spots": [],
   "workday_requests": 335,
-  "rejected": 570
+  "rejected": 570,
+  "retried_at": "2026-12-14T15:52:06+00:00",
+  "retried_ok": [
+   "AIG",
+   "Microsoft"
+  ]
  },
  "jobs": [
   {

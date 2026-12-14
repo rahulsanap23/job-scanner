@@ -4,11 +4,8 @@
   "date": "2026-12-14",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 169,
-  "companies_failed": [
-   "AIG",
-   "Microsoft"
-  ],
+  "companies_scanned_ok": 171,
+  "companies_failed": [],
   "companies_not_scanned": [
    "3Pillar Global",
    "Amdocs",
@@ -164,7 +161,12 @@
   "scanner_alerts": [],
   "blind_spots": [],
   "workday_requests": 335,
-  "rejected": 570
+  "rejected": 570,
+  "retried_at": "2026-12-14T15:52:06+00:00",
+  "retried_ok": [
+   "AIG",
+   "Microsoft"
+  ]
  },
  "companies": [
   {
@@ -192,19 +194,23 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 136,
+   "title_matches": 1,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: no India facet; location filters: locationCountry (35 values), locationRegionStateProvince (91 values), locations (125 values) (cached filter)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
+   "filter_id": "bf21a9e8",
+   "rejected_examples": [
+    "location: Snowflake Platform Leader | NJ-Jersey City; NJ-Parsippany; NY-New York; NC-Charlotte"
+   ],
    "requests": 22,
-   "secs": 77.6,
-   "fail_streak": 1,
+   "secs": 44.9,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-14T14:53:46+00:00",
     "fetched": 0,
@@ -3164,19 +3170,19 @@
    "platforms": [
     "eightfold"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 132,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "eightfold: RelayUnreachable: relay unreachable: RetryError: HTTPSConnectionPool(host='workday-relay.rahulsanap23.workers.dev', port=443): Max retries exceeded with url: /?u=https%3"
+   "errors": [],
+   "notes": [
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": "https://apply.careers.microsoft.com/careers?location=India",
    "rejected_examples": [],
-   "requests": 1,
-   "secs": 10.2,
-   "fail_streak": 1,
+   "requests": 26,
+   "secs": 33.3,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-14T09:40:33+00:00",
     "fetched": 0,
