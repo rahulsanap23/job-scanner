@@ -4,10 +4,8 @@
   "date": "2026-12-15",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 170,
-  "companies_failed": [
-   "LSEG"
-  ],
+  "companies_scanned_ok": 171,
+  "companies_failed": [],
   "companies_not_scanned": [
    "3Pillar Global",
    "Amdocs",
@@ -162,7 +160,11 @@
   "scanner_alerts": [],
   "blind_spots": [],
   "workday_requests": 317,
-  "rejected": 557
+  "rejected": 557,
+  "retried_at": "2026-12-15T10:51:30+00:00",
+  "retried_ok": [
+   "LSEG"
+  ]
  },
  "companies": [
   {
@@ -2719,19 +2721,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 10,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: primaryLocation in [IND-Mumbai-One World Center] (cached filter); read all 10 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "9954333d",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 20.6,
-   "fail_streak": 1,
+   "requests": 1,
+   "secs": 1.1,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-12T11:51:11+00:00",
     "fetched": 0,
