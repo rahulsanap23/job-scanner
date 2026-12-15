@@ -4,10 +4,8 @@
   "date": "2026-12-15",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 170,
-  "companies_failed": [
-   "Citi"
-  ],
+  "companies_scanned_ok": 171,
+  "companies_failed": [],
   "companies_not_scanned": [
    "3Pillar Global",
    "Amdocs",
@@ -77,10 +75,8 @@
    "eClinicalWorks",
    "thyssenkrupp Automotive Technology"
   ],
-  "companies_carried": [
-   "Citi"
-  ],
-  "jobs": 173,
+  "companies_carried": [],
+  "jobs": 171,
   "companies_with_jobs": 56,
   "uncertain": 21,
   "fresh": 0,
@@ -164,7 +160,11 @@
   "scanner_alerts": [],
   "blind_spots": [],
   "workday_requests": 295,
-  "rejected": 531
+  "rejected": 531,
+  "retried_at": "2026-12-15T01:51:26+00:00",
+  "retried_ok": [
+   "Citi"
+  ]
  },
  "companies": [
   {
@@ -1121,25 +1121,30 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
-   "matched": 36,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "status": "ok",
+   "fetched": 429,
+   "title_matches": 41,
+   "matched": 34,
+   "errors": [],
    "notes": [
-    "site failed today; showing 34 roles from the scan at 2026-12-14T14:54:05+00:00"
+    "workday: locations in [BANDRA KURLA COMPLEX PLOTS C21 & C36, BLOCK G MUMBAI, Mumbai Maharashtra India, Pune Maharashtra India] (cached filter)",
+    "answered on a later retry"
    ],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 15,
-   "secs": 103.5,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-14T14:54:05+00:00",
-    "roles": 34
-   },
+   "filter_id": "3814fc97",
+   "rejected_examples": [
+    "older than 365 days: Officer - Data Engineer (Big Data, Python, PySpark) | 2025-10-07",
+    "older than 365 days: Data Engineer - C11 | 2025-03-04",
+    "older than 365 days: Data Engineer - C10 | 2025-03-04",
+    "older than 365 days: Senior Big Data Developer | 2024-06-18",
+    "older than 365 days: Lead Data Engineer - Assistant Vice President | 2025-09-25",
+    "older than 365 days: Data Architect (Hadoop, Spark) -VP-C13 - PUNE | 2025-07-14",
+    "older than 365 days: Application Developer - Java Spark Big Data - Assistant Vice President - C12 - Pune | 2025-04-16",
+    "older than 365 days: Application Developer - Java Spark Big Data - Assistant Vice President - C12 - Pune | 2025-04-16"
+   ],
+   "requests": 40,
+   "secs": 55.0,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-11T03:01:38+00:00",
     "fetched": 10,
