@@ -4,13 +4,12 @@
   "date": "2026-12-16",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 166,
+  "companies_scanned_ok": 167,
   "companies_failed": [
    "Citi",
    "General Mills",
    "Johnson Controls",
-   "Maersk",
-   "Philips"
+   "Maersk"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -184,11 +183,9 @@
   "blind_spots": [],
   "workday_requests": 282,
   "rejected": 487,
-  "retried_at": "2026-12-16T15:51:51+00:00",
+  "retried_at": "2026-12-16T16:51:57+00:00",
   "retried_ok": [
-   "BlackRock",
-   "Hitachi (Vantara, Payment Services)",
-   "Microsoft"
+   "Philips"
   ]
  },
  "companies": [
@@ -3673,19 +3670,24 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 81,
+   "title_matches": 2,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationHierarchy1=India (cached filter); read all 81 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 4,
-   "secs": 41.8,
-   "fail_streak": 1,
+   "filter_id": "7f0c061c",
+   "rejected_examples": [
+    "location: Design Quality Engineer - Data Analytics | Bangalore",
+    "location: Senior Data Engineer - I | Bangalore"
+   ],
+   "requests": 7,
+   "secs": 65.0,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-12T12:51:00+00:00",
     "fetched": 0,
