@@ -4,9 +4,8 @@
   "date": "2026-12-16",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 162,
+  "companies_scanned_ok": 163,
   "companies_failed": [
-   "AllianceBernstein (Equitable)",
    "BlackRock",
    "Citi",
    "General Mills",
@@ -193,10 +192,9 @@
   "blind_spots": [],
   "workday_requests": 282,
   "rejected": 487,
-  "retried_at": "2026-12-16T13:52:49+00:00",
+  "retried_at": "2026-12-16T14:52:38+00:00",
   "retried_ok": [
-   "Ecolab",
-   "Sandvik"
+   "AllianceBernstein (Equitable)"
   ]
  },
  "companies": [
@@ -365,19 +363,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 23,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India (cached filter); read all 23 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
    "requests": 2,
-   "secs": 18.2,
-   "fail_streak": 1,
+   "secs": 1.9,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-15T15:51:00+00:00",
     "fetched": 0,
