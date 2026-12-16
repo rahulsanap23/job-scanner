@@ -1,17 +1,28 @@
 {
  "meta": {
-  "generated_at": "2026-12-16T09:40:18+00:00",
+  "generated_at": "2026-12-16T12:08:56+00:00",
   "date": "2026-12-16",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 165,
+  "companies_scanned_ok": 154,
   "companies_failed": [
-   "AIG",
+   "AllianceBernstein (Equitable)",
+   "Autodesk",
    "BlackRock",
+   "Citi",
+   "Dow",
+   "Ecolab",
    "General Mills",
+   "Hitachi (Vantara, Payment Services)",
+   "Johnson Controls",
+   "Maersk",
+   "Marvell",
+   "Mastercard",
    "Medline",
-   "VMware (Broadcom)",
-   "Wolters Kluwer"
+   "Microsoft",
+   "Northern Trust",
+   "Philips",
+   "Sandvik"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -84,20 +95,24 @@
   ],
   "companies_carried": [
    "BlackRock",
+   "Citi",
    "General Mills",
+   "Mastercard",
    "Medline",
-   "Wolters Kluwer"
+   "Northern Trust",
+   "Sandvik"
   ],
-  "jobs": 163,
+  "jobs": 161,
   "companies_with_jobs": 56,
   "uncertain": 19,
-  "fresh": 4,
-  "linkedin": "74 of 88 companies checked in the last 24 h; not checked in 24 h: Johnson & Johnson, P&G, Thermo Fisher Scientific, Mastercard, Medline, AIG, VMware (Broadcom), General Mills and 6 more (this scan: stopped after 1 of 6 companies: LinkedIn answered 429)",
+  "fresh": 0,
+  "linkedin": "78 of 88 companies checked in the last 24 h; not checked in 24 h: Maersk, Dow, Medline, Ecolab, Northern Trust, Marvell, Autodesk, Philips and 2 more (this scan: stopped after 0 of 6 companies: LinkedIn answered 429)",
   "companies_checked_on_linkedin": [
    "3Pillar Global",
-   "AIG",
+   "AllianceBernstein (Equitable)",
    "Amdocs",
    "Atlas Copco",
+   "Autodesk",
    "Automattic",
    "Avalara",
    "Axis Bank",
@@ -108,9 +123,9 @@
    "Biz2Credit",
    "BlackRock",
    "BookMyShow",
-   "Chamberlain Group",
    "Cimpress",
    "Circle",
+   "Citi",
    "Claroda",
    "Confluent",
    "CrelioHealth",
@@ -123,7 +138,9 @@
    "Federal Bank",
    "FirstCry",
    "Generac",
+   "General Mills",
    "HDFC Bank",
+   "Hitachi (Vantara, Payment Services)",
    "IBM",
    "ICICI Bank",
    "IDFC FIRST Bank",
@@ -133,22 +150,24 @@
    "Jefferies",
    "Jio",
    "JioHotstar",
-   "Johnson & Johnson",
    "Kotak Mahindra Bank",
    "Lentra",
+   "Mastercard",
    "Media.net",
+   "Microsoft",
    "Mitsubishi Electric India",
    "Mizuho",
    "NPCI",
    "Netcore Cloud",
-   "Nvidia",
    "Nykaa",
+   "Philips",
    "PhonePe",
    "Postman",
    "ProMobi Technologies",
    "RBL Bank",
    "Rapid7",
    "SBI",
+   "Sandvik",
    "Sciative",
    "Shopify",
    "Société Générale",
@@ -167,23 +186,29 @@
    "Volkswagen Group Digital Solutions",
    "Voya",
    "WACKER Chemie",
-   "Wolters Kluwer",
    "Yes Bank",
    "eClinicalWorks",
    "thyssenkrupp Automotive Technology"
   ],
-  "linkedin_crosscheck": "39 of 150 scanned companies cross-checked on LinkedIn in the last 4 days; 4 roles the careers sites missed",
-  "missed_by_site": 5,
-  "scanner_alerts": [],
+  "linkedin_crosscheck": "37 of 150 scanned companies cross-checked on LinkedIn in the last 4 days; 4 roles the careers sites missed",
+  "missed_by_site": 4,
+  "scanner_alerts": [
+   {
+    "company": "BlackRock",
+    "why": "site failed 2 scans in a row; showing 4 roles last verified 2026-12-16"
+   },
+   {
+    "company": "General Mills",
+    "why": "site failed 2 scans in a row; showing 11 roles last verified 2026-12-16"
+   },
+   {
+    "company": "Medline",
+    "why": "site failed 2 scans in a row; showing 2 roles last verified 2026-12-16"
+   }
+  ],
   "blind_spots": [],
-  "workday_requests": 281,
-  "rejected": 510,
-  "retried_at": "2026-12-16T11:51:50+00:00",
-  "retried_ok": [
-   "Hitachi (Vantara, Payment Services)",
-   "Nvidia",
-   "Zendesk"
-  ]
+  "workday_requests": 282,
+  "rejected": 487
  },
  "jobs": [
   {
@@ -313,23 +338,6 @@
   },
   {
    "company": "Atlassian",
-   "title": "Senior Software Engineer, Data Platform",
-   "location": "Bengaluru - India -   Bengaluru,  560071 India; Remote - Remote",
-   "location_tags": [
-    "Remote"
-   ],
-   "posted": "2026-12-14",
-   "days_ago": 2,
-   "url": "https://careers-apac-atlassian.icims.com/jobs/27230/senior-software-engineer%2c-data-platform/job",
-   "source": "atlassian",
-   "match": "title",
-   "flags": [],
-   "fresh": false,
-   "first_seen": "2026-12-11",
-   "new": false
-  },
-  {
-   "company": "Atlassian",
    "title": "Principal Data Platform Engineer",
    "location": "Remote - India - Remote; Remote - Remote; Bengaluru - India -   Bengaluru,  560071 India",
    "location_tags": [
@@ -377,7 +385,7 @@
    "flags": [
     "title borderline"
    ],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-16",
    "new": true
   },
@@ -445,7 +453,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-16",
    "new": true
   },
@@ -511,12 +519,12 @@
    ],
    "posted": "2026-12-10",
    "days_ago": 6,
-   "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Data-Developer_JR-0000111744-1",
+   "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Data-Developer_JR-0000111714-1",
    "source": "workday",
    "match": "pattern",
    "flags": [],
    "fresh": false,
-   "first_seen": "2026-12-10",
+   "first_seen": "2026-12-12",
    "new": false
   },
   {
@@ -675,7 +683,8 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "carried_from": "2026-12-16T09:40:18+00:00",
+   "fresh": false,
    "first_seen": "2026-12-16",
    "new": true
   },
@@ -692,6 +701,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-12-15",
    "new": true
@@ -709,6 +719,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-12-14",
    "new": false
@@ -726,6 +737,7 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
+   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-12-14",
    "new": false
@@ -743,6 +755,7 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
+   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-12-14",
    "new": false
@@ -760,6 +773,7 @@
    "source": "workday",
    "match": "keyword:spark",
    "flags": [],
+   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-12-14",
    "new": false
@@ -777,6 +791,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-12-11",
    "new": false
@@ -794,6 +809,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-12-11",
    "new": false
@@ -811,6 +827,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-12-09",
    "new": false
@@ -828,6 +845,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-12-09",
    "new": false
@@ -845,6 +863,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-11-03",
    "new": false
@@ -862,6 +881,7 @@
    "source": "workday",
    "match": "keyword:etl",
    "flags": [],
+   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-12-09",
    "new": false
@@ -879,6 +899,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-12-09",
    "new": false
@@ -896,6 +917,7 @@
    "source": "workday",
    "match": "keyword:etl",
    "flags": [],
+   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-12-04",
    "new": false
@@ -913,6 +935,7 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
+   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-12-04",
    "new": false
@@ -930,6 +953,7 @@
    "source": "workday",
    "match": "keyword:spark",
    "flags": [],
+   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-12-11",
    "new": false
@@ -947,6 +971,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-11-27",
    "new": false
@@ -964,6 +989,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-11-26",
    "new": false
@@ -981,6 +1007,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-11-26",
    "new": false
@@ -998,6 +1025,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-11-26",
    "new": false
@@ -1015,6 +1043,7 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
+   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-11-26",
    "new": false
@@ -1032,6 +1061,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-11-26",
    "new": false
@@ -1049,6 +1079,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-11-26",
    "new": false
@@ -1066,6 +1097,7 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
+   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
@@ -1083,6 +1115,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-11-06",
    "new": false
@@ -1100,6 +1133,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-11-06",
    "new": false
@@ -1117,6 +1151,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
@@ -1134,6 +1169,7 @@
    "source": "workday",
    "match": "keyword:hadoop",
    "flags": [],
+   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-11-03",
    "new": false
@@ -1152,6 +1188,7 @@
    "source": "workday",
    "match": "keyword:etl",
    "flags": [],
+   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-11-02",
    "new": false
@@ -1169,6 +1206,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-11-05",
    "new": false
@@ -1186,6 +1224,7 @@
    "source": "workday",
    "match": "keyword:spark",
    "flags": [],
+   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -1203,6 +1242,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
@@ -1220,6 +1260,7 @@
    "source": "workday",
    "match": "keyword:spark",
    "flags": [],
+   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-11-27",
    "new": false
@@ -1237,6 +1278,7 @@
    "source": "workday",
    "match": "keyword:spark",
    "flags": [],
+   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-11-29",
    "new": false
@@ -1946,7 +1988,6 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
-   "crosscheck": true,
    "fresh": false,
    "first_seen": "2026-11-14",
    "new": false
@@ -2275,6 +2316,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-16T10:53:42+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2294,6 +2336,7 @@
    "flags": [
     "title borderline"
    ],
+   "carried_from": "2026-12-16T10:53:42+00:00",
    "fresh": false,
    "first_seen": "2026-10-29",
    "new": false
@@ -2313,6 +2356,7 @@
    "flags": [
     "title borderline"
    ],
+   "carried_from": "2026-12-16T10:53:42+00:00",
    "fresh": false,
    "first_seen": "2026-10-29",
    "new": false
@@ -2557,6 +2601,7 @@
    "flags": [
     "title borderline"
    ],
+   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-10-30",
    "new": false
@@ -2574,6 +2619,7 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
+   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2591,6 +2637,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2608,6 +2655,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2765,6 +2813,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-12-16",
    "new": true
@@ -2805,19 +2854,19 @@
   },
   {
    "company": "Siemens Digital Industries Software",
-   "title": "Marketing Data Engineer - (m/f/d)",
+   "title": "Data Engineer (m/f/d)",
    "location": "Multiple Locations",
    "location_tags": [],
    "posted": null,
    "days_ago": null,
-   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/514655",
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532465",
    "source": "avature",
    "match": "title",
    "flags": [
     "multiple locations - check"
    ],
    "fresh": false,
-   "first_seen": "2026-11-12",
+   "first_seen": "2026-12-11",
    "new": false
   },
   {
@@ -2920,7 +2969,7 @@
    "source": "oracle",
    "match": "pattern",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-16",
    "new": true
   },
@@ -2965,33 +3014,14 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-11-24",
-   "days_ago": 22,
+   "posted": "2026-11-23",
+   "days_ago": 23,
    "url": "https://wk.wd3.myworkdayjobs.com/en-US/External/job/IND-Pune-Smartworks/Senior-Data-Analytics-Engineer--5--years-only-with-Python--Power-BI--SQL-_R0058610",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-16T04:34:55+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
-   "new": false
-  },
-  {
-   "company": "Wolters Kluwer",
-   "title": "Data Analytics/Engineer (Python and MS Fabric exp)",
-   "location": "IND-Pune-Smartworks",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": "2026-10-30",
-   "days_ago": 47,
-   "url": "https://wk.wd3.myworkdayjobs.com/en-US/External/job/IND-Pune-Smartworks/Data-Analytics-Engineer--Python-and-MS-Fabric-exp-_R0056665",
-   "source": "workday",
-   "match": "title",
-   "flags": [],
-   "carried_from": "2026-12-16T04:34:55+00:00",
-   "fresh": false,
-   "first_seen": "2026-10-31",
    "new": false
   },
   {
@@ -3007,7 +3037,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-16T04:34:55+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
