@@ -4,17 +4,14 @@
   "date": "2026-12-16",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 162,
+  "companies_scanned_ok": 165,
   "companies_failed": [
    "AIG",
    "BlackRock",
    "General Mills",
-   "Hitachi (Vantara, Payment Services)",
    "Medline",
-   "Nvidia",
    "VMware (Broadcom)",
-   "Wolters Kluwer",
-   "Zendesk"
+   "Wolters Kluwer"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -89,11 +86,10 @@
    "BlackRock",
    "General Mills",
    "Medline",
-   "Nvidia",
    "Wolters Kluwer"
   ],
   "jobs": 163,
-  "companies_with_jobs": 55,
+  "companies_with_jobs": 56,
   "uncertain": 19,
   "fresh": 4,
   "linkedin": "74 of 88 companies checked in the last 24 h; not checked in 24 h: Johnson & Johnson, P&G, Thermo Fisher Scientific, Mastercard, Medline, AIG, VMware (Broadcom), General Mills and 6 more (this scan: stopped after 1 of 6 companies: LinkedIn answered 429)",
@@ -177,21 +173,16 @@
    "thyssenkrupp Automotive Technology"
   ],
   "linkedin_crosscheck": "39 of 150 scanned companies cross-checked on LinkedIn in the last 4 days; 4 roles the careers sites missed",
-  "missed_by_site": 4,
+  "missed_by_site": 5,
   "scanner_alerts": [],
   "blind_spots": [],
   "workday_requests": 281,
   "rejected": 510,
-  "retried_at": "2026-12-16T10:53:42+00:00",
+  "retried_at": "2026-12-16T11:51:50+00:00",
   "retried_ok": [
-   "Chamberlain Group",
-   "Equinix",
-   "Johnson & Johnson",
-   "Johnson Controls",
-   "M&G",
-   "Mastercard",
-   "P&G",
-   "Thermo Fisher Scientific"
+   "Hitachi (Vantara, Payment Services)",
+   "Nvidia",
+   "Zendesk"
   ]
  },
  "companies": [
@@ -2347,19 +2338,28 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
-   "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "status": "ok",
+   "fetched": 802,
+   "title_matches": 6,
+   "matched": 1,
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India; 799 India postings, no Pune/Mumbai filter found among: locationCountry (59 values) (cached filter)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 2,
-   "secs": 20.1,
-   "fail_streak": 1
+   "filter_id": "cf17677d",
+   "rejected_examples": [
+    "location: Data Engineer-65175 | Hyderabad, Telangana, India",
+    "location: Celonis Data Engineer | Bengaluru, Karnataka, India; Krakow, Lesser Poland, Poland",
+    "location: Data Architecture Engineering Senior Professional | Hyderabad, Telangana, India",
+    "location: Enterprise Solutions Engineer (Data & Infrastructure) | Hyderabad, Telangana, India; Kolkata, West Bengal, India",
+    "location: Legal & Integrity Operations Developer & Data Analyst | Bengaluru, Karnataka, India",
+    "location: Service Manager - Databricks platform, AICC | Bengaluru, Karnataka, India"
+   ],
+   "requests": 58,
+   "secs": 288.0,
+   "fail_streak": 0
   },
   {
    "company": "Honeywell",
@@ -3507,25 +3507,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
-   "matched": 2,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "status": "ok",
+   "fetched": 71,
+   "title_matches": 1,
+   "matched": 1,
+   "errors": [],
    "notes": [
-    "site failed today; showing 2 roles from the scan at 2026-12-16T04:34:55+00:00"
+    "workday: locations in [India, Mumbai, India, Pune, India, Remote] (cached filter); read all 71 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "681d828e",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 16.1,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-16T04:34:55+00:00",
-    "roles": 2
-   },
+   "requests": 4,
+   "secs": 7.1,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-16T09:40:07+00:00",
     "fetched": 1,
@@ -5088,19 +5084,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 13,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India (cached filter); read all 13 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": "https://zendesk.wd1.myworkdayjobs.com/zendesk",
+   "filter_id": "cf17677d",
    "rejected_examples": [],
    "requests": 2,
-   "secs": 35.8,
-   "fail_streak": 1
+   "secs": 18.6,
+   "fail_streak": 0
   },
   {
    "company": "Zocdoc",
