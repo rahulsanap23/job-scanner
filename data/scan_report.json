@@ -4,12 +4,10 @@
   "date": "2026-12-16",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 167,
+  "companies_scanned_ok": 169,
   "companies_failed": [
    "Citi",
-   "General Mills",
-   "Johnson Controls",
-   "Maersk"
+   "General Mills"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -183,9 +181,10 @@
   "blind_spots": [],
   "workday_requests": 282,
   "rejected": 487,
-  "retried_at": "2026-12-16T16:51:57+00:00",
+  "retried_at": "2026-12-16T17:51:59+00:00",
   "retried_ok": [
-   "Philips"
+   "Johnson Controls",
+   "Maersk"
   ]
  },
  "companies": [
@@ -2745,19 +2744,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 106,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [Andheri(East), Mumbai-Maharashtra-India, IND Mumbai Ashar IT Park, IND Mumbai Godrej Coliseu, Mumbai-Maharashtra-India, Pune CoE, Pune-Maharashtra-India] (cached filter); read all 106 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "390afb26",
    "rejected_examples": [],
-   "requests": 6,
-   "secs": 70.6,
-   "fail_streak": 1
+   "requests": 9,
+   "secs": 82.7,
+   "fail_streak": 0
   },
   {
    "company": "KONE",
@@ -2939,19 +2940,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 127,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [INBOM23 - Mumbai - Unit No. 403, India, Airoli, 400708, India,Maharashtra,Pune,411014, India,Maharashtra,Thane,421101, India, Maharashtra, Thane, 421101, India, Maharashtra, Thane, 421302…] (cached filter); read all 127 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "48599808",
    "rejected_examples": [],
-   "requests": 8,
-   "secs": 91.6,
-   "fail_streak": 1
+   "requests": 7,
+   "secs": 43.5,
+   "fail_streak": 0
   },
   {
    "company": "Magnum Ice Cream Company",
