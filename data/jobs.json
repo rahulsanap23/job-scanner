@@ -4,22 +4,14 @@
   "date": "2026-12-16",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 154,
+  "companies_scanned_ok": 162,
   "companies_failed": [
    "AIG",
    "BlackRock",
-   "Chamberlain Group",
-   "Equinix",
    "General Mills",
    "Hitachi (Vantara, Payment Services)",
-   "Johnson & Johnson",
-   "Johnson Controls",
-   "M&G",
-   "Mastercard",
    "Medline",
    "Nvidia",
-   "P&G",
-   "Thermo Fisher Scientific",
    "VMware (Broadcom)",
    "Wolters Kluwer",
    "Zendesk"
@@ -96,11 +88,8 @@
   "companies_carried": [
    "BlackRock",
    "General Mills",
-   "M&G",
-   "Mastercard",
    "Medline",
    "Nvidia",
-   "P&G",
    "Wolters Kluwer"
   ],
   "jobs": 163,
@@ -192,7 +181,18 @@
   "scanner_alerts": [],
   "blind_spots": [],
   "workday_requests": 281,
-  "rejected": 510
+  "rejected": 510,
+  "retried_at": "2026-12-16T10:53:42+00:00",
+  "retried_ok": [
+   "Chamberlain Group",
+   "Equinix",
+   "Johnson & Johnson",
+   "Johnson Controls",
+   "M&G",
+   "Mastercard",
+   "P&G",
+   "Thermo Fisher Scientific"
+  ]
  },
  "jobs": [
   {
@@ -2226,13 +2226,12 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-16",
-   "days_ago": 0,
+   "posted": "2026-12-15",
+   "days_ago": 1,
    "url": "https://mgpru.wd3.myworkdayjobs.com/en-US/mandgprudential/job/Pune/Senior-Engineer---Data_R17133-1",
    "source": "workday",
    "match": "pattern",
    "flags": [],
-   "carried_from": "2026-12-16T04:34:55+00:00",
    "fresh": false,
    "first_seen": "2026-12-03",
    "new": false
@@ -2244,13 +2243,12 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-02",
-   "days_ago": 14,
+   "posted": "2026-12-01",
+   "days_ago": 15,
    "url": "https://mgpru.wd3.myworkdayjobs.com/en-US/mandgprudential/job/Pune/Senior-Engineer---Data_R19785",
    "source": "workday",
    "match": "pattern",
    "flags": [],
-   "carried_from": "2026-12-16T04:34:55+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2262,13 +2260,12 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-01",
-   "days_ago": 15,
+   "posted": "2026-11-30",
+   "days_ago": 16,
    "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Lead-Data-Engineer_R-291934",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-16T04:34:55+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2288,7 +2285,6 @@
    "flags": [
     "title borderline"
    ],
-   "carried_from": "2026-12-16T04:34:55+00:00",
    "fresh": false,
    "first_seen": "2026-10-29",
    "new": false
@@ -2308,7 +2304,6 @@
    "flags": [
     "title borderline"
    ],
-   "carried_from": "2026-12-16T04:34:55+00:00",
    "fresh": false,
    "first_seen": "2026-10-29",
    "new": false
@@ -2651,13 +2646,12 @@
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-12-02",
-   "days_ago": 14,
+   "posted": "2026-12-01",
+   "days_ago": 15,
    "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/MUMBAI-GENERAL-OFFICE/Data-Engineer_R000163861",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-16T04:34:55+00:00",
    "fresh": false,
    "first_seen": "2026-12-02",
    "new": false
@@ -2675,7 +2669,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-16T04:34:55+00:00",
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false

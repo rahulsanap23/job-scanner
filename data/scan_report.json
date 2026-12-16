@@ -4,22 +4,14 @@
   "date": "2026-12-16",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 154,
+  "companies_scanned_ok": 162,
   "companies_failed": [
    "AIG",
    "BlackRock",
-   "Chamberlain Group",
-   "Equinix",
    "General Mills",
    "Hitachi (Vantara, Payment Services)",
-   "Johnson & Johnson",
-   "Johnson Controls",
-   "M&G",
-   "Mastercard",
    "Medline",
    "Nvidia",
-   "P&G",
-   "Thermo Fisher Scientific",
    "VMware (Broadcom)",
    "Wolters Kluwer",
    "Zendesk"
@@ -96,11 +88,8 @@
   "companies_carried": [
    "BlackRock",
    "General Mills",
-   "M&G",
-   "Mastercard",
    "Medline",
    "Nvidia",
-   "P&G",
    "Wolters Kluwer"
   ],
   "jobs": 163,
@@ -192,7 +181,18 @@
   "scanner_alerts": [],
   "blind_spots": [],
   "workday_requests": 281,
-  "rejected": 510
+  "rejected": 510,
+  "retried_at": "2026-12-16T10:53:42+00:00",
+  "retried_ok": [
+   "Chamberlain Group",
+   "Equinix",
+   "Johnson & Johnson",
+   "Johnson Controls",
+   "M&G",
+   "Mastercard",
+   "P&G",
+   "Thermo Fisher Scientific"
+  ]
  },
  "companies": [
   {
@@ -1077,19 +1077,25 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 35,
+   "title_matches": 3,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: no India facet; location filters: locationCountry (1 values), locationRegionStateProvince (9 values), locations (14 values) (cached filter)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": "https://chamberlain.wd1.myworkdayjobs.com/Chamberlain_Group",
-   "rejected_examples": [],
-   "requests": 4,
-   "secs": 56.6,
-   "fail_streak": 1,
+   "filter_id": "bf21a9e8",
+   "rejected_examples": [
+    "location: Lead Analytics Engineer | Oak Brook, IL",
+    "location: Lead Analytics Engineer | Oak Brook, IL",
+    "location: Lead Analytics Engineer | Oak Brook, IL"
+   ],
+   "requests": 10,
+   "secs": 65.6,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-16T04:51:15+00:00",
     "fetched": 0,
@@ -1825,19 +1831,24 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 21,
+   "title_matches": 2,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: Location_Country=India (cached filter); read all 21 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 4,
-   "secs": 57.4,
-   "fail_streak": 1
+   "filter_id": "5dacb87c",
+   "rejected_examples": [
+    "location: Staff - GCP Data Engineer | Bangalore Office BLS2",
+    "location: Senior Staff Engineer - Network Telemetry & Data Platforms | Bangalore Office BLS2"
+   ],
+   "requests": 3,
+   "secs": 21.7,
+   "fail_streak": 0
   },
   {
    "company": "Eruditus",
@@ -2678,19 +2689,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 88,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [Ahmedabad, Gujarat, India, Aurangabad, Maharashtra, India, Bangalore, Karnataka, India, Chandigarh, Chandigarh, India, Chennai, Tamil Nadu, India, Coimbatore, Tamil Nadu, India…] (cached filter); read all 88 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "a0b85c3d",
    "rejected_examples": [],
-   "requests": 4,
-   "secs": 37.8,
-   "fail_streak": 1,
+   "requests": 7,
+   "secs": 77.2,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-12T11:51:20+00:00",
     "fetched": 0,
@@ -2703,19 +2716,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 83,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [Andheri(East), Mumbai-Maharashtra-India, IND Mumbai Ashar IT Park, IND Mumbai Godrej Coliseu, Mumbai-Maharashtra-India, Pune CoE, Pune-Maharashtra-India] (cached filter); read all 83 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "390afb26",
    "rejected_examples": [],
-   "requests": 4,
-   "secs": 20.4,
-   "fail_streak": 1
+   "requests": 5,
+   "secs": 41.7,
+   "fail_streak": 0
   },
   {
    "company": "KONE",
@@ -2863,25 +2878,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 56,
+   "title_matches": 2,
    "matched": 2,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 2 roles from the scan at 2026-12-16T04:34:55+00:00"
+    "workday: Location_Country=India (cached filter); read all 56 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "5dacb87c",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 36.1,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-16T04:34:55+00:00",
-    "roles": 2
-   }
+   "requests": 3,
+   "secs": 5.1,
+   "fail_streak": 0
   },
   {
    "company": "MSD (Merck & Co.)",
@@ -3005,25 +3016,24 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
-   "matched": 3,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "status": "ok",
+   "fetched": 85,
+   "title_matches": 6,
+   "matched": 4,
+   "errors": [],
    "notes": [
-    "site failed today; showing 3 roles from the scan at 2026-12-16T04:34:55+00:00"
+    "workday: locations in [Gurgaon, India, Hyderabad, India, Pune, India, Pune, India, Vadodara, India] (cached filter); read all 85 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 4,
-   "secs": 71.1,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-16T04:34:55+00:00",
-    "roles": 3
-   }
+   "filter_id": "c68d1bbb",
+   "rejected_examples": [
+    "location: Lead Data Engineer | Hyderabad, India",
+    "location: Lead Data Engineer | Hyderabad, India"
+   ],
+   "requests": 5,
+   "secs": 8.4,
+   "fail_streak": 0
   },
   {
    "company": "Media.net",
@@ -3593,25 +3603,25 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 34,
+   "title_matches": 5,
    "matched": 2,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 2 roles from the scan at 2026-12-16T04:34:55+00:00"
+    "workday: locationCountry=India (cached filter); read all 34 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
-   "rejected_examples": [],
+   "filter_id": "cf17677d",
+   "rejected_examples": [
+    "location: Data Engineer (Databricks) | HYDERABAD OFFICE INDIA PSC PGH",
+    "location: Senior Data Engineer (TOP Organization) | HYDERABAD OFFICE APAC PSC GDOP",
+    "location: Senior Data Engineer | HYDERABAD OFFICE APAC PSC GDOP"
+   ],
    "requests": 2,
-   "secs": 20.3,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-16T04:34:55+00:00",
-    "roles": 2
-   }
+   "secs": 22.5,
+   "fail_streak": 0
   },
   {
    "company": "Panasonic Avionics",
@@ -4450,19 +4460,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 42,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [Mumbai, India, Pune, India, Remote, India] (cached filter); read all 42 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "593ce166",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 19.1,
-   "fail_streak": 1
+   "requests": 4,
+   "secs": 21.0,
+   "fail_streak": 0
   },
   {
    "company": "Tietoevry",
