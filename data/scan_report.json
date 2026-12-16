@@ -4,7 +4,7 @@
   "date": "2026-12-17",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 158,
+  "companies_scanned_ok": 160,
   "companies_failed": [
    "AIG",
    "Chamberlain Group",
@@ -12,8 +12,6 @@
    "Marvell",
    "Mastercard",
    "Novartis",
-   "Pfizer",
-   "Rockwell Automation",
    "S&P Global",
    "Sandvik",
    "TIAA",
@@ -92,13 +90,12 @@
   "companies_carried": [
    "Citi",
    "Mastercard",
-   "Rockwell Automation",
    "Sandvik"
   ],
-  "jobs": 159,
-  "companies_with_jobs": 56,
-  "uncertain": 21,
-  "fresh": 1,
+  "jobs": 160,
+  "companies_with_jobs": 57,
+  "uncertain": 22,
+  "fresh": 2,
   "linkedin": "84 of 99 companies checked in the last 24 h; not checked in 24 h: Pfizer, Novartis, TIAA, Abbott, Mondelez, Baker Hughes, AIG, VMware (Broadcom) and 7 more (this scan: stopped after 1 of 6 companies: LinkedIn answered 429)",
   "companies_checked_on_linkedin": [
    "3Pillar Global",
@@ -202,15 +199,10 @@
   "blind_spots": [],
   "workday_requests": 220,
   "rejected": 480,
-  "retried_at": "2026-12-16T21:52:04+00:00",
+  "retried_at": "2026-12-16T22:53:02+00:00",
   "retried_ok": [
-   "Abbott",
-   "AllianceBernstein (Equitable)",
-   "Autodesk",
-   "DBS Bank",
-   "Hitachi (Vantara, Payment Services)",
-   "Johnson Controls",
-   "Mondelez"
+   "Pfizer",
+   "Rockwell Automation"
   ]
  },
  "companies": [
@@ -3687,19 +3679,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
-   "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "status": "ok",
+   "fetched": 26,
+   "title_matches": 1,
+   "matched": 1,
+   "errors": [],
+   "notes": [
+    "workday: Location_Country=India (cached filter); read all 26 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "5dacb87c",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 19.5,
-   "fail_streak": 1
+   "requests": 4,
+   "secs": 20.9,
+   "fail_streak": 0
   },
   {
    "company": "Philips",
@@ -3984,25 +3978,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 61,
+   "title_matches": 2,
    "matched": 2,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 2 roles from the scan at 2026-12-16T12:08:56+00:00"
+    "workday: locationCountry=India (cached filter); read all 61 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 18.0,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-16T12:08:56+00:00",
-    "roles": 2
-   }
+   "requests": 4,
+   "secs": 43.7,
+   "fail_streak": 0
   },
   {
    "company": "Rubrik",
