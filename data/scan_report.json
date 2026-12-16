@@ -4,20 +4,13 @@
   "date": "2026-12-17",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 151,
+  "companies_scanned_ok": 158,
   "companies_failed": [
    "AIG",
-   "Abbott",
-   "AllianceBernstein (Equitable)",
-   "Autodesk",
    "Chamberlain Group",
    "Citi",
-   "DBS Bank",
-   "Hitachi (Vantara, Payment Services)",
-   "Johnson Controls",
    "Marvell",
    "Mastercard",
-   "Mondelez",
    "Novartis",
    "Pfizer",
    "Rockwell Automation",
@@ -199,7 +192,7 @@
    "thyssenkrupp Automotive Technology"
   ],
   "linkedin_crosscheck": "29 of 139 scanned companies cross-checked on LinkedIn in the last 4 days; 3 roles the careers sites missed",
-  "missed_by_site": 3,
+  "missed_by_site": 5,
   "scanner_alerts": [
    {
     "company": "Citi",
@@ -209,12 +202,15 @@
   "blind_spots": [],
   "workday_requests": 220,
   "rejected": 480,
-  "retried_at": "2026-12-16T20:52:23+00:00",
+  "retried_at": "2026-12-16T21:52:04+00:00",
   "retried_ok": [
-   "BlackRock",
-   "M&G",
-   "MSD (Merck & Co.)",
-   "Maersk"
+   "Abbott",
+   "AllianceBernstein (Equitable)",
+   "Autodesk",
+   "DBS Bank",
+   "Hitachi (Vantara, Payment Services)",
+   "Johnson Controls",
+   "Mondelez"
   ]
  },
  "companies": [
@@ -268,19 +264,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 55,
    "title_matches": 0,
    "matched": 1,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [INDIA > ASSAM > GUWAHATI : Remote, India > Mumbai : BKC Building, India > Mumbai : Mumbai Development Center - EPD, INDIA > RAJASTHAN > JHUNJHUNU : Remote, INDIA > UTTAR PRADESH > LUCKNOW : Remote, INDIA > WEST BENGAL > KOLKATA : Remote…] (cached filter); read all 55 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "99c03c02",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 38.0,
-   "fail_streak": 1,
+   "requests": 3,
+   "secs": 20.9,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-13T07:51:07+00:00",
     "fetched": 1,
@@ -383,19 +381,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 22,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India (cached filter); read all 22 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
    "requests": 2,
-   "secs": 38.1,
-   "fail_streak": 1,
+   "secs": 3.5,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-16T14:50:51+00:00",
     "fetched": 0,
@@ -600,19 +600,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 1,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India (cached filter); read all 1 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 35.8,
-   "fail_streak": 1,
+   "requests": 1,
+   "secs": 2.2,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-13T15:51:04+00:00",
     "fetched": 0,
@@ -1503,19 +1505,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 102,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: primaryLocation in [Andheri, Mumbai, Borivli, Mumbai, Kalyan, Mumbai, Khar - Mumbai, Mumbai, Mumbai…] (cached filter); read all 102 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "0d776433",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 38.1,
-   "fail_streak": 1,
+   "requests": 7,
+   "secs": 43.8,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-16T01:51:04+00:00",
     "fetched": 0,
@@ -2396,19 +2400,27 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 801,
+   "title_matches": 5,
    "matched": 1,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India; 799 India postings, no Pune/Mumbai filter found among: locationCountry (59 values) (cached filter)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 4,
-   "secs": 55.6,
-   "fail_streak": 1,
+   "filter_id": "cf17677d",
+   "rejected_examples": [
+    "location: Data Engineer-65175 | Hyderabad, Telangana, India",
+    "location: Celonis Data Engineer | Bengaluru, Karnataka, India; Krakow, Lesser Poland, Poland",
+    "location: Enterprise Solutions Engineer (Data & Infrastructure) | Hyderabad, Telangana, India; Kolkata, West Bengal, India",
+    "location: Legal & Integrity Operations Developer & Data Analyst | Bengaluru, Karnataka, India",
+    "location: Service Manager - Databricks platform, AICC | Bengaluru, Karnataka, India"
+   ],
+   "requests": 51,
+   "secs": 258.7,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-16T15:51:08+00:00",
     "fetched": 1,
@@ -2767,19 +2779,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 96,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [Andheri(East), Mumbai-Maharashtra-India, IND Mumbai Ashar IT Park, IND Mumbai Godrej Coliseu, Mumbai-Maharashtra-India, Pune CoE, Pune-Maharashtra-India] (cached filter); read all 96 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "390afb26",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 18.7,
-   "fail_streak": 1,
+   "requests": 5,
+   "secs": 7.2,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-16T14:50:53+00:00",
     "fetched": 0,
@@ -3303,19 +3317,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 55,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India (cached filter); read all 55 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 35.7,
-   "fail_streak": 1
+   "requests": 3,
+   "secs": 5.5,
+   "fail_streak": 0
   },
   {
    "company": "MongoDB",

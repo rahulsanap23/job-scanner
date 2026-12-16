@@ -4,20 +4,13 @@
   "date": "2026-12-17",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 151,
+  "companies_scanned_ok": 158,
   "companies_failed": [
    "AIG",
-   "Abbott",
-   "AllianceBernstein (Equitable)",
-   "Autodesk",
    "Chamberlain Group",
    "Citi",
-   "DBS Bank",
-   "Hitachi (Vantara, Payment Services)",
-   "Johnson Controls",
    "Marvell",
    "Mastercard",
-   "Mondelez",
    "Novartis",
    "Pfizer",
    "Rockwell Automation",
@@ -199,7 +192,7 @@
    "thyssenkrupp Automotive Technology"
   ],
   "linkedin_crosscheck": "29 of 139 scanned companies cross-checked on LinkedIn in the last 4 days; 3 roles the careers sites missed",
-  "missed_by_site": 3,
+  "missed_by_site": 5,
   "scanner_alerts": [
    {
     "company": "Citi",
@@ -209,12 +202,15 @@
   "blind_spots": [],
   "workday_requests": 220,
   "rejected": 480,
-  "retried_at": "2026-12-16T20:52:23+00:00",
+  "retried_at": "2026-12-16T21:52:04+00:00",
   "retried_ok": [
-   "BlackRock",
-   "M&G",
-   "MSD (Merck & Co.)",
-   "Maersk"
+   "Abbott",
+   "AllianceBernstein (Equitable)",
+   "Autodesk",
+   "DBS Bank",
+   "Hitachi (Vantara, Payment Services)",
+   "Johnson Controls",
+   "Mondelez"
   ]
  },
  "jobs": [
@@ -231,6 +227,7 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
+   "crosscheck": true,
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
@@ -1945,6 +1942,7 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
+   "crosscheck": true,
    "fresh": false,
    "first_seen": "2026-11-14",
    "new": false
