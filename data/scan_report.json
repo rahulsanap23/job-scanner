@@ -4,23 +4,17 @@
   "date": "2026-12-16",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 154,
+  "companies_scanned_ok": 160,
   "companies_failed": [
    "AllianceBernstein (Equitable)",
-   "Autodesk",
    "BlackRock",
    "Citi",
-   "Dow",
    "Ecolab",
    "General Mills",
    "Hitachi (Vantara, Payment Services)",
    "Johnson Controls",
    "Maersk",
-   "Marvell",
-   "Mastercard",
-   "Medline",
    "Microsoft",
-   "Northern Trust",
    "Philips",
    "Sandvik"
   ],
@@ -97,9 +91,6 @@
    "BlackRock",
    "Citi",
    "General Mills",
-   "Mastercard",
-   "Medline",
-   "Northern Trust",
    "Sandvik"
   ],
   "jobs": 161,
@@ -200,15 +191,20 @@
    {
     "company": "General Mills",
     "why": "site failed 2 scans in a row; showing 11 roles last verified 2026-12-16"
-   },
-   {
-    "company": "Medline",
-    "why": "site failed 2 scans in a row; showing 2 roles last verified 2026-12-16"
    }
   ],
   "blind_spots": [],
   "workday_requests": 282,
-  "rejected": 487
+  "rejected": 487,
+  "retried_at": "2026-12-16T12:52:06+00:00",
+  "retried_ok": [
+   "Autodesk",
+   "Dow",
+   "Marvell",
+   "Mastercard",
+   "Medline",
+   "Northern Trust"
+  ]
  },
  "companies": [
   {
@@ -593,19 +589,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 1,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India (cached filter); read all 1 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 17.8,
-   "fail_streak": 1,
+   "requests": 1,
+   "secs": 2.1,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-13T15:51:04+00:00",
     "fetched": 0,
@@ -1645,19 +1643,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 18,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: Location_Country=India (cached filter); read all 18 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "5dacb87c",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 36.6,
-   "fail_streak": 1
+   "requests": 1,
+   "secs": 2.2,
+   "fail_streak": 0
   },
   {
    "company": "Dream Sports",
@@ -3013,44 +3013,45 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 50,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: Country=India (cached filter); read all 50 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "82005d75",
    "rejected_examples": [],
-   "requests": 5,
-   "secs": 41.8,
-   "fail_streak": 1
+   "requests": 4,
+   "secs": 41.3,
+   "fail_streak": 0
   },
   {
    "company": "Mastercard",
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
-   "matched": 3,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "status": "ok",
+   "fetched": 87,
+   "title_matches": 6,
+   "matched": 4,
+   "errors": [],
    "notes": [
-    "site failed today; showing 3 roles from the scan at 2026-12-16T10:53:42+00:00"
+    "workday: locations in [Gurgaon, India, Hyderabad, India, Pune, India, Pune, India, Vadodara, India] (cached filter); read all 87 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 4,
-   "secs": 70.4,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-16T10:53:42+00:00",
-    "roles": 3
-   },
+   "filter_id": "c68d1bbb",
+   "rejected_examples": [
+    "location: Lead Data Engineer | Hyderabad, India",
+    "location: Lead Data Engineer | Hyderabad, India"
+   ],
+   "requests": 8,
+   "secs": 117.6,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-16T10:52:58+00:00",
     "fetched": 3,
@@ -3083,28 +3084,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 77,
+   "title_matches": 2,
    "matched": 2,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 2 roles from the scan at 2026-12-16T04:34:55+00:00"
+    "workday: Country=India (cached filter); read all 77 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "82005d75",
    "rejected_examples": [],
-   "requests": 3,
-   "secs": 18.9,
-   "fail_streak": 2,
-   "carried": {
-    "from": "2026-12-16T04:34:55+00:00",
-    "roles": 2
-   },
-   "alerts": [
-    "site failed 2 scans in a row; showing 2 roles last verified 2026-12-16"
-   ]
+   "requests": 6,
+   "secs": 82.2,
+   "fail_streak": 0
   },
   {
    "company": "Meesho",
@@ -3466,25 +3460,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 88,
+   "title_matches": 4,
    "matched": 4,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 4 roles from the scan at 2026-12-16T09:40:18+00:00"
+    "workday: locationCountry=India (cached filter); read all 88 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 4,
-   "secs": 39.0,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-16T09:40:18+00:00",
-    "roles": 4
-   }
+   "requests": 6,
+   "secs": 38.6,
+   "fail_streak": 0
   },
   {
    "company": "Novartis",

@@ -4,23 +4,17 @@
   "date": "2026-12-16",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 154,
+  "companies_scanned_ok": 160,
   "companies_failed": [
    "AllianceBernstein (Equitable)",
-   "Autodesk",
    "BlackRock",
    "Citi",
-   "Dow",
    "Ecolab",
    "General Mills",
    "Hitachi (Vantara, Payment Services)",
    "Johnson Controls",
    "Maersk",
-   "Marvell",
-   "Mastercard",
-   "Medline",
    "Microsoft",
-   "Northern Trust",
    "Philips",
    "Sandvik"
   ],
@@ -97,9 +91,6 @@
    "BlackRock",
    "Citi",
    "General Mills",
-   "Mastercard",
-   "Medline",
-   "Northern Trust",
    "Sandvik"
   ],
   "jobs": 161,
@@ -200,15 +191,20 @@
    {
     "company": "General Mills",
     "why": "site failed 2 scans in a row; showing 11 roles last verified 2026-12-16"
-   },
-   {
-    "company": "Medline",
-    "why": "site failed 2 scans in a row; showing 2 roles last verified 2026-12-16"
    }
   ],
   "blind_spots": [],
   "workday_requests": 282,
-  "rejected": 487
+  "rejected": 487,
+  "retried_at": "2026-12-16T12:52:06+00:00",
+  "retried_ok": [
+   "Autodesk",
+   "Dow",
+   "Marvell",
+   "Mastercard",
+   "Medline",
+   "Northern Trust"
+  ]
  },
  "jobs": [
   {
@@ -2316,7 +2312,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-16T10:53:42+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2336,7 +2331,6 @@
    "flags": [
     "title borderline"
    ],
-   "carried_from": "2026-12-16T10:53:42+00:00",
    "fresh": false,
    "first_seen": "2026-10-29",
    "new": false
@@ -2356,7 +2350,6 @@
    "flags": [
     "title borderline"
    ],
-   "carried_from": "2026-12-16T10:53:42+00:00",
    "fresh": false,
    "first_seen": "2026-10-29",
    "new": false
@@ -2368,13 +2361,12 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-13",
-   "days_ago": 3,
+   "posted": "2026-12-12",
+   "days_ago": 4,
    "url": "https://medline.wd5.myworkdayjobs.com/en-US/Medline/job/Pune/Sr-Developer-Fabric-Data-Engineer_R2624440-1",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-16T04:34:55+00:00",
    "fresh": false,
    "first_seen": "2026-12-10",
    "new": false
@@ -2386,13 +2378,12 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-04",
-   "days_ago": 12,
+   "posted": "2026-12-03",
+   "days_ago": 13,
    "url": "https://medline.wd5.myworkdayjobs.com/en-US/Medline/job/Pune/Analyst-Business-Intelligence_R2615681",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-16T04:34:55+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -2601,7 +2592,6 @@
    "flags": [
     "title borderline"
    ],
-   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-10-30",
    "new": false
@@ -2619,7 +2609,6 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
-   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2637,7 +2626,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2655,7 +2643,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
