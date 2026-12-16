@@ -4,15 +4,12 @@
   "date": "2026-12-16",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 163,
+  "companies_scanned_ok": 166,
   "companies_failed": [
-   "BlackRock",
    "Citi",
    "General Mills",
-   "Hitachi (Vantara, Payment Services)",
    "Johnson Controls",
    "Maersk",
-   "Microsoft",
    "Philips"
   ],
   "companies_not_scanned": [
@@ -85,7 +82,6 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
-   "BlackRock",
    "Citi",
    "General Mills"
   ],
@@ -178,12 +174,8 @@
    "thyssenkrupp Automotive Technology"
   ],
   "linkedin_crosscheck": "37 of 150 scanned companies cross-checked on LinkedIn in the last 4 days; 4 roles the careers sites missed",
-  "missed_by_site": 4,
+  "missed_by_site": 5,
   "scanner_alerts": [
-   {
-    "company": "BlackRock",
-    "why": "site failed 2 scans in a row; showing 4 roles last verified 2026-12-16"
-   },
    {
     "company": "General Mills",
     "why": "site failed 2 scans in a row; showing 11 roles last verified 2026-12-16"
@@ -192,9 +184,11 @@
   "blind_spots": [],
   "workday_requests": 282,
   "rejected": 487,
-  "retried_at": "2026-12-16T14:52:38+00:00",
+  "retried_at": "2026-12-16T15:51:51+00:00",
   "retried_ok": [
-   "AllianceBernstein (Equitable)"
+   "BlackRock",
+   "Hitachi (Vantara, Payment Services)",
+   "Microsoft"
   ]
  },
  "jobs": [
@@ -592,13 +586,12 @@
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-12-09",
-   "days_ago": 7,
+   "posted": "2026-12-08",
+   "days_ago": 8,
    "url": "https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Mumbai-India/VP---Senior-Data-Engineer--Python-Snowflake-Apache-Airflow-_R264460",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-16T04:34:55+00:00",
    "fresh": false,
    "first_seen": "2026-12-08",
    "new": false
@@ -610,13 +603,12 @@
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-12-03",
-   "days_ago": 13,
+   "posted": "2026-12-02",
+   "days_ago": 14,
    "url": "https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Mumbai-India/Full-Stack-Engineer--Aladdin-Data--Vice-President_R267164",
    "source": "workday",
    "match": "pattern",
    "flags": [],
-   "carried_from": "2026-12-16T04:34:55+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -634,7 +626,6 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
-   "carried_from": "2026-12-16T04:34:55+00:00",
    "fresh": false,
    "first_seen": "2026-12-11",
    "new": false
@@ -652,7 +643,6 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
-   "carried_from": "2026-12-16T04:34:55+00:00",
    "fresh": false,
    "first_seen": "2026-11-20",
    "new": false
@@ -1975,6 +1965,7 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
+   "crosscheck": true,
    "fresh": false,
    "first_seen": "2026-11-14",
    "new": false
