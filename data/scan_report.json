@@ -4,11 +4,8 @@
   "date": "2026-12-17",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 142,
+  "companies_scanned_ok": 145,
   "companies_failed": [
-   "AIG",
-   "Abbott",
-   "Allstate",
    "Barclays",
    "Chamberlain Group",
    "Citi",
@@ -106,7 +103,6 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
-   "Allstate",
    "Barclays",
    "Citi",
    "Gallagher",
@@ -118,7 +114,7 @@
   "jobs": 163,
   "companies_with_jobs": 58,
   "uncertain": 20,
-  "fresh": 6,
+  "fresh": 7,
   "linkedin": "51 of 102 companies checked in the last 24 h; not checked in 24 h: PhonePe, Tesla, FedEx, UBS, Société Générale, Barclays, Allstate, Mizuho and 43 more (this scan: stopped after 2 of 6 companies: LinkedIn answered 429)",
   "companies_checked_on_linkedin": [
    "3Pillar Global",
@@ -220,7 +216,7 @@
    "thyssenkrupp Automotive Technology"
   ],
   "linkedin_crosscheck": "51 of 136 scanned companies cross-checked on LinkedIn in the last 4 days; 4 roles the careers sites missed",
-  "missed_by_site": 5,
+  "missed_by_site": 7,
   "scanner_alerts": [
    {
     "company": "Atlassian",
@@ -253,6 +249,10 @@
     "why": "no careers feed; LinkedIn last checked 2026-12-16"
    },
    {
+    "company": "Société Générale",
+    "why": "no careers feed; LinkedIn last checked 2026-12-16"
+   },
+   {
     "company": "HDFC Bank",
     "why": "no careers feed; LinkedIn last checked 2026-12-15"
    },
@@ -262,6 +262,10 @@
    },
    {
     "company": "Yes Bank",
+    "why": "no careers feed; LinkedIn last checked 2026-12-16"
+   },
+   {
+    "company": "JioHotstar",
     "why": "no careers feed; LinkedIn last checked 2026-12-16"
    },
    {
@@ -277,7 +281,15 @@
     "why": "no careers feed; LinkedIn last checked 2026-12-16"
    },
    {
+    "company": "BillDesk",
+    "why": "no careers feed; LinkedIn last checked 2026-12-16"
+   },
+   {
     "company": "Upstox",
+    "why": "no careers feed; LinkedIn last checked 2026-12-16"
+   },
+   {
+    "company": "3Pillar Global",
     "why": "no careers feed; LinkedIn last checked 2026-12-16"
    },
    {
@@ -286,6 +298,10 @@
    },
    {
     "company": "BMW TechWorks India",
+    "why": "no careers feed; LinkedIn last checked 2026-12-16"
+   },
+   {
+    "company": "FirstCry",
     "why": "no careers feed; LinkedIn last checked 2026-12-16"
    },
    {
@@ -298,6 +314,14 @@
    },
    {
     "company": "Atlas Copco",
+    "why": "no careers feed; LinkedIn last checked 2026-12-16"
+   },
+   {
+    "company": "Vector Informatik",
+    "why": "no careers feed; LinkedIn last checked 2026-12-16"
+   },
+   {
+    "company": "IDeaS Revenue Solutions",
     "why": "no careers feed; LinkedIn last checked 2026-12-16"
    },
    {
@@ -317,6 +341,10 @@
     "why": "no careers feed; LinkedIn last checked 2026-12-16"
    },
    {
+    "company": "Generac",
+    "why": "no careers feed; LinkedIn last checked 2026-12-16"
+   },
+   {
     "company": "WACKER Chemie",
     "why": "no careers feed; LinkedIn last checked 2026-12-16"
    },
@@ -331,9 +359,11 @@
   ],
   "workday_requests": 248,
   "rejected": 435,
-  "retried_at": "2026-12-17T17:13:22+00:00",
+  "retried_at": "2026-12-17T18:58:17+00:00",
   "retried_ok": [
-   "BlackRock"
+   "AIG",
+   "Abbott",
+   "Allstate"
   ]
  },
  "companies": [
@@ -362,19 +392,23 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 132,
+   "title_matches": 1,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: no India facet; location filters: locationCountry (35 values), locationRegionStateProvince (90 values), locations (126 values) (cached filter)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 9,
-   "secs": 95.9,
-   "fail_streak": 1,
+   "filter_id": "bf21a9e8",
+   "rejected_examples": [
+    "location: Snowflake Platform Leader | NJ-Jersey City; NJ-Parsippany; NY-New York; NC-Charlotte"
+   ],
+   "requests": 22,
+   "secs": 219.4,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-17T04:51:27+00:00",
     "fetched": 0,
@@ -387,19 +421,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 55,
    "title_matches": 0,
    "matched": 1,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [INDIA > BIHAR > MUZAFFARPUR : Remote, India > Mumbai : BKC Building, India > Mumbai : Mumbai Development Center - EPD, INDIA > RAJASTHAN > JHUNJHUNU : Remote, INDIA - MAHARASHTRA - MUMBAI, INDIA - MAHARASHTRA - PUNE…] (cached filter); read all 55 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "e45f3101",
    "rejected_examples": [],
-   "requests": 3,
-   "secs": 54.4,
-   "fail_streak": 1,
+   "requests": 5,
+   "secs": 39.2,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-17T10:51:11+00:00",
     "fetched": 1,
@@ -520,25 +556,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 2,
    "title_matches": 0,
    "matched": 1,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 1 roles from the scan at 2026-12-17T09:39:49+00:00"
+    "workday: Country=India (cached filter); read all 2 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "82005d75",
    "rejected_examples": [],
    "requests": 2,
-   "secs": 20.4,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-17T09:39:49+00:00",
-    "roles": 1
-   },
+   "secs": 17.9,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-15T03:51:07+00:00",
     "fetched": 1,
