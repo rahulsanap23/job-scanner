@@ -4,12 +4,10 @@
   "date": "2026-12-17",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 157,
+  "companies_scanned_ok": 160,
   "companies_failed": [
-   "AIG",
    "AllianceBernstein (Equitable)",
    "Citi",
-   "Fiserv",
    "Hitachi (Vantara, Payment Services)",
    "JPMorgan Chase",
    "Johnson & Johnson",
@@ -18,8 +16,7 @@
    "P&G",
    "Priceline (Booking Holdings)",
    "SailPoint",
-   "Workday",
-   "bp"
+   "Workday"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -203,11 +200,11 @@
   "blind_spots": [],
   "workday_requests": 305,
   "rejected": 469,
-  "retried_at": "2026-12-17T04:52:22+00:00",
+  "retried_at": "2026-12-17T05:51:51+00:00",
   "retried_ok": [
-   "Pfizer",
-   "Red Hat",
-   "TransUnion"
+   "AIG",
+   "Fiserv",
+   "bp"
   ]
  },
  "companies": [
@@ -236,19 +233,23 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 129,
+   "title_matches": 1,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: no India facet; location filters: locationCountry (35 values), locationRegionStateProvince (90 values), locations (126 values)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 5,
-   "secs": 56.9,
-   "fail_streak": 1,
+   "filter_id": "bf21a9e8",
+   "rejected_examples": [
+    "location: Snowflake Platform Leader | NJ-Jersey City; NJ-Parsippany; NY-New York; NC-Charlotte"
+   ],
+   "requests": 25,
+   "secs": 316.5,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-16T23:51:03+00:00",
     "fetched": 0,
@@ -2057,19 +2058,23 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 48,
+   "title_matches": 1,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [Bengaluru - GS, India, Chennai, India, Noida, India, Pune - Trion Business Park, India, Thane, India]; read all 48 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 2,
-   "secs": 18.1,
-   "fail_streak": 1
+   "filter_id": "618d8e7e",
+   "rejected_examples": [
+    "location: Lead - Data Engineer | Noida, India"
+   ],
+   "requests": 6,
+   "secs": 42.7,
+   "fail_streak": 0
   },
   {
    "company": "Fivetran",
@@ -5221,19 +5226,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 10,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India; read all 10 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": "https://www.bp.com/en/global/corporate/careers.html",
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 18.8,
-   "fail_streak": 1
+   "requests": 3,
+   "secs": 36.1,
+   "fail_streak": 0
   },
   {
    "company": "eClinicalWorks",
