@@ -4,9 +4,8 @@
   "date": "2026-12-17",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 153,
+  "companies_scanned_ok": 157,
   "companies_failed": [
-   "Chamberlain Group",
    "Citi",
    "Gallagher",
    "HERE Technologies",
@@ -15,11 +14,8 @@
    "JPMorgan Chase",
    "Marsh McLennan",
    "Marvell",
-   "Novartis",
    "P&G",
    "Principal Global Services",
-   "Tetra Pak",
-   "Thermo Fisher Scientific",
    "TransUnion",
    "VMware (Broadcom)",
    "Wärtsilä",
@@ -305,10 +301,6 @@
     "why": "no careers feed; LinkedIn last checked 2026-12-16"
    },
    {
-    "company": "Dream Sports",
-    "why": "no careers feed; LinkedIn last checked 2026-12-15"
-   },
-   {
     "company": "Mitsubishi Electric India",
     "why": "no careers feed; LinkedIn last checked 2026-12-16"
    },
@@ -351,21 +343,16 @@
    {
     "company": "Circle",
     "why": "no careers feed; LinkedIn last checked 2026-12-15"
-   },
-   {
-    "company": "Shopify",
-    "why": "no careers feed; LinkedIn last checked 2026-12-16"
    }
   ],
   "workday_requests": 248,
   "rejected": 435,
-  "retried_at": "2026-12-17T20:52:02+00:00",
+  "retried_at": "2026-12-17T22:53:10+00:00",
   "retried_ok": [
-   "DBS Bank",
-   "Ecolab",
-   "Johnson & Johnson",
-   "MSD (Merck & Co.)",
-   "Nvidia"
+   "Chamberlain Group",
+   "Novartis",
+   "Tetra Pak",
+   "Thermo Fisher Scientific"
   ]
  },
  "companies": [
@@ -1256,19 +1243,25 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 35,
+   "title_matches": 3,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: no India facet; location filters: locationCountry (1 values), locationRegionStateProvince (8 values), locations (13 values) (cached filter)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": "https://chamberlain.wd1.myworkdayjobs.com/Chamberlain_Group",
-   "rejected_examples": [],
-   "requests": 2,
-   "secs": 18.4,
-   "fail_streak": 1,
+   "filter_id": "bf21a9e8",
+   "rejected_examples": [
+    "location: Lead Analytics Engineer | Oak Brook, IL",
+    "location: Lead Analytics Engineer | Oak Brook, IL",
+    "location: Lead Analytics Engineer | Oak Brook, IL"
+   ],
+   "requests": 10,
+   "secs": 47.8,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-16T22:51:20+00:00",
     "fetched": 0,
@@ -3728,19 +3721,25 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 118,
+   "title_matches": 3,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India (cached filter); read all 118 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 2,
-   "secs": 37.2,
-   "fail_streak": 1,
+   "filter_id": "cf17677d",
+   "rejected_examples": [
+    "location: Associate Director, Cloud Data Platform Architecture | Hyderabad (Office)",
+    "location: Team Lead Data Engineering | Hyderabad (Office)",
+    "location: Data Engineer | Hyderabad (Office)"
+   ],
+   "requests": 8,
+   "secs": 79.4,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-16T22:51:29+00:00",
     "fetched": 0,
@@ -4742,38 +4741,40 @@
    "platforms": [
     "csb_unify"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 10,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "csb_unify: ConnectTimeout: HTTPSConnectionPool(host='jobs.tetrapak.com', port=443): Max retries exceeded with url: /services/recruiting/v1/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.tetrapak.com', port=443)"
+   "errors": [],
+   "notes": [
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
    "rejected_examples": [],
-   "requests": 1,
-   "secs": 129.4,
-   "fail_streak": 1
+   "requests": 9,
+   "secs": 4.2,
+   "fail_streak": 0
   },
   {
    "company": "Thermo Fisher Scientific",
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 41,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [Mumbai, India, Pune, India, Remote, India] (cached filter); read all 41 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "593ce166",
    "rejected_examples": [],
    "requests": 3,
-   "secs": 38.3,
-   "fail_streak": 1,
+   "secs": 21.4,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-17T08:51:27+00:00",
     "fetched": 0,
