@@ -4,23 +4,17 @@
   "date": "2026-12-17",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 148,
+  "companies_scanned_ok": 154,
   "companies_failed": [
    "AIG",
-   "Air Products",
    "AllianceBernstein (Equitable)",
    "Citi",
-   "Ecolab",
-   "FIS",
    "Fiserv",
    "Hitachi (Vantara, Payment Services)",
    "JPMorgan Chase",
    "Johnson & Johnson",
    "Johnson Controls",
    "Marsh McLennan",
-   "Marvell",
-   "Northern Trust",
-   "Nvidia",
    "P&G",
    "Pfizer",
    "Priceline (Booking Holdings)",
@@ -101,9 +95,6 @@
   ],
   "companies_carried": [
    "Citi",
-   "FIS",
-   "Northern Trust",
-   "Nvidia",
    "P&G",
    "Pfizer",
    "Priceline (Booking Holdings)"
@@ -211,20 +202,19 @@
    {
     "company": "Citi",
     "why": "site failed 3 scans in a row; showing 34 roles last verified 2026-12-16"
-   },
-   {
-    "company": "Marvell",
-    "why": "site failed 2 scans in a row; no roles kept"
    }
   ],
   "blind_spots": [],
   "workday_requests": 305,
   "rejected": 469,
-  "retried_at": "2026-12-17T02:52:31+00:00",
+  "retried_at": "2026-12-17T03:52:18+00:00",
   "retried_ok": [
-   "Equinix",
-   "M&G",
-   "S&P Global"
+   "Air Products",
+   "Ecolab",
+   "FIS",
+   "Marvell",
+   "Northern Trust",
+   "Nvidia"
   ]
  },
  "companies": [
@@ -340,19 +330,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 2,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India; read all 2 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 4,
-   "secs": 71.1,
-   "fail_streak": 1,
+   "requests": 2,
+   "secs": 22.1,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-15T05:51:02+00:00",
     "fetched": 0,
@@ -1828,19 +1820,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 118,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [IND - Maharashtra - Mumbai, IND - Maharashtra - Pune] (cached filter); read all 118 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "ee4dfaca",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 35.7,
-   "fail_streak": 1,
+   "requests": 6,
+   "secs": 26.7,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-16T12:51:19+00:00",
     "fetched": 0,
@@ -1935,25 +1929,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 88,
+   "title_matches": 1,
    "matched": 1,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 1 roles from the scan at 2026-12-16T19:42:52+00:00"
+    "workday: locations in [IND BNGL FL2-3 TWR 3, IND CHNN 32 A&B 3FL STE C-D, IND HRYN 402, IND HYDB 18-23 OB3, IND MUMB FL3, IND NOID C-25 SEC-62 TWR 1…]; read all 88 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "82834e4e",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 21.5,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-16T19:42:52+00:00",
-    "roles": 1
-   }
+   "requests": 6,
+   "secs": 27.4,
+   "fail_streak": 0
   },
   {
    "company": "FORVIA",
@@ -3048,28 +3038,27 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 50,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: Country=India; read all 50 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "82005d75",
    "rejected_examples": [],
-   "requests": 4,
-   "secs": 39.5,
-   "fail_streak": 2,
+   "requests": 5,
+   "secs": 38.3,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-16T20:51:38+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
-   },
-   "alerts": [
-    "site failed 2 scans in a row; no roles kept"
-   ]
+   }
   },
   {
    "company": "Mastercard",
@@ -3492,25 +3481,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 90,
+   "title_matches": 4,
    "matched": 4,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 4 roles from the scan at 2026-12-16T19:42:52+00:00"
+    "workday: locationCountry=India; read all 90 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 15.7,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-16T19:42:52+00:00",
-    "roles": 4
-   }
+   "requests": 6,
+   "secs": 44.6,
+   "fail_streak": 0
   },
   {
    "company": "Novartis",
@@ -3567,25 +3552,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 71,
+   "title_matches": 1,
    "matched": 1,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 1 roles from the scan at 2026-12-16T19:42:52+00:00"
+    "workday: locations in [India, Mumbai, India, Pune, India, Remote]; read all 71 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "681d828e",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 34.0,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-16T19:42:52+00:00",
-    "roles": 1
-   },
+   "requests": 8,
+   "secs": 44.9,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-16T09:40:07+00:00",
     "fetched": 1,

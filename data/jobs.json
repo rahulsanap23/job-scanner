@@ -4,23 +4,17 @@
   "date": "2026-12-17",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 148,
+  "companies_scanned_ok": 154,
   "companies_failed": [
    "AIG",
-   "Air Products",
    "AllianceBernstein (Equitable)",
    "Citi",
-   "Ecolab",
-   "FIS",
    "Fiserv",
    "Hitachi (Vantara, Payment Services)",
    "JPMorgan Chase",
    "Johnson & Johnson",
    "Johnson Controls",
    "Marsh McLennan",
-   "Marvell",
-   "Northern Trust",
-   "Nvidia",
    "P&G",
    "Pfizer",
    "Priceline (Booking Holdings)",
@@ -101,9 +95,6 @@
   ],
   "companies_carried": [
    "Citi",
-   "FIS",
-   "Northern Trust",
-   "Nvidia",
    "P&G",
    "Pfizer",
    "Priceline (Booking Holdings)"
@@ -211,20 +202,19 @@
    {
     "company": "Citi",
     "why": "site failed 3 scans in a row; showing 34 roles last verified 2026-12-16"
-   },
-   {
-    "company": "Marvell",
-    "why": "site failed 2 scans in a row; no roles kept"
    }
   ],
   "blind_spots": [],
   "workday_requests": 305,
   "rejected": 469,
-  "retried_at": "2026-12-17T02:52:31+00:00",
+  "retried_at": "2026-12-17T03:52:18+00:00",
   "retried_ok": [
-   "Equinix",
-   "M&G",
-   "S&P Global"
+   "Air Products",
+   "Ecolab",
+   "FIS",
+   "Marvell",
+   "Northern Trust",
+   "Nvidia"
   ]
  },
  "jobs": [
@@ -1430,7 +1420,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-16T19:42:52+00:00",
    "fresh": false,
    "first_seen": "2026-12-03",
    "new": false
@@ -2548,7 +2537,6 @@
    "flags": [
     "title borderline"
    ],
-   "carried_from": "2026-12-16T19:42:52+00:00",
    "fresh": false,
    "first_seen": "2026-10-30",
    "new": false
@@ -2566,7 +2554,6 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
-   "carried_from": "2026-12-16T19:42:52+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2584,7 +2571,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-16T19:42:52+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2602,7 +2588,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-16T19:42:52+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2620,7 +2605,6 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
-   "carried_from": "2026-12-16T19:42:52+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
