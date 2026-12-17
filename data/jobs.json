@@ -4,21 +4,19 @@
   "date": "2026-12-17",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 145,
+  "companies_scanned_ok": 148,
   "companies_failed": [
    "AIG",
    "Air Products",
    "AllianceBernstein (Equitable)",
    "Citi",
    "Ecolab",
-   "Equinix",
    "FIS",
    "Fiserv",
    "Hitachi (Vantara, Payment Services)",
    "JPMorgan Chase",
    "Johnson & Johnson",
    "Johnson Controls",
-   "M&G",
    "Marsh McLennan",
    "Marvell",
    "Northern Trust",
@@ -27,7 +25,6 @@
    "Pfizer",
    "Priceline (Booking Holdings)",
    "Red Hat",
-   "S&P Global",
    "SailPoint",
    "TransUnion",
    "Workday",
@@ -105,7 +102,6 @@
   "companies_carried": [
    "Citi",
    "FIS",
-   "M&G",
    "Northern Trust",
    "Nvidia",
    "P&G",
@@ -219,20 +215,16 @@
    {
     "company": "Marvell",
     "why": "site failed 2 scans in a row; no roles kept"
-   },
-   {
-    "company": "S&P Global",
-    "why": "site failed 2 scans in a row; no roles kept"
    }
   ],
   "blind_spots": [],
   "workday_requests": 305,
   "rejected": 469,
-  "retried_at": "2026-12-17T01:52:23+00:00",
+  "retried_at": "2026-12-17T02:52:31+00:00",
   "retried_ok": [
-   "Autodesk",
-   "Chamberlain Group",
-   "VMware (Broadcom)"
+   "Equinix",
+   "M&G",
+   "S&P Global"
   ]
  },
  "jobs": [
@@ -2259,7 +2251,6 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
-   "carried_from": "2026-12-16T20:52:23+00:00",
    "fresh": false,
    "first_seen": "2026-12-03",
    "new": false
@@ -2277,7 +2268,6 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
-   "carried_from": "2026-12-16T20:52:23+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false

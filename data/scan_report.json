@@ -4,21 +4,19 @@
   "date": "2026-12-17",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 145,
+  "companies_scanned_ok": 148,
   "companies_failed": [
    "AIG",
    "Air Products",
    "AllianceBernstein (Equitable)",
    "Citi",
    "Ecolab",
-   "Equinix",
    "FIS",
    "Fiserv",
    "Hitachi (Vantara, Payment Services)",
    "JPMorgan Chase",
    "Johnson & Johnson",
    "Johnson Controls",
-   "M&G",
    "Marsh McLennan",
    "Marvell",
    "Northern Trust",
@@ -27,7 +25,6 @@
    "Pfizer",
    "Priceline (Booking Holdings)",
    "Red Hat",
-   "S&P Global",
    "SailPoint",
    "TransUnion",
    "Workday",
@@ -105,7 +102,6 @@
   "companies_carried": [
    "Citi",
    "FIS",
-   "M&G",
    "Northern Trust",
    "Nvidia",
    "P&G",
@@ -219,20 +215,16 @@
    {
     "company": "Marvell",
     "why": "site failed 2 scans in a row; no roles kept"
-   },
-   {
-    "company": "S&P Global",
-    "why": "site failed 2 scans in a row; no roles kept"
    }
   ],
   "blind_spots": [],
   "workday_requests": 305,
   "rejected": 469,
-  "retried_at": "2026-12-17T01:52:23+00:00",
+  "retried_at": "2026-12-17T02:52:31+00:00",
   "retried_ok": [
-   "Autodesk",
-   "Chamberlain Group",
-   "VMware (Broadcom)"
+   "Equinix",
+   "M&G",
+   "S&P Global"
   ]
  },
  "companies": [
@@ -1899,19 +1891,24 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 20,
+   "title_matches": 2,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: Location_Country=India; read all 20 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
+   "filter_id": "5dacb87c",
+   "rejected_examples": [
+    "location: Staff - GCP Data Engineer | Bangalore Office BLS2",
+    "location: Senior Staff Engineer - Network Telemetry & Data Platforms | Bangalore Office BLS2"
+   ],
    "requests": 2,
-   "secs": 35.9,
-   "fail_streak": 1
+   "secs": 3.7,
+   "fail_streak": 0
   },
   {
    "company": "Eruditus",
@@ -2931,25 +2928,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 58,
+   "title_matches": 2,
    "matched": 2,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 2 roles from the scan at 2026-12-16T20:52:23+00:00"
+    "workday: Location_Country=India; read all 58 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "5dacb87c",
    "rejected_examples": [],
-   "requests": 3,
-   "secs": 21.9,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-16T20:52:23+00:00",
-    "roles": 2
-   }
+   "requests": 4,
+   "secs": 23.9,
+   "fail_streak": 0
   },
   {
    "company": "MSD (Merck & Co.)",
@@ -4071,28 +4064,32 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 59,
+   "title_matches": 4,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: Location_Country=India; read all 59 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 3,
-   "secs": 37.2,
-   "fail_streak": 2,
+   "filter_id": "5dacb87c",
+   "rejected_examples": [
+    "location: Lead Data Engineer- Databricks | Hyderabad, Telangana",
+    "location: Data Engineer, Data Platforms | IN - HYDERABAD ORION",
+    "location: Lead, Data Engineering | IN - HYDERABAD ORION",
+    "location: Director, Data Platform Engineering {Individual Contributor} | Hyderabad, Telangana"
+   ],
+   "requests": 6,
+   "secs": 62.5,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-16T22:51:20+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
-   },
-   "alerts": [
-    "site failed 2 scans in a row; no roles kept"
-   ]
+   }
   },
   {
    "company": "SAP",
