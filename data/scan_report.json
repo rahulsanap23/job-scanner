@@ -4,16 +4,12 @@
   "date": "2026-12-17",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 163,
+  "companies_scanned_ok": 167,
   "companies_failed": [
-   "Abbott",
-   "BlackRock",
    "Citi",
    "Hitachi (Vantara, Payment Services)",
    "JPMorgan Chase",
-   "Marsh McLennan",
-   "TIAA",
-   "VMware (Broadcom)"
+   "TIAA"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -85,13 +81,12 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
-   "BlackRock",
    "Citi"
   ],
-  "jobs": 163,
+  "jobs": 164,
   "companies_with_jobs": 58,
   "uncertain": 20,
-  "fresh": 3,
+  "fresh": 4,
   "linkedin": "35 of 85 companies checked in the last 24 h; not checked in 24 h: PhonePe, BNP Paribas, Tesla, FedEx, UBS, Société Générale, SBI, HDFC Bank and 42 more (this scan: stopped after 0 of 6 companies: LinkedIn answered 429)",
   "companies_checked_on_linkedin": [
    "3Pillar Global",
@@ -181,7 +176,7 @@
    "thyssenkrupp Automotive Technology"
   ],
   "linkedin_crosscheck": "59 of 153 scanned companies cross-checked on LinkedIn in the last 4 days; 6 roles the careers sites missed",
-  "missed_by_site": 6,
+  "missed_by_site": 7,
   "scanner_alerts": [
    {
     "company": "Citi",
@@ -197,10 +192,6 @@
    },
    {
     "company": "JPMorgan Chase",
-    "why": "site failed 3 scans in a row; no roles kept"
-   },
-   {
-    "company": "Marsh McLennan",
     "why": "site failed 3 scans in a row; no roles kept"
    },
    {
@@ -230,6 +221,10 @@
     "why": "no careers feed; LinkedIn last checked 2026-12-15"
    },
    {
+    "company": "Dream Sports",
+    "why": "no careers feed; LinkedIn last checked 2026-12-15"
+   },
+   {
     "company": "Nykaa",
     "why": "no careers feed; LinkedIn last checked 2026-12-15"
    },
@@ -242,7 +237,19 @@
     "why": "no careers feed; LinkedIn last checked 2026-12-15"
    },
    {
+    "company": "Rapid7",
+    "why": "no careers feed; LinkedIn last checked 2026-12-15"
+   },
+   {
     "company": "Synopsys",
+    "why": "no careers feed; LinkedIn last checked 2026-12-15"
+   },
+   {
+    "company": "BookMyShow",
+    "why": "no careers feed; LinkedIn last checked 2026-12-15"
+   },
+   {
+    "company": "eClinicalWorks",
     "why": "no careers feed; LinkedIn last checked 2026-12-15"
    },
    {
@@ -260,14 +267,12 @@
   ],
   "workday_requests": 278,
   "rejected": 501,
-  "retried_at": "2026-12-17T10:52:30+00:00",
+  "retried_at": "2026-12-17T11:51:55+00:00",
   "retried_ok": [
-   "DBS Bank",
-   "Fiserv",
-   "Medline",
-   "Nvidia",
-   "S&P Global",
-   "bp"
+   "Abbott",
+   "BlackRock",
+   "Marsh McLennan",
+   "VMware (Broadcom)"
   ]
  },
  "companies": [
@@ -323,19 +328,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 55,
    "title_matches": 0,
    "matched": 1,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [INDIA > BIHAR > MUZAFFARPUR : Remote, India > Mumbai : BKC Building, India > Mumbai : Mumbai Development Center - EPD, INDIA > RAJASTHAN > JHUNJHUNU : Remote, INDIA - MAHARASHTRA - MUMBAI, INDIA - MAHARASHTRA - PUNE…] (cached filter); read all 55 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "e45f3101",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 36.9,
-   "fail_streak": 1,
+   "requests": 4,
+   "secs": 37.3,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-16T20:51:38+00:00",
     "fetched": 1,
@@ -983,25 +990,26 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
-   "matched": 2,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "status": "ok",
+   "fetched": 40,
+   "title_matches": 7,
+   "matched": 3,
+   "errors": [],
    "notes": [
-    "site failed today; showing 2 roles from the scan at 2026-12-17T06:51:12+00:00"
+    "workday: locations in [Bengaluru, India, Gurugram, India, MU8-South (A) Wing, 7-10 Floor, Nesco IT Park Tower 4, Western Express Highway, Mumbai, Mumbai, India] (cached filter); read all 40 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
-   "rejected_examples": [],
+   "filter_id": "55e970cf",
+   "rejected_examples": [
+    "location: Associate - Analytics Engineer, Workplace Data & Insights | Gurugram, India",
+    "location: Python Developer & Enterprise Reporting (Snowflake/Power BI/SQL), BlackRock Global Markets, Associate | Gurugram, India",
+    "location: Data Engineering, Director | Gurugram, India",
+    "location: Client Data Ops - Aladdin Data, Director | Gurugram, India"
+   ],
    "requests": 2,
-   "secs": 38.1,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-17T06:51:12+00:00",
-    "roles": 2
-   },
+   "secs": 18.4,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-16T10:52:58+00:00",
     "fetched": 1,
@@ -3118,28 +3126,30 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 92,
+   "title_matches": 2,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: Location_Country=India; read all 92 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 2,
-   "secs": 19.4,
-   "fail_streak": 3,
+   "filter_id": "5dacb87c",
+   "rejected_examples": [
+    "location: Oliver Wyman - Lead Data Engineer - Data and Analytics (DNA) - Gurugram, India | Gurugram - Horizon",
+    "location: Oliver Wyman - Data Engineer / Senior Data Engineer - Data and Analytics (DNA) - Gurugram, India | Gurugram - Horizon"
+   ],
+   "requests": 6,
+   "secs": 64.9,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-17T04:50:52+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
-   },
-   "alerts": [
-    "site failed 3 scans in a row; no roles kept"
-   ]
+   }
   },
   {
    "company": "Marvell",
@@ -4923,19 +4933,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 75,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [IND-Bangalore Electronic City - S1, IND-Bangalore-Kalyani Vista II, IND-Hyderabad 115 IT Park Area, IND-Pune EON Kharadi Infrastructure] (cached filter); read all 75 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "702f8018",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 21.0,
-   "fail_streak": 1,
+   "requests": 6,
+   "secs": 42.1,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-16T21:51:11+00:00",
     "fetched": 0,

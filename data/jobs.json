@@ -4,16 +4,12 @@
   "date": "2026-12-17",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 163,
+  "companies_scanned_ok": 167,
   "companies_failed": [
-   "Abbott",
-   "BlackRock",
    "Citi",
    "Hitachi (Vantara, Payment Services)",
    "JPMorgan Chase",
-   "Marsh McLennan",
-   "TIAA",
-   "VMware (Broadcom)"
+   "TIAA"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -85,13 +81,12 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
-   "BlackRock",
    "Citi"
   ],
-  "jobs": 163,
+  "jobs": 164,
   "companies_with_jobs": 58,
   "uncertain": 20,
-  "fresh": 3,
+  "fresh": 4,
   "linkedin": "35 of 85 companies checked in the last 24 h; not checked in 24 h: PhonePe, BNP Paribas, Tesla, FedEx, UBS, Société Générale, SBI, HDFC Bank and 42 more (this scan: stopped after 0 of 6 companies: LinkedIn answered 429)",
   "companies_checked_on_linkedin": [
    "3Pillar Global",
@@ -181,7 +176,7 @@
    "thyssenkrupp Automotive Technology"
   ],
   "linkedin_crosscheck": "59 of 153 scanned companies cross-checked on LinkedIn in the last 4 days; 6 roles the careers sites missed",
-  "missed_by_site": 6,
+  "missed_by_site": 7,
   "scanner_alerts": [
    {
     "company": "Citi",
@@ -197,10 +192,6 @@
    },
    {
     "company": "JPMorgan Chase",
-    "why": "site failed 3 scans in a row; no roles kept"
-   },
-   {
-    "company": "Marsh McLennan",
     "why": "site failed 3 scans in a row; no roles kept"
    },
    {
@@ -230,6 +221,10 @@
     "why": "no careers feed; LinkedIn last checked 2026-12-15"
    },
    {
+    "company": "Dream Sports",
+    "why": "no careers feed; LinkedIn last checked 2026-12-15"
+   },
+   {
     "company": "Nykaa",
     "why": "no careers feed; LinkedIn last checked 2026-12-15"
    },
@@ -242,7 +237,19 @@
     "why": "no careers feed; LinkedIn last checked 2026-12-15"
    },
    {
+    "company": "Rapid7",
+    "why": "no careers feed; LinkedIn last checked 2026-12-15"
+   },
+   {
     "company": "Synopsys",
+    "why": "no careers feed; LinkedIn last checked 2026-12-15"
+   },
+   {
+    "company": "BookMyShow",
+    "why": "no careers feed; LinkedIn last checked 2026-12-15"
+   },
+   {
+    "company": "eClinicalWorks",
     "why": "no careers feed; LinkedIn last checked 2026-12-15"
    },
    {
@@ -260,14 +267,12 @@
   ],
   "workday_requests": 278,
   "rejected": 501,
-  "retried_at": "2026-12-17T10:52:30+00:00",
+  "retried_at": "2026-12-17T11:51:55+00:00",
   "retried_ok": [
-   "DBS Bank",
-   "Fiserv",
-   "Medline",
-   "Nvidia",
-   "S&P Global",
-   "bp"
+   "Abbott",
+   "BlackRock",
+   "Marsh McLennan",
+   "VMware (Broadcom)"
   ]
  },
  "jobs": [
@@ -284,6 +289,7 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
+   "crosscheck": true,
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
@@ -677,18 +683,34 @@
   },
   {
    "company": "BlackRock",
+   "title": "Data Engineer, Aladdin Data, Associate",
+   "location": "Mumbai, India",
+   "location_tags": [
+    "Mumbai"
+   ],
+   "posted": "2026-12-17",
+   "days_ago": 0,
+   "url": "https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Mumbai-India/Data-Engineer--Aladdin-Data--Associate_R267439",
+   "source": "workday",
+   "match": "title",
+   "flags": [],
+   "fresh": true,
+   "first_seen": "2026-12-17",
+   "new": true
+  },
+  {
+   "company": "BlackRock",
    "title": "Senior Data Engineer, Data Management – Aladdin",
    "location": "Mumbai, India",
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-12-09",
-   "days_ago": 8,
+   "posted": "2026-12-08",
+   "days_ago": 9,
    "url": "https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Mumbai-India/VP---Senior-Data-Engineer--Python-Snowflake-Apache-Airflow-_R264460",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-17T06:51:12+00:00",
    "fresh": false,
    "first_seen": "2026-12-08",
    "new": false
@@ -706,7 +728,6 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
-   "carried_from": "2026-12-17T06:51:12+00:00",
    "fresh": false,
    "first_seen": "2026-12-11",
    "new": false
