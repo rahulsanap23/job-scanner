@@ -4,13 +4,11 @@
   "date": "2026-12-17",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 142,
+  "companies_scanned_ok": 145,
   "companies_failed": [
    "AIG",
    "Air Products",
    "AllianceBernstein (Equitable)",
-   "Autodesk",
-   "Chamberlain Group",
    "Citi",
    "Ecolab",
    "Equinix",
@@ -32,7 +30,6 @@
    "S&P Global",
    "SailPoint",
    "TransUnion",
-   "VMware (Broadcom)",
    "Workday",
    "bp"
   ],
@@ -216,10 +213,6 @@
   "missed_by_site": 4,
   "scanner_alerts": [
    {
-    "company": "Chamberlain Group",
-    "why": "site failed 2 scans in a row; no roles kept"
-   },
-   {
     "company": "Citi",
     "why": "site failed 3 scans in a row; showing 34 roles last verified 2026-12-16"
    },
@@ -230,20 +223,16 @@
    {
     "company": "S&P Global",
     "why": "site failed 2 scans in a row; no roles kept"
-   },
-   {
-    "company": "VMware (Broadcom)",
-    "why": "site failed 2 scans in a row; no roles kept"
    }
   ],
   "blind_spots": [],
   "workday_requests": 305,
   "rejected": 469,
-  "retried_at": "2026-12-17T00:42:31+00:00",
+  "retried_at": "2026-12-17T01:52:23+00:00",
   "retried_ok": [
-   "Cohesity",
-   "Mastercard",
-   "TIAA"
+   "Autodesk",
+   "Chamberlain Group",
+   "VMware (Broadcom)"
   ]
  },
  "jobs": [

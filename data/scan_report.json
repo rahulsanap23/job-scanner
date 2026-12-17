@@ -4,13 +4,11 @@
   "date": "2026-12-17",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 142,
+  "companies_scanned_ok": 145,
   "companies_failed": [
    "AIG",
    "Air Products",
    "AllianceBernstein (Equitable)",
-   "Autodesk",
-   "Chamberlain Group",
    "Citi",
    "Ecolab",
    "Equinix",
@@ -32,7 +30,6 @@
    "S&P Global",
    "SailPoint",
    "TransUnion",
-   "VMware (Broadcom)",
    "Workday",
    "bp"
   ],
@@ -216,10 +213,6 @@
   "missed_by_site": 4,
   "scanner_alerts": [
    {
-    "company": "Chamberlain Group",
-    "why": "site failed 2 scans in a row; no roles kept"
-   },
-   {
     "company": "Citi",
     "why": "site failed 3 scans in a row; showing 34 roles last verified 2026-12-16"
    },
@@ -230,20 +223,16 @@
    {
     "company": "S&P Global",
     "why": "site failed 2 scans in a row; no roles kept"
-   },
-   {
-    "company": "VMware (Broadcom)",
-    "why": "site failed 2 scans in a row; no roles kept"
    }
   ],
   "blind_spots": [],
   "workday_requests": 305,
   "rejected": 469,
-  "retried_at": "2026-12-17T00:42:31+00:00",
+  "retried_at": "2026-12-17T01:52:23+00:00",
   "retried_ok": [
-   "Cohesity",
-   "Mastercard",
-   "TIAA"
+   "Autodesk",
+   "Chamberlain Group",
+   "VMware (Broadcom)"
   ]
  },
  "companies": [
@@ -627,19 +616,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 1,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India; read all 1 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 38.0,
-   "fail_streak": 1,
+   "requests": 3,
+   "secs": 54.3,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-13T15:51:04+00:00",
     "fetched": 0,
@@ -1133,28 +1124,31 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 35,
+   "title_matches": 3,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: no India facet; location filters: locationCountry (1 values), locationRegionStateProvince (8 values), locations (13 values)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": "https://chamberlain.wd1.myworkdayjobs.com/Chamberlain_Group",
-   "rejected_examples": [],
-   "requests": 8,
-   "secs": 78.5,
-   "fail_streak": 2,
+   "filter_id": "bf21a9e8",
+   "rejected_examples": [
+    "location: Lead Analytics Engineer | Oak Brook, IL",
+    "location: Lead Analytics Engineer | Oak Brook, IL",
+    "location: Lead Analytics Engineer | Oak Brook, IL"
+   ],
+   "requests": 13,
+   "secs": 148.9,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-16T22:51:20+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
-   },
-   "alerts": [
-    "site failed 2 scans in a row; no roles kept"
-   ]
+   }
   },
   {
    "company": "Chargebee",
@@ -4831,28 +4825,27 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 76,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [IND-Bangalore Electronic City - S1, IND-Bangalore-Kalyani Vista II, IND-Hyderabad 115 IT Park Area, IND-Pune EON Kharadi Infrastructure]; read all 76 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "702f8018",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 20.9,
-   "fail_streak": 2,
+   "requests": 7,
+   "secs": 61.8,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-16T21:51:11+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
-   },
-   "alerts": [
-    "site failed 2 scans in a row; no roles kept"
-   ]
+   }
   },
   {
    "company": "Vector Informatik",
