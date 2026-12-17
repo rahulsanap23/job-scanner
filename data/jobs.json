@@ -4,13 +4,12 @@
   "date": "2026-12-17",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 141,
+  "companies_scanned_ok": 142,
   "companies_failed": [
    "AIG",
    "Abbott",
    "Allstate",
    "Barclays",
-   "BlackRock",
    "Chamberlain Group",
    "Citi",
    "DBS Bank",
@@ -109,7 +108,6 @@
   "companies_carried": [
    "Allstate",
    "Barclays",
-   "BlackRock",
    "Citi",
    "Gallagher",
    "General Mills",
@@ -332,7 +330,11 @@
    }
   ],
   "workday_requests": 248,
-  "rejected": 435
+  "rejected": 435,
+  "retried_at": "2026-12-17T17:13:22+00:00",
+  "retried_ok": [
+   "BlackRock"
+  ]
  },
  "jobs": [
   {
@@ -707,7 +709,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-17T11:51:55+00:00",
    "fresh": false,
    "first_seen": "2026-12-17",
    "new": true
@@ -725,7 +726,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-17T11:51:55+00:00",
    "fresh": false,
    "first_seen": "2026-12-08",
    "new": false
@@ -743,7 +743,6 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
-   "carried_from": "2026-12-17T11:51:55+00:00",
    "fresh": false,
    "first_seen": "2026-12-11",
    "new": false
