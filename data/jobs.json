@@ -4,22 +4,16 @@
   "date": "2026-12-17",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 157,
+  "companies_scanned_ok": 163,
   "companies_failed": [
    "Abbott",
    "BlackRock",
    "Citi",
-   "DBS Bank",
-   "Fiserv",
    "Hitachi (Vantara, Payment Services)",
    "JPMorgan Chase",
    "Marsh McLennan",
-   "Medline",
-   "Nvidia",
-   "S&P Global",
    "TIAA",
-   "VMware (Broadcom)",
-   "bp"
+   "VMware (Broadcom)"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -92,9 +86,7 @@
   ],
   "companies_carried": [
    "BlackRock",
-   "Citi",
-   "Medline",
-   "Nvidia"
+   "Citi"
   ],
   "jobs": 163,
   "companies_with_jobs": 58,
@@ -218,12 +210,65 @@
   ],
   "blind_spots": [
    {
+    "company": "BNP Paribas",
+    "why": "no careers feed; LinkedIn last checked 2026-12-15"
+   },
+   {
+    "company": "HDFC Bank",
+    "why": "no careers feed; LinkedIn last checked 2026-12-15"
+   },
+   {
+    "company": "BNY",
+    "why": "no careers feed; LinkedIn last checked 2026-12-15"
+   },
+   {
+    "company": "IndusInd Bank",
+    "why": "no careers feed; LinkedIn last checked 2026-12-15"
+   },
+   {
+    "company": "Trajector",
+    "why": "no careers feed; LinkedIn last checked 2026-12-15"
+   },
+   {
+    "company": "Nykaa",
+    "why": "no careers feed; LinkedIn last checked 2026-12-15"
+   },
+   {
     "company": "FORVIA",
+    "why": "no careers feed; LinkedIn last checked 2026-12-15"
+   },
+   {
+    "company": "IBM",
+    "why": "no careers feed; LinkedIn last checked 2026-12-15"
+   },
+   {
+    "company": "Synopsys",
+    "why": "no careers feed; LinkedIn last checked 2026-12-15"
+   },
+   {
+    "company": "ProMobi Technologies",
+    "why": "no careers feed; LinkedIn last checked 2026-12-15"
+   },
+   {
+    "company": "Infinite Electronics",
+    "why": "no careers feed; LinkedIn last checked 2026-12-15"
+   },
+   {
+    "company": "Circle",
     "why": "no careers feed; LinkedIn last checked 2026-12-15"
    }
   ],
   "workday_requests": 278,
-  "rejected": 501
+  "rejected": 501,
+  "retried_at": "2026-12-17T10:52:30+00:00",
+  "retried_ok": [
+   "DBS Bank",
+   "Fiserv",
+   "Medline",
+   "Nvidia",
+   "S&P Global",
+   "bp"
+  ]
  },
  "jobs": [
   {
@@ -2386,13 +2431,12 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-13",
-   "days_ago": 4,
+   "posted": "2026-12-12",
+   "days_ago": 5,
    "url": "https://medline.wd5.myworkdayjobs.com/en-US/Medline/job/Pune/Sr-Developer-Fabric-Data-Engineer_R2624440-1",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-17T07:50:08+00:00",
    "fresh": false,
    "first_seen": "2026-12-10",
    "new": false
@@ -2404,13 +2448,12 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-04",
-   "days_ago": 13,
+   "posted": "2026-12-03",
+   "days_ago": 14,
    "url": "https://medline.wd5.myworkdayjobs.com/en-US/Medline/job/Pune/Analyst-Business-Intelligence_R2615681",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-17T07:50:08+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -2681,13 +2724,12 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-02",
-   "days_ago": 15,
+   "posted": "2026-12-01",
+   "days_ago": 16,
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Pune/Senior-Data-Platform-Engineer_JR2030586",
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
-   "carried_from": "2026-12-17T06:35:14+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
