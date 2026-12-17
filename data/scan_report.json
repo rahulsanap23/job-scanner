@@ -4,23 +4,14 @@
   "date": "2026-12-17",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 155,
+  "companies_scanned_ok": 164,
   "companies_failed": [
    "Citi",
    "FIS",
    "Hitachi (Vantara, Payment Services)",
    "JPMorgan Chase",
-   "Johnson & Johnson",
-   "Johnson Controls",
-   "Maersk",
    "Marsh McLennan",
-   "Mastercard",
-   "Northern Trust",
-   "Priceline (Booking Holdings)",
-   "S&P Global",
-   "Sandvik",
    "TIAA",
-   "Thermo Fisher Scientific",
    "Wolters Kluwer"
   ],
   "companies_not_scanned": [
@@ -95,16 +86,12 @@
   "companies_carried": [
    "Citi",
    "FIS",
-   "Mastercard",
-   "Northern Trust",
-   "Priceline (Booking Holdings)",
-   "Sandvik",
    "Wolters Kluwer"
   ],
   "jobs": 161,
   "companies_with_jobs": 57,
   "uncertain": 23,
-  "fresh": 0,
+  "fresh": 1,
   "linkedin": "51 of 98 companies checked in the last 24 h; not checked in 24 h: PhonePe, BNP Paribas, Tesla, FedEx, UBS, SBI, Cisco, HDFC Bank and 39 more (this scan: stopped after 4 of 6 companies: LinkedIn answered 429)",
   "companies_checked_on_linkedin": [
    "3Pillar Global",
@@ -222,31 +209,29 @@
     "why": "site failed 2 scans in a row; no roles kept"
    },
    {
-    "company": "Johnson & Johnson",
-    "why": "site failed 2 scans in a row; no roles kept"
-   },
-   {
-    "company": "Johnson Controls",
-    "why": "site failed 2 scans in a row; no roles kept"
-   },
-   {
     "company": "Marsh McLennan",
     "why": "site failed 2 scans in a row; no roles kept"
-   },
-   {
-    "company": "Priceline (Booking Holdings)",
-    "why": "site failed 2 scans in a row; showing 1 roles last verified 2026-12-16"
    }
   ],
-  "blind_spots": [],
+  "blind_spots": [
+   {
+    "company": "FORVIA",
+    "why": "no careers feed; LinkedIn last checked 2026-12-15"
+   }
+  ],
   "workday_requests": 235,
   "rejected": 476,
-  "retried_at": "2026-12-17T07:50:08+00:00",
+  "retried_at": "2026-12-17T08:52:15+00:00",
   "retried_ok": [
-   "Fiserv",
-   "Medline",
-   "Mondelez",
-   "Philips"
+   "Johnson & Johnson",
+   "Johnson Controls",
+   "Maersk",
+   "Mastercard",
+   "Northern Trust",
+   "Priceline (Booking Holdings)",
+   "S&P Global",
+   "Sandvik",
+   "Thermo Fisher Scientific"
   ]
  },
  "companies": [
@@ -2822,56 +2807,54 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 89,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [Aurangabad, Maharashtra, India, Bangalore, Karnataka, India, Chandigarh, Chandigarh, India, Chennai, Tamil Nadu, India, Delhi, Delhi, India, Gurgaon, Haryana, India…]; read all 89 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "c66226a3",
    "rejected_examples": [],
-   "requests": 4,
-   "secs": 42.3,
-   "fail_streak": 2,
+   "requests": 6,
+   "secs": 25.0,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-17T03:51:30+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
-   },
-   "alerts": [
-    "site failed 2 scans in a row; no roles kept"
-   ]
+   }
   },
   {
    "company": "Johnson Controls",
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
-   "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "status": "ok",
+   "fetched": 101,
+   "title_matches": 1,
+   "matched": 1,
+   "errors": [],
+   "notes": [
+    "workday: locations in [Andheri(East), Mumbai-Maharashtra-India, IND Mumbai Ashar IT Park, IND Mumbai Godrej Coliseu, Mumbai-Maharashtra-India, Pune CoE, Pune-Maharashtra-India]; read all 101 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "390afb26",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 37.3,
-   "fail_streak": 2,
+   "requests": 11,
+   "secs": 121.8,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-17T04:51:27+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
-   },
-   "alerts": [
-    "site failed 2 scans in a row; no roles kept"
-   ]
+   }
   },
   {
    "company": "KONE",
@@ -3063,19 +3046,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 123,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [INBOM23 - Mumbai - Unit No. 403, India, Airoli, 400708, India,Maharashtra,Pune,411014, India,Maharashtra,Thane,421101, India, Maharashtra, Thane, 421101, India, Maharashtra, Thane, 421302…] (cached filter); read all 123 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "be4837d6",
    "rejected_examples": [],
-   "requests": 3,
-   "secs": 23.2,
-   "fail_streak": 1,
+   "requests": 9,
+   "secs": 127.2,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-16T14:51:56+00:00",
     "fetched": 0,
@@ -3161,25 +3146,24 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
-   "matched": 3,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "status": "ok",
+   "fetched": 89,
+   "title_matches": 6,
+   "matched": 4,
+   "errors": [],
    "notes": [
-    "site failed today; showing 3 roles from the scan at 2026-12-17T00:42:31+00:00"
+    "workday: locations in [Gurgaon, India, Hyderabad, India, Pune, India, Vadodara, India] (cached filter); read all 89 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 2,
-   "secs": 40.4,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-17T00:42:31+00:00",
-    "roles": 3
-   },
+   "filter_id": "b200db81",
+   "rejected_examples": [
+    "location: Lead Data Engineer | Hyderabad, India",
+    "location: Lead Data Engineer | Hyderabad, India"
+   ],
+   "requests": 7,
+   "secs": 56.4,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-16T23:51:18+00:00",
     "fetched": 3,
@@ -3587,25 +3571,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 91,
+   "title_matches": 4,
    "matched": 4,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 4 roles from the scan at 2026-12-17T03:52:18+00:00"
+    "workday: locationCountry=India (cached filter); read all 91 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 19.7,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-17T03:52:18+00:00",
-    "roles": 4
-   },
+   "requests": 5,
+   "secs": 22.4,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-17T00:58:21+00:00",
     "fetched": 4,
@@ -3897,34 +3877,27 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 8,
+   "title_matches": 1,
    "matched": 1,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 1 roles from the scan at 2026-12-16T19:42:52+00:00"
+    "workday: locationHierarchy1=India; read all 8 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "52e8edaa",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 35.9,
-   "fail_streak": 2,
-   "carried": {
-    "from": "2026-12-16T19:42:52+00:00",
-    "roles": 1
-   },
+   "requests": 3,
+   "secs": 39.9,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-17T02:51:45+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
-   },
-   "alerts": [
-    "site failed 2 scans in a row; showing 1 roles last verified 2026-12-16"
-   ]
+   }
   },
   {
    "company": "Principal Global Services",
@@ -4170,19 +4143,26 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 58,
+   "title_matches": 4,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: Location_Country=India (cached filter); read all 58 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 2,
-   "secs": 22.4,
-   "fail_streak": 1,
+   "filter_id": "5dacb87c",
+   "rejected_examples": [
+    "location: Lead Data Engineer- Databricks | Hyderabad, Telangana",
+    "location: Data Engineer, Data Platforms | IN - HYDERABAD ORION",
+    "location: Lead, Data Engineering | IN - HYDERABAD ORION",
+    "location: Director, Data Platform Engineering {Individual Contributor} | Hyderabad, Telangana"
+   ],
+   "requests": 4,
+   "secs": 20.7,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-16T22:51:20+00:00",
     "fetched": 0,
@@ -4275,26 +4255,23 @@
     "workday",
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "partial",
+   "fetched": 26,
    "title_matches": 0,
-   "matched": 1,
+   "matched": 0,
    "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s",
     "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
    ],
    "notes": [
-    "site failed today; showing 1 roles from the scan at 2026-12-17T00:41:52+00:00"
+    "workday: no India facet; location filters: Country (15 values), locations (39 values) (cached filter)",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "bf21a9e8",
    "rejected_examples": [],
-   "requests": 13,
-   "secs": 101.1,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-17T00:41:52+00:00",
-    "roles": 1
-   },
+   "requests": 12,
+   "secs": 82.2,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-16T20:51:38+00:00",
     "fetched": 0,
@@ -4656,19 +4633,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 40,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [Mumbai, India, Pune, India, Remote, India] (cached filter); read all 40 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "593ce166",
    "rejected_examples": [],
-   "requests": 3,
-   "secs": 21.1,
-   "fail_streak": 1,
+   "requests": 2,
+   "secs": 3.4,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-16T23:51:11+00:00",
     "fetched": 0,
