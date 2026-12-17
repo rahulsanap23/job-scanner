@@ -4,15 +4,9 @@
   "date": "2026-12-17",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 144,
+  "companies_scanned_ok": 151,
   "companies_failed": [
-   "AIG",
-   "Air Products",
-   "BlackRock",
-   "Cisco",
    "Citi",
-   "CrowdStrike",
-   "Deutsche Bank",
    "FIS",
    "Fiserv",
    "Hitachi (Vantara, Payment Services)",
@@ -31,8 +25,7 @@
    "Sandvik",
    "TIAA",
    "Thermo Fisher Scientific",
-   "Wolters Kluwer",
-   "Workday"
+   "Wolters Kluwer"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -104,9 +97,7 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
-   "BlackRock",
    "Citi",
-   "Deutsche Bank",
    "FIS",
    "Mastercard",
    "Medline",
@@ -250,15 +241,21 @@
    {
     "company": "Priceline (Booking Holdings)",
     "why": "site failed 2 scans in a row; showing 1 roles last verified 2026-12-16"
-   },
-   {
-    "company": "Workday",
-    "why": "site failed 2 scans in a row; no roles kept"
    }
   ],
   "blind_spots": [],
   "workday_requests": 235,
-  "rejected": 476
+  "rejected": 476,
+  "retried_at": "2026-12-17T06:51:12+00:00",
+  "retried_ok": [
+   "AIG",
+   "Air Products",
+   "BlackRock",
+   "Cisco",
+   "CrowdStrike",
+   "Deutsche Bank",
+   "Workday"
+  ]
  },
  "jobs": [
   {
@@ -661,7 +658,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-17T00:41:52+00:00",
    "fresh": false,
    "first_seen": "2026-12-08",
    "new": false
@@ -679,7 +675,6 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
-   "carried_from": "2026-12-17T00:41:52+00:00",
    "fresh": false,
    "first_seen": "2026-12-11",
    "new": false
@@ -1344,7 +1339,6 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
-   "carried_from": "2026-12-17T00:41:52+00:00",
    "fresh": false,
    "first_seen": "2026-10-30",
    "new": false
@@ -1362,7 +1356,6 @@
    "source": "workday",
    "match": "keyword:hadoop",
    "flags": [],
-   "carried_from": "2026-12-17T00:41:52+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false

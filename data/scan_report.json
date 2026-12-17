@@ -4,15 +4,9 @@
   "date": "2026-12-17",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 144,
+  "companies_scanned_ok": 151,
   "companies_failed": [
-   "AIG",
-   "Air Products",
-   "BlackRock",
-   "Cisco",
    "Citi",
-   "CrowdStrike",
-   "Deutsche Bank",
    "FIS",
    "Fiserv",
    "Hitachi (Vantara, Payment Services)",
@@ -31,8 +25,7 @@
    "Sandvik",
    "TIAA",
    "Thermo Fisher Scientific",
-   "Wolters Kluwer",
-   "Workday"
+   "Wolters Kluwer"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -104,9 +97,7 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
-   "BlackRock",
    "Citi",
-   "Deutsche Bank",
    "FIS",
    "Mastercard",
    "Medline",
@@ -250,15 +241,21 @@
    {
     "company": "Priceline (Booking Holdings)",
     "why": "site failed 2 scans in a row; showing 1 roles last verified 2026-12-16"
-   },
-   {
-    "company": "Workday",
-    "why": "site failed 2 scans in a row; no roles kept"
    }
   ],
   "blind_spots": [],
   "workday_requests": 235,
-  "rejected": 476
+  "rejected": 476,
+  "retried_at": "2026-12-17T06:51:12+00:00",
+  "retried_ok": [
+   "AIG",
+   "Air Products",
+   "BlackRock",
+   "Cisco",
+   "CrowdStrike",
+   "Deutsche Bank",
+   "Workday"
+  ]
  },
  "companies": [
   {
@@ -286,19 +283,23 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 130,
+   "title_matches": 1,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: no India facet; location filters: locationCountry (35 values), locationRegionStateProvince (90 values), locations (126 values) (cached filter)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 2,
-   "secs": 19.2,
-   "fail_streak": 1,
+   "filter_id": "bf21a9e8",
+   "rejected_examples": [
+    "location: Snowflake Platform Leader | NJ-Jersey City; NJ-Parsippany; NY-New York; NC-Charlotte"
+   ],
+   "requests": 22,
+   "secs": 171.2,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-17T04:51:27+00:00",
     "fetched": 0,
@@ -373,19 +374,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 2,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India (cached filter); read all 2 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
    "requests": 2,
-   "secs": 34.1,
-   "fail_streak": 1,
+   "secs": 37.8,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-17T06:34:41+00:00",
     "fetched": 0,
@@ -972,25 +975,26 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 37,
+   "title_matches": 6,
    "matched": 2,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 2 roles from the scan at 2026-12-17T00:41:52+00:00"
+    "workday: locations in [Bengaluru, India, Gurugram, India, MU8-South (A) Wing, 7-10 Floor, Nesco IT Park Tower 4, Western Express Highway, Mumbai, Mumbai, India] (cached filter); read all 37 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 2,
-   "secs": 19.3,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-17T00:41:52+00:00",
-    "roles": 2
-   },
+   "filter_id": "55e970cf",
+   "rejected_examples": [
+    "location: Associate - Analytics Engineer, Workplace Data & Insights | Gurugram, India",
+    "location: Python Developer & Enterprise Reporting (Snowflake/Power BI/SQL), BlackRock Global Markets, Associate | Gurugram, India",
+    "location: Data Engineering, Director | Gurugram, India",
+    "location: Client Data Ops - Aladdin Data, Director | Gurugram, India"
+   ],
+   "requests": 3,
+   "secs": 20.7,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-16T10:52:58+00:00",
     "fetched": 1,
@@ -1245,19 +1249,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 26,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [Mumbai, India, Pune, India] (cached filter); read all 26 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "ae37a651",
    "rejected_examples": [],
-   "requests": 3,
-   "secs": 36.0,
-   "fail_streak": 1,
+   "requests": 2,
+   "secs": 2.7,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-15T22:51:04+00:00",
     "fetched": 0,
@@ -1500,19 +1506,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 36,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India (cached filter); read all 36 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 3,
-   "secs": 33.9,
-   "fail_streak": 1,
+   "requests": 2,
+   "secs": 2.6,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-16T01:51:13+00:00",
     "fetched": 0,
@@ -1669,25 +1677,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 175,
+   "title_matches": 2,
    "matched": 2,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 2 roles from the scan at 2026-12-17T00:41:52+00:00"
+    "workday: Location in [Pune - Business Bay, Mumbai, Nirlon Knowledge Park, Pune - Margarpatta, (do not use) Mumbai Nirlon Know. Pk B4-B5, (do not use) Mumbai Nirlon Knowledge Pk B1, Pune - Supreme…] (cached filter); read all 176 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "9c14112b",
    "rejected_examples": [],
-   "requests": 8,
-   "secs": 91.4,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-17T00:41:52+00:00",
-    "roles": 2
-   },
+   "requests": 9,
+   "secs": 67.0,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-17T06:34:41+00:00",
     "fetched": 6,
@@ -5181,28 +5185,27 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 15,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: Location_Country=India; read all 15 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "5dacb87c",
    "rejected_examples": [],
    "requests": 2,
-   "secs": 32.2,
-   "fail_streak": 2,
+   "secs": 23.1,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-17T00:58:21+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
-   },
-   "alerts": [
-    "site failed 2 scans in a row; no roles kept"
-   ]
+   }
   },
   {
    "company": "Worldline",
