@@ -4,23 +4,18 @@
   "date": "2026-12-17",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 148,
+  "companies_scanned_ok": 153,
   "companies_failed": [
    "Chamberlain Group",
    "Citi",
-   "DBS Bank",
-   "Ecolab",
    "Gallagher",
    "HERE Technologies",
    "Hitachi (Vantara, Payment Services)",
    "ICE",
    "JPMorgan Chase",
-   "Johnson & Johnson",
-   "MSD (Merck & Co.)",
    "Marsh McLennan",
    "Marvell",
    "Novartis",
-   "Nvidia",
    "P&G",
    "Principal Global Services",
    "Tetra Pak",
@@ -102,7 +97,6 @@
   "companies_carried": [
    "Citi",
    "Gallagher",
-   "Nvidia",
    "P&G"
   ],
   "jobs": 163,
@@ -251,6 +245,14 @@
     "why": "no careers feed; LinkedIn last checked 2026-12-15"
    },
    {
+    "company": "ICICI Bank",
+    "why": "no careers feed; LinkedIn last checked 2026-12-16"
+   },
+   {
+    "company": "Jio",
+    "why": "no careers feed; LinkedIn last checked 2026-12-16"
+   },
+   {
     "company": "IDFC FIRST Bank",
     "why": "no careers feed; LinkedIn last checked 2026-12-16"
    },
@@ -357,11 +359,13 @@
   ],
   "workday_requests": 248,
   "rejected": 435,
-  "retried_at": "2026-12-17T19:52:32+00:00",
+  "retried_at": "2026-12-17T20:52:02+00:00",
   "retried_ok": [
-   "Barclays",
-   "General Mills",
-   "M&G"
+   "DBS Bank",
+   "Ecolab",
+   "Johnson & Johnson",
+   "MSD (Merck & Co.)",
+   "Nvidia"
   ]
  },
  "companies": [
@@ -1641,19 +1645,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 102,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: primaryLocation in [Borivli, Mumbai, Mumbai, Mumbai, Pune, Pune-DBIL, Regional Office Mumbai…] (cached filter); read all 102 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "9ef7f9c7",
    "rejected_examples": [],
-   "requests": 4,
-   "secs": 39.7,
-   "fail_streak": 1,
+   "requests": 7,
+   "secs": 40.5,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-17T10:51:35+00:00",
     "fetched": 0,
@@ -1987,19 +1993,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 119,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [IND - Maharashtra - Mumbai, IND - Maharashtra - Pune] (cached filter); read all 119 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "ee4dfaca",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 38.0,
-   "fail_streak": 1,
+   "requests": 6,
+   "secs": 24.6,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-17T03:50:38+00:00",
     "fetched": 0,
@@ -2940,19 +2948,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 95,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [Aurangabad, Maharashtra, India, Bangalore, Karnataka, India, Chandigarh, Chandigarh, India, Chennai, Tamil Nadu, India, Delhi, Delhi, India, Gurgaon, Haryana, India…] (cached filter); read all 95 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "c66226a3",
    "rejected_examples": [],
-   "requests": 5,
-   "secs": 71.8,
-   "fail_streak": 1,
+   "requests": 9,
+   "secs": 118.2,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-17T08:51:27+00:00",
     "fetched": 0,
@@ -3148,19 +3158,25 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 49,
+   "title_matches": 3,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [IND - Andhra Pradesh - Vishakhapatnam, IND - Maharashtra - Mumbai (WeWork), IND - Maharashtra - Pune (Wework), IND - Telangana - Hyderabad, IND - Telangana - Hyderabad (Hitec City Raidurg)] (cached filter); read all 49 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 2,
-   "secs": 19.2,
-   "fail_streak": 1,
+   "filter_id": "92a6ad7d",
+   "rejected_examples": [
+    "location: Junior Analytics Engineer | IND - Telangana - Hyderabad (Hitec City Raidurg)",
+    "location: Specialist, Analytics Engineer | IND - Telangana - Hyderabad (Hitec City Raidurg)",
+    "location: Lead Analytics Engineer | IND - Telangana - Hyderabad (Hitec City Raidurg)"
+   ],
+   "requests": 3,
+   "secs": 22.3,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-16T19:42:39+00:00",
     "fetched": 0,
@@ -3756,25 +3772,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 71,
+   "title_matches": 1,
    "matched": 1,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 1 roles from the scan at 2026-12-17T10:52:30+00:00"
+    "workday: locations in [India, Mumbai, India, Pune, India, Remote] (cached filter); read all 71 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "681d828e",
    "rejected_examples": [],
-   "requests": 4,
-   "secs": 58.1,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-17T10:52:30+00:00",
-    "roles": 1
-   },
+   "requests": 5,
+   "secs": 41.2,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-17T02:51:45+00:00",
     "fetched": 1,
