@@ -1,19 +1,43 @@
 {
  "meta": {
-  "generated_at": "2026-12-16T19:42:52+00:00",
+  "generated_at": "2026-12-17T00:41:52+00:00",
   "date": "2026-12-17",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 163,
+  "companies_scanned_ok": 139,
   "companies_failed": [
+   "AIG",
+   "Air Products",
+   "AllianceBernstein (Equitable)",
+   "Autodesk",
    "Chamberlain Group",
    "Citi",
+   "Cohesity",
+   "Ecolab",
+   "Equinix",
+   "FIS",
+   "Fiserv",
+   "Hitachi (Vantara, Payment Services)",
+   "JPMorgan Chase",
+   "Johnson & Johnson",
+   "Johnson Controls",
+   "M&G",
+   "Marsh McLennan",
    "Marvell",
    "Mastercard",
+   "Northern Trust",
+   "Nvidia",
+   "P&G",
+   "Pfizer",
+   "Priceline (Booking Holdings)",
+   "Red Hat",
    "S&P Global",
+   "SailPoint",
    "TIAA",
-   "Thermo Fisher Scientific",
-   "VMware (Broadcom)"
+   "TransUnion",
+   "VMware (Broadcom)",
+   "Workday",
+   "bp"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -86,17 +110,23 @@
   ],
   "companies_carried": [
    "Citi",
-   "Mastercard"
+   "FIS",
+   "M&G",
+   "Mastercard",
+   "Northern Trust",
+   "Nvidia",
+   "P&G",
+   "Pfizer",
+   "Priceline (Booking Holdings)"
   ],
   "jobs": 159,
-  "companies_with_jobs": 56,
-  "uncertain": 22,
-  "fresh": 2,
-  "linkedin": "84 of 99 companies checked in the last 24 h; not checked in 24 h: Pfizer, Novartis, TIAA, Abbott, Mondelez, Baker Hughes, AIG, VMware (Broadcom) and 7 more (this scan: stopped after 1 of 6 companies: LinkedIn answered 429)",
+  "companies_with_jobs": 57,
+  "uncertain": 21,
+  "fresh": 1,
+  "linkedin": "68 of 103 companies checked in the last 24 h; not checked in 24 h: JPMorgan Chase, bp, BNP Paribas, P&G, HDFC Bank, BNY, Marsh McLennan, Priceline (Booking Holdings) and 27 more (this scan: stopped after 0 of 6 companies: LinkedIn answered 429)",
   "companies_checked_on_linkedin": [
    "3Pillar Global",
    "AIG",
-   "Abbott",
    "Air Products",
    "AllianceBernstein (Equitable)",
    "Amdocs",
@@ -108,24 +138,21 @@
    "BMW TechWorks India",
    "BNP Paribas",
    "BNY",
-   "Baker Hughes",
-   "Barclays",
    "BillDesk",
    "Biz2Credit",
-   "BlackRock",
    "BookMyShow",
    "Chamberlain Group",
    "Cimpress",
    "Circle",
    "Citi",
    "Claroda",
+   "Cohesity",
    "Confluent",
    "CrelioHealth",
-   "CrowdStrike",
-   "DBS Bank",
    "Dassault Systèmes",
    "Dream Sports",
    "ESTECO",
+   "Ecolab",
    "Eruditus",
    "FORVIA",
    "FedEx",
@@ -143,23 +170,27 @@
    "Jefferies",
    "Jio",
    "JioHotstar",
+   "Johnson & Johnson",
    "Johnson Controls",
    "Kotak Mahindra Bank",
    "Lentra",
-   "MSD (Merck & Co.)",
-   "Maersk",
+   "Marsh McLennan",
+   "Marvell",
    "Mastercard",
    "Media.net",
    "Mitsubishi Electric India",
    "Mizuho",
    "NPCI",
    "Netcore Cloud",
+   "Nvidia",
    "Nykaa",
+   "Pfizer",
    "PhonePe",
    "Postman",
    "ProMobi Technologies",
    "RBL Bank",
    "Rapid7",
+   "S&P Global",
    "SBI",
    "Sciative",
    "Shopify",
@@ -167,14 +198,15 @@
    "Softlink Global",
    "Sonny's Enterprises",
    "Synopsys",
+   "TIAA",
    "TeamViewer",
    "Tesla",
-   "Thermo Fisher Scientific",
    "Tietoevry",
    "Trajector",
    "Truein",
    "UBS",
    "Upstox",
+   "VMware (Broadcom)",
    "Vector Informatik",
    "Veritas Technologies",
    "Volkswagen Group Digital Solutions",
@@ -184,23 +216,41 @@
    "eClinicalWorks",
    "thyssenkrupp Automotive Technology"
   ],
-  "linkedin_crosscheck": "29 of 139 scanned companies cross-checked on LinkedIn in the last 4 days; 3 roles the careers sites missed",
-  "missed_by_site": 5,
+  "linkedin_crosscheck": "37 of 135 scanned companies cross-checked on LinkedIn in the last 4 days; 4 roles the careers sites missed",
+  "missed_by_site": 4,
   "scanner_alerts": [
    {
+    "company": "Chamberlain Group",
+    "why": "site failed 2 scans in a row; no roles kept"
+   },
+   {
     "company": "Citi",
-    "why": "site failed 2 scans in a row; showing 34 roles last verified 2026-12-16"
+    "why": "site failed 3 scans in a row; showing 34 roles last verified 2026-12-16"
+   },
+   {
+    "company": "Marvell",
+    "why": "site failed 2 scans in a row; no roles kept"
+   },
+   {
+    "company": "Mastercard",
+    "why": "site failed 2 scans in a row; showing 3 roles last verified 2026-12-16"
+   },
+   {
+    "company": "S&P Global",
+    "why": "site failed 2 scans in a row; no roles kept"
+   },
+   {
+    "company": "TIAA",
+    "why": "site failed 2 scans in a row; no roles kept"
+   },
+   {
+    "company": "VMware (Broadcom)",
+    "why": "site failed 2 scans in a row; no roles kept"
    }
   ],
   "blind_spots": [],
-  "workday_requests": 220,
-  "rejected": 480,
-  "retried_at": "2026-12-16T23:52:02+00:00",
-  "retried_ok": [
-   "AIG",
-   "Novartis",
-   "Sandvik"
-  ]
+  "workday_requests": 305,
+  "rejected": 469
  },
  "jobs": [
   {
@@ -1405,6 +1455,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-16T19:42:52+00:00",
    "fresh": false,
    "first_seen": "2026-12-03",
    "new": false
@@ -1931,7 +1982,6 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
-   "crosscheck": true,
    "fresh": false,
    "first_seen": "2026-11-14",
    "new": false
@@ -2226,6 +2276,7 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
+   "carried_from": "2026-12-16T20:52:23+00:00",
    "fresh": false,
    "first_seen": "2026-12-03",
    "new": false
@@ -2243,6 +2294,7 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
+   "carried_from": "2026-12-16T20:52:23+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2526,6 +2578,7 @@
    "flags": [
     "title borderline"
    ],
+   "carried_from": "2026-12-16T19:42:52+00:00",
    "fresh": false,
    "first_seen": "2026-10-30",
    "new": false
@@ -2543,6 +2596,7 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
+   "carried_from": "2026-12-16T19:42:52+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2560,6 +2614,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-16T19:42:52+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2577,6 +2632,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-16T19:42:52+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2594,6 +2650,7 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
+   "carried_from": "2026-12-16T19:42:52+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2611,6 +2668,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-16T19:42:52+00:00",
    "fresh": false,
    "first_seen": "2026-12-02",
    "new": false
@@ -2628,6 +2686,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-16T19:42:52+00:00",
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
@@ -2647,7 +2706,8 @@
    "flags": [
     "title borderline"
    ],
-   "fresh": true,
+   "carried_from": "2026-12-16T22:53:02+00:00",
+   "fresh": false,
    "first_seen": "2026-12-17",
    "new": true
   },
@@ -2664,6 +2724,7 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
+   "carried_from": "2026-12-16T19:42:52+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2741,21 +2802,20 @@
    "new": false
   },
   {
-   "company": "Siemens Digital Industries Software",
-   "title": "Application Support Engineer, PCB/Data Management",
-   "location": "Multiple Locations",
-   "location_tags": [],
-   "posted": null,
-   "days_ago": null,
-   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/520005",
-   "source": "avature",
-   "match": "pattern",
-   "flags": [
-    "multiple locations - check",
-    "title borderline"
+   "company": "Sandvik",
+   "title": "Sr. Data Engineer ( Databricks, Python, SQL, CI/CD)",
+   "location": "India, Pune",
+   "location_tags": [
+    "Pune"
    ],
-   "fresh": true,
-   "first_seen": "2026-12-17",
+   "posted": "2026-12-16",
+   "days_ago": 1,
+   "url": "https://sandvik.wd3.myworkdayjobs.com/en-US/seco-jobs/job/India-Pune/Sr-Data-Engineer---Databricks--Python--SQL--CI-CD-_R0100003",
+   "source": "workday",
+   "match": "title",
+   "flags": [],
+   "fresh": false,
+   "first_seen": "2026-12-16",
    "new": true
   },
   {
@@ -2777,19 +2837,19 @@
   },
   {
    "company": "Siemens Digital Industries Software",
-   "title": "Marketing Data Engineer - (m/f/d)",
+   "title": "Data Engineer (m/f/d)",
    "location": "Multiple Locations",
    "location_tags": [],
    "posted": null,
    "days_ago": null,
-   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/514655",
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532465",
    "source": "avature",
    "match": "title",
    "flags": [
     "multiple locations - check"
    ],
    "fresh": false,
-   "first_seen": "2026-11-12",
+   "first_seen": "2026-12-11",
    "new": false
   },
   {
@@ -2811,20 +2871,20 @@
   },
   {
    "company": "Siemens Digital Industries Software",
-   "title": "Snowflake Platform Senior Developer",
+   "title": "Senior Data Engineer - Asset Management Software",
    "location": "Multiple Locations",
    "location_tags": [],
    "posted": null,
    "days_ago": null,
-   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/507816",
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531600",
    "source": "avature",
-   "match": "keyword:snowflake",
+   "match": "title",
    "flags": [
     "multiple locations - check"
    ],
-   "fresh": false,
-   "first_seen": "2026-10-24",
-   "new": false
+   "fresh": true,
+   "first_seen": "2026-12-17",
+   "new": true
   },
   {
    "company": "Siemens Digital Industries Software",
