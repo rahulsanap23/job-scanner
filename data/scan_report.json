@@ -4,12 +4,9 @@
   "date": "2026-12-17",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 167,
+  "companies_scanned_ok": 170,
   "companies_failed": [
-   "Citi",
-   "Hitachi (Vantara, Payment Services)",
-   "JPMorgan Chase",
-   "TIAA"
+   "JPMorgan Chase"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -80,10 +77,8 @@
    "eClinicalWorks",
    "thyssenkrupp Automotive Technology"
   ],
-  "companies_carried": [
-   "Citi"
-  ],
-  "jobs": 164,
+  "companies_carried": [],
+  "jobs": 162,
   "companies_with_jobs": 58,
   "uncertain": 20,
   "fresh": 4,
@@ -176,27 +171,15 @@
    "thyssenkrupp Automotive Technology"
   ],
   "linkedin_crosscheck": "59 of 153 scanned companies cross-checked on LinkedIn in the last 4 days; 6 roles the careers sites missed",
-  "missed_by_site": 7,
+  "missed_by_site": 8,
   "scanner_alerts": [
-   {
-    "company": "Citi",
-    "why": "site failed 5 scans in a row; showing 34 roles last verified 2026-12-16"
-   },
    {
     "company": "Coursera",
     "why": "read 10 postings, usually about 26"
    },
    {
-    "company": "Hitachi (Vantara, Payment Services)",
-    "why": "site failed 3 scans in a row; no roles kept"
-   },
-   {
     "company": "JPMorgan Chase",
     "why": "site failed 3 scans in a row; no roles kept"
-   },
-   {
-    "company": "TIAA",
-    "why": "site failed 2 scans in a row; no roles kept"
    }
   ],
   "blind_spots": [
@@ -267,12 +250,11 @@
   ],
   "workday_requests": 278,
   "rejected": 501,
-  "retried_at": "2026-12-17T11:51:55+00:00",
+  "retried_at": "2026-12-17T12:52:45+00:00",
   "retried_ok": [
-   "Abbott",
-   "BlackRock",
-   "Marsh McLennan",
-   "VMware (Broadcom)"
+   "Citi",
+   "Hitachi (Vantara, Payment Services)",
+   "TIAA"
   ]
  },
  "companies": [
@@ -1289,34 +1271,36 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
-   "matched": 34,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "status": "ok",
+   "fetched": 441,
+   "title_matches": 41,
+   "matched": 32,
+   "errors": [],
    "notes": [
-    "site failed today; showing 34 roles from the scan at 2026-12-16T09:40:18+00:00"
+    "workday: locations in [DO NOT USE - BANDRA KURLA COMPLEX PLOTS C21 & C36, BLOCK G MUMBAI, Mumbai Maharashtra India, Pune Maharashtra India]",
+    "answered on a later retry"
    ],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 8,
-   "secs": 77.0,
-   "fail_streak": 5,
-   "carried": {
-    "from": "2026-12-16T09:40:18+00:00",
-    "roles": 34
-   },
+   "filter_id": "3814fc97",
+   "rejected_examples": [
+    "older than 365 days: Officer - Data Engineer (Big Data, Python, PySpark) | 2025-10-07",
+    "older than 365 days: Data Engineer - C11 | 2025-03-04",
+    "older than 365 days: Data Engineer - C10 | 2025-03-04",
+    "older than 365 days: Senior Big Data Developer | 2024-06-18",
+    "older than 365 days: Lead Data Engineer - Assistant Vice President | 2025-09-25",
+    "older than 365 days: Data Architect (Hadoop, Spark) -VP-C13 - PUNE | 2025-07-14",
+    "older than 365 days: Application Developer - Java Spark Big Data - Assistant Vice President - C12 - Pune | 2025-04-16",
+    "older than 365 days: Application Developer - Java Spark Big Data - Assistant Vice President - C12 - Pune | 2025-04-16"
+   ],
+   "requests": 42,
+   "secs": 115.6,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-16T23:51:18+00:00",
     "fetched": 10,
     "matched": 0,
     "rejected_examples": []
-   },
-   "alerts": [
-    "site failed 5 scans in a row; showing 34 roles last verified 2026-12-16"
-   ]
+   }
   },
   {
    "company": "Claroda",
@@ -2496,28 +2480,33 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 807,
+   "title_matches": 5,
    "matched": 1,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India; 811 India postings, no Pune/Mumbai filter found among: locationCountry (58 values)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 4,
-   "secs": 41.6,
-   "fail_streak": 3,
+   "filter_id": "cf17677d",
+   "rejected_examples": [
+    "location: Data Engineer-65175 | Hyderabad, Telangana, India",
+    "location: Celonis Data Engineer | Bengaluru, Karnataka, India; Krakow, Lesser Poland, Poland",
+    "location: Enterprise Solutions Engineer (Data & Infrastructure) | Hyderabad, Telangana, India; Kolkata, West Bengal, India",
+    "location: Legal & Integrity Operations Developer & Data Analyst | Bengaluru, Karnataka, India",
+    "location: Service Manager - Databricks platform, AICC | Bengaluru, Karnataka, India"
+   ],
+   "requests": 56,
+   "secs": 168.4,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-17T03:51:30+00:00",
     "fetched": 1,
     "matched": 1,
     "rejected_examples": []
-   },
-   "alerts": [
-    "site failed 3 scans in a row; no roles kept"
-   ]
+   }
   },
   {
    "company": "Honeywell",
@@ -4514,19 +4503,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 64,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: Country=India (cached filter); read all 64 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "82005d75",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 19.3,
-   "fail_streak": 2,
+   "requests": 6,
+   "secs": 44.0,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-17T07:49:19+00:00",
     "fetched": 6,
@@ -4535,10 +4526,7 @@
      "title not a data-engineering role: Associate - RADaR – Data & Analytics, R&C | 2026-12-11",
      "title not a data-engineering role: Associate - RADaR – Data & Analytics, R&C | 2026-12-12"
     ]
-   },
-   "alerts": [
-    "site failed 2 scans in a row; no roles kept"
-   ]
+   }
   },
   {
    "company": "TeamViewer",

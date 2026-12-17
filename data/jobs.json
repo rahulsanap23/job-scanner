@@ -4,12 +4,9 @@
   "date": "2026-12-17",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 167,
+  "companies_scanned_ok": 170,
   "companies_failed": [
-   "Citi",
-   "Hitachi (Vantara, Payment Services)",
-   "JPMorgan Chase",
-   "TIAA"
+   "JPMorgan Chase"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -80,10 +77,8 @@
    "eClinicalWorks",
    "thyssenkrupp Automotive Technology"
   ],
-  "companies_carried": [
-   "Citi"
-  ],
-  "jobs": 164,
+  "companies_carried": [],
+  "jobs": 162,
   "companies_with_jobs": 58,
   "uncertain": 20,
   "fresh": 4,
@@ -176,27 +171,15 @@
    "thyssenkrupp Automotive Technology"
   ],
   "linkedin_crosscheck": "59 of 153 scanned companies cross-checked on LinkedIn in the last 4 days; 6 roles the careers sites missed",
-  "missed_by_site": 7,
+  "missed_by_site": 8,
   "scanner_alerts": [
-   {
-    "company": "Citi",
-    "why": "site failed 5 scans in a row; showing 34 roles last verified 2026-12-16"
-   },
    {
     "company": "Coursera",
     "why": "read 10 postings, usually about 26"
    },
    {
-    "company": "Hitachi (Vantara, Payment Services)",
-    "why": "site failed 3 scans in a row; no roles kept"
-   },
-   {
     "company": "JPMorgan Chase",
     "why": "site failed 3 scans in a row; no roles kept"
-   },
-   {
-    "company": "TIAA",
-    "why": "site failed 2 scans in a row; no roles kept"
    }
   ],
   "blind_spots": [
@@ -267,12 +250,11 @@
   ],
   "workday_requests": 278,
   "rejected": 501,
-  "retried_at": "2026-12-17T11:51:55+00:00",
+  "retried_at": "2026-12-17T12:52:45+00:00",
   "retried_ok": [
-   "Abbott",
-   "BlackRock",
-   "Marsh McLennan",
-   "VMware (Broadcom)"
+   "Citi",
+   "Hitachi (Vantara, Payment Services)",
+   "TIAA"
   ]
  },
  "jobs": [
@@ -745,7 +727,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-12-16",
    "new": true
@@ -763,7 +744,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-12-15",
    "new": false
@@ -781,7 +761,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-12-14",
    "new": false
@@ -799,7 +778,6 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
-   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-12-14",
    "new": false
@@ -817,7 +795,6 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
-   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-12-14",
    "new": false
@@ -835,7 +812,6 @@
    "source": "workday",
    "match": "keyword:spark",
    "flags": [],
-   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-12-14",
    "new": false
@@ -853,7 +829,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-12-11",
    "new": false
@@ -871,7 +846,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-12-11",
    "new": false
@@ -889,7 +863,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-12-09",
    "new": false
@@ -907,7 +880,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-12-09",
    "new": false
@@ -925,7 +897,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-11-03",
    "new": false
@@ -943,7 +914,6 @@
    "source": "workday",
    "match": "keyword:etl",
    "flags": [],
-   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-12-09",
    "new": false
@@ -961,7 +931,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-12-09",
    "new": false
@@ -979,25 +948,6 @@
    "source": "workday",
    "match": "keyword:etl",
    "flags": [],
-   "carried_from": "2026-12-16T09:40:18+00:00",
-   "fresh": false,
-   "first_seen": "2026-12-04",
-   "new": false
-  },
-  {
-   "company": "Citi",
-   "title": "Senior Full Stack Engineer (AI, Data & Analytics) - Assistant Vice President",
-   "location": "Pune Maharashtra India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": "2026-12-04",
-   "days_ago": 13,
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Senior-Full-Stack-Engineer--AI--Data---Analytics----Assistant-Vice-President_261012574",
-   "source": "workday",
-   "match": "pattern",
-   "flags": [],
-   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-12-04",
    "new": false
@@ -1015,7 +965,6 @@
    "source": "workday",
    "match": "keyword:spark",
    "flags": [],
-   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-12-11",
    "new": false
@@ -1033,7 +982,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-11-27",
    "new": false
@@ -1051,7 +999,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-11-26",
    "new": false
@@ -1069,7 +1016,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-11-26",
    "new": false
@@ -1087,7 +1033,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-11-26",
    "new": false
@@ -1105,7 +1050,6 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
-   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-11-26",
    "new": false
@@ -1123,25 +1067,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-16T09:40:18+00:00",
-   "fresh": false,
-   "first_seen": "2026-11-26",
-   "new": false
-  },
-  {
-   "company": "Citi",
-   "title": "Technical Delivery Lead (Java / Big Data and AI)",
-   "location": "Pune Maharashtra India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": "2026-11-17",
-   "days_ago": 30,
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Technical-Delivery-Lead--Java---Big-Data-and-AI-_261002702",
-   "source": "workday",
-   "match": "title",
-   "flags": [],
-   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-11-26",
    "new": false
@@ -1159,7 +1084,6 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
-   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
@@ -1177,7 +1101,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-11-06",
    "new": false
@@ -1195,7 +1118,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-11-06",
    "new": false
@@ -1213,7 +1135,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
@@ -1231,7 +1152,6 @@
    "source": "workday",
    "match": "keyword:hadoop",
    "flags": [],
-   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-11-03",
    "new": false
@@ -1250,7 +1170,6 @@
    "source": "workday",
    "match": "keyword:etl",
    "flags": [],
-   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-11-02",
    "new": false
@@ -1268,7 +1187,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-11-05",
    "new": false
@@ -1286,7 +1204,6 @@
    "source": "workday",
    "match": "keyword:spark",
    "flags": [],
-   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -1304,7 +1221,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
@@ -1322,7 +1238,6 @@
    "source": "workday",
    "match": "keyword:spark",
    "flags": [],
-   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-11-27",
    "new": false
@@ -1340,7 +1255,6 @@
    "source": "workday",
    "match": "keyword:spark",
    "flags": [],
-   "carried_from": "2026-12-16T09:40:18+00:00",
    "fresh": false,
    "first_seen": "2026-11-29",
    "new": false
@@ -2058,6 +1972,7 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
+   "crosscheck": true,
    "fresh": false,
    "first_seen": "2026-11-14",
    "new": false
