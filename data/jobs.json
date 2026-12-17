@@ -4,11 +4,10 @@
   "date": "2026-12-17",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 151,
+  "companies_scanned_ok": 155,
   "companies_failed": [
    "Citi",
    "FIS",
-   "Fiserv",
    "Hitachi (Vantara, Payment Services)",
    "JPMorgan Chase",
    "Johnson & Johnson",
@@ -16,10 +15,7 @@
    "Maersk",
    "Marsh McLennan",
    "Mastercard",
-   "Medline",
-   "Mondelez",
    "Northern Trust",
-   "Philips",
    "Priceline (Booking Holdings)",
    "S&P Global",
    "Sandvik",
@@ -100,7 +96,6 @@
    "Citi",
    "FIS",
    "Mastercard",
-   "Medline",
    "Northern Trust",
    "Priceline (Booking Holdings)",
    "Sandvik",
@@ -246,15 +241,12 @@
   "blind_spots": [],
   "workday_requests": 235,
   "rejected": 476,
-  "retried_at": "2026-12-17T06:51:12+00:00",
+  "retried_at": "2026-12-17T07:50:08+00:00",
   "retried_ok": [
-   "AIG",
-   "Air Products",
-   "BlackRock",
-   "Cisco",
-   "CrowdStrike",
-   "Deutsche Bank",
-   "Workday"
+   "Fiserv",
+   "Medline",
+   "Mondelez",
+   "Philips"
   ]
  },
  "jobs": [
@@ -2356,7 +2348,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-17T00:41:52+00:00",
    "fresh": false,
    "first_seen": "2026-12-10",
    "new": false
@@ -2374,7 +2365,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-17T00:41:52+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
