@@ -4,7 +4,7 @@
   "date": "2026-12-17",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 154,
+  "companies_scanned_ok": 157,
   "companies_failed": [
    "AIG",
    "AllianceBernstein (Equitable)",
@@ -16,11 +16,8 @@
    "Johnson Controls",
    "Marsh McLennan",
    "P&G",
-   "Pfizer",
    "Priceline (Booking Holdings)",
-   "Red Hat",
    "SailPoint",
-   "TransUnion",
    "Workday",
    "bp"
   ],
@@ -96,13 +93,12 @@
   "companies_carried": [
    "Citi",
    "P&G",
-   "Pfizer",
    "Priceline (Booking Holdings)"
   ],
-  "jobs": 159,
+  "jobs": 160,
   "companies_with_jobs": 57,
   "uncertain": 21,
-  "fresh": 1,
+  "fresh": 2,
   "linkedin": "68 of 103 companies checked in the last 24 h; not checked in 24 h: JPMorgan Chase, bp, BNP Paribas, P&G, HDFC Bank, BNY, Marsh McLennan, Priceline (Booking Holdings) and 27 more (this scan: stopped after 0 of 6 companies: LinkedIn answered 429)",
   "companies_checked_on_linkedin": [
    "3Pillar Global",
@@ -207,14 +203,11 @@
   "blind_spots": [],
   "workday_requests": 305,
   "rejected": 469,
-  "retried_at": "2026-12-17T03:52:18+00:00",
+  "retried_at": "2026-12-17T04:52:22+00:00",
   "retried_ok": [
-   "Air Products",
-   "Ecolab",
-   "FIS",
-   "Marvell",
-   "Northern Trust",
-   "Nvidia"
+   "Pfizer",
+   "Red Hat",
+   "TransUnion"
   ]
  },
  "jobs": [
@@ -2647,6 +2640,23 @@
   },
   {
    "company": "Pfizer",
+   "title": "Manager, Data Engineering",
+   "location": "India - Mumbai",
+   "location_tags": [
+    "Mumbai"
+   ],
+   "posted": "2026-12-17",
+   "days_ago": 0,
+   "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/India---Mumbai/Manager--Data-Engineering_4969289",
+   "source": "workday",
+   "match": "title",
+   "flags": [],
+   "fresh": true,
+   "first_seen": "2026-12-17",
+   "new": true
+  },
+  {
+   "company": "Pfizer",
    "title": "Senior Director, Data & Analytics Architecture, Innovation & Engineering",
    "location": "United States - New York - New York City; India - Mumbai; Greece - Thessaloniki Pylaia",
    "location_tags": [
@@ -2660,7 +2670,6 @@
    "flags": [
     "title borderline"
    ],
-   "carried_from": "2026-12-16T22:53:02+00:00",
    "fresh": false,
    "first_seen": "2026-12-17",
    "new": true

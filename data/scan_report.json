@@ -4,7 +4,7 @@
   "date": "2026-12-17",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 154,
+  "companies_scanned_ok": 157,
   "companies_failed": [
    "AIG",
    "AllianceBernstein (Equitable)",
@@ -16,11 +16,8 @@
    "Johnson Controls",
    "Marsh McLennan",
    "P&G",
-   "Pfizer",
    "Priceline (Booking Holdings)",
-   "Red Hat",
    "SailPoint",
-   "TransUnion",
    "Workday",
    "bp"
   ],
@@ -96,13 +93,12 @@
   "companies_carried": [
    "Citi",
    "P&G",
-   "Pfizer",
    "Priceline (Booking Holdings)"
   ],
-  "jobs": 159,
+  "jobs": 160,
   "companies_with_jobs": 57,
   "uncertain": 21,
-  "fresh": 1,
+  "fresh": 2,
   "linkedin": "68 of 103 companies checked in the last 24 h; not checked in 24 h: JPMorgan Chase, bp, BNP Paribas, P&G, HDFC Bank, BNY, Marsh McLennan, Priceline (Booking Holdings) and 27 more (this scan: stopped after 0 of 6 companies: LinkedIn answered 429)",
   "companies_checked_on_linkedin": [
    "3Pillar Global",
@@ -207,14 +203,11 @@
   "blind_spots": [],
   "workday_requests": 305,
   "rejected": 469,
-  "retried_at": "2026-12-17T03:52:18+00:00",
+  "retried_at": "2026-12-17T04:52:22+00:00",
   "retried_ok": [
-   "Air Products",
-   "Ecolab",
-   "FIS",
-   "Marvell",
-   "Northern Trust",
-   "Nvidia"
+   "Pfizer",
+   "Red Hat",
+   "TransUnion"
   ]
  },
  "companies": [
@@ -3686,25 +3679,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
-   "matched": 1,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "status": "ok",
+   "fetched": 27,
+   "title_matches": 2,
+   "matched": 2,
+   "errors": [],
    "notes": [
-    "site failed today; showing 1 roles from the scan at 2026-12-16T22:53:02+00:00"
+    "workday: Location_Country=India; read all 27 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "5dacb87c",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 34.7,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-16T22:53:02+00:00",
-    "roles": 1
-   },
+   "requests": 3,
+   "secs": 20.4,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-16T20:51:38+00:00",
     "fetched": 1,
@@ -3925,19 +3914,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 8,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: a=India; read all 8 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "421246d8",
    "rejected_examples": [],
    "requests": 2,
-   "secs": 18.1,
-   "fail_streak": 1
+   "secs": 19.1,
+   "fail_streak": 0
   },
   {
    "company": "Reddit",
@@ -4643,19 +4634,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 7,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India; read all 7 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": "https://transunion.wd5.myworkdayjobs.com/TransUnion",
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 21.0,
-   "fail_streak": 1
+   "requests": 3,
+   "secs": 39.5,
+   "fail_streak": 0
   },
   {
    "company": "Truecaller",
