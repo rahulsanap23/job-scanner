@@ -1,18 +1,25 @@
 {
  "meta": {
-  "generated_at": "2026-12-17T06:35:14+00:00",
+  "generated_at": "2026-12-17T09:39:49+00:00",
   "date": "2026-12-17",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 164,
+  "companies_scanned_ok": 157,
   "companies_failed": [
+   "Abbott",
+   "BlackRock",
    "Citi",
-   "FIS",
+   "DBS Bank",
+   "Fiserv",
    "Hitachi (Vantara, Payment Services)",
    "JPMorgan Chase",
    "Marsh McLennan",
+   "Medline",
+   "Nvidia",
+   "S&P Global",
    "TIAA",
-   "Wolters Kluwer"
+   "VMware (Broadcom)",
+   "bp"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -84,19 +91,19 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
+   "BlackRock",
    "Citi",
-   "FIS",
-   "Wolters Kluwer"
+   "Medline",
+   "Nvidia"
   ],
-  "jobs": 161,
-  "companies_with_jobs": 57,
-  "uncertain": 23,
-  "fresh": 1,
-  "linkedin": "51 of 98 companies checked in the last 24 h; not checked in 24 h: PhonePe, BNP Paribas, Tesla, FedEx, UBS, SBI, Cisco, HDFC Bank and 39 more (this scan: stopped after 4 of 6 companies: LinkedIn answered 429)",
+  "jobs": 163,
+  "companies_with_jobs": 58,
+  "uncertain": 20,
+  "fresh": 3,
+  "linkedin": "35 of 85 companies checked in the last 24 h; not checked in 24 h: PhonePe, BNP Paribas, Tesla, FedEx, UBS, Société Générale, SBI, HDFC Bank and 42 more (this scan: stopped after 0 of 6 companies: LinkedIn answered 429)",
   "companies_checked_on_linkedin": [
    "3Pillar Global",
-   "AIG",
-   "Air Products",
+   "Abbott",
    "Amdocs",
    "Atlas Copco",
    "Automattic",
@@ -111,18 +118,15 @@
    "BookMyShow",
    "Cimpress",
    "Circle",
-   "Cisco",
    "Citi",
    "Claroda",
    "Confluent",
    "CrelioHealth",
-   "CrowdStrike",
+   "DBS Bank",
    "Dassault Systèmes",
-   "Deutsche Bank",
    "Dream Sports",
    "ESTECO",
    "Eruditus",
-   "FIS",
    "FORVIA",
    "FedEx",
    "Federal Bank",
@@ -141,32 +145,24 @@
    "Jefferies",
    "Jio",
    "JioHotstar",
-   "Johnson & Johnson",
-   "Johnson Controls",
    "Kotak Mahindra Bank",
    "Lentra",
-   "Maersk",
    "Marsh McLennan",
-   "Mastercard",
    "Media.net",
    "Medline",
    "Mitsubishi Electric India",
    "Mizuho",
-   "Mondelez",
    "NPCI",
    "Netcore Cloud",
-   "Northern Trust",
+   "Nvidia",
    "Nykaa",
-   "Philips",
    "PhonePe",
    "Postman",
-   "Priceline (Booking Holdings)",
    "ProMobi Technologies",
    "RBL Bank",
    "Rapid7",
    "S&P Global",
    "SBI",
-   "Sandvik",
    "Sciative",
    "Shopify",
    "Société Générale",
@@ -176,40 +172,47 @@
    "TIAA",
    "TeamViewer",
    "Tesla",
-   "Thermo Fisher Scientific",
    "Tietoevry",
    "Trajector",
    "Truein",
    "UBS",
    "Upstox",
+   "VMware (Broadcom)",
    "Vector Informatik",
    "Veritas Technologies",
    "Volkswagen Group Digital Solutions",
    "Voya",
    "WACKER Chemie",
-   "Wolters Kluwer",
-   "Workday",
    "Yes Bank",
+   "bp",
    "eClinicalWorks",
    "thyssenkrupp Automotive Technology"
   ],
-  "linkedin_crosscheck": "44 of 140 scanned companies cross-checked on LinkedIn in the last 4 days; 4 roles the careers sites missed",
-  "missed_by_site": 4,
+  "linkedin_crosscheck": "59 of 153 scanned companies cross-checked on LinkedIn in the last 4 days; 6 roles the careers sites missed",
+  "missed_by_site": 6,
   "scanner_alerts": [
    {
     "company": "Citi",
-    "why": "site failed 4 scans in a row; showing 34 roles last verified 2026-12-16"
+    "why": "site failed 5 scans in a row; showing 34 roles last verified 2026-12-16"
+   },
+   {
+    "company": "Coursera",
+    "why": "read 10 postings, usually about 26"
    },
    {
     "company": "Hitachi (Vantara, Payment Services)",
-    "why": "site failed 2 scans in a row; no roles kept"
+    "why": "site failed 3 scans in a row; no roles kept"
    },
    {
     "company": "JPMorgan Chase",
-    "why": "site failed 2 scans in a row; no roles kept"
+    "why": "site failed 3 scans in a row; no roles kept"
    },
    {
     "company": "Marsh McLennan",
+    "why": "site failed 3 scans in a row; no roles kept"
+   },
+   {
+    "company": "TIAA",
     "why": "site failed 2 scans in a row; no roles kept"
    }
   ],
@@ -219,20 +222,8 @@
     "why": "no careers feed; LinkedIn last checked 2026-12-15"
    }
   ],
-  "workday_requests": 235,
-  "rejected": 476,
-  "retried_at": "2026-12-17T08:52:15+00:00",
-  "retried_ok": [
-   "Johnson & Johnson",
-   "Johnson Controls",
-   "Maersk",
-   "Mastercard",
-   "Northern Trust",
-   "Priceline (Booking Holdings)",
-   "S&P Global",
-   "Sandvik",
-   "Thermo Fisher Scientific"
-  ]
+  "workday_requests": 278,
+  "rejected": 501
  },
  "jobs": [
   {
@@ -248,7 +239,6 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
-   "crosscheck": true,
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
@@ -466,13 +456,30 @@
   },
   {
    "company": "Barclays",
-   "title": "Data Engineer",
+   "title": "Software Engineer - PBI Data Analytics",
    "location": "Pune, Gera Commerzone SEZ",
    "location_tags": [
     "Pune"
    ],
    "posted": "2026-12-17",
    "days_ago": 0,
+   "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Software-Engineer---PBI-Data-Analytics_JR-0000128767",
+   "source": "workday",
+   "match": "pattern",
+   "flags": [],
+   "fresh": true,
+   "first_seen": "2026-12-17",
+   "new": true
+  },
+  {
+   "company": "Barclays",
+   "title": "Data Engineer",
+   "location": "Pune, Gera Commerzone SEZ",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-12-16",
+   "days_ago": 1,
    "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Data-Engineer_JR-0000135935",
    "source": "workday",
    "match": "title",
@@ -488,8 +495,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-17",
-   "days_ago": 0,
+   "posted": "2026-12-16",
+   "days_ago": 1,
    "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/ETL-Automation-Tester_JR-0000125657-1",
    "source": "workday",
    "match": "keyword:etl",
@@ -505,8 +512,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-15",
-   "days_ago": 2,
+   "posted": "2026-12-14",
+   "days_ago": 3,
    "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/ADF-Architect_JR-0000116017",
    "source": "workday",
    "match": "keyword:adf",
@@ -524,8 +531,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-15",
-   "days_ago": 2,
+   "posted": "2026-12-14",
+   "days_ago": 3,
    "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Data-Analyst_JR-0000089715-1",
    "source": "workday",
    "match": "title",
@@ -536,13 +543,31 @@
   },
   {
    "company": "Barclays",
-   "title": "Data Developer",
-   "location": "Pune, Gera Commerzone SEZ",
+   "title": "Data/ETL Designer",
+   "location": "Pune Division, Maharashtra, India",
    "location_tags": [
     "Pune"
    ],
    "posted": "2026-12-11",
    "days_ago": 6,
+   "url": "https://in.linkedin.com/jobs/view/data-etl-designer-at-barclays-4498769291",
+   "source": "linkedin",
+   "match": "keyword:etl",
+   "flags": [],
+   "crosscheck": true,
+   "fresh": true,
+   "first_seen": "2026-12-17",
+   "new": true
+  },
+  {
+   "company": "Barclays",
+   "title": "Data Developer",
+   "location": "Pune, Gera Commerzone SEZ",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-12-10",
+   "days_ago": 7,
    "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Data-Developer_JR-0000111714-1",
    "source": "workday",
    "match": "pattern",
@@ -553,30 +578,13 @@
   },
   {
    "company": "Barclays",
-   "title": "Data/ETL Designer",
-   "location": "Pune, Gera Commerzone SEZ",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": "2026-12-11",
-   "days_ago": 6,
-   "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Data-ETL-Designer_JR-0000111720-1",
-   "source": "workday",
-   "match": "keyword:etl",
-   "flags": [],
-   "fresh": false,
-   "first_seen": "2026-12-10",
-   "new": false
-  },
-  {
-   "company": "Barclays",
    "title": "Data Platform & Engineering Lead",
    "location": "Pune, Gera Commerzone SEZ",
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-04",
-   "days_ago": 13,
+   "posted": "2026-12-03",
+   "days_ago": 14,
    "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Data-Platform---Engineering-Lead_JR-0000123093",
    "source": "workday",
    "match": "keyword:data platform",
@@ -592,8 +600,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-11-26",
-   "days_ago": 21,
+   "posted": "2026-11-25",
+   "days_ago": 22,
    "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Pune-Gera-Commerzone-SEZ/Senior-Abinitio---Big-data-Dev_JR-0000120205",
    "source": "workday",
    "match": "title",
@@ -635,6 +643,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-17T06:51:12+00:00",
    "fresh": false,
    "first_seen": "2026-12-08",
    "new": false
@@ -652,6 +661,7 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
+   "carried_from": "2026-12-17T06:51:12+00:00",
    "fresh": false,
    "first_seen": "2026-12-11",
    "new": false
@@ -1408,6 +1418,42 @@
    "new": false
   },
   {
+   "company": "EPAM Systems",
+   "title": "Lead Snowflake Data Engineer",
+   "location": "Pune Division, Maharashtra, India",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-09-03",
+   "days_ago": 105,
+   "url": "https://in.linkedin.com/jobs/view/lead-snowflake-data-engineer-at-epam-systems-4461901761",
+   "source": "linkedin",
+   "match": "title",
+   "flags": [],
+   "crosscheck": true,
+   "fresh": false,
+   "first_seen": "2026-12-09",
+   "new": false
+  },
+  {
+   "company": "EPAM Systems",
+   "title": "Senior Snowflake Data Engineer",
+   "location": "Pune Division, Maharashtra, India",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-09-03",
+   "days_ago": 105,
+   "url": "https://in.linkedin.com/jobs/view/senior-snowflake-data-engineer-at-epam-systems-4461920368",
+   "source": "linkedin",
+   "match": "title",
+   "flags": [],
+   "crosscheck": true,
+   "fresh": false,
+   "first_seen": "2026-12-09",
+   "new": false
+  },
+  {
    "company": "Eaton",
    "title": "Lead Systems Engineer - Data Centers",
    "location": "Pune, Maharashtra, IND, 411013",
@@ -1437,7 +1483,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-17T03:52:18+00:00",
    "fresh": false,
    "first_seen": "2026-12-03",
    "new": false
@@ -1699,8 +1744,8 @@
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-12-09",
-   "days_ago": 8,
+   "posted": "2026-12-08",
+   "days_ago": 9,
    "url": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Powai-Mumbai-MH/Data-Engineer-II_10128894",
    "source": "workday",
    "match": "title",
@@ -1716,8 +1761,8 @@
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-12-09",
-   "days_ago": 8,
+   "posted": "2026-12-08",
+   "days_ago": 9,
    "url": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Powai-Mumbai-MH/Lead-Data-Engineer_10128222",
    "source": "workday",
    "match": "title",
@@ -2203,7 +2248,7 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-17",
    "new": true
   },
@@ -2252,8 +2297,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-16",
-   "days_ago": 1,
+   "posted": "2026-12-15",
+   "days_ago": 2,
    "url": "https://mgpru.wd3.myworkdayjobs.com/en-US/mandgprudential/job/Pune/Senior-Engineer---Data_R17133-1",
    "source": "workday",
    "match": "pattern",
@@ -2269,8 +2314,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-02",
-   "days_ago": 15,
+   "posted": "2026-12-01",
+   "days_ago": 16,
    "url": "https://mgpru.wd3.myworkdayjobs.com/en-US/mandgprudential/job/Pune/Senior-Engineer---Data_R19785",
    "source": "workday",
    "match": "pattern",
@@ -2347,6 +2392,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-17T07:50:08+00:00",
    "fresh": false,
    "first_seen": "2026-12-10",
    "new": false
@@ -2364,9 +2410,27 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-17T07:50:08+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
+  },
+  {
+   "company": "MetLife",
+   "title": "Senior Data Engineer I",
+   "location": "Pune, India",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-12-17",
+   "days_ago": 0,
+   "url": "https://www.metlifecareers.com/en_US/ml/JobDetail/Senior-Data-Engineer-I/22147",
+   "source": "avature",
+   "match": "title",
+   "flags": [],
+   "fresh": true,
+   "first_seen": "2026-12-17",
+   "new": true
   },
   {
    "company": "MetLife",
@@ -2409,8 +2473,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-08",
-   "days_ago": 9,
+   "posted": "2026-12-07",
+   "days_ago": 10,
    "url": "https://michelinhr.wd3.myworkdayjobs.com/en-US/Michelin/job/Pune/Software-Engineer_R-2026030198",
    "source": "workday",
    "match": "title",
@@ -2623,6 +2687,7 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
+   "carried_from": "2026-12-17T06:35:14+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2634,8 +2699,8 @@
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-12-02",
-   "days_ago": 15,
+   "posted": "2026-12-01",
+   "days_ago": 16,
    "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/MUMBAI-GENERAL-OFFICE/Data-Engineer_R000163861",
    "source": "workday",
    "match": "title",
@@ -2787,21 +2852,21 @@
    "new": false
   },
   {
-   "company": "Siemens Digital Industries Software",
-   "title": "Data Engineer",
-   "location": "Multiple Locations",
-   "location_tags": [],
-   "posted": null,
-   "days_ago": null,
-   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/525786",
-   "source": "avature",
-   "match": "title",
-   "flags": [
-    "multiple locations - check"
+   "company": "Sandvik",
+   "title": "Sr. Data Engineer ( Databricks, Python, SQL, CI/CD)",
+   "location": "India, Pune",
+   "location_tags": [
+    "Pune"
    ],
+   "posted": "2026-12-15",
+   "days_ago": 2,
+   "url": "https://sandvik.wd3.myworkdayjobs.com/en-US/seco-jobs/job/India-Pune/Sr-Data-Engineer---Databricks--Python--SQL--CI-CD-_R0100003",
+   "source": "workday",
+   "match": "title",
+   "flags": [],
    "fresh": false,
-   "first_seen": "2026-10-24",
-   "new": false
+   "first_seen": "2026-12-16",
+   "new": true
   },
   {
    "company": "Siemens Digital Industries Software",
@@ -2822,19 +2887,19 @@
   },
   {
    "company": "Siemens Digital Industries Software",
-   "title": "Marketing Data Engineer - (m/f/d)",
+   "title": "Data Engineer (m/f/d)",
    "location": "Multiple Locations",
    "location_tags": [],
    "posted": null,
    "days_ago": null,
-   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/514655",
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532465",
    "source": "avature",
    "match": "title",
    "flags": [
     "multiple locations - check"
    ],
    "fresh": false,
-   "first_seen": "2026-11-12",
+   "first_seen": "2026-12-11",
    "new": false
   },
   {
@@ -2853,40 +2918,6 @@
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
-  },
-  {
-   "company": "Siemens Digital Industries Software",
-   "title": "Senior Data Engineer",
-   "location": "Multiple Locations",
-   "location_tags": [],
-   "posted": null,
-   "days_ago": null,
-   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/524101",
-   "source": "avature",
-   "match": "title",
-   "flags": [
-    "multiple locations - check"
-   ],
-   "fresh": false,
-   "first_seen": "2026-10-24",
-   "new": false
-  },
-  {
-   "company": "Siemens Digital Industries Software",
-   "title": "Senior Data Engineer - Asset Management Software",
-   "location": "Multiple Locations",
-   "location_tags": [],
-   "posted": null,
-   "days_ago": null,
-   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531600",
-   "source": "avature",
-   "match": "title",
-   "flags": [
-    "multiple locations - check"
-   ],
-   "fresh": false,
-   "first_seen": "2026-12-17",
-   "new": true
   },
   {
    "company": "Siemens Digital Industries Software",
@@ -3016,13 +3047,12 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-11-24",
-   "days_ago": 23,
+   "posted": "2026-11-23",
+   "days_ago": 24,
    "url": "https://wk.wd3.myworkdayjobs.com/en-US/External/job/IND-Pune-Smartworks/Senior-Data-Analytics-Engineer--5--years-only-with-Python--Power-BI--SQL-_R0058610",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-17T00:41:52+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -3040,7 +3070,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-17T00:41:52+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
