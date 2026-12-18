@@ -4,7 +4,7 @@
   "date": "2026-12-18",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 160,
+  "companies_scanned_ok": 161,
   "companies_failed": [
    "AIG",
    "Gallagher",
@@ -15,8 +15,7 @@
    "JPMorgan Chase",
    "Marsh McLennan",
    "Mastercard",
-   "Principal Global Services",
-   "Rockwell Automation"
+   "Principal Global Services"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -90,8 +89,7 @@
   "companies_carried": [
    "Gallagher",
    "General Mills",
-   "Mastercard",
-   "Rockwell Automation"
+   "Mastercard"
   ],
   "jobs": 154,
   "companies_with_jobs": 55,
@@ -286,10 +284,6 @@
     "why": "no careers feed; LinkedIn last checked 2026-12-17"
    },
    {
-    "company": "FirstCry",
-    "why": "no careers feed; LinkedIn last checked 2026-12-16"
-   },
-   {
     "company": "Lentra",
     "why": "no careers feed; LinkedIn last checked 2026-12-16"
    },
@@ -322,10 +316,6 @@
     "why": "no careers feed; LinkedIn last checked 2026-12-16"
    },
    {
-    "company": "Truein",
-    "why": "no careers feed; LinkedIn last checked 2026-12-16"
-   },
-   {
     "company": "Biz2Credit",
     "why": "no careers feed; LinkedIn last checked 2026-12-16"
    },
@@ -336,9 +326,9 @@
   ],
   "workday_requests": 303,
   "rejected": 482,
-  "retried_at": "2026-12-18T17:58:29+00:00",
+  "retried_at": "2026-12-18T18:54:52+00:00",
   "retried_ok": [
-   "Marvell"
+   "Rockwell Automation"
   ]
  },
  "companies": [
@@ -4301,25 +4291,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 66,
+   "title_matches": 3,
    "matched": 3,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 3 roles from the scan at 2026-12-18T11:52:55+00:00"
+    "workday: locationCountry=India (cached filter); read all 66 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 36.7,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-18T11:52:55+00:00",
-    "roles": 3
-   },
+   "requests": 5,
+   "secs": 62.6,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-18T11:51:50+00:00",
     "fetched": 2,
