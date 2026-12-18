@@ -4,11 +4,10 @@
   "date": "2026-12-18",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 159,
+  "companies_scanned_ok": 161,
   "companies_failed": [
    "AIG",
    "Chamberlain Group",
-   "Ecolab",
    "Gallagher",
    "HERE Technologies",
    "ICE",
@@ -16,7 +15,6 @@
    "Marvell",
    "Priceline (Booking Holdings)",
    "Principal Global Services",
-   "Rockwell Automation",
    "TIAA"
   ],
   "companies_not_scanned": [
@@ -90,8 +88,7 @@
   ],
   "companies_carried": [
    "Gallagher",
-   "Priceline (Booking Holdings)",
-   "Rockwell Automation"
+   "Priceline (Booking Holdings)"
   ],
   "jobs": 153,
   "companies_with_jobs": 55,
@@ -200,10 +197,6 @@
    {
     "company": "Coursera",
     "why": "read 0 postings, usually about 11"
-   },
-   {
-    "company": "Ecolab",
-    "why": "site failed 3 scans in a row; no roles kept"
    },
    {
     "company": "Gallagher",
@@ -386,13 +379,10 @@
   ],
   "workday_requests": 283,
   "rejected": 484,
-  "retried_at": "2026-12-18T10:52:13+00:00",
+  "retried_at": "2026-12-18T11:52:55+00:00",
   "retried_ok": [
-   "AllianceBernstein (Equitable)",
-   "Dow",
-   "Hitachi (Vantara, Payment Services)",
-   "Northern Trust",
-   "Pfizer"
+   "Ecolab",
+   "Rockwell Automation"
   ]
  },
  "companies": [
@@ -2035,28 +2025,27 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 120,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [IND - Maharashtra - Mumbai, IND - Maharashtra - Pune]; read all 120 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "ee4dfaca",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 21.3,
-   "fail_streak": 3,
+   "requests": 12,
+   "secs": 153.3,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-18T07:50:55+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
-   },
-   "alerts": [
-    "site failed 3 scans in a row; no roles kept"
-   ]
+   }
   },
   {
    "company": "Emerson",
@@ -4341,25 +4330,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 65,
+   "title_matches": 3,
    "matched": 3,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 3 roles from the scan at 2026-12-18T06:05:56+00:00"
+    "workday: locationCountry=India (cached filter); read all 65 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 19.6,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-18T06:05:56+00:00",
-    "roles": 3
-   },
+   "requests": 5,
+   "secs": 54.2,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-18T01:51:54+00:00",
     "fetched": 2,
