@@ -4,7 +4,7 @@
   "date": "2026-12-18",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 161,
+  "companies_scanned_ok": 162,
   "companies_failed": [
    "AIG",
    "Chamberlain Group",
@@ -14,8 +14,7 @@
    "JPMorgan Chase",
    "Marvell",
    "Priceline (Booking Holdings)",
-   "Principal Global Services",
-   "TIAA"
+   "Principal Global Services"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -277,10 +276,6 @@
     "why": "no careers feed; LinkedIn last checked 2026-12-16"
    },
    {
-    "company": "RBL Bank",
-    "why": "no careers feed; LinkedIn last checked 2026-12-16"
-   },
-   {
     "company": "Postman",
     "why": "no careers feed; LinkedIn last checked 2026-12-16"
    },
@@ -349,14 +344,6 @@
     "why": "no careers feed; LinkedIn last checked 2026-12-16"
    },
    {
-    "company": "Sonny's Enterprises",
-    "why": "no careers feed; LinkedIn last checked 2026-12-16"
-   },
-   {
-    "company": "Softlink Global",
-    "why": "no careers feed; LinkedIn last checked 2026-12-16"
-   },
-   {
     "company": "Truein",
     "why": "no careers feed; LinkedIn last checked 2026-12-16"
    },
@@ -379,10 +366,9 @@
   ],
   "workday_requests": 283,
   "rejected": 484,
-  "retried_at": "2026-12-18T11:52:55+00:00",
+  "retried_at": "2026-12-18T12:58:06+00:00",
   "retried_ok": [
-   "Ecolab",
-   "Rockwell Automation"
+   "TIAA"
   ]
  },
  "companies": [
@@ -4718,19 +4704,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 61,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: Country=India (cached filter); read all 61 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "82005d75",
    "rejected_examples": [],
    "requests": 4,
-   "secs": 42.5,
-   "fail_streak": 1,
+   "secs": 24.0,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-17T07:49:19+00:00",
     "fetched": 6,
