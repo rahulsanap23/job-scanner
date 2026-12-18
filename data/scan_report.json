@@ -4,7 +4,7 @@
   "date": "2026-12-18",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 159,
+  "companies_scanned_ok": 160,
   "companies_failed": [
    "AIG",
    "Gallagher",
@@ -14,7 +14,6 @@
    "ICE",
    "JPMorgan Chase",
    "Marsh McLennan",
-   "Marvell",
    "Mastercard",
    "Principal Global Services",
    "Rockwell Automation"
@@ -251,6 +250,10 @@
     "why": "no careers feed; LinkedIn last checked 2026-12-16"
    },
    {
+    "company": "Jefferies",
+    "why": "no careers feed; LinkedIn last checked 2026-12-17"
+   },
+   {
     "company": "Voya",
     "why": "no careers feed; LinkedIn last checked 2026-12-16"
    },
@@ -277,6 +280,10 @@
    {
     "company": "Claroda",
     "why": "no careers feed; LinkedIn last checked 2026-12-16"
+   },
+   {
+    "company": "Media.net",
+    "why": "no careers feed; LinkedIn last checked 2026-12-17"
    },
    {
     "company": "FirstCry",
@@ -329,11 +336,9 @@
   ],
   "workday_requests": 303,
   "rejected": 482,
-  "retried_at": "2026-12-18T16:48:52+00:00",
+  "retried_at": "2026-12-18T17:58:29+00:00",
   "retried_ok": [
-   "Chamberlain Group",
-   "Microsoft",
-   "VMware (Broadcom)"
+   "Marvell"
   ]
  },
  "companies": [
@@ -3313,19 +3318,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 51,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: Country=India (cached filter); read all 51 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "82005d75",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 19.4,
-   "fail_streak": 1,
+   "requests": 3,
+   "secs": 19.7,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-18T11:51:21+00:00",
     "fetched": 0,
