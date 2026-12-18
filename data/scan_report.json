@@ -4,12 +4,10 @@
   "date": "2026-12-18",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 158,
+  "companies_scanned_ok": 160,
   "companies_failed": [
-   "Autodesk",
    "BlackRock",
    "Ecolab",
-   "Equinix",
    "Gallagher",
    "HERE Technologies",
    "Hitachi (Vantara, Payment Services)",
@@ -276,6 +274,10 @@
     "why": "no careers feed; LinkedIn last checked 2026-12-16"
    },
    {
+    "company": "Dassault Systèmes",
+    "why": "no careers feed; LinkedIn last checked 2026-12-16"
+   },
+   {
     "company": "IDFC FIRST Bank",
     "why": "no careers feed; LinkedIn last checked 2026-12-16"
    },
@@ -325,6 +327,10 @@
    },
    {
     "company": "Lentra",
+    "why": "no careers feed; LinkedIn last checked 2026-12-16"
+   },
+   {
+    "company": "Netcore Cloud",
     "why": "no careers feed; LinkedIn last checked 2026-12-16"
    },
    {
@@ -390,10 +396,10 @@
   ],
   "workday_requests": 308,
   "rejected": 468,
-  "retried_at": "2026-12-18T06:06:43+00:00",
+  "retried_at": "2026-12-18T06:57:35+00:00",
   "retried_ok": [
-   "TIAA",
-   "Zendesk"
+   "Autodesk",
+   "Equinix"
   ]
  },
  "companies": [
@@ -778,19 +784,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 1,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India (cached filter); read all 1 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
    "requests": 2,
-   "secs": 19.8,
-   "fail_streak": 1,
+   "secs": 34.4,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-18T01:52:12+00:00",
     "fetched": 0,
@@ -2114,19 +2122,24 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 19,
+   "title_matches": 2,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: Location_Country=India (cached filter); read all 19 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
+   "filter_id": "5dacb87c",
+   "rejected_examples": [
+    "location: Staff - GCP Data Engineer | Bangalore Office BLS2",
+    "location: Senior Staff Engineer - Network Telemetry & Data Platforms | Bangalore Office BLS2"
+   ],
    "requests": 2,
-   "secs": 36.7,
-   "fail_streak": 1,
+   "secs": 38.0,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-17T01:51:17+00:00",
     "fetched": 0,
