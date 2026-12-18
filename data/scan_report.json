@@ -4,10 +4,9 @@
   "date": "2026-12-18",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 153,
+  "companies_scanned_ok": 154,
   "companies_failed": [
    "AIG",
-   "AllianceBernstein (Equitable)",
    "Chamberlain Group",
    "Citi",
    "Ecolab",
@@ -363,7 +362,11 @@
    }
   ],
   "workday_requests": 226,
-  "rejected": 440
+  "rejected": 440,
+  "retried_at": "2026-12-18T00:59:47+00:00",
+  "retried_ok": [
+   "AllianceBernstein (Equitable)"
+  ]
  },
  "companies": [
   {
@@ -524,19 +527,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 21,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India (cached filter); read all 21 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
    "requests": 4,
-   "secs": 56.2,
-   "fail_streak": 1,
+   "secs": 76.4,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-17T02:51:45+00:00",
     "fetched": 0,
