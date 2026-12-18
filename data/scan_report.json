@@ -4,9 +4,8 @@
   "date": "2026-12-18",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 160,
+  "companies_scanned_ok": 162,
   "companies_failed": [
-   "BlackRock",
    "Ecolab",
    "Gallagher",
    "HERE Technologies",
@@ -15,7 +14,6 @@
    "JPMorgan Chase",
    "Marsh McLennan",
    "Mastercard",
-   "Northern Trust",
    "Principal Global Services"
   ],
   "companies_not_scanned": [
@@ -88,10 +86,8 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
-   "BlackRock",
    "Gallagher",
-   "Mastercard",
-   "Northern Trust"
+   "Mastercard"
   ],
   "jobs": 151,
   "companies_with_jobs": 55,
@@ -226,10 +222,6 @@
    {
     "company": "Mastercard",
     "why": "site failed 2 scans in a row; showing 3 roles last verified 2026-12-17"
-   },
-   {
-    "company": "Northern Trust",
-    "why": "site failed 2 scans in a row; showing 4 roles last verified 2026-12-17"
    },
    {
     "company": "Principal Global Services",
@@ -396,10 +388,10 @@
   ],
   "workday_requests": 308,
   "rejected": 468,
-  "retried_at": "2026-12-18T06:57:35+00:00",
+  "retried_at": "2026-12-18T07:57:29+00:00",
   "retried_ok": [
-   "Autodesk",
-   "Equinix"
+   "BlackRock",
+   "Northern Trust"
   ]
  },
  "companies": [
@@ -1116,25 +1108,26 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 37,
+   "title_matches": 5,
    "matched": 1,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 1 roles from the scan at 2026-12-18T00:50:11+00:00"
+    "workday: locations in [Bengaluru, India, Gurugram, India, MU8-South (A) Wing, 7-10 Floor, Nesco IT Park Tower 4, Western Express Highway, Mumbai, Mumbai, India] (cached filter); read all 37 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
-   "rejected_examples": [],
+   "filter_id": "55e970cf",
+   "rejected_examples": [
+    "location: Associate - Analytics Engineer, Workplace Data & Insights | Gurugram, India",
+    "location: Python Developer & Enterprise Reporting (Snowflake/Power BI/SQL), BlackRock Global Markets, Associate | Gurugram, India",
+    "location: Data Engineering, Director | Gurugram, India",
+    "location: Client Data Ops - Aladdin Data, Director | Gurugram, India"
+   ],
    "requests": 2,
-   "secs": 19.1,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-18T00:50:11+00:00",
-    "roles": 1
-   },
+   "secs": 19.8,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-17T10:51:11+00:00",
     "fetched": 1,
@@ -3812,34 +3805,27 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 94,
+   "title_matches": 4,
    "matched": 4,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 4 roles from the scan at 2026-12-17T17:12:41+00:00"
+    "workday: locationCountry=India (cached filter); read all 94 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 20.7,
-   "fail_streak": 2,
-   "carried": {
-    "from": "2026-12-17T17:12:41+00:00",
-    "roles": 4
-   },
+   "requests": 5,
+   "secs": 40.1,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-18T01:52:12+00:00",
     "fetched": 4,
     "matched": 0,
     "rejected_examples": []
-   },
-   "alerts": [
-    "site failed 2 scans in a row; showing 4 roles last verified 2026-12-17"
-   ]
+   }
   },
   {
    "company": "Novartis",
