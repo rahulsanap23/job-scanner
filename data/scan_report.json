@@ -4,10 +4,9 @@
   "date": "2026-12-18",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 158,
+  "companies_scanned_ok": 159,
   "companies_failed": [
    "AIG",
-   "Citi",
    "Ecolab",
    "Gallagher",
    "HERE Technologies",
@@ -90,13 +89,12 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
-   "Citi",
    "Gallagher",
    "Mastercard",
    "Northern Trust",
    "Rockwell Automation"
   ],
-  "jobs": 158,
+  "jobs": 154,
   "companies_with_jobs": 55,
   "uncertain": 21,
   "fresh": 0,
@@ -206,10 +204,6 @@
     "why": "read 0 postings, usually about 178"
    },
    {
-    "company": "Citi",
-    "why": "site failed 2 scans in a row; showing 32 roles last verified 2026-12-17"
-   },
-   {
     "company": "Coursera",
     "why": "read 0 postings, usually about 20"
    },
@@ -240,15 +234,7 @@
   ],
   "blind_spots": [
    {
-    "company": "PhonePe",
-    "why": "no careers feed; LinkedIn last checked 2026-12-16"
-   },
-   {
     "company": "Tesla",
-    "why": "no careers feed; LinkedIn last checked 2026-12-16"
-   },
-   {
-    "company": "FedEx",
     "why": "no careers feed; LinkedIn last checked 2026-12-16"
    },
    {
@@ -260,11 +246,27 @@
     "why": "no careers feed; LinkedIn last checked 2026-12-16"
    },
    {
+    "company": "Mizuho",
+    "why": "no careers feed; LinkedIn last checked 2026-12-16"
+   },
+   {
     "company": "ICICI Bank",
     "why": "no careers feed; LinkedIn last checked 2026-12-16"
    },
    {
+    "company": "Axis Bank",
+    "why": "no careers feed; LinkedIn last checked 2026-12-16"
+   },
+   {
     "company": "Jio",
+    "why": "no careers feed; LinkedIn last checked 2026-12-16"
+   },
+   {
+    "company": "Kotak Mahindra Bank",
+    "why": "no careers feed; LinkedIn last checked 2026-12-16"
+   },
+   {
+    "company": "Voya",
     "why": "no careers feed; LinkedIn last checked 2026-12-16"
    },
    {
@@ -288,6 +290,10 @@
     "why": "no careers feed; LinkedIn last checked 2026-12-16"
    },
    {
+    "company": "Postman",
+    "why": "no careers feed; LinkedIn last checked 2026-12-16"
+   },
+   {
     "company": "BillDesk",
     "why": "no careers feed; LinkedIn last checked 2026-12-16"
    },
@@ -304,11 +310,11 @@
     "why": "no careers feed; LinkedIn last checked 2026-12-16"
    },
    {
-    "company": "BMW TechWorks India",
+    "company": "FirstCry",
     "why": "no careers feed; LinkedIn last checked 2026-12-16"
    },
    {
-    "company": "FirstCry",
+    "company": "Lentra",
     "why": "no careers feed; LinkedIn last checked 2026-12-16"
    },
    {
@@ -317,6 +323,10 @@
    },
    {
     "company": "Vector Informatik",
+    "why": "no careers feed; LinkedIn last checked 2026-12-16"
+   },
+   {
+    "company": "ESTECO",
     "why": "no careers feed; LinkedIn last checked 2026-12-16"
    },
    {
@@ -344,16 +354,19 @@
     "why": "no careers feed; LinkedIn last checked 2026-12-16"
    },
    {
+    "company": "thyssenkrupp Automotive Technology",
+    "why": "no careers feed; LinkedIn last checked 2026-12-16"
+   },
+   {
     "company": "WACKER Chemie",
     "why": "no careers feed; LinkedIn last checked 2026-12-16"
    }
   ],
   "workday_requests": 226,
   "rejected": 440,
-  "retried_at": "2026-12-18T03:03:48+00:00",
+  "retried_at": "2026-12-18T04:51:58+00:00",
   "retried_ok": [
-   "Chamberlain Group",
-   "Microsoft"
+   "Citi"
   ]
  },
  "companies": [
@@ -1360,34 +1373,36 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
-   "matched": 32,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "status": "ok",
+   "fetched": 428,
+   "title_matches": 37,
+   "matched": 28,
+   "errors": [],
    "notes": [
-    "site failed today; showing 32 roles from the scan at 2026-12-17T12:52:45+00:00"
+    "workday: locations in [DO NOT USE - BANDRA KURLA COMPLEX PLOTS C21 & C36, BLOCK G MUMBAI, Mumbai Maharashtra India, Pune Maharashtra India] (cached filter)",
+    "answered on a later retry"
    ],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 10,
-   "secs": 34.1,
-   "fail_streak": 2,
-   "carried": {
-    "from": "2026-12-17T12:52:45+00:00",
-    "roles": 32
-   },
+   "filter_id": "3814fc97",
+   "rejected_examples": [
+    "older than 365 days: Officer - Data Engineer (Big Data, Python, PySpark) | 2025-10-07",
+    "older than 365 days: Data Engineer - C11 | 2025-03-04",
+    "older than 365 days: Data Engineer - C10 | 2025-03-04",
+    "older than 365 days: Senior Big Data Developer | 2024-06-18",
+    "older than 365 days: Lead Data Engineer - Assistant Vice President | 2025-09-25",
+    "older than 365 days: Data Architect (Hadoop, Spark) -VP-C13 - PUNE | 2025-07-14",
+    "older than 365 days: Application Developer - Java Spark Big Data - Assistant Vice President - C12 - Pune | 2025-04-16",
+    "older than 365 days: Application Developer - Java Spark Big Data - Assistant Vice President - C12 - Pune | 2025-04-16"
+   ],
+   "requests": 44,
+   "secs": 331.0,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-17T21:51:20+00:00",
     "fetched": 10,
     "matched": 0,
     "rejected_examples": []
-   },
-   "alerts": [
-    "site failed 2 scans in a row; showing 32 roles last verified 2026-12-17"
-   ]
+   }
   },
   {
    "company": "Claroda",
