@@ -4,21 +4,16 @@
   "date": "2026-12-18",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 154,
+  "companies_scanned_ok": 159,
   "companies_failed": [
    "AIG",
-   "AllianceBernstein (Equitable)",
    "Chamberlain Group",
-   "Dow",
    "Ecolab",
    "Gallagher",
    "HERE Technologies",
-   "Hitachi (Vantara, Payment Services)",
    "ICE",
    "JPMorgan Chase",
    "Marvell",
-   "Northern Trust",
-   "Pfizer",
    "Priceline (Booking Holdings)",
    "Principal Global Services",
    "Rockwell Automation",
@@ -94,10 +89,7 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
-   "Dow",
    "Gallagher",
-   "Northern Trust",
-   "Pfizer",
    "Priceline (Booking Holdings)",
    "Rockwell Automation"
   ],
@@ -199,7 +191,7 @@
    "thyssenkrupp Automotive Technology"
   ],
   "linkedin_crosscheck": "69 of 148 scanned companies cross-checked on LinkedIn in the last 4 days; 12 roles the careers sites missed",
-  "missed_by_site": 12,
+  "missed_by_site": 13,
   "scanner_alerts": [
    {
     "company": "Atlassian",
@@ -219,10 +211,6 @@
    },
    {
     "company": "HERE Technologies",
-    "why": "site failed 4 scans in a row; no roles kept"
-   },
-   {
-    "company": "Hitachi (Vantara, Payment Services)",
     "why": "site failed 4 scans in a row; no roles kept"
    },
    {
@@ -397,7 +385,15 @@
    }
   ],
   "workday_requests": 283,
-  "rejected": 484
+  "rejected": 484,
+  "retried_at": "2026-12-18T10:52:13+00:00",
+  "retried_ok": [
+   "AllianceBernstein (Equitable)",
+   "Dow",
+   "Hitachi (Vantara, Payment Services)",
+   "Northern Trust",
+   "Pfizer"
+  ]
  },
  "jobs": [
   {
@@ -1253,13 +1249,12 @@
    "location_tags": [
     "Navi Mumbai"
    ],
-   "posted": "2026-12-18",
-   "days_ago": 0,
+   "posted": "2026-12-17",
+   "days_ago": 1,
    "url": "https://dow.wd1.myworkdayjobs.com/en-US/ExternalCareers/job/Navi-Mumbai-IND/Data-Engineer_R2069952-1",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-18T06:05:56+00:00",
    "fresh": false,
    "first_seen": "2026-12-17",
    "new": true
@@ -1968,6 +1963,7 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
+   "crosscheck": true,
    "fresh": false,
    "first_seen": "2026-11-14",
    "new": false
@@ -2545,7 +2541,6 @@
    "flags": [
     "title borderline"
    ],
-   "carried_from": "2026-12-18T07:57:29+00:00",
    "fresh": false,
    "first_seen": "2026-10-30",
    "new": false
@@ -2563,7 +2558,6 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
-   "carried_from": "2026-12-18T07:57:29+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2581,7 +2575,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-18T07:57:29+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2599,7 +2592,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-18T07:57:29+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2662,13 +2654,12 @@
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-12-18",
-   "days_ago": 0,
+   "posted": "2026-12-17",
+   "days_ago": 1,
    "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/India---Mumbai/Manager--Data-Engineering_4969289",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-18T06:05:56+00:00",
    "fresh": false,
    "first_seen": "2026-12-17",
    "new": true
@@ -2688,7 +2679,6 @@
    "flags": [
     "title borderline"
    ],
-   "carried_from": "2026-12-18T06:05:56+00:00",
    "fresh": false,
    "first_seen": "2026-12-17",
    "new": true
