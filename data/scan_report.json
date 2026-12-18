@@ -4,7 +4,7 @@
   "date": "2026-12-18",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 156,
+  "companies_scanned_ok": 158,
   "companies_failed": [
    "Autodesk",
    "BlackRock",
@@ -18,9 +18,7 @@
    "Marsh McLennan",
    "Mastercard",
    "Northern Trust",
-   "Principal Global Services",
-   "TIAA",
-   "Zendesk"
+   "Principal Global Services"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -391,7 +389,12 @@
    }
   ],
   "workday_requests": 308,
-  "rejected": 468
+  "rejected": 468,
+  "retried_at": "2026-12-18T06:06:43+00:00",
+  "retried_ok": [
+   "TIAA",
+   "Zendesk"
+  ]
  },
  "companies": [
   {
@@ -4720,19 +4723,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 60,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: Country=India (cached filter); read all 60 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "82005d75",
    "rejected_examples": [],
-   "requests": 6,
-   "secs": 60.5,
-   "fail_streak": 1,
+   "requests": 4,
+   "secs": 41.4,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-17T07:49:19+00:00",
     "fetched": 6,
@@ -5502,19 +5507,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 13,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India (cached filter); read all 13 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": "https://zendesk.wd1.myworkdayjobs.com/zendesk",
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 19.5,
-   "fail_streak": 1,
+   "requests": 1,
+   "secs": 1.5,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-17T18:57:01+00:00",
     "fetched": 0,

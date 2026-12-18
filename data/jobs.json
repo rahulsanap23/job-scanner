@@ -4,7 +4,7 @@
   "date": "2026-12-18",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 156,
+  "companies_scanned_ok": 158,
   "companies_failed": [
    "Autodesk",
    "BlackRock",
@@ -18,9 +18,7 @@
    "Marsh McLennan",
    "Mastercard",
    "Northern Trust",
-   "Principal Global Services",
-   "TIAA",
-   "Zendesk"
+   "Principal Global Services"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -391,7 +389,12 @@
    }
   ],
   "workday_requests": 308,
-  "rejected": 468
+  "rejected": 468,
+  "retried_at": "2026-12-18T06:06:43+00:00",
+  "retried_ok": [
+   "TIAA",
+   "Zendesk"
+  ]
  },
  "jobs": [
   {
