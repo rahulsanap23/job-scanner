@@ -4,7 +4,7 @@
   "date": "2026-12-19",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 155,
+  "companies_scanned_ok": 156,
   "companies_failed": [
    "Chamberlain Group",
    "Citi",
@@ -17,7 +17,6 @@
    "Johnson & Johnson",
    "Marsh McLennan",
    "Mastercard",
-   "Northern Trust",
    "Principal Global Services",
    "Rockwell Automation",
    "S&P Global",
@@ -97,7 +96,6 @@
    "Gallagher",
    "General Mills",
    "Mastercard",
-   "Northern Trust",
    "Rockwell Automation"
   ],
   "jobs": 157,
@@ -235,12 +233,37 @@
     "why": "site failed 6 scans in a row; no roles kept"
    }
   ],
-  "blind_spots": [],
+  "blind_spots": [
+   {
+    "company": "IndusInd Bank",
+    "why": "no careers feed; LinkedIn last checked 2026-12-17"
+   },
+   {
+    "company": "Nykaa",
+    "why": "no careers feed; LinkedIn last checked 2026-12-17"
+   },
+   {
+    "company": "FORVIA",
+    "why": "no careers feed; LinkedIn last checked 2026-12-17"
+   },
+   {
+    "company": "BookMyShow",
+    "why": "no careers feed; LinkedIn last checked 2026-12-17"
+   },
+   {
+    "company": "eClinicalWorks",
+    "why": "no careers feed; LinkedIn last checked 2026-12-17"
+   },
+   {
+    "company": "ProMobi Technologies",
+    "why": "no careers feed; LinkedIn last checked 2026-12-17"
+   }
+  ],
   "workday_requests": 284,
   "rejected": 446,
-  "retried_at": "2026-12-19T02:57:55+00:00",
+  "retried_at": "2026-12-19T03:57:54+00:00",
   "retried_ok": [
-   "Panasonic Avionics"
+   "Northern Trust"
   ]
  },
  "companies": [
@@ -3703,25 +3726,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 78,
+   "title_matches": 4,
    "matched": 4,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 4 roles from the scan at 2026-12-18T16:25:08+00:00"
+    "workday: locationCountry=India (cached filter); read all 78 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 16.2,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-18T16:25:08+00:00",
-    "roles": 4
-   },
+   "requests": 5,
+   "secs": 56.8,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-18T01:52:12+00:00",
     "fetched": 4,
