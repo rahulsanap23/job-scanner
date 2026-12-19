@@ -4,12 +4,10 @@
   "date": "2026-12-19",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 149,
+  "companies_scanned_ok": 151,
   "companies_failed": [
    "Chamberlain Group",
    "Citi",
-   "CrowdStrike",
-   "Equinix",
    "Gallagher",
    "General Mills",
    "HERE Technologies",
@@ -244,7 +242,12 @@
   ],
   "blind_spots": [],
   "workday_requests": 284,
-  "rejected": 446
+  "rejected": 446,
+  "retried_at": "2026-12-19T00:58:54+00:00",
+  "retried_ok": [
+   "CrowdStrike",
+   "Equinix"
+  ]
  },
  "companies": [
   {
@@ -1481,19 +1484,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 34,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India (cached filter); read all 34 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
    "requests": 2,
-   "secs": 40.0,
-   "fail_streak": 1,
+   "secs": 20.1,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-19T00:52:27+00:00",
     "fetched": 0,
@@ -1955,19 +1960,24 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 19,
+   "title_matches": 2,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: Location_Country=India (cached filter); read all 19 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 2,
-   "secs": 18.4,
-   "fail_streak": 1,
+   "filter_id": "5dacb87c",
+   "rejected_examples": [
+    "location: Staff - GCP Data Engineer | Bangalore Office BLS2",
+    "location: Senior Staff Engineer - Network Telemetry & Data Platforms | Bangalore Office BLS2"
+   ],
+   "requests": 1,
+   "secs": 2.5,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-19T00:52:27+00:00",
     "fetched": 0,
