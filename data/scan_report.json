@@ -4,7 +4,7 @@
   "date": "2026-12-19",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 155,
+  "companies_scanned_ok": 156,
   "companies_failed": [
    "AIG",
    "Chamberlain Group",
@@ -15,7 +15,6 @@
    "ICE",
    "JPMorgan Chase",
    "Johnson & Johnson",
-   "MSD (Merck & Co.)",
    "Marsh McLennan",
    "Medline",
    "Northern Trust",
@@ -238,28 +237,20 @@
   ],
   "blind_spots": [
    {
-    "company": "SBI",
-    "why": "no careers feed; LinkedIn last checked 2026-12-17"
-   },
-   {
     "company": "Trajector",
     "why": "no careers feed; LinkedIn last checked 2026-12-17"
    },
    {
     "company": "Nykaa",
     "why": "no careers feed; LinkedIn last checked 2026-12-17"
-   },
-   {
-    "company": "BookMyShow",
-    "why": "no careers feed; LinkedIn last checked 2026-12-17"
-   },
-   {
-    "company": "ProMobi Technologies",
-    "why": "no careers feed; LinkedIn last checked 2026-12-17"
    }
   ],
   "workday_requests": 318,
-  "rejected": 457
+  "rejected": 457,
+  "retried_at": "2026-12-19T05:59:54+00:00",
+  "retried_ok": [
+   "MSD (Merck & Co.)"
+  ]
  },
  "companies": [
   {
@@ -3162,19 +3153,25 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 59,
+   "title_matches": 3,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [IND - Andhra Pradesh - Vishakhapatnam, IND - Maharashtra - Mumbai (WeWork), IND - Maharashtra - Pune (Wework), IND - Telangana - Hyderabad, IND - Telangana - Hyderabad (Hitec City Raidurg)] (cached filter); read all 59 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
+   "filter_id": "92a6ad7d",
+   "rejected_examples": [
+    "location: Junior Analytics Engineer | IND - Telangana - Hyderabad (Hitec City Raidurg)",
+    "location: Specialist, Analytics Engineer | IND - Telangana - Hyderabad (Hitec City Raidurg)",
+    "location: Lead Analytics Engineer | IND - Telangana - Hyderabad (Hitec City Raidurg)"
+   ],
    "requests": 4,
-   "secs": 22.1,
-   "fail_streak": 1,
+   "secs": 54.6,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-17T18:57:19+00:00",
     "fetched": 0,
