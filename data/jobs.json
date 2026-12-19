@@ -4,17 +4,11 @@
   "date": "2026-12-19",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 161,
+  "companies_scanned_ok": 167,
   "companies_failed": [
-   "AIG",
-   "Chamberlain Group",
-   "Citi",
-   "Ecolab",
    "Gallagher",
    "HERE Technologies",
    "ICE",
-   "Medline",
-   "Northern Trust",
    "Principal Global Services"
   ],
   "companies_not_scanned": [
@@ -87,12 +81,9 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
-   "Citi",
-   "Gallagher",
-   "Medline",
-   "Northern Trust"
+   "Gallagher"
   ],
-  "jobs": 155,
+  "jobs": 153,
   "companies_with_jobs": 55,
   "uncertain": 22,
   "fresh": 0,
@@ -197,10 +188,6 @@
     "why": "read 0 postings, usually about 29"
    },
    {
-    "company": "Citi",
-    "why": "site failed 2 scans in a row; showing 27 roles last verified 2026-12-18"
-   },
-   {
     "company": "Gallagher",
     "why": "site failed 7 scans in a row; showing 6 roles last verified 2026-12-17"
    },
@@ -217,21 +204,17 @@
     "why": "site failed 7 scans in a row; no roles kept"
    }
   ],
-  "blind_spots": [
-   {
-    "company": "Trajector",
-    "why": "no careers feed; LinkedIn last checked 2026-12-17"
-   },
-   {
-    "company": "Nykaa",
-    "why": "no careers feed; LinkedIn last checked 2026-12-17"
-   }
-  ],
+  "blind_spots": [],
   "workday_requests": 318,
   "rejected": 457,
-  "retried_at": "2026-12-19T07:58:11+00:00",
+  "retried_at": "2026-12-19T10:52:41+00:00",
   "retried_ok": [
-   "JPMorgan Chase"
+   "AIG",
+   "Chamberlain Group",
+   "Citi",
+   "Ecolab",
+   "Medline",
+   "Northern Trust"
   ]
  },
  "jobs": [
@@ -551,7 +534,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-18T16:25:08+00:00",
    "fresh": false,
    "first_seen": "2026-12-16",
    "new": false
@@ -569,7 +551,6 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
-   "carried_from": "2026-12-18T16:25:08+00:00",
    "fresh": false,
    "first_seen": "2026-12-14",
    "new": false
@@ -587,25 +568,6 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
-   "carried_from": "2026-12-18T16:25:08+00:00",
-   "fresh": false,
-   "first_seen": "2026-12-14",
-   "new": false
-  },
-  {
-   "company": "Citi",
-   "title": "Java Scala Developer_ Apache Spark & SQL",
-   "location": "Pune Maharashtra India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": "2026-12-14",
-   "days_ago": 5,
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Java-Scala-Developer--Apache-Spark---SQL_261000406-1",
-   "source": "workday",
-   "match": "keyword:spark",
-   "flags": [],
-   "carried_from": "2026-12-18T16:25:08+00:00",
    "fresh": false,
    "first_seen": "2026-12-14",
    "new": false
@@ -623,7 +585,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-18T16:25:08+00:00",
    "fresh": false,
    "first_seen": "2026-12-11",
    "new": false
@@ -641,7 +602,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-18T16:25:08+00:00",
    "fresh": false,
    "first_seen": "2026-12-11",
    "new": false
@@ -659,7 +619,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-18T16:25:08+00:00",
    "fresh": false,
    "first_seen": "2026-12-09",
    "new": false
@@ -677,7 +636,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-18T16:25:08+00:00",
    "fresh": false,
    "first_seen": "2026-11-03",
    "new": false
@@ -695,27 +653,8 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-18T16:25:08+00:00",
    "fresh": false,
    "first_seen": "2026-12-09",
-   "new": false
-  },
-  {
-   "company": "Citi",
-   "title": "Senior Java Spark Developer - Assistant Vice President",
-   "location": "Pune Maharashtra India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": "2026-12-03",
-   "days_ago": 16,
-   "url": "https://citi.wd5.myworkdayjobs.com/en-US/2/job/Pune-Maharashtra-India/Senior-Java-Spark-Developer---Assistant-Vice-President_261002395",
-   "source": "workday",
-   "match": "keyword:spark",
-   "flags": [],
-   "carried_from": "2026-12-18T16:25:08+00:00",
-   "fresh": false,
-   "first_seen": "2026-12-11",
    "new": false
   },
   {
@@ -731,7 +670,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-18T16:25:08+00:00",
    "fresh": false,
    "first_seen": "2026-11-27",
    "new": false
@@ -749,7 +687,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-18T16:25:08+00:00",
    "fresh": false,
    "first_seen": "2026-11-26",
    "new": false
@@ -767,7 +704,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-18T16:25:08+00:00",
    "fresh": false,
    "first_seen": "2026-11-26",
    "new": false
@@ -785,7 +721,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-18T16:25:08+00:00",
    "fresh": false,
    "first_seen": "2026-11-26",
    "new": false
@@ -803,7 +738,6 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
-   "carried_from": "2026-12-18T16:25:08+00:00",
    "fresh": false,
    "first_seen": "2026-11-26",
    "new": false
@@ -821,7 +755,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-18T16:25:08+00:00",
    "fresh": false,
    "first_seen": "2026-11-26",
    "new": false
@@ -839,7 +772,6 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
-   "carried_from": "2026-12-18T16:25:08+00:00",
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
@@ -857,7 +789,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-18T16:25:08+00:00",
    "fresh": false,
    "first_seen": "2026-11-06",
    "new": false
@@ -875,7 +806,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-18T16:25:08+00:00",
    "fresh": false,
    "first_seen": "2026-11-06",
    "new": false
@@ -893,7 +823,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-18T16:25:08+00:00",
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
@@ -911,7 +840,6 @@
    "source": "workday",
    "match": "keyword:hadoop",
    "flags": [],
-   "carried_from": "2026-12-18T16:25:08+00:00",
    "fresh": false,
    "first_seen": "2026-11-03",
    "new": false
@@ -930,7 +858,6 @@
    "source": "workday",
    "match": "keyword:etl",
    "flags": [],
-   "carried_from": "2026-12-18T16:25:08+00:00",
    "fresh": false,
    "first_seen": "2026-11-02",
    "new": false
@@ -948,7 +875,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-18T16:25:08+00:00",
    "fresh": false,
    "first_seen": "2026-11-05",
    "new": false
@@ -966,7 +892,6 @@
    "source": "workday",
    "match": "keyword:spark",
    "flags": [],
-   "carried_from": "2026-12-18T16:25:08+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -984,7 +909,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-18T16:25:08+00:00",
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
@@ -1002,7 +926,6 @@
    "source": "workday",
    "match": "keyword:spark",
    "flags": [],
-   "carried_from": "2026-12-18T16:25:08+00:00",
    "fresh": false,
    "first_seen": "2026-11-27",
    "new": false
@@ -1020,7 +943,6 @@
    "source": "workday",
    "match": "keyword:spark",
    "flags": [],
-   "carried_from": "2026-12-18T16:25:08+00:00",
    "fresh": false,
    "first_seen": "2026-11-29",
    "new": false
@@ -2234,13 +2156,12 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-13",
-   "days_ago": 6,
+   "posted": "2026-12-12",
+   "days_ago": 7,
    "url": "https://medline.wd5.myworkdayjobs.com/en-US/Medline/job/Pune/Sr-Developer-Fabric-Data-Engineer_R2624440-1",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-19T01:53:26+00:00",
    "fresh": false,
    "first_seen": "2026-12-10",
    "new": false
@@ -2252,13 +2173,12 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-04",
-   "days_ago": 15,
+   "posted": "2026-12-03",
+   "days_ago": 16,
    "url": "https://medline.wd5.myworkdayjobs.com/en-US/Medline/job/Pune/Analyst-Business-Intelligence_R2615681",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-19T01:53:26+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -2460,15 +2380,14 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-02",
-   "days_ago": 17,
+   "posted": "2026-12-01",
+   "days_ago": 18,
    "url": "https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Pune-India/Manager---Cloud-Data-Platform-Operations_R158395",
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [
     "title borderline"
    ],
-   "carried_from": "2026-12-19T03:57:54+00:00",
    "fresh": false,
    "first_seen": "2026-10-30",
    "new": false
@@ -2480,13 +2399,12 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-02",
-   "days_ago": 17,
+   "posted": "2026-12-01",
+   "days_ago": 18,
    "url": "https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Pune-India/Principal--Cloud-Data-Platform-Engineer_R158387-1",
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
-   "carried_from": "2026-12-19T03:57:54+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2498,13 +2416,12 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-02",
-   "days_ago": 17,
+   "posted": "2026-12-01",
+   "days_ago": 18,
    "url": "https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Pune-India/Sr-Lead--Azure-Data-Engineering-Support_R164296",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-19T03:57:54+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2516,13 +2433,12 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-11-25",
-   "days_ago": 24,
+   "posted": "2026-11-24",
+   "days_ago": 25,
    "url": "https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Pune-India/Data-Engineer_R162854",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-19T03:57:54+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
