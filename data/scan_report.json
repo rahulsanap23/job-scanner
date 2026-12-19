@@ -4,12 +4,11 @@
   "date": "2026-12-19",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 166,
+  "companies_scanned_ok": 167,
   "companies_failed": [
    "Gallagher",
    "HERE Technologies",
    "ICE",
-   "Microsoft",
    "Principal Global Services"
   ],
   "companies_not_scanned": [
@@ -192,7 +191,11 @@
   ],
   "blind_spots": [],
   "workday_requests": 343,
-  "rejected": 527
+  "rejected": 527,
+  "retried_at": "2026-12-19T16:52:13+00:00",
+  "retried_ok": [
+   "Microsoft"
+  ]
  },
  "companies": [
   {
@@ -3409,19 +3412,19 @@
    "platforms": [
     "eightfold"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 162,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "eightfold: RelayUnreachable: relay unreachable: RetryError: HTTPSConnectionPool(host='workday-relay.rahulsanap23.workers.dev', port=443): Max retries exceeded with url: /?u=https%3"
+   "errors": [],
+   "notes": [
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": "https://apply.careers.microsoft.com/careers?location=India",
    "rejected_examples": [],
-   "requests": 7,
-   "secs": 15.0,
-   "fail_streak": 1,
+   "requests": 37,
+   "secs": 23.3,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-19T15:24:05+00:00",
     "fetched": 0,
