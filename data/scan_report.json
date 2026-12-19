@@ -4,7 +4,7 @@
   "date": "2026-12-19",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 156,
+  "companies_scanned_ok": 160,
   "companies_failed": [
    "AIG",
    "Chamberlain Group",
@@ -14,13 +14,9 @@
    "HERE Technologies",
    "ICE",
    "JPMorgan Chase",
-   "Johnson & Johnson",
-   "Marsh McLennan",
    "Medline",
    "Northern Trust",
-   "Principal Global Services",
-   "VMware (Broadcom)",
-   "Vertiv"
+   "Principal Global Services"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -95,8 +91,7 @@
    "Citi",
    "Gallagher",
    "Medline",
-   "Northern Trust",
-   "Vertiv"
+   "Northern Trust"
   ],
   "jobs": 155,
   "companies_with_jobs": 55,
@@ -223,14 +218,6 @@
     "why": "site failed 10 scans in a row; no roles kept"
    },
    {
-    "company": "Johnson & Johnson",
-    "why": "site failed 2 scans in a row; no roles kept"
-   },
-   {
-    "company": "Marsh McLennan",
-    "why": "site failed 2 scans in a row; no roles kept"
-   },
-   {
     "company": "Principal Global Services",
     "why": "site failed 7 scans in a row; no roles kept"
    }
@@ -247,9 +234,12 @@
   ],
   "workday_requests": 318,
   "rejected": 457,
-  "retried_at": "2026-12-19T05:59:54+00:00",
+  "retried_at": "2026-12-19T06:52:27+00:00",
   "retried_ok": [
-   "MSD (Merck & Co.)"
+   "Johnson & Johnson",
+   "Marsh McLennan",
+   "VMware (Broadcom)",
+   "Vertiv"
   ]
  },
  "companies": [
@@ -2939,28 +2929,27 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 93,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [Aurangabad, Maharashtra, India, Bangalore, Karnataka, India, Chandigarh, Chandigarh, India, Chennai, Tamil Nadu, India, Delhi, Delhi, India, Gurgaon, Haryana, India…] (cached filter); read all 93 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "c66226a3",
    "rejected_examples": [],
-   "requests": 3,
-   "secs": 21.6,
-   "fail_streak": 2,
+   "requests": 8,
+   "secs": 117.0,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-19T01:51:27+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
-   },
-   "alerts": [
-    "site failed 2 scans in a row; no roles kept"
-   ]
+   }
   },
   {
    "company": "Johnson Controls",
@@ -3229,28 +3218,30 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 84,
+   "title_matches": 2,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: Location_Country=India (cached filter); read all 84 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 2,
-   "secs": 36.9,
-   "fail_streak": 2,
+   "filter_id": "5dacb87c",
+   "rejected_examples": [
+    "location: Oliver Wyman - Lead Data Engineer - Data and Analytics (DNA) - Gurugram, India | Gurugram - Horizon",
+    "location: Oliver Wyman - Data Engineer / Senior Data Engineer - Data and Analytics (DNA) - Gurugram, India | Gurugram - Horizon"
+   ],
+   "requests": 7,
+   "secs": 96.3,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-19T02:51:05+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
-   },
-   "alerts": [
-    "site failed 2 scans in a row; no roles kept"
-   ]
+   }
   },
   {
    "company": "Marvell",
@@ -5057,19 +5048,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 72,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [IND-Bangalore Electronic City - S1, IND-Bangalore-Kalyani Vista II, IND-Hyderabad 115 IT Park Area, IND-Pune EON Kharadi Infrastructure] (cached filter); read all 72 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "702f8018",
    "rejected_examples": [],
-   "requests": 3,
-   "secs": 38.5,
-   "fail_streak": 1,
+   "requests": 4,
+   "secs": 40.1,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-17T22:51:30+00:00",
     "fetched": 0,
@@ -5144,25 +5137,20 @@
    "platforms": [
     "oracle"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 137,
+   "title_matches": 1,
    "matched": 1,
-   "errors": [
-    "oracle: ConnectionError: HTTPSConnectionPool(host='egup.fa.us2.oraclecloud.com', port=443): Max retries exceeded with url: /hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondar"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 1 roles from the scan at 2026-12-19T00:53:03+00:00"
+    "oracle: locationId=India",
+    "answered on a later retry"
    ],
    "careers_url": null,
    "rejected_examples": [],
-   "requests": 14,
-   "secs": 291.2,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-19T00:53:03+00:00",
-    "roles": 1
-   },
+   "requests": 15,
+   "secs": 9.5,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-19T05:58:51+00:00",
     "fetched": 1,
