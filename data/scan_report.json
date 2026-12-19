@@ -4,7 +4,7 @@
   "date": "2026-12-19",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 160,
+  "companies_scanned_ok": 161,
   "companies_failed": [
    "AIG",
    "Chamberlain Group",
@@ -13,7 +13,6 @@
    "Gallagher",
    "HERE Technologies",
    "ICE",
-   "JPMorgan Chase",
    "Medline",
    "Northern Trust",
    "Principal Global Services"
@@ -214,10 +213,6 @@
     "why": "site failed 7 scans in a row; no roles kept"
    },
    {
-    "company": "JPMorgan Chase",
-    "why": "site failed 10 scans in a row; no roles kept"
-   },
-   {
     "company": "Principal Global Services",
     "why": "site failed 7 scans in a row; no roles kept"
    }
@@ -234,12 +229,9 @@
   ],
   "workday_requests": 318,
   "rejected": 457,
-  "retried_at": "2026-12-19T06:52:27+00:00",
+  "retried_at": "2026-12-19T07:58:11+00:00",
   "retried_ok": [
-   "Johnson & Johnson",
-   "Marsh McLennan",
-   "VMware (Broadcom)",
-   "Vertiv"
+   "JPMorgan Chase"
   ]
  },
  "companies": [
@@ -2819,28 +2811,35 @@
    "platforms": [
     "oracle"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 242,
+   "title_matches": 9,
    "matched": 0,
-   "errors": [
-    "oracle: JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+   "errors": [],
+   "notes": [
+    "oracle: locationId=India",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": "https://careers.jpmorgan.com/",
-   "rejected_examples": [],
-   "requests": 1,
-   "secs": 0.4,
-   "fail_streak": 10,
+   "rejected_examples": [
+    "location: Software Engineer III-Data Engineer | Bengaluru, Karnataka, India",
+    "location: Lead Data Engineer-Python/ PySpark | Hyderabad, Telangana, India; Bengaluru, Karnataka, India",
+    "location: Director/Principal Engineer — AI & Data Engineering | Bengaluru, Karnataka, India",
+    "location: Senior Lead Site Reliability Engineer - Cloud Data & Databricks | Hyderabad, Telangana, India",
+    "location: Director of Software Engineering - Java Backend, Architecture, Data Engineering | Bengaluru, Karnataka, India",
+    "location: Director of Software Engineering - Data Engineering & Transformation | Bengaluru, Karnataka, India",
+    "location: Sr Lead Software Engineer - Data Engineering & Data Platform | Bengaluru, Karnataka, India",
+    "location: Senior Lead Software Engineer - Big Data, Databricks, Spark, Python, AI/Agentic | Bengaluru, Karnataka, India"
+   ],
+   "requests": 20,
+   "secs": 8.6,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-19T03:50:51+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
-   },
-   "alerts": [
-    "site failed 10 scans in a row; no roles kept"
-   ]
+   }
   },
   {
    "company": "Jefferies",
