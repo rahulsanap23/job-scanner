@@ -4,12 +4,11 @@
   "date": "2026-12-21",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 165,
+  "companies_scanned_ok": 166,
   "companies_failed": [
    "Citi",
    "Gallagher",
    "HERE Technologies",
-   "Hitachi (Vantara, Payment Services)",
    "ICE",
    "Principal Global Services"
   ],
@@ -174,7 +173,7 @@
    "thyssenkrupp Automotive Technology"
   ],
   "linkedin_crosscheck": "134 of 158 scanned companies cross-checked on LinkedIn in the last 4 days; 10 roles the careers sites missed",
-  "missed_by_site": 10,
+  "missed_by_site": 11,
   "scanner_alerts": [
    {
     "company": "Allstate",
@@ -199,7 +198,11 @@
   ],
   "blind_spots": [],
   "workday_requests": 283,
-  "rejected": 484
+  "rejected": 484,
+  "retried_at": "2026-12-21T01:58:13+00:00",
+  "retried_ok": [
+   "Hitachi (Vantara, Payment Services)"
+  ]
  },
  "companies": [
   {
@@ -2514,19 +2517,27 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 807,
+   "title_matches": 5,
    "matched": 1,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India; 811 India postings, no Pune/Mumbai filter found among: locationCountry (58 values) (cached filter)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 37,
-   "secs": 139.0,
-   "fail_streak": 1,
+   "filter_id": "cf17677d",
+   "rejected_examples": [
+    "location: Data Engineer-65175 | Hyderabad, Telangana, India",
+    "location: Celonis Data Engineer | Bengaluru, Karnataka, India; Krakow, Lesser Poland, Poland",
+    "location: Enterprise Solutions Engineer (Data & Infrastructure) | Hyderabad, Telangana, India; Kolkata, West Bengal, India",
+    "location: Service Manager - Databricks platform, AICC | Bengaluru, Karnataka, India",
+    "location: Legal & Integrity Operations Developer & Data Analyst | Bengaluru, Karnataka, India"
+   ],
+   "requests": 52,
+   "secs": 136.1,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-20T02:51:30+00:00",
     "fetched": 1,

@@ -4,12 +4,11 @@
   "date": "2026-12-21",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 165,
+  "companies_scanned_ok": 166,
   "companies_failed": [
    "Citi",
    "Gallagher",
    "HERE Technologies",
-   "Hitachi (Vantara, Payment Services)",
    "ICE",
    "Principal Global Services"
   ],
@@ -174,7 +173,7 @@
    "thyssenkrupp Automotive Technology"
   ],
   "linkedin_crosscheck": "134 of 158 scanned companies cross-checked on LinkedIn in the last 4 days; 10 roles the careers sites missed",
-  "missed_by_site": 10,
+  "missed_by_site": 11,
   "scanner_alerts": [
    {
     "company": "Allstate",
@@ -199,7 +198,11 @@
   ],
   "blind_spots": [],
   "workday_requests": 283,
-  "rejected": 484
+  "rejected": 484,
+  "retried_at": "2026-12-21T01:58:13+00:00",
+  "retried_ok": [
+   "Hitachi (Vantara, Payment Services)"
+  ]
  },
  "jobs": [
   {
@@ -1691,6 +1694,7 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
+   "crosscheck": true,
    "fresh": false,
    "first_seen": "2026-11-14",
    "new": false
