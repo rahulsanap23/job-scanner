@@ -1,15 +1,17 @@
 {
  "meta": {
-  "generated_at": "2026-12-21T19:39:59+00:00",
+  "generated_at": "2026-12-22T00:51:08+00:00",
   "date": "2026-12-22",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 167,
+  "companies_scanned_ok": 165,
   "companies_failed": [
    "Gallagher",
    "HERE Technologies",
    "ICE",
-   "Principal Global Services"
+   "Microsoft",
+   "Principal Global Services",
+   "Rockwell Automation"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -81,13 +83,14 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
-   "Gallagher"
+   "Gallagher",
+   "Rockwell Automation"
   ],
-  "jobs": 149,
-  "companies_with_jobs": 55,
-  "uncertain": 20,
-  "fresh": 3,
-  "linkedin": "79 of 79 companies checked in the last 24 h (this scan: searched 1 companies)",
+  "jobs": 151,
+  "companies_with_jobs": 56,
+  "uncertain": 21,
+  "fresh": 0,
+  "linkedin": "80 of 80 companies checked in the last 24 h (this scan: searched 1 companies)",
   "companies_checked_on_linkedin": [
    "3Pillar Global",
    "Amdocs",
@@ -146,6 +149,7 @@
    "ProMobi Technologies",
    "RBL Bank",
    "Rapid7",
+   "Rockwell Automation",
    "SBI",
    "Sciative",
    "Shopify",
@@ -169,37 +173,37 @@
    "eClinicalWorks",
    "thyssenkrupp Automotive Technology"
   ],
-  "linkedin_crosscheck": "135 of 159 scanned companies cross-checked on LinkedIn in the last 4 days; 16 roles the careers sites missed",
-  "missed_by_site": 16,
+  "linkedin_crosscheck": "134 of 158 scanned companies cross-checked on LinkedIn in the last 4 days; 15 roles the careers sites missed",
+  "missed_by_site": 15,
   "scanner_alerts": [
    {
     "company": "Gallagher",
-    "why": "site failed 15 scans in a row; showing 6 roles last verified 2026-12-17"
+    "why": "site failed 16 scans in a row; showing 6 roles last verified 2026-12-17"
    },
    {
     "company": "HERE Technologies",
-    "why": "site failed 15 scans in a row; no roles kept"
+    "why": "site failed 16 scans in a row; no roles kept"
    },
    {
     "company": "ICE",
-    "why": "site failed 15 scans in a row; no roles kept"
+    "why": "site failed 16 scans in a row; no roles kept"
    },
    {
     "company": "Icertis",
-    "why": "read 2 postings, usually about 7"
+    "why": "read 2 postings, usually about 6"
    },
    {
     "company": "Principal Global Services",
-    "why": "site failed 15 scans in a row; no roles kept"
+    "why": "site failed 16 scans in a row; no roles kept"
+   },
+   {
+    "company": "Sandvik",
+    "why": "read 5 postings, usually about 31"
    }
   ],
   "blind_spots": [],
-  "workday_requests": 331,
-  "rejected": 526,
-  "retried_at": "2026-12-21T21:59:02+00:00",
-  "retried_ok": [
-   "Microsoft"
-  ]
+  "workday_requests": 323,
+  "rejected": 527
  },
  "jobs": [
   {
@@ -1108,6 +1112,40 @@
    "new": false
   },
   {
+   "company": "FedEx",
+   "title": "Data Engineer-Senior II-11",
+   "location": "Chennai, Tamil Nadu, India",
+   "location_tags": [
+    "Remote"
+   ],
+   "posted": "2026-12-15",
+   "days_ago": 7,
+   "url": "https://in.linkedin.com/jobs/view/data-engineer-senior-ii-11-at-fedex-4502692252",
+   "source": "linkedin",
+   "match": "title",
+   "flags": [],
+   "fresh": false,
+   "first_seen": "2026-12-16",
+   "new": false
+  },
+  {
+   "company": "FedEx",
+   "title": "Data Engineer-Senior II-12",
+   "location": "Chennai, Tamil Nadu, India",
+   "location_tags": [
+    "Remote"
+   ],
+   "posted": "2026-12-15",
+   "days_ago": 7,
+   "url": "https://in.linkedin.com/jobs/view/data-engineer-senior-ii-12-at-fedex-4502677865",
+   "source": "linkedin",
+   "match": "title",
+   "flags": [],
+   "fresh": false,
+   "first_seen": "2026-12-16",
+   "new": false
+  },
+  {
    "company": "Fivetran",
    "title": "Sr. Analytics Engineer - R&D",
    "location": "PHL - Remote",
@@ -1916,7 +1954,7 @@
    "match": "pattern",
    "flags": [],
    "crosscheck": true,
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-22",
    "new": true
   },
@@ -2007,24 +2045,6 @@
    "flags": [],
    "fresh": false,
    "first_seen": "2026-10-24",
-   "new": false
-  },
-  {
-   "company": "MetLife",
-   "title": "Associate Big Data Engineer",
-   "location": "Hyderabad, Telangana, India",
-   "location_tags": [
-    "Remote"
-   ],
-   "posted": "2026-12-18",
-   "days_ago": 4,
-   "url": "https://in.linkedin.com/jobs/view/associate-big-data-engineer-at-metlife-4504127266",
-   "source": "linkedin",
-   "match": "title",
-   "flags": [],
-   "crosscheck": true,
-   "fresh": false,
-   "first_seen": "2026-12-19",
    "new": false
   },
   {
@@ -2126,7 +2146,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-22",
    "new": true
   },
@@ -2455,6 +2475,7 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
+   "carried_from": "2026-12-21T19:39:59+00:00",
    "fresh": false,
    "first_seen": "2026-12-21",
    "new": true
@@ -2472,6 +2493,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-21T19:39:59+00:00",
    "fresh": false,
    "first_seen": "2026-10-30",
    "new": false
@@ -2491,6 +2513,7 @@
    "flags": [
     "title borderline"
    ],
+   "carried_from": "2026-12-21T19:39:59+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2568,19 +2591,37 @@
   },
   {
    "company": "Siemens Digital Industries Software",
-   "title": "Marketing Data Engineer - (m/f/d)",
+   "title": "Data Engineer (m/f/d)",
    "location": "Multiple Locations",
    "location_tags": [],
    "posted": null,
    "days_ago": null,
-   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/514655",
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532465",
    "source": "avature",
    "match": "title",
    "flags": [
     "multiple locations - check"
    ],
    "fresh": false,
-   "first_seen": "2026-11-12",
+   "first_seen": "2026-12-11",
+   "new": false
+  },
+  {
+   "company": "Siemens Digital Industries Software",
+   "title": "PreSales Engineer - Enterprise AI & Data - UKI",
+   "location": "Multiple Locations",
+   "location_tags": [],
+   "posted": null,
+   "days_ago": null,
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/528873",
+   "source": "avature",
+   "match": "pattern",
+   "flags": [
+    "multiple locations - check",
+    "title borderline"
+   ],
+   "fresh": false,
+   "first_seen": "2026-11-25",
    "new": false
   },
   {
@@ -2785,7 +2826,7 @@
    "source": "workday",
    "match": "keyword:dataops",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-22",
    "new": true
   },
