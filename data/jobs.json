@@ -1,11 +1,12 @@
 {
  "meta": {
-  "generated_at": "2026-12-22T00:51:08+00:00",
+  "generated_at": "2026-12-22T07:17:41+00:00",
   "date": "2026-12-22",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 167,
+  "companies_scanned_ok": 166,
   "companies_failed": [
+   "Citi",
    "Gallagher",
    "HERE Technologies",
    "ICE",
@@ -81,13 +82,14 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
+   "Citi",
    "Gallagher"
   ],
-  "jobs": 151,
-  "companies_with_jobs": 56,
-  "uncertain": 21,
-  "fresh": 0,
-  "linkedin": "80 of 80 companies checked in the last 24 h (this scan: searched 1 companies)",
+  "jobs": 155,
+  "companies_with_jobs": 57,
+  "uncertain": 25,
+  "fresh": 2,
+  "linkedin": "79 of 79 companies checked in the last 24 h (this scan: searched 1 companies)",
   "companies_checked_on_linkedin": [
    "3Pillar Global",
    "Amdocs",
@@ -104,6 +106,7 @@
    "BookMyShow",
    "Cimpress",
    "Circle",
+   "Citi",
    "Claroda",
    "Confluent",
    "Coursera",
@@ -134,7 +137,6 @@
    "Kotak Mahindra Bank",
    "Lentra",
    "Media.net",
-   "Microsoft",
    "Mitsubishi Electric India",
    "Mizuho",
    "NPCI",
@@ -146,7 +148,6 @@
    "ProMobi Technologies",
    "RBL Bank",
    "Rapid7",
-   "Rockwell Automation",
    "SBI",
    "Sciative",
    "Shopify",
@@ -170,42 +171,37 @@
    "eClinicalWorks",
    "thyssenkrupp Automotive Technology"
   ],
-  "linkedin_crosscheck": "134 of 158 scanned companies cross-checked on LinkedIn in the last 4 days; 15 roles the careers sites missed",
-  "missed_by_site": 15,
+  "linkedin_crosscheck": "135 of 159 scanned companies cross-checked on LinkedIn in the last 4 days; 13 roles the careers sites missed",
+  "missed_by_site": 13,
   "scanner_alerts": [
    {
     "company": "Gallagher",
-    "why": "site failed 16 scans in a row; showing 6 roles last verified 2026-12-17"
+    "why": "site failed 17 scans in a row; showing 6 roles last verified 2026-12-17"
    },
    {
     "company": "HERE Technologies",
-    "why": "site failed 16 scans in a row; no roles kept"
+    "why": "site failed 17 scans in a row; no roles kept"
    },
    {
     "company": "ICE",
-    "why": "site failed 16 scans in a row; no roles kept"
+    "why": "site failed 17 scans in a row; no roles kept"
    },
    {
     "company": "Icertis",
-    "why": "read 2 postings, usually about 6"
+    "why": "read 1 postings, usually about 5"
    },
    {
     "company": "Principal Global Services",
-    "why": "site failed 16 scans in a row; no roles kept"
+    "why": "site failed 17 scans in a row; no roles kept"
    },
    {
     "company": "Sandvik",
-    "why": "read 5 postings, usually about 31"
+    "why": "read 5 postings, usually about 26"
    }
   ],
   "blind_spots": [],
-  "workday_requests": 323,
-  "rejected": 527,
-  "retried_at": "2026-12-22T01:58:28+00:00",
-  "retried_ok": [
-   "Microsoft",
-   "Rockwell Automation"
-  ]
+  "workday_requests": 301,
+  "rejected": 505
  },
  "jobs": [
   {
@@ -471,6 +467,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-22T00:51:08+00:00",
    "fresh": false,
    "first_seen": "2026-12-21",
    "new": true
@@ -488,6 +485,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-22T00:51:08+00:00",
    "fresh": false,
    "first_seen": "2026-12-16",
    "new": false
@@ -505,6 +503,7 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
+   "carried_from": "2026-12-22T00:51:08+00:00",
    "fresh": false,
    "first_seen": "2026-12-14",
    "new": false
@@ -522,6 +521,7 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
+   "carried_from": "2026-12-22T00:51:08+00:00",
    "fresh": false,
    "first_seen": "2026-12-14",
    "new": false
@@ -539,6 +539,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-22T00:51:08+00:00",
    "fresh": false,
    "first_seen": "2026-12-11",
    "new": false
@@ -556,6 +557,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-22T00:51:08+00:00",
    "fresh": false,
    "first_seen": "2026-12-11",
    "new": false
@@ -573,24 +575,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "fresh": false,
-   "first_seen": "2026-12-09",
-   "new": false
-  },
-  {
-   "company": "Citi",
-   "title": "Senior Data Engineer",
-   "location": "Pune Division, Maharashtra, India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": "2026-12-07",
-   "days_ago": 15,
-   "url": "https://in.linkedin.com/jobs/view/senior-data-engineer-at-citi-4498664169",
-   "source": "linkedin",
-   "match": "title",
-   "flags": [],
-   "crosscheck": true,
+   "carried_from": "2026-12-22T00:51:08+00:00",
    "fresh": false,
    "first_seen": "2026-12-09",
    "new": false
@@ -608,6 +593,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-22T00:51:08+00:00",
    "fresh": false,
    "first_seen": "2026-11-27",
    "new": false
@@ -625,6 +611,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-22T00:51:08+00:00",
    "fresh": false,
    "first_seen": "2026-11-26",
    "new": false
@@ -642,6 +629,7 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
+   "carried_from": "2026-12-22T00:51:08+00:00",
    "fresh": false,
    "first_seen": "2026-11-26",
    "new": false
@@ -659,6 +647,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-22T00:51:08+00:00",
    "fresh": false,
    "first_seen": "2026-11-26",
    "new": false
@@ -676,6 +665,7 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
+   "carried_from": "2026-12-22T00:51:08+00:00",
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
@@ -693,6 +683,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-22T00:51:08+00:00",
    "fresh": false,
    "first_seen": "2026-11-06",
    "new": false
@@ -710,6 +701,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-22T00:51:08+00:00",
    "fresh": false,
    "first_seen": "2026-11-06",
    "new": false
@@ -727,6 +719,7 @@
    "source": "workday",
    "match": "keyword:hadoop",
    "flags": [],
+   "carried_from": "2026-12-22T00:51:08+00:00",
    "fresh": false,
    "first_seen": "2026-11-03",
    "new": false
@@ -745,6 +738,7 @@
    "source": "workday",
    "match": "keyword:etl",
    "flags": [],
+   "carried_from": "2026-12-22T00:51:08+00:00",
    "fresh": false,
    "first_seen": "2026-11-02",
    "new": false
@@ -762,6 +756,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-22T00:51:08+00:00",
    "fresh": false,
    "first_seen": "2026-11-05",
    "new": false
@@ -779,6 +774,7 @@
    "source": "workday",
    "match": "keyword:spark",
    "flags": [],
+   "carried_from": "2026-12-22T00:51:08+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -796,6 +792,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-22T00:51:08+00:00",
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
@@ -813,6 +810,7 @@
    "source": "workday",
    "match": "keyword:spark",
    "flags": [],
+   "carried_from": "2026-12-22T00:51:08+00:00",
    "fresh": false,
    "first_seen": "2026-11-27",
    "new": false
@@ -830,6 +828,7 @@
    "source": "workday",
    "match": "keyword:spark",
    "flags": [],
+   "carried_from": "2026-12-22T00:51:08+00:00",
    "fresh": false,
    "first_seen": "2026-11-29",
    "new": false
@@ -895,6 +894,40 @@
    "posted": "2026-09-02",
    "days_ago": 111,
    "url": "https://dejobs.org/pune-ind/data-engineer-senior-7-data-modeler/6F2A2A4283EA4F038A692AAA736917BA/job/",
+   "source": "jobsyn",
+   "match": "title",
+   "flags": [],
+   "fresh": false,
+   "first_seen": "2026-11-27",
+   "new": false
+  },
+  {
+   "company": "Cummins",
+   "title": "Data Engineer 6",
+   "location": "Pune, India",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-08-25",
+   "days_ago": 119,
+   "url": "https://dejobs.org/pune-ind/data-engineer-6/EC3E07EC4169486689A2D84B1DFCE76E/job/",
+   "source": "jobsyn",
+   "match": "title",
+   "flags": [],
+   "fresh": false,
+   "first_seen": "2026-11-27",
+   "new": false
+  },
+  {
+   "company": "Cummins",
+   "title": "Data Engineer 7",
+   "location": "Pune, India",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-08-25",
+   "days_ago": 119,
+   "url": "https://dejobs.org/pune-ind/data-engineer-7/1E098F80DD5E46FCAB0511E017B97AD5/job/",
    "source": "jobsyn",
    "match": "title",
    "flags": [],
@@ -1149,7 +1182,7 @@
   },
   {
    "company": "Fivetran",
-   "title": "Sr. Analytics Engineer - R&D",
+   "title": "Senior Analytics Engineer, R&D",
    "location": "PHL - Remote",
    "location_tags": [
     "Remote"
@@ -1648,6 +1681,23 @@
   },
   {
    "company": "IBM",
+   "title": "Data Engineer-Data Platforms-Databricks",
+   "location": "Pune Division, Maharashtra, India",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-12-21",
+   "days_ago": 1,
+   "url": "https://in.linkedin.com/jobs/view/data-engineer-data-platforms-databricks-at-ibm-4502871701",
+   "source": "linkedin",
+   "match": "title",
+   "flags": [],
+   "fresh": true,
+   "first_seen": "2026-12-22",
+   "new": true
+  },
+  {
+   "company": "IBM",
    "title": "Data Engineer-Data Integration",
    "location": "Mumbai Metropolitan Region",
    "location_tags": [
@@ -1695,40 +1745,6 @@
    "flags": [],
    "fresh": false,
    "first_seen": "2026-12-02",
-   "new": false
-  },
-  {
-   "company": "IBM",
-   "title": "Data Engineer-Data Platforms-AWS",
-   "location": "Pune Division, Maharashtra, India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": "2026-12-12",
-   "days_ago": 10,
-   "url": "https://in.linkedin.com/jobs/view/data-engineer-data-platforms-aws-at-ibm-4492306413",
-   "source": "linkedin",
-   "match": "title",
-   "flags": [],
-   "fresh": false,
-   "first_seen": "2026-12-20",
-   "new": false
-  },
-  {
-   "company": "IBM",
-   "title": "Data Engineer-Data Platforms-AWS",
-   "location": "Pune Division, Maharashtra, India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": "2026-12-11",
-   "days_ago": 11,
-   "url": "https://in.linkedin.com/jobs/view/data-engineer-data-platforms-aws-at-ibm-4499158021",
-   "source": "linkedin",
-   "match": "title",
-   "flags": [],
-   "fresh": false,
-   "first_seen": "2026-12-19",
    "new": false
   },
   {
@@ -1798,6 +1814,23 @@
    "fresh": false,
    "first_seen": "2026-12-03",
    "new": false
+  },
+  {
+   "company": "IDFC FIRST Bank",
+   "title": "Data Engineer",
+   "location": "Mumbai, Maharashtra, India",
+   "location_tags": [
+    "Mumbai"
+   ],
+   "posted": "2026-12-21",
+   "days_ago": 1,
+   "url": "https://in.linkedin.com/jobs/view/data-engineer-at-idfc-first-bank-4503669470",
+   "source": "linkedin",
+   "match": "title",
+   "flags": [],
+   "fresh": true,
+   "first_seen": "2026-12-22",
+   "new": true
   },
   {
    "company": "IDT Corporation",
@@ -2048,24 +2081,6 @@
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
-  },
-  {
-   "company": "MetLife",
-   "title": "Senior Data Engineer I",
-   "location": "Pune Division, Maharashtra, India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": "2026-12-17",
-   "days_ago": 5,
-   "url": "https://in.linkedin.com/jobs/view/senior-data-engineer-i-at-metlife-4503459619",
-   "source": "linkedin",
-   "match": "title",
-   "flags": [],
-   "crosscheck": true,
-   "fresh": false,
-   "first_seen": "2026-12-21",
-   "new": true
   },
   {
    "company": "MetLife",
@@ -2483,6 +2498,25 @@
   },
   {
    "company": "Rockwell Automation",
+   "title": "Senior Data Migration Engineer- Windchill",
+   "location": "Bengaluru, India; Pune, India; India New Delhi (Noida)",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-12-04",
+   "days_ago": 18,
+   "url": "https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/Bengaluru-India/Senior-Data-Migration-Engineer--Windchill_R26-8969",
+   "source": "workday",
+   "match": "pattern",
+   "flags": [
+    "title borderline"
+   ],
+   "fresh": false,
+   "first_seen": "2026-12-01",
+   "new": false
+  },
+  {
+   "company": "Rockwell Automation",
    "title": "Data Engineer",
    "location": "Pune, India; India New Delhi (Noida); Bengaluru, India",
    "location_tags": [
@@ -2590,37 +2624,53 @@
   },
   {
    "company": "Siemens Digital Industries Software",
-   "title": "Data Engineer (m/f/d)",
+   "title": "Assurance Associate - AI & Data Innovation Engineer (m/f/d)",
    "location": "Multiple Locations",
    "location_tags": [],
    "posted": null,
    "days_ago": null,
-   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532465",
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/530326",
+   "source": "avature",
+   "match": "pattern",
+   "flags": [
+    "multiple locations - check"
+   ],
+   "fresh": false,
+   "first_seen": "2026-12-01",
+   "new": false
+  },
+  {
+   "company": "Siemens Digital Industries Software",
+   "title": "Data Engineer",
+   "location": "Multiple Locations",
+   "location_tags": [],
+   "posted": null,
+   "days_ago": null,
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/525786",
    "source": "avature",
    "match": "title",
    "flags": [
     "multiple locations - check"
    ],
    "fresh": false,
-   "first_seen": "2026-12-11",
+   "first_seen": "2026-10-24",
    "new": false
   },
   {
    "company": "Siemens Digital Industries Software",
-   "title": "PreSales Engineer - Enterprise AI & Data - UKI",
+   "title": "Marketing Data Engineer - (m/f/d)",
    "location": "Multiple Locations",
    "location_tags": [],
    "posted": null,
    "days_ago": null,
-   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/528873",
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/514655",
    "source": "avature",
-   "match": "pattern",
+   "match": "title",
    "flags": [
-    "multiple locations - check",
-    "title borderline"
+    "multiple locations - check"
    ],
    "fresh": false,
-   "first_seen": "2026-11-25",
+   "first_seen": "2026-11-12",
    "new": false
   },
   {
@@ -2642,6 +2692,23 @@
   },
   {
    "company": "Siemens Digital Industries Software",
+   "title": "Senior Data Engineer",
+   "location": "Multiple Locations",
+   "location_tags": [],
+   "posted": null,
+   "days_ago": null,
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/524101",
+   "source": "avature",
+   "match": "title",
+   "flags": [
+    "multiple locations - check"
+   ],
+   "fresh": false,
+   "first_seen": "2026-10-24",
+   "new": false
+  },
+  {
+   "company": "Siemens Digital Industries Software",
    "title": "Senior Data Engineer - Asset Management Software",
    "location": "Multiple Locations",
    "location_tags": [],
@@ -2655,6 +2722,23 @@
    ],
    "fresh": false,
    "first_seen": "2026-12-17",
+   "new": false
+  },
+  {
+   "company": "Siemens Digital Industries Software",
+   "title": "Snowflake Platform Senior Developer",
+   "location": "Multiple Locations",
+   "location_tags": [],
+   "posted": null,
+   "days_ago": null,
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/507816",
+   "source": "avature",
+   "match": "keyword:snowflake",
+   "flags": [
+    "multiple locations - check"
+   ],
+   "fresh": false,
+   "first_seen": "2026-10-24",
    "new": false
   },
   {
