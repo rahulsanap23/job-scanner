@@ -1,14 +1,15 @@
 {
  "meta": {
-  "generated_at": "2026-12-23T09:49:41+00:00",
+  "generated_at": "2026-12-23T17:08:17+00:00",
   "date": "2026-12-23",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 167,
+  "companies_scanned_ok": 166,
   "companies_failed": [
    "Gallagher",
    "HERE Technologies",
    "ICE",
+   "Microsoft",
    "Principal Global Services"
   ],
   "companies_not_scanned": [
@@ -83,11 +84,11 @@
   "companies_carried": [
    "Gallagher"
   ],
-  "jobs": 156,
+  "jobs": 155,
   "companies_with_jobs": 57,
   "uncertain": 20,
-  "fresh": 3,
-  "linkedin": "78 of 78 companies checked in the last 24 h (this scan: searched 0 companies)",
+  "fresh": 0,
+  "linkedin": "79 of 79 companies checked in the last 24 h (this scan: searched 1 companies)",
   "companies_checked_on_linkedin": [
    "3Pillar Global",
    "Amdocs",
@@ -134,6 +135,7 @@
    "Kotak Mahindra Bank",
    "Lentra",
    "Media.net",
+   "Microsoft",
    "Mitsubishi Electric India",
    "Mizuho",
    "NPCI",
@@ -168,33 +170,29 @@
    "eClinicalWorks",
    "thyssenkrupp Automotive Technology"
   ],
-  "linkedin_crosscheck": "136 of 160 scanned companies cross-checked on LinkedIn in the last 4 days; 11 roles the careers sites missed",
-  "missed_by_site": 11,
+  "linkedin_crosscheck": "135 of 159 scanned companies cross-checked on LinkedIn in the last 4 days; 12 roles the careers sites missed",
+  "missed_by_site": 12,
   "scanner_alerts": [
    {
     "company": "Gallagher",
-    "why": "site failed 21 scans in a row; showing 6 roles last verified 2026-12-17"
+    "why": "site failed 22 scans in a row; showing 6 roles last verified 2026-12-17"
    },
    {
     "company": "HERE Technologies",
-    "why": "site failed 21 scans in a row; no roles kept"
+    "why": "site failed 22 scans in a row; no roles kept"
    },
    {
     "company": "ICE",
-    "why": "site failed 21 scans in a row; no roles kept"
-   },
-   {
-    "company": "LSEG",
-    "why": "read 2 postings, usually about 5"
+    "why": "site failed 22 scans in a row; no roles kept"
    },
    {
     "company": "Principal Global Services",
-    "why": "site failed 21 scans in a row; no roles kept"
+    "why": "site failed 22 scans in a row; no roles kept"
    }
   ],
   "blind_spots": [],
-  "workday_requests": 344,
-  "rejected": 539
+  "workday_requests": 319,
+  "rejected": 532
  },
  "jobs": [
   {
@@ -1045,7 +1043,7 @@
    "source": "eightfold",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-23",
    "new": true
   },
@@ -1375,6 +1373,24 @@
   },
   {
    "company": "General Mills",
+   "title": "CPW Data Engineer II",
+   "location": "Mumbai Metropolitan Region",
+   "location_tags": [
+    "Mumbai"
+   ],
+   "posted": "2026-12-12",
+   "days_ago": 11,
+   "url": "https://in.linkedin.com/jobs/view/cpw-data-engineer-ii-at-general-mills-4448964045",
+   "source": "linkedin",
+   "match": "title",
+   "flags": [],
+   "crosscheck": true,
+   "fresh": false,
+   "first_seen": "2026-11-14",
+   "new": false
+  },
+  {
+   "company": "General Mills",
    "title": "Data Engineer II (7–12 Years' Experience Required)",
    "location": "Powai, Mumbai, MH",
    "location_tags": [
@@ -1419,23 +1435,6 @@
    "url": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Powai-Mumbai-MH/Sr-Infra-Engineer---Data-Platforms--SQL-DBA---Cloud-_10127268",
    "source": "workday",
    "match": "pattern",
-   "flags": [],
-   "fresh": false,
-   "first_seen": "2026-10-24",
-   "new": false
-  },
-  {
-   "company": "General Mills",
-   "title": "CPW Data Engineer II",
-   "location": "Powai, Mumbai, MH",
-   "location_tags": [
-    "Mumbai"
-   ],
-   "posted": "2026-10-13",
-   "days_ago": 71,
-   "url": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Powai-Mumbai-MH/CPW-Data-Engineer-II_10126069",
-   "source": "workday",
-   "match": "title",
    "flags": [],
    "fresh": false,
    "first_seen": "2026-10-24",
@@ -2065,7 +2064,7 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-23",
    "new": true
   },
@@ -2117,7 +2116,7 @@
    "match": "title",
    "flags": [],
    "crosscheck": true,
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-23",
    "new": true
   },
@@ -2227,7 +2226,7 @@
   },
   {
    "company": "Mrsool",
-   "title": "Senior Data Engineer",
+   "title": "Data Engineer II",
    "location": "India",
    "location_tags": [
     "Remote"
@@ -2239,7 +2238,7 @@
    "match": "title",
    "flags": [],
    "fresh": false,
-   "first_seen": "2026-12-21",
+   "first_seen": "2026-11-13",
    "new": false
   },
   {
@@ -2663,19 +2662,19 @@
   },
   {
    "company": "Siemens Digital Industries Software",
-   "title": "Marketing Data Engineer - (m/f/d)",
+   "title": "Data Engineer (m/f/d)",
    "location": "Multiple Locations",
    "location_tags": [],
    "posted": null,
    "days_ago": null,
-   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/514655",
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532465",
    "source": "avature",
    "match": "title",
    "flags": [
     "multiple locations - check"
    ],
    "fresh": false,
-   "first_seen": "2026-11-12",
+   "first_seen": "2026-12-11",
    "new": false
   },
   {
@@ -2690,23 +2689,6 @@
    "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/525818",
    "source": "avature",
    "match": "title",
-   "flags": [],
-   "fresh": false,
-   "first_seen": "2026-10-24",
-   "new": false
-  },
-  {
-   "company": "Siemens Digital Industries Software",
-   "title": "Snowflake Platform Senior Developer",
-   "location": "Bangalore - Karnataka - India; Pune - Maharashtra - India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": null,
-   "days_ago": null,
-   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/507816",
-   "source": "avature",
-   "match": "keyword:snowflake",
    "flags": [],
    "fresh": false,
    "first_seen": "2026-10-24",
