@@ -4,12 +4,11 @@
   "date": "2026-12-23",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 166,
+  "companies_scanned_ok": 167,
   "companies_failed": [
    "Gallagher",
    "HERE Technologies",
    "ICE",
-   "Microsoft",
    "Principal Global Services"
   ],
   "companies_not_scanned": [
@@ -192,7 +191,11 @@
   ],
   "blind_spots": [],
   "workday_requests": 319,
-  "rejected": 532
+  "rejected": 532,
+  "retried_at": "2026-12-23T19:01:09+00:00",
+  "retried_ok": [
+   "Microsoft"
+  ]
  },
  "companies": [
   {
@@ -3408,19 +3411,21 @@
    "platforms": [
     "eightfold"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 129,
+   "title_matches": 1,
    "matched": 0,
-   "errors": [
-    "eightfold: RelayUnreachable: relay unreachable: RetryError: HTTPSConnectionPool(host='workday-relay.rahulsanap23.workers.dev', port=443): Max retries exceeded with url: /?u=https%3"
+   "errors": [],
+   "notes": [
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": "https://apply.careers.microsoft.com/careers?location=India",
-   "rejected_examples": [],
-   "requests": 9,
-   "secs": 25.4,
-   "fail_streak": 1,
+   "rejected_examples": [
+    "location: Data Analytics Manager (AI Engineer) | India, Telangana, Hyderabad; India, Karnataka, Bangalore"
+   ],
+   "requests": 26,
+   "secs": 39.3,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-23T17:08:10+00:00",
     "fetched": 0,
