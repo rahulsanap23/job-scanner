@@ -4,9 +4,8 @@
   "date": "2026-12-24",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 164,
+  "companies_scanned_ok": 165,
   "companies_failed": [
-   "Citi",
    "Coursera",
    "Gallagher",
    "HERE Technologies",
@@ -84,7 +83,6 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
-   "Citi",
    "Gallagher",
    "JPMorgan Chase"
   ],
@@ -201,7 +199,11 @@
   ],
   "blind_spots": [],
   "workday_requests": 281,
-  "rejected": 494
+  "rejected": 494,
+  "retried_at": "2026-12-24T06:55:57+00:00",
+  "retried_ok": [
+   "Citi"
+  ]
  },
  "jobs": [
   {
@@ -431,7 +433,6 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
-   "carried_from": "2026-12-24T01:58:35+00:00",
    "fresh": false,
    "first_seen": "2026-12-14",
    "new": false
@@ -449,7 +450,6 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
-   "carried_from": "2026-12-24T01:58:35+00:00",
    "fresh": false,
    "first_seen": "2026-12-14",
    "new": false
@@ -467,7 +467,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-24T01:58:35+00:00",
    "fresh": false,
    "first_seen": "2026-12-11",
    "new": false
@@ -485,7 +484,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-24T01:58:35+00:00",
    "fresh": false,
    "first_seen": "2026-12-09",
    "new": false
@@ -503,7 +501,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-24T01:58:35+00:00",
    "fresh": false,
    "first_seen": "2026-11-27",
    "new": false
@@ -521,7 +518,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-24T01:58:35+00:00",
    "fresh": false,
    "first_seen": "2026-11-26",
    "new": false
@@ -539,7 +535,6 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
-   "carried_from": "2026-12-24T01:58:35+00:00",
    "fresh": false,
    "first_seen": "2026-11-26",
    "new": false
@@ -557,7 +552,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-24T01:58:35+00:00",
    "fresh": false,
    "first_seen": "2026-11-26",
    "new": false
@@ -575,7 +569,6 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
-   "carried_from": "2026-12-24T01:58:35+00:00",
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
@@ -593,7 +586,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-24T01:58:35+00:00",
    "fresh": false,
    "first_seen": "2026-11-06",
    "new": false
@@ -611,7 +603,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-24T01:58:35+00:00",
    "fresh": false,
    "first_seen": "2026-11-06",
    "new": false
@@ -629,7 +620,6 @@
    "source": "workday",
    "match": "keyword:hadoop",
    "flags": [],
-   "carried_from": "2026-12-24T01:58:35+00:00",
    "fresh": false,
    "first_seen": "2026-11-03",
    "new": false
@@ -648,7 +638,6 @@
    "source": "workday",
    "match": "keyword:etl",
    "flags": [],
-   "carried_from": "2026-12-24T01:58:35+00:00",
    "fresh": false,
    "first_seen": "2026-11-02",
    "new": false
@@ -666,7 +655,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-24T01:58:35+00:00",
    "fresh": false,
    "first_seen": "2026-11-05",
    "new": false
@@ -684,7 +672,6 @@
    "source": "workday",
    "match": "keyword:spark",
    "flags": [],
-   "carried_from": "2026-12-24T01:58:35+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -702,7 +689,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-24T01:58:35+00:00",
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
@@ -720,7 +706,6 @@
    "source": "workday",
    "match": "keyword:spark",
    "flags": [],
-   "carried_from": "2026-12-24T01:58:35+00:00",
    "fresh": false,
    "first_seen": "2026-11-27",
    "new": false
@@ -738,7 +723,6 @@
    "source": "workday",
    "match": "keyword:spark",
    "flags": [],
-   "carried_from": "2026-12-24T01:58:35+00:00",
    "fresh": false,
    "first_seen": "2026-11-29",
    "new": false
