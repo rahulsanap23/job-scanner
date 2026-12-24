@@ -4,12 +4,11 @@
   "date": "2026-12-24",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 165,
+  "companies_scanned_ok": 166,
   "companies_failed": [
    "Coursera",
    "Gallagher",
    "HERE Technologies",
-   "Hitachi (Vantara, Payment Services)",
    "ICE",
    "Principal Global Services"
   ],
@@ -88,7 +87,7 @@
   "jobs": 149,
   "companies_with_jobs": 56,
   "uncertain": 19,
-  "fresh": 5,
+  "fresh": 4,
   "linkedin": "80 of 80 companies checked in the last 24 h (this scan: searched 0 companies)",
   "companies_checked_on_linkedin": [
    "3Pillar Global",
@@ -173,7 +172,7 @@
    "thyssenkrupp Automotive Technology"
   ],
   "linkedin_crosscheck": "134 of 158 scanned companies cross-checked on LinkedIn in the last 4 days; 8 roles the careers sites missed",
-  "missed_by_site": 8,
+  "missed_by_site": 10,
   "scanner_alerts": [
    {
     "company": "Gallagher",
@@ -195,9 +194,9 @@
   "blind_spots": [],
   "workday_requests": 354,
   "rejected": 498,
-  "retried_at": "2026-12-24T01:58:35+00:00",
+  "retried_at": "2026-12-24T02:58:42+00:00",
   "retried_ok": [
-   "Citi"
+   "Hitachi (Vantara, Payment Services)"
   ]
  },
  "jobs": [
@@ -1544,7 +1543,8 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "crosscheck": true,
+   "fresh": false,
    "first_seen": "2026-12-24",
    "new": true
   },
@@ -1561,6 +1561,7 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
+   "crosscheck": true,
    "fresh": false,
    "first_seen": "2026-11-14",
    "new": false
