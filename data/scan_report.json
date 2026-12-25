@@ -4,14 +4,13 @@
   "date": "2026-12-25",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 161,
+  "companies_scanned_ok": 162,
   "companies_failed": [
    "Citi",
    "Coursera",
    "Gallagher",
    "General Mills",
    "HERE Technologies",
-   "Hitachi (Vantara, Payment Services)",
    "ICE",
    "JPMorgan Chase",
    "Principal Global Services",
@@ -187,7 +186,7 @@
    "thyssenkrupp Automotive Technology"
   ],
   "linkedin_crosscheck": "126 of 150 scanned companies cross-checked on LinkedIn in the last 4 days; 6 roles the careers sites missed",
-  "missed_by_site": 7,
+  "missed_by_site": 9,
   "scanner_alerts": [
    {
     "company": "Citi",
@@ -210,10 +209,6 @@
     "why": "site failed 28 scans in a row; no roles kept"
    },
    {
-    "company": "Hitachi (Vantara, Payment Services)",
-    "why": "site failed 2 scans in a row; no roles kept"
-   },
-   {
     "company": "ICE",
     "why": "site failed 28 scans in a row; no roles kept"
    },
@@ -233,13 +228,9 @@
   "blind_spots": [],
   "workday_requests": 291,
   "rejected": 438,
-  "retried_at": "2026-12-25T10:51:35+00:00",
+  "retried_at": "2026-12-25T12:11:14+00:00",
   "retried_ok": [
-   "AIG",
-   "Air Products",
-   "Ecolab",
-   "Mastercard",
-   "P&G"
+   "Hitachi (Vantara, Payment Services)"
   ]
  },
  "companies": [
@@ -2565,28 +2556,33 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 791,
+   "title_matches": 5,
    "matched": 2,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India; 805 India postings, no Pune/Mumbai filter found among: locationCountry (59 values) (cached filter)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 13,
-   "secs": 184.4,
-   "fail_streak": 2,
+   "filter_id": "cf17677d",
+   "rejected_examples": [
+    "location: Data Engineer-65175 | Hyderabad, Telangana, India",
+    "location: Celonis Data Engineer | Bengaluru, Karnataka, India; Krakow, Lesser Poland, Poland",
+    "location: Enterprise Solutions Engineer (Data & Infrastructure) | Hyderabad, Telangana, India; Kolkata, West Bengal, India",
+    "location: Service Manager - Databricks platform, AICC | Bengaluru, Karnataka, India",
+    "location: Legal & Integrity Operations Developer & Data Analyst | Bengaluru, Karnataka, India"
+   ],
+   "requests": 50,
+   "secs": 99.2,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-25T08:51:22+00:00",
     "fetched": 2,
     "matched": 2,
     "rejected_examples": []
-   },
-   "alerts": [
-    "site failed 2 scans in a row; no roles kept"
-   ]
+   }
   },
   {
    "company": "Honeywell",

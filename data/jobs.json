@@ -4,14 +4,13 @@
   "date": "2026-12-25",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 161,
+  "companies_scanned_ok": 162,
   "companies_failed": [
    "Citi",
    "Coursera",
    "Gallagher",
    "General Mills",
    "HERE Technologies",
-   "Hitachi (Vantara, Payment Services)",
    "ICE",
    "JPMorgan Chase",
    "Principal Global Services",
@@ -187,7 +186,7 @@
    "thyssenkrupp Automotive Technology"
   ],
   "linkedin_crosscheck": "126 of 150 scanned companies cross-checked on LinkedIn in the last 4 days; 6 roles the careers sites missed",
-  "missed_by_site": 7,
+  "missed_by_site": 9,
   "scanner_alerts": [
    {
     "company": "Citi",
@@ -210,10 +209,6 @@
     "why": "site failed 28 scans in a row; no roles kept"
    },
    {
-    "company": "Hitachi (Vantara, Payment Services)",
-    "why": "site failed 2 scans in a row; no roles kept"
-   },
-   {
     "company": "ICE",
     "why": "site failed 28 scans in a row; no roles kept"
    },
@@ -233,13 +228,9 @@
   "blind_spots": [],
   "workday_requests": 291,
   "rejected": 438,
-  "retried_at": "2026-12-25T10:51:35+00:00",
+  "retried_at": "2026-12-25T12:11:14+00:00",
   "retried_ok": [
-   "AIG",
-   "Air Products",
-   "Ecolab",
-   "Mastercard",
-   "P&G"
+   "Hitachi (Vantara, Payment Services)"
   ]
  },
  "jobs": [
@@ -1586,6 +1577,7 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
+   "crosscheck": true,
    "fresh": false,
    "first_seen": "2026-12-24",
    "new": true
@@ -1603,6 +1595,7 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
+   "crosscheck": true,
    "fresh": false,
    "first_seen": "2026-11-14",
    "new": false
