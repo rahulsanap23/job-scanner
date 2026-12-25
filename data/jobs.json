@@ -4,21 +4,16 @@
   "date": "2026-12-25",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 156,
+  "companies_scanned_ok": 161,
   "companies_failed": [
-   "AIG",
-   "Air Products",
    "Citi",
    "Coursera",
-   "Ecolab",
    "Gallagher",
    "General Mills",
    "HERE Technologies",
    "Hitachi (Vantara, Payment Services)",
    "ICE",
    "JPMorgan Chase",
-   "Mastercard",
-   "P&G",
    "Principal Global Services",
    "TIAA"
   ],
@@ -94,9 +89,7 @@
   "companies_carried": [
    "Citi",
    "General Mills",
-   "JPMorgan Chase",
-   "Mastercard",
-   "P&G"
+   "JPMorgan Chase"
   ],
   "jobs": 151,
   "companies_with_jobs": 59,
@@ -239,7 +232,15 @@
   ],
   "blind_spots": [],
   "workday_requests": 291,
-  "rejected": 438
+  "rejected": 438,
+  "retried_at": "2026-12-25T10:51:35+00:00",
+  "retried_ok": [
+   "AIG",
+   "Air Products",
+   "Ecolab",
+   "Mastercard",
+   "P&G"
+  ]
  },
  "jobs": [
   {
@@ -1961,13 +1962,12 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-01",
-   "days_ago": 24,
+   "posted": "2026-11-30",
+   "days_ago": 25,
    "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Lead-Data-Engineer_R-291934",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-25T07:08:25+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1987,7 +1987,6 @@
    "flags": [
     "title borderline"
    ],
-   "carried_from": "2026-12-25T07:08:25+00:00",
    "fresh": false,
    "first_seen": "2026-10-29",
    "new": false
@@ -2007,7 +2006,6 @@
    "flags": [
     "title borderline"
    ],
-   "carried_from": "2026-12-25T07:08:25+00:00",
    "fresh": false,
    "first_seen": "2026-10-29",
    "new": false
@@ -2329,13 +2327,12 @@
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-12-02",
-   "days_ago": 23,
+   "posted": "2026-12-01",
+   "days_ago": 24,
    "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/MUMBAI-GENERAL-OFFICE/Data-Engineer_R000163861",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-25T07:08:25+00:00",
    "fresh": false,
    "first_seen": "2026-12-02",
    "new": false
@@ -2353,7 +2350,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-25T07:08:25+00:00",
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
