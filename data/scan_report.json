@@ -4,21 +4,17 @@
   "date": "2026-12-25",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 150,
+  "companies_scanned_ok": 154,
   "companies_failed": [
    "Citi",
    "Coursera",
-   "Ecolab",
    "Gallagher",
-   "General Mills",
    "HERE Technologies",
    "ICE",
    "JPMorgan Chase",
    "Johnson & Johnson",
-   "Marvell",
    "Mastercard",
    "Northern Trust",
-   "P&G",
    "Principal Global Services",
    "S&P Global",
    "SailPoint",
@@ -99,11 +95,9 @@
   ],
   "companies_carried": [
    "Citi",
-   "General Mills",
    "JPMorgan Chase",
    "Mastercard",
    "Northern Trust",
-   "P&G",
    "Workday"
   ],
   "jobs": 153,
@@ -247,10 +241,12 @@
   "blind_spots": [],
   "workday_requests": 271,
   "rejected": 443,
-  "retried_at": "2026-12-25T04:04:19+00:00",
+  "retried_at": "2026-12-25T04:52:21+00:00",
   "retried_ok": [
-   "Microsoft",
-   "Nvidia"
+   "Ecolab",
+   "General Mills",
+   "Marvell",
+   "P&G"
   ]
  },
  "companies": [
@@ -1898,19 +1894,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 116,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [IND - Maharashtra - Mumbai, IND - Maharashtra - Pune]; read all 116 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "ee4dfaca",
    "rejected_examples": [],
-   "requests": 4,
-   "secs": 37.9,
-   "fail_streak": 1,
+   "requests": 11,
+   "secs": 101.5,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-23T21:51:04+00:00",
     "fetched": 0,
@@ -2360,25 +2358,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
-   "matched": 10,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "status": "ok",
+   "fetched": 139,
+   "title_matches": 11,
+   "matched": 11,
+   "errors": [],
    "notes": [
-    "site failed today; showing 10 roles from the scan at 2026-12-24T17:02:23+00:00"
+    "workday: locationCountry=India (cached filter); read all 139 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 19.8,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-24T17:02:23+00:00",
-    "roles": 10
-   },
+   "requests": 7,
+   "secs": 26.2,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-23T20:51:04+00:00",
     "fetched": 5,
@@ -3290,19 +3284,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 60,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: Country=India (cached filter); read all 60 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "82005d75",
    "rejected_examples": [],
    "requests": 4,
-   "secs": 52.4,
-   "fail_streak": 1,
+   "secs": 57.3,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-23T20:51:16+00:00",
     "fetched": 0,
@@ -3975,25 +3971,24 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 36,
+   "title_matches": 4,
    "matched": 2,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 2 roles from the scan at 2026-12-24T17:02:23+00:00"
+    "workday: locationCountry=India (cached filter); read all 36 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 2,
-   "secs": 18.0,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-24T17:02:23+00:00",
-    "roles": 2
-   },
+   "filter_id": "cf17677d",
+   "rejected_examples": [
+    "location: Senior Data Engineer (TOP Organization) | HYDERABAD OFFICE APAC PSC GDOP",
+    "location: Senior Data Engineer | HYDERABAD OFFICE APAC PSC GDOP"
+   ],
+   "requests": 3,
+   "secs": 36.7,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-25T00:51:46+00:00",
     "fetched": 2,
