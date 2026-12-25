@@ -4,7 +4,7 @@
   "date": "2026-12-25",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 160,
+  "companies_scanned_ok": 161,
   "companies_failed": [
    "Chamberlain Group",
    "Citi",
@@ -15,8 +15,7 @@
    "ICE",
    "JPMorgan Chase",
    "Marsh McLennan",
-   "Principal Global Services",
-   "S&P Global"
+   "Principal Global Services"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -221,12 +220,9 @@
   "blind_spots": [],
   "workday_requests": 254,
   "rejected": 461,
-  "retried_at": "2026-12-25T17:50:06+00:00",
+  "retried_at": "2026-12-25T18:52:15+00:00",
   "retried_ok": [
-   "AIG",
-   "Microsoft",
-   "P&G",
-   "TIAA"
+   "S&P Global"
   ]
  },
  "companies": [
@@ -4350,19 +4346,26 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 58,
+   "title_matches": 4,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: Location_Country=India (cached filter); read all 58 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 3,
-   "secs": 57.3,
-   "fail_streak": 1,
+   "filter_id": "5dacb87c",
+   "rejected_examples": [
+    "location: Lead Data Engineer- Databricks | Hyderabad, Telangana",
+    "location: Data Engineer, Data Platforms | IN - HYDERABAD ORION",
+    "location: Lead, Data Engineering | IN - HYDERABAD ORION",
+    "location: Director, Data Platform Engineering {Individual Contributor} | Hyderabad, Telangana"
+   ],
+   "requests": 4,
+   "secs": 42.2,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-25T01:51:14+00:00",
     "fetched": 0,
