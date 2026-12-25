@@ -4,7 +4,7 @@
   "date": "2026-12-25",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 148,
+  "companies_scanned_ok": 150,
   "companies_failed": [
    "Citi",
    "Coursera",
@@ -17,9 +17,7 @@
    "Johnson & Johnson",
    "Marvell",
    "Mastercard",
-   "Microsoft",
    "Northern Trust",
-   "Nvidia",
    "P&G",
    "Principal Global Services",
    "S&P Global",
@@ -105,7 +103,6 @@
    "JPMorgan Chase",
    "Mastercard",
    "Northern Trust",
-   "Nvidia",
    "P&G",
    "Workday"
   ],
@@ -250,9 +247,10 @@
   "blind_spots": [],
   "workday_requests": 271,
   "rejected": 443,
-  "retried_at": "2026-12-25T02:52:28+00:00",
+  "retried_at": "2026-12-25T04:04:19+00:00",
   "retried_ok": [
-   "Fiserv"
+   "Microsoft",
+   "Nvidia"
   ]
  },
  "companies": [
@@ -3488,19 +3486,21 @@
    "platforms": [
     "eightfold"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 129,
+   "title_matches": 1,
    "matched": 0,
-   "errors": [
-    "eightfold: RelayUnreachable: relay unreachable: RetryError: HTTPSConnectionPool(host='workday-relay.rahulsanap23.workers.dev', port=443): Max retries exceeded with url: /?u=https%3"
+   "errors": [],
+   "notes": [
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": "https://apply.careers.microsoft.com/careers?location=India",
-   "rejected_examples": [],
-   "requests": 23,
-   "secs": 43.2,
-   "fail_streak": 1,
+   "rejected_examples": [
+    "location: Data Analytics Manager (AI Engineer) | India, Telangana, Hyderabad; India, Karnataka, Bangalore"
+   ],
+   "requests": 26,
+   "secs": 35.6,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-24T22:51:15+00:00",
     "fetched": 0,
@@ -3878,25 +3878,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 72,
+   "title_matches": 1,
    "matched": 1,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 1 roles from the scan at 2026-12-24T17:02:23+00:00"
+    "workday: locations in [India, Mumbai, India, Pune, India, Remote] (cached filter); read all 72 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "681d828e",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 17.5,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-24T17:02:23+00:00",
-    "roles": 1
-   },
+   "requests": 4,
+   "secs": 22.8,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-24T22:51:15+00:00",
     "fetched": 1,
