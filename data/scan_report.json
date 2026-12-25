@@ -4,7 +4,7 @@
   "date": "2026-12-25",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 162,
+  "companies_scanned_ok": 163,
   "companies_failed": [
    "Citi",
    "Coursera",
@@ -13,8 +13,7 @@
    "HERE Technologies",
    "ICE",
    "JPMorgan Chase",
-   "Principal Global Services",
-   "TIAA"
+   "Principal Global Services"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -219,18 +218,14 @@
    {
     "company": "Principal Global Services",
     "why": "site failed 28 scans in a row; no roles kept"
-   },
-   {
-    "company": "TIAA",
-    "why": "site failed 3 scans in a row; no roles kept"
    }
   ],
   "blind_spots": [],
   "workday_requests": 291,
   "rejected": 438,
-  "retried_at": "2026-12-25T12:11:14+00:00",
+  "retried_at": "2026-12-25T12:58:27+00:00",
   "retried_ok": [
-   "Hitachi (Vantara, Payment Services)"
+   "TIAA"
   ]
  },
  "companies": [
@@ -4749,19 +4744,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 59,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: Country=India (cached filter); read all 59 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "82005d75",
    "rejected_examples": [],
-   "requests": 3,
-   "secs": 18.8,
-   "fail_streak": 3,
+   "requests": 5,
+   "secs": 54.5,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-25T08:50:52+00:00",
     "fetched": 6,
@@ -4770,10 +4767,7 @@
      "title not a data-engineering role: Associate - RADaR – Data & Analytics, R&C | 2026-12-11",
      "title not a data-engineering role: Associate - RADaR – Data & Analytics, R&C | 2026-12-04"
     ]
-   },
-   "alerts": [
-    "site failed 3 scans in a row; no roles kept"
-   ]
+   }
   },
   {
    "company": "TeamViewer",
