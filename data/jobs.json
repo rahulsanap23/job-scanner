@@ -4,9 +4,8 @@
   "date": "2026-12-25",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 156,
+  "companies_scanned_ok": 160,
   "companies_failed": [
-   "AIG",
    "Chamberlain Group",
    "Citi",
    "Coursera",
@@ -16,11 +15,8 @@
    "ICE",
    "JPMorgan Chase",
    "Marsh McLennan",
-   "Microsoft",
-   "P&G",
    "Principal Global Services",
-   "S&P Global",
-   "TIAA"
+   "S&P Global"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -93,8 +89,7 @@
   ],
   "companies_carried": [
    "Citi",
-   "JPMorgan Chase",
-   "P&G"
+   "JPMorgan Chase"
   ],
   "jobs": 150,
   "companies_with_jobs": 59,
@@ -225,7 +220,14 @@
   ],
   "blind_spots": [],
   "workday_requests": 254,
-  "rejected": 461
+  "rejected": 461,
+  "retried_at": "2026-12-25T17:50:06+00:00",
+  "retried_ok": [
+   "AIG",
+   "Microsoft",
+   "P&G",
+   "TIAA"
+  ]
  },
  "jobs": [
   {
@@ -2308,7 +2310,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-25T10:51:35+00:00",
    "fresh": false,
    "first_seen": "2026-12-02",
    "new": false
@@ -2326,7 +2327,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-25T10:51:35+00:00",
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false

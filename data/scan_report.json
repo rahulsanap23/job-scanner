@@ -4,9 +4,8 @@
   "date": "2026-12-25",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 156,
+  "companies_scanned_ok": 160,
   "companies_failed": [
-   "AIG",
    "Chamberlain Group",
    "Citi",
    "Coursera",
@@ -16,11 +15,8 @@
    "ICE",
    "JPMorgan Chase",
    "Marsh McLennan",
-   "Microsoft",
-   "P&G",
    "Principal Global Services",
-   "S&P Global",
-   "TIAA"
+   "S&P Global"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -93,8 +89,7 @@
   ],
   "companies_carried": [
    "Citi",
-   "JPMorgan Chase",
-   "P&G"
+   "JPMorgan Chase"
   ],
   "jobs": 150,
   "companies_with_jobs": 59,
@@ -225,7 +220,14 @@
   ],
   "blind_spots": [],
   "workday_requests": 254,
-  "rejected": 461
+  "rejected": 461,
+  "retried_at": "2026-12-25T17:50:06+00:00",
+  "retried_ok": [
+   "AIG",
+   "Microsoft",
+   "P&G",
+   "TIAA"
+  ]
  },
  "companies": [
   {
@@ -253,19 +255,23 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 130,
+   "title_matches": 1,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: no India facet; location filters: locationCountry (34 values), locationRegionStateProvince (87 values), locations (123 values) (cached filter)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 4,
-   "secs": 42.9,
-   "fail_streak": 1,
+   "filter_id": "bf21a9e8",
+   "rejected_examples": [
+    "location: Snowflake Platform Leader | NJ-Jersey City; NJ-Parsippany; NY-New York; NC-Charlotte"
+   ],
+   "requests": 23,
+   "secs": 158.8,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-25T07:51:58+00:00",
     "fetched": 0,
@@ -3426,19 +3432,21 @@
    "platforms": [
     "eightfold"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 131,
+   "title_matches": 1,
    "matched": 0,
-   "errors": [
-    "eightfold: RelayUnreachable: relay unreachable: RetryError: HTTPSConnectionPool(host='workday-relay.rahulsanap23.workers.dev', port=443): Max retries exceeded with url: /?u=https%3"
+   "errors": [],
+   "notes": [
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": "https://apply.careers.microsoft.com/careers?location=India",
-   "rejected_examples": [],
-   "requests": 7,
-   "secs": 11.5,
-   "fail_streak": 1,
+   "rejected_examples": [
+    "location: Data Analytics Manager (AI Engineer) | India, Telangana, Hyderabad; India, Karnataka, Bangalore"
+   ],
+   "requests": 26,
+   "secs": 34.3,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-24T22:51:15+00:00",
     "fetched": 0,
@@ -3905,25 +3913,24 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 36,
+   "title_matches": 4,
    "matched": 2,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 2 roles from the scan at 2026-12-25T10:51:35+00:00"
+    "workday: locationCountry=India (cached filter); read all 36 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 4,
-   "secs": 39.3,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-25T10:51:35+00:00",
-    "roles": 2
-   },
+   "filter_id": "cf17677d",
+   "rejected_examples": [
+    "location: Senior Data Engineer (TOP Organization) | HYDERABAD OFFICE APAC PSC GDOP",
+    "location: Senior Data Engineer | HYDERABAD OFFICE APAC PSC GDOP"
+   ],
+   "requests": 3,
+   "secs": 20.9,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-25T04:51:11+00:00",
     "fetched": 2,
@@ -4707,19 +4714,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 59,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: Country=India (cached filter); read all 59 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "82005d75",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 18.2,
-   "fail_streak": 1,
+   "requests": 3,
+   "secs": 5.2,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-25T08:50:52+00:00",
     "fetched": 6,
