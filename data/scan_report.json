@@ -4,9 +4,8 @@
   "date": "2026-12-25",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 158,
+  "companies_scanned_ok": 160,
   "companies_failed": [
-   "AIG",
    "Citi",
    "Coursera",
    "Gallagher",
@@ -15,7 +14,6 @@
    "Hitachi (Vantara, Payment Services)",
    "ICE",
    "JPMorgan Chase",
-   "Marsh McLennan",
    "Principal Global Services",
    "TIAA",
    "VMware (Broadcom)"
@@ -230,12 +228,10 @@
   "blind_spots": [],
   "workday_requests": 253,
   "rejected": 455,
-  "retried_at": "2026-12-25T07:08:56+00:00",
+  "retried_at": "2026-12-25T08:57:58+00:00",
   "retried_ok": [
-   "Chamberlain Group",
-   "Cisco",
-   "Dow",
-   "Northern Trust"
+   "AIG",
+   "Marsh McLennan"
   ]
  },
  "companies": [
@@ -264,19 +260,23 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 130,
+   "title_matches": 1,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: no India facet; location filters: locationCountry (34 values), locationRegionStateProvince (87 values), locations (123 values) (cached filter)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 4,
-   "secs": 55.4,
-   "fail_streak": 1,
+   "filter_id": "bf21a9e8",
+   "rejected_examples": [
+    "location: Snowflake Platform Leader | NJ-Jersey City; NJ-Parsippany; NY-New York; NC-Charlotte"
+   ],
+   "requests": 22,
+   "secs": 84.2,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-23T20:51:16+00:00",
     "fetched": 0,
@@ -3234,19 +3234,24 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 81,
+   "title_matches": 2,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: Location_Country=India (cached filter); read all 81 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 6,
-   "secs": 57.9,
-   "fail_streak": 1,
+   "filter_id": "5dacb87c",
+   "rejected_examples": [
+    "location: Oliver Wyman - Lead Data Engineer - Data and Analytics (DNA) - Gurugram, India | Gurugram - Horizon",
+    "location: Oliver Wyman - Data Engineer / Senior Data Engineer - Data and Analytics (DNA) - Gurugram, India | Gurugram - Horizon"
+   ],
+   "requests": 5,
+   "secs": 40.9,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-23T21:51:08+00:00",
     "fetched": 2,
