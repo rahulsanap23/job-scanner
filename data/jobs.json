@@ -1,19 +1,26 @@
 {
  "meta": {
-  "generated_at": "2026-12-25T09:53:35+00:00",
+  "generated_at": "2026-12-25T17:06:27+00:00",
   "date": "2026-12-25",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 163,
+  "companies_scanned_ok": 156,
   "companies_failed": [
+   "AIG",
+   "Chamberlain Group",
    "Citi",
    "Coursera",
    "Gallagher",
-   "General Mills",
    "HERE Technologies",
+   "Hitachi (Vantara, Payment Services)",
    "ICE",
    "JPMorgan Chase",
-   "Principal Global Services"
+   "Marsh McLennan",
+   "Microsoft",
+   "P&G",
+   "Principal Global Services",
+   "S&P Global",
+   "TIAA"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -86,18 +93,17 @@
   ],
   "companies_carried": [
    "Citi",
-   "General Mills",
-   "JPMorgan Chase"
+   "JPMorgan Chase",
+   "P&G"
   ],
-  "jobs": 151,
+  "jobs": 150,
   "companies_with_jobs": 59,
   "uncertain": 21,
-  "fresh": 0,
-  "linkedin": "88 of 88 companies checked in the last 24 h (this scan: searched 0 companies)",
+  "fresh": 1,
+  "linkedin": "84 of 88 companies checked in the last 24 h; not checked in 24 h: PhonePe, FedEx, HDFC Bank, NPCI (this scan: stopped after 0 of 4 companies: LinkedIn answered 429)",
   "companies_checked_on_linkedin": [
    "3Pillar Global",
    "AIG",
-   "Air Products",
    "Amdocs",
    "Atlas Copco",
    "Atlassian",
@@ -110,6 +116,7 @@
    "BillDesk",
    "Biz2Credit",
    "BookMyShow",
+   "Chamberlain Group",
    "Cimpress",
    "Circle",
    "Citi",
@@ -120,7 +127,6 @@
    "Dassault Systèmes",
    "Dream Sports",
    "ESTECO",
-   "Ecolab",
    "Eruditus",
    "FORVIA",
    "FedEx",
@@ -128,7 +134,6 @@
    "FirstCry",
    "Gallagher",
    "Generac",
-   "General Mills",
    "HDFC Bank",
    "HERE Technologies",
    "Hitachi (Vantara, Payment Services)",
@@ -146,8 +151,9 @@
    "JioHotstar",
    "Kotak Mahindra Bank",
    "Lentra",
-   "Mastercard",
+   "Marsh McLennan",
    "Media.net",
+   "Microsoft",
    "Mitsubishi Electric India",
    "Mizuho",
    "NPCI",
@@ -160,6 +166,7 @@
    "ProMobi Technologies",
    "RBL Bank",
    "Rapid7",
+   "S&P Global",
    "SBI",
    "Sciative",
    "Shopify",
@@ -184,49 +191,41 @@
    "eClinicalWorks",
    "thyssenkrupp Automotive Technology"
   ],
-  "linkedin_crosscheck": "126 of 150 scanned companies cross-checked on LinkedIn in the last 4 days; 6 roles the careers sites missed",
-  "missed_by_site": 9,
+  "linkedin_crosscheck": "126 of 150 scanned companies cross-checked on LinkedIn in the last 4 days; 7 roles the careers sites missed",
+  "missed_by_site": 7,
   "scanner_alerts": [
    {
     "company": "Citi",
-    "why": "site failed 3 scans in a row; showing 19 roles last verified 2026-12-24"
+    "why": "site failed 4 scans in a row; showing 19 roles last verified 2026-12-24"
    },
    {
     "company": "Coursera",
-    "why": "site failed 6 scans in a row; no roles kept"
+    "why": "site failed 7 scans in a row; no roles kept"
    },
    {
     "company": "Gallagher",
-    "why": "site failed 28 scans in a row; no roles kept"
-   },
-   {
-    "company": "General Mills",
-    "why": "site failed 2 scans in a row; showing 10 roles last verified 2026-12-25"
+    "why": "site failed 29 scans in a row; no roles kept"
    },
    {
     "company": "HERE Technologies",
-    "why": "site failed 28 scans in a row; no roles kept"
+    "why": "site failed 29 scans in a row; no roles kept"
    },
    {
     "company": "ICE",
-    "why": "site failed 28 scans in a row; no roles kept"
+    "why": "site failed 29 scans in a row; no roles kept"
    },
    {
     "company": "JPMorgan Chase",
-    "why": "site failed 5 scans in a row; showing 1 roles last verified 2026-12-24"
+    "why": "site failed 6 scans in a row; showing 1 roles last verified 2026-12-24"
    },
    {
     "company": "Principal Global Services",
-    "why": "site failed 28 scans in a row; no roles kept"
+    "why": "site failed 29 scans in a row; no roles kept"
    }
   ],
   "blind_spots": [],
-  "workday_requests": 291,
-  "rejected": 438,
-  "retried_at": "2026-12-25T12:58:27+00:00",
-  "retried_ok": [
-   "TIAA"
-  ]
+  "workday_requests": 254,
+  "rejected": 461
  },
  "jobs": [
   {
@@ -479,24 +478,6 @@
    "fresh": false,
    "first_seen": "2026-12-24",
    "new": true
-  },
-  {
-   "company": "Citi",
-   "title": "Lead Python and Spark Data Engineer - Vice President",
-   "location": "Pune Division, Maharashtra, India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": "2026-12-19",
-   "days_ago": 6,
-   "url": "https://in.linkedin.com/jobs/view/lead-python-and-spark-data-engineer-vice-president-at-citi-4487320469",
-   "source": "linkedin",
-   "match": "title",
-   "flags": [],
-   "crosscheck": true,
-   "fresh": false,
-   "first_seen": "2026-11-14",
-   "new": false
   },
   {
    "company": "Citi",
@@ -1115,6 +1096,24 @@
    "new": false
   },
   {
+   "company": "Emirates NBD",
+   "title": "Senior Data Engineer (ETL Frameworks)",
+   "location": "Mumbai, Maharashtra, India",
+   "location_tags": [
+    "Mumbai"
+   ],
+   "posted": "2026-12-24",
+   "days_ago": 1,
+   "url": "https://in.linkedin.com/jobs/view/senior-data-engineer-etl-frameworks-at-emirates-nbd-4504981895",
+   "source": "linkedin",
+   "match": "title",
+   "flags": [],
+   "crosscheck": true,
+   "fresh": true,
+   "first_seen": "2026-12-25",
+   "new": true
+  },
+  {
    "company": "FIS",
    "title": "ETL Lead Developer (6-10 Years) – Pune",
    "location": "IND PUNE FL7",
@@ -1314,13 +1313,12 @@
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-12-09",
-   "days_ago": 16,
+   "posted": "2026-12-08",
+   "days_ago": 17,
    "url": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Powai-Mumbai-MH/Data-Engineer-II_10128894",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-25T04:52:21+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1332,13 +1330,12 @@
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-12-09",
-   "days_ago": 16,
+   "posted": "2026-12-08",
+   "days_ago": 17,
    "url": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Powai-Mumbai-MH/Lead-Data-Engineer_10128222",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-25T04:52:21+00:00",
    "fresh": false,
    "first_seen": "2026-11-06",
    "new": false
@@ -1356,7 +1353,6 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
-   "carried_from": "2026-12-25T04:52:21+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -1374,7 +1370,6 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
-   "carried_from": "2026-12-25T04:52:21+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -1392,7 +1387,6 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
-   "carried_from": "2026-12-25T04:52:21+00:00",
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
@@ -1412,7 +1406,6 @@
    "flags": [
     "title borderline"
    ],
-   "carried_from": "2026-12-25T04:52:21+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1430,7 +1423,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-25T04:52:21+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1448,7 +1440,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-25T04:52:21+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1466,7 +1457,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-25T04:52:21+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1484,7 +1474,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-25T04:52:21+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1572,7 +1561,6 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
-   "crosscheck": true,
    "fresh": false,
    "first_seen": "2026-12-24",
    "new": true
@@ -1590,7 +1578,6 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
-   "crosscheck": true,
    "fresh": false,
    "first_seen": "2026-11-14",
    "new": false
@@ -2321,6 +2308,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-25T10:51:35+00:00",
    "fresh": false,
    "first_seen": "2026-12-02",
    "new": false
@@ -2338,6 +2326,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-25T10:51:35+00:00",
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
@@ -2626,19 +2615,19 @@
   },
   {
    "company": "Siemens Digital Industries Software",
-   "title": "Data Engineer (m/f/d)",
+   "title": "Data Engineer",
    "location": "Multiple Locations",
    "location_tags": [],
    "posted": null,
    "days_ago": null,
-   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532465",
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/525786",
    "source": "avature",
    "match": "title",
    "flags": [
     "multiple locations - check"
    ],
    "fresh": false,
-   "first_seen": "2026-12-11",
+   "first_seen": "2026-10-24",
    "new": false
   },
   {
@@ -2660,19 +2649,19 @@
   },
   {
    "company": "Siemens Digital Industries Software",
-   "title": "Senior Data Engineer",
+   "title": "Senior Data Engineer - Asset Management Software",
    "location": "Multiple Locations",
    "location_tags": [],
    "posted": null,
    "days_ago": null,
-   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/524101",
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531600",
    "source": "avature",
    "match": "title",
    "flags": [
     "multiple locations - check"
    ],
    "fresh": false,
-   "first_seen": "2026-10-24",
+   "first_seen": "2026-12-17",
    "new": false
   },
   {
@@ -2828,23 +2817,6 @@
    "flags": [],
    "fresh": false,
    "first_seen": "2026-12-01",
-   "new": false
-  },
-  {
-   "company": "Workday",
-   "title": "Senior DataOps Engineer",
-   "location": "IND.Pune",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": "2026-12-21",
-   "days_ago": 4,
-   "url": "https://workday.wd5.myworkdayjobs.com/en-US/Workday/job/INDPune/Senior-DataOps-Engineer_JR-0111885-1",
-   "source": "workday",
-   "match": "keyword:dataops",
-   "flags": [],
-   "fresh": false,
-   "first_seen": "2026-12-22",
    "new": false
   },
   {
