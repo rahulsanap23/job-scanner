@@ -4,9 +4,8 @@
   "date": "2026-12-25",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 161,
+  "companies_scanned_ok": 162,
   "companies_failed": [
-   "Chamberlain Group",
    "Citi",
    "Coursera",
    "Gallagher",
@@ -220,9 +219,9 @@
   "blind_spots": [],
   "workday_requests": 254,
   "rejected": 461,
-  "retried_at": "2026-12-25T18:52:15+00:00",
+  "retried_at": "2026-12-25T20:51:47+00:00",
   "retried_ok": [
-   "S&P Global"
+   "Chamberlain Group"
   ]
  },
  "companies": [
@@ -1111,19 +1110,25 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 32,
+   "title_matches": 3,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: no India facet; location filters: locationCountry (1 values), locationRegionStateProvince (9 values), locations (14 values) (cached filter)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": "https://chamberlain.wd1.myworkdayjobs.com/Chamberlain_Group",
-   "rejected_examples": [],
-   "requests": 7,
-   "secs": 55.0,
-   "fail_streak": 1,
+   "filter_id": "bf21a9e8",
+   "rejected_examples": [
+    "location: Lead Analytics Engineer | Oak Brook, IL",
+    "location: Lead Analytics Engineer | Oak Brook, IL",
+    "location: Lead Analytics Engineer | Oak Brook, IL"
+   ],
+   "requests": 10,
+   "secs": 63.4,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-25T14:51:17+00:00",
     "fetched": 0,
