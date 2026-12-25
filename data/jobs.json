@@ -4,17 +4,11 @@
   "date": "2026-12-25",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 141,
+  "companies_scanned_ok": 147,
   "companies_failed": [
-   "Air Products",
-   "Autodesk",
-   "Baker Hughes",
-   "Cisco",
    "Citi",
    "Coursera",
-   "CrowdStrike",
    "Ecolab",
-   "FIS",
    "Fiserv",
    "Gallagher",
    "General Mills",
@@ -108,7 +102,6 @@
   ],
   "companies_carried": [
    "Citi",
-   "FIS",
    "Fiserv",
    "General Mills",
    "JPMorgan Chase",
@@ -258,7 +251,16 @@
   ],
   "blind_spots": [],
   "workday_requests": 271,
-  "rejected": 443
+  "rejected": 443,
+  "retried_at": "2026-12-25T01:53:03+00:00",
+  "retried_ok": [
+   "Air Products",
+   "Autodesk",
+   "Baker Hughes",
+   "Cisco",
+   "CrowdStrike",
+   "FIS"
+  ]
  },
  "jobs": [
   {
@@ -1171,13 +1173,12 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-18",
-   "days_ago": 7,
+   "posted": "2026-12-19",
+   "days_ago": 6,
    "url": "https://fis.wd5.myworkdayjobs.com/en-US/SearchJobs/job/IND-PUNE-FL7/ETL-Lead-Developer--6-10-Years----Pune_JR0311412",
    "source": "workday",
    "match": "keyword:etl",
    "flags": [],
-   "carried_from": "2026-12-24T17:02:23+00:00",
    "fresh": false,
    "first_seen": "2026-12-18",
    "new": false
@@ -1189,13 +1190,12 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-18",
-   "days_ago": 7,
+   "posted": "2026-12-19",
+   "days_ago": 6,
    "url": "https://fis.wd5.myworkdayjobs.com/en-US/SearchJobs/job/IND-PUNE-FL7/Senior-Data-Engineer---Lakehouse-Architect_JR0311407",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-24T17:02:23+00:00",
    "fresh": false,
    "first_seen": "2026-12-18",
    "new": false

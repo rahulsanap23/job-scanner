@@ -4,17 +4,11 @@
   "date": "2026-12-25",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 141,
+  "companies_scanned_ok": 147,
   "companies_failed": [
-   "Air Products",
-   "Autodesk",
-   "Baker Hughes",
-   "Cisco",
    "Citi",
    "Coursera",
-   "CrowdStrike",
    "Ecolab",
-   "FIS",
    "Fiserv",
    "Gallagher",
    "General Mills",
@@ -108,7 +102,6 @@
   ],
   "companies_carried": [
    "Citi",
-   "FIS",
    "Fiserv",
    "General Mills",
    "JPMorgan Chase",
@@ -258,7 +251,16 @@
   ],
   "blind_spots": [],
   "workday_requests": 271,
-  "rejected": 443
+  "rejected": 443,
+  "retried_at": "2026-12-25T01:53:03+00:00",
+  "retried_ok": [
+   "Air Products",
+   "Autodesk",
+   "Baker Hughes",
+   "Cisco",
+   "CrowdStrike",
+   "FIS"
+  ]
  },
  "companies": [
   {
@@ -376,19 +378,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 1,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India (cached filter); read all 1 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 34.9,
-   "fail_streak": 1,
+   "requests": 1,
+   "secs": 0.8,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-24T19:51:18+00:00",
     "fetched": 0,
@@ -638,19 +642,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 1,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India (cached filter); read all 1 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 35.6,
-   "fail_streak": 1,
+   "requests": 1,
+   "secs": 1.6,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-25T00:51:46+00:00",
     "fetched": 0,
@@ -832,19 +838,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 25,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationHierarchy in [Pune, Mumbai] (cached filter); read all 25 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "136243b9",
    "rejected_examples": [],
    "requests": 2,
-   "secs": 19.1,
-   "fail_streak": 1,
+   "secs": 3.8,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-25T00:51:46+00:00",
     "fetched": 1,
@@ -1235,19 +1243,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 23,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [Mumbai, India, Pune, India] (cached filter); read all 23 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "ae37a651",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 16.7,
-   "fail_streak": 1,
+   "requests": 3,
+   "secs": 21.5,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-24T22:51:13+00:00",
     "fetched": 0,
@@ -1497,19 +1507,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 34,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India (cached filter); read all 34 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 4,
-   "secs": 57.8,
-   "fail_streak": 1,
+   "requests": 2,
+   "secs": 3.4,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-23T20:51:16+00:00",
     "fetched": 0,
@@ -2018,25 +2030,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 75,
+   "title_matches": 2,
    "matched": 2,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 2 roles from the scan at 2026-12-24T17:02:23+00:00"
+    "workday: locations in [IND BNGL FL2-3 TWR 3, IND CHNN 32 A&B 3FL STE C-D, IND HRYN 402, IND HYDB 18-23 OB3, IND MUMB FL3, IND NOID C-25 SEC-62 TWR 1…] (cached filter); read all 75 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "82834e4e",
    "rejected_examples": [],
-   "requests": 4,
-   "secs": 39.3,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-24T17:02:23+00:00",
-    "roles": 2
-   },
+   "requests": 5,
+   "secs": 58.5,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-24T19:51:33+00:00",
     "fetched": 0,
