@@ -4,12 +4,11 @@
   "date": "2026-12-25",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 147,
+  "companies_scanned_ok": 148,
   "companies_failed": [
    "Citi",
    "Coursera",
    "Ecolab",
-   "Fiserv",
    "Gallagher",
    "General Mills",
    "HERE Technologies",
@@ -102,7 +101,6 @@
   ],
   "companies_carried": [
    "Citi",
-   "Fiserv",
    "General Mills",
    "JPMorgan Chase",
    "Mastercard",
@@ -252,14 +250,9 @@
   "blind_spots": [],
   "workday_requests": 271,
   "rejected": 443,
-  "retried_at": "2026-12-25T01:53:03+00:00",
+  "retried_at": "2026-12-25T02:52:28+00:00",
   "retried_ok": [
-   "Air Products",
-   "Autodesk",
-   "Baker Hughes",
-   "Cisco",
-   "CrowdStrike",
-   "FIS"
+   "Fiserv"
   ]
  },
  "companies": [
@@ -2181,25 +2174,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 38,
+   "title_matches": 1,
    "matched": 1,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 1 roles from the scan at 2026-12-24T17:02:23+00:00"
+    "workday: locations in [Bengaluru - GS, India, Chennai, India, Noida, India, Pune - Trion Business Park, India, Thane, India] (cached filter); read all 38 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "618d8e7e",
    "rejected_examples": [],
-   "requests": 4,
-   "secs": 54.0,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-24T17:02:23+00:00",
-    "roles": 1
-   },
+   "requests": 3,
+   "secs": 35.7,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-24T20:51:20+00:00",
     "fetched": 0,
