@@ -4,7 +4,7 @@
   "date": "2026-12-25",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 154,
+  "companies_scanned_ok": 158,
   "companies_failed": [
    "Citi",
    "Coursera",
@@ -16,11 +16,7 @@
    "Mastercard",
    "Northern Trust",
    "Principal Global Services",
-   "S&P Global",
-   "SailPoint",
    "TIAA",
-   "Thermo Fisher Scientific",
-   "VMware (Broadcom)",
    "Workday",
    "Zendesk"
   ],
@@ -241,12 +237,12 @@
   "blind_spots": [],
   "workday_requests": 271,
   "rejected": 443,
-  "retried_at": "2026-12-25T04:52:21+00:00",
+  "retried_at": "2026-12-25T05:52:48+00:00",
   "retried_ok": [
-   "Ecolab",
-   "General Mills",
-   "Marvell",
-   "P&G"
+   "S&P Global",
+   "SailPoint",
+   "Thermo Fisher Scientific",
+   "VMware (Broadcom)"
   ]
  },
  "companies": [
@@ -4408,19 +4404,26 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 59,
+   "title_matches": 4,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: Location_Country=India (cached filter); read all 59 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 2,
-   "secs": 18.8,
-   "fail_streak": 1,
+   "filter_id": "5dacb87c",
+   "rejected_examples": [
+    "location: Lead Data Engineer- Databricks | Hyderabad, Telangana",
+    "location: Data Engineer, Data Platforms | IN - HYDERABAD ORION",
+    "location: Lead, Data Engineering | IN - HYDERABAD ORION",
+    "location: Director, Data Platform Engineering {Individual Contributor} | Hyderabad, Telangana"
+   ],
+   "requests": 4,
+   "secs": 57.7,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-23T21:51:08+00:00",
     "fetched": 0,
@@ -4475,19 +4478,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 8,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India (cached filter); read all 8 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": "https://www.sailpoint.com/careers/",
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 17.9,
-   "fail_streak": 1,
+   "requests": 1,
+   "secs": 18.2,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-25T00:51:46+00:00",
     "fetched": 0,
@@ -4940,19 +4945,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 42,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [Mumbai, India, Pune, India, Remote, India] (cached filter); read all 42 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "593ce166",
    "rejected_examples": [],
    "requests": 3,
-   "secs": 22.7,
-   "fail_streak": 1,
+   "secs": 4.1,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-24T22:51:13+00:00",
     "fetched": 0,
@@ -5235,19 +5242,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 74,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [IND-Bangalore Electronic City - S1, IND-Bangalore-Kalyani Vista II, IND-Hyderabad 115 IT Park Area, India-All Remote Location, IND-Pune EON Kharadi Infrastructure] (cached filter); read all 74 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "c4a65a97",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 35.9,
-   "fail_streak": 1,
+   "requests": 6,
+   "secs": 57.2,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-24T02:51:43+00:00",
     "fetched": 0,
