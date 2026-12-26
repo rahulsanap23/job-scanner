@@ -4,22 +4,19 @@
   "date": "2026-12-26",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 151,
+  "companies_scanned_ok": 154,
   "companies_failed": [
    "AIG",
-   "BlackRock",
    "Chamberlain Group",
    "Citi",
    "Coursera",
    "FIS",
    "Gallagher",
-   "General Mills",
    "HERE Technologies",
    "Hitachi (Vantara, Payment Services)",
    "ICE",
    "JPMorgan Chase",
    "Johnson & Johnson",
-   "Marsh McLennan",
    "Mastercard",
    "Microsoft",
    "Northern Trust",
@@ -97,10 +94,8 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
-   "BlackRock",
    "Citi",
    "FIS",
-   "General Mills",
    "JPMorgan Chase",
    "Mastercard",
    "Northern Trust"
@@ -245,10 +240,6 @@
     "why": "site failed 8 scans in a row; showing 1 roles last verified 2026-12-24"
    },
    {
-    "company": "Marsh McLennan",
-    "why": "site failed 2 scans in a row; no roles kept"
-   },
-   {
     "company": "Northern Trust",
     "why": "site failed 2 scans in a row; showing 4 roles last verified 2026-12-25"
    },
@@ -259,7 +250,13 @@
   ],
   "blind_spots": [],
   "workday_requests": 200,
-  "rejected": 443
+  "rejected": 443,
+  "retried_at": "2026-12-26T10:37:34+00:00",
+  "retried_ok": [
+   "BlackRock",
+   "General Mills",
+   "Marsh McLennan"
+  ]
  },
  "companies": [
   {
@@ -966,25 +963,25 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 38,
+   "title_matches": 5,
    "matched": 2,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 2 roles from the scan at 2026-12-26T06:51:11+00:00"
+    "workday: locations in [Bengaluru, India, Gurugram, India, MU8-South (A) Wing, 7-10 Floor, Nesco IT Park Tower 4, Western Express Highway, Mumbai, Mumbai, India] (cached filter); read all 38 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 4,
-   "secs": 54.2,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-26T06:51:11+00:00",
-    "roles": 2
-   },
+   "filter_id": "55e970cf",
+   "rejected_examples": [
+    "location: Associate - Analytics Engineer, Workplace Data & Insights | Gurugram, India",
+    "location: Data Engineering, Director | Gurugram, India",
+    "location: Client Data Ops - Aladdin Data, Director | Gurugram, India"
+   ],
+   "requests": 2,
+   "secs": 19.8,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-25T06:51:32+00:00",
     "fetched": 1,
@@ -2361,25 +2358,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
-   "matched": 10,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "status": "ok",
+   "fetched": 139,
+   "title_matches": 11,
+   "matched": 11,
+   "errors": [],
    "notes": [
-    "site failed today; showing 10 roles from the scan at 2026-12-26T06:51:11+00:00"
+    "workday: locationCountry=India (cached filter); read all 139 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 33.3,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-26T06:51:11+00:00",
-    "roles": 10
-   },
+   "requests": 11,
+   "secs": 118.3,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-25T12:57:26+00:00",
     "fetched": 4,
@@ -3260,19 +3253,24 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 80,
+   "title_matches": 2,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: Location_Country=India (cached filter); read all 80 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 2,
-   "secs": 21.2,
-   "fail_streak": 2,
+   "filter_id": "5dacb87c",
+   "rejected_examples": [
+    "location: Oliver Wyman - Lead Data Engineer - Data and Analytics (DNA) - Gurugram, India | Gurugram - Horizon",
+    "location: Oliver Wyman - Data Engineer / Senior Data Engineer - Data and Analytics (DNA) - Gurugram, India | Gurugram - Horizon"
+   ],
+   "requests": 4,
+   "secs": 26.9,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-26T07:50:32+00:00",
     "fetched": 1,
@@ -3280,10 +3278,7 @@
     "rejected_examples": [
      "title not a data-engineering role: IJP - Senior Manager - Data Science | 2026-12-14"
     ]
-   },
-   "alerts": [
-    "site failed 2 scans in a row; no roles kept"
-   ]
+   }
   },
   {
    "company": "Marvell",

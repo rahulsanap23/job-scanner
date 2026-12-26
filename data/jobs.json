@@ -4,22 +4,19 @@
   "date": "2026-12-26",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 151,
+  "companies_scanned_ok": 154,
   "companies_failed": [
    "AIG",
-   "BlackRock",
    "Chamberlain Group",
    "Citi",
    "Coursera",
    "FIS",
    "Gallagher",
-   "General Mills",
    "HERE Technologies",
    "Hitachi (Vantara, Payment Services)",
    "ICE",
    "JPMorgan Chase",
    "Johnson & Johnson",
-   "Marsh McLennan",
    "Mastercard",
    "Microsoft",
    "Northern Trust",
@@ -97,10 +94,8 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
-   "BlackRock",
    "Citi",
    "FIS",
-   "General Mills",
    "JPMorgan Chase",
    "Mastercard",
    "Northern Trust"
@@ -245,10 +240,6 @@
     "why": "site failed 8 scans in a row; showing 1 roles last verified 2026-12-24"
    },
    {
-    "company": "Marsh McLennan",
-    "why": "site failed 2 scans in a row; no roles kept"
-   },
-   {
     "company": "Northern Trust",
     "why": "site failed 2 scans in a row; showing 4 roles last verified 2026-12-25"
    },
@@ -259,7 +250,13 @@
   ],
   "blind_spots": [],
   "workday_requests": 200,
-  "rejected": 443
+  "rejected": 443,
+  "retried_at": "2026-12-26T10:37:34+00:00",
+  "retried_ok": [
+   "BlackRock",
+   "General Mills",
+   "Marsh McLennan"
+  ]
  },
  "jobs": [
   {
@@ -432,13 +429,12 @@
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-12-09",
-   "days_ago": 17,
+   "posted": "2026-12-08",
+   "days_ago": 18,
    "url": "https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Mumbai-India/VP---Senior-Data-Engineer--Python-Snowflake-Apache-Airflow-_R264460",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-26T06:51:11+00:00",
    "fresh": false,
    "first_seen": "2026-12-08",
    "new": false
@@ -456,7 +452,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-26T06:51:11+00:00",
    "fresh": false,
    "first_seen": "2026-12-24",
    "new": false
@@ -1351,13 +1346,12 @@
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-12-09",
-   "days_ago": 17,
+   "posted": "2026-12-08",
+   "days_ago": 18,
    "url": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Powai-Mumbai-MH/Data-Engineer-II_10128894",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-26T06:51:11+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1369,13 +1363,12 @@
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-12-09",
-   "days_ago": 17,
+   "posted": "2026-12-08",
+   "days_ago": 18,
    "url": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Powai-Mumbai-MH/Lead-Data-Engineer_10128222",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-26T06:51:11+00:00",
    "fresh": false,
    "first_seen": "2026-11-06",
    "new": false
@@ -1393,7 +1386,6 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
-   "carried_from": "2026-12-26T06:51:11+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -1411,7 +1403,6 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
-   "carried_from": "2026-12-26T06:51:11+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -1429,7 +1420,6 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
-   "carried_from": "2026-12-26T06:51:11+00:00",
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
@@ -1449,7 +1439,6 @@
    "flags": [
     "title borderline"
    ],
-   "carried_from": "2026-12-26T06:51:11+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1467,7 +1456,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-26T06:51:11+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1485,7 +1473,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-26T06:51:11+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1503,7 +1490,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-26T06:51:11+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1521,7 +1507,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-26T06:51:11+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
