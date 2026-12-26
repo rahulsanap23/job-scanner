@@ -1,17 +1,30 @@
 {
  "meta": {
-  "generated_at": "2026-12-25T17:06:27+00:00",
-  "date": "2026-12-25",
+  "generated_at": "2026-12-26T06:51:11+00:00",
+  "date": "2026-12-26",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 164,
+  "companies_scanned_ok": 151,
   "companies_failed": [
+   "AIG",
+   "Abbott",
+   "Chamberlain Group",
    "Citi",
    "Coursera",
+   "CrowdStrike",
+   "Ecolab",
    "Gallagher",
    "HERE Technologies",
+   "Hitachi (Vantara, Payment Services)",
    "ICE",
    "JPMorgan Chase",
+   "Johnson & Johnson",
+   "Johnson Controls",
+   "Maersk",
+   "Marsh McLennan",
+   "Marvell",
+   "Medline",
+   "Northern Trust",
    "Principal Global Services"
   ],
   "companies_not_scanned": [
@@ -85,16 +98,20 @@
   ],
   "companies_carried": [
    "Citi",
-   "JPMorgan Chase"
+   "JPMorgan Chase",
+   "Johnson Controls",
+   "Medline",
+   "Northern Trust"
   ],
-  "jobs": 150,
-  "companies_with_jobs": 59,
-  "uncertain": 21,
+  "jobs": 146,
+  "companies_with_jobs": 58,
+  "uncertain": 18,
   "fresh": 1,
-  "linkedin": "84 of 88 companies checked in the last 24 h; not checked in 24 h: PhonePe, FedEx, HDFC Bank, NPCI (this scan: stopped after 0 of 4 companies: LinkedIn answered 429)",
+  "linkedin": "88 of 93 companies checked in the last 24 h; not checked in 24 h: Johnson & Johnson, Maersk, Northern Trust, Marvell, CrowdStrike (this scan: stopped after 0 of 5 companies: LinkedIn answered 429)",
   "companies_checked_on_linkedin": [
    "3Pillar Global",
    "AIG",
+   "Abbott",
    "Amdocs",
    "Atlas Copco",
    "Atlassian",
@@ -115,9 +132,11 @@
    "Confluent",
    "Coursera",
    "CrelioHealth",
+   "CrowdStrike",
    "Dassault Systèmes",
    "Dream Sports",
    "ESTECO",
+   "Ecolab",
    "Eruditus",
    "FORVIA",
    "FedEx",
@@ -140,24 +159,27 @@
    "Jefferies",
    "Jio",
    "JioHotstar",
+   "Johnson & Johnson",
+   "Johnson Controls",
    "Kotak Mahindra Bank",
    "Lentra",
+   "Maersk",
    "Marsh McLennan",
+   "Marvell",
    "Media.net",
-   "Microsoft",
+   "Medline",
    "Mitsubishi Electric India",
    "Mizuho",
    "NPCI",
    "Netcore Cloud",
+   "Northern Trust",
    "Nykaa",
-   "P&G",
    "PhonePe",
    "Postman",
    "Principal Global Services",
    "ProMobi Technologies",
    "RBL Bank",
    "Rapid7",
-   "S&P Global",
    "SBI",
    "Sciative",
    "Shopify",
@@ -165,7 +187,6 @@
    "Softlink Global",
    "Sonny's Enterprises",
    "Synopsys",
-   "TIAA",
    "TeamViewer",
    "Tesla",
    "Tietoevry",
@@ -182,45 +203,41 @@
    "eClinicalWorks",
    "thyssenkrupp Automotive Technology"
   ],
-  "linkedin_crosscheck": "126 of 150 scanned companies cross-checked on LinkedIn in the last 4 days; 7 roles the careers sites missed",
-  "missed_by_site": 9,
+  "linkedin_crosscheck": "121 of 145 scanned companies cross-checked on LinkedIn in the last 4 days; 6 roles the careers sites missed",
+  "missed_by_site": 6,
   "scanner_alerts": [
    {
     "company": "Citi",
-    "why": "site failed 4 scans in a row; showing 19 roles last verified 2026-12-24"
+    "why": "site failed 5 scans in a row; showing 19 roles last verified 2026-12-24"
    },
    {
     "company": "Coursera",
-    "why": "site failed 7 scans in a row; no roles kept"
+    "why": "site failed 8 scans in a row; no roles kept"
    },
    {
     "company": "Gallagher",
-    "why": "site failed 29 scans in a row; no roles kept"
+    "why": "site failed 30 scans in a row; no roles kept"
    },
    {
     "company": "HERE Technologies",
-    "why": "site failed 29 scans in a row; no roles kept"
+    "why": "site failed 30 scans in a row; no roles kept"
    },
    {
     "company": "ICE",
-    "why": "site failed 29 scans in a row; no roles kept"
+    "why": "site failed 30 scans in a row; no roles kept"
    },
    {
     "company": "JPMorgan Chase",
-    "why": "site failed 6 scans in a row; showing 1 roles last verified 2026-12-24"
+    "why": "site failed 7 scans in a row; showing 1 roles last verified 2026-12-24"
    },
    {
     "company": "Principal Global Services",
-    "why": "site failed 29 scans in a row; no roles kept"
+    "why": "site failed 30 scans in a row; no roles kept"
    }
   ],
   "blind_spots": [],
-  "workday_requests": 254,
-  "rejected": 461,
-  "retried_at": "2026-12-26T04:52:29+00:00",
-  "retried_ok": [
-   "Hitachi (Vantara, Payment Services)"
-  ]
+  "workday_requests": 229,
+  "rejected": 443
  },
  "companies": [
   {
@@ -237,7 +254,7 @@
    "careers_url": "https://www.3pillarglobal.com/careers/",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T15:51:14+00:00",
+    "checked_at": "2026-12-26T05:50:56+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -248,25 +265,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "ok",
-   "fetched": 130,
-   "title_matches": 1,
+   "status": "error",
+   "fetched": 0,
+   "title_matches": 0,
    "matched": 0,
-   "errors": [],
-   "notes": [
-    "workday: no India facet; location filters: locationCountry (34 values), locationRegionStateProvince (87 values), locations (123 values) (cached filter)",
-    "answered on a later retry"
+   "errors": [
+    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
    ],
+   "notes": [],
    "careers_url": null,
-   "filter_id": "bf21a9e8",
-   "rejected_examples": [
-    "location: Snowflake Platform Leader | NJ-Jersey City; NJ-Parsippany; NY-New York; NC-Charlotte"
-   ],
-   "requests": 23,
-   "secs": 158.8,
-   "fail_streak": 0,
+   "rejected_examples": [],
+   "requests": 2,
+   "secs": 19.7,
+   "fail_streak": 1,
    "linkedin": {
-    "checked_at": "2026-12-25T07:51:58+00:00",
+    "checked_at": "2026-12-25T17:49:09+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -277,24 +290,24 @@
    "platforms": [
     "workday"
    ],
-   "status": "ok",
-   "fetched": 47,
+   "status": "error",
+   "fetched": 0,
    "title_matches": 0,
    "matched": 0,
-   "errors": [],
-   "notes": [
-    "workday: locations in [INDIA > BIHAR > MUZAFFARPUR : Remote, INDIA > KERALA > KOTTAYAM : Remote, India > Mumbai : BKC Building, India > Mumbai : Mumbai Development Center - EPD, INDIA > RAJASTHAN > JHUNJHUNU : Remote, INDIA - MAHARASHTRA - MUMBAI…] (cached filter); read all 47 India postings"
+   "errors": [
+    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
    ],
+   "notes": [],
    "careers_url": null,
-   "filter_id": "c6fa12ee",
    "rejected_examples": [],
-   "requests": 4,
-   "secs": 56.1,
-   "fail_streak": 0,
-   "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T21:51:35+00:00",
+   "requests": 2,
+   "secs": 36.0,
+   "fail_streak": 1,
+   "linkedin": {
+    "checked_at": "2026-12-26T05:51:09+00:00",
     "fetched": 0,
-    "missed_by_site": 0
+    "matched": 0,
+    "rejected_examples": []
    }
   },
   {
@@ -332,7 +345,7 @@
     "location: Supply Chain Data Engineer & Integration Manager | Amsterdam"
    ],
    "requests": 1,
-   "secs": 0.1,
+   "secs": 0.3,
    "fail_streak": 0
   },
   {
@@ -351,11 +364,11 @@
    "careers_url": null,
    "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 1,
-   "secs": 17.5,
+   "requests": 2,
+   "secs": 21.8,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T19:51:18+00:00",
+    "checked_at": "2026-12-25T23:51:02+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -382,7 +395,7 @@
    "secs": 0.1,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T21:51:35+00:00",
+    "checked_at": "2026-12-26T03:51:15+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -403,8 +416,8 @@
    "careers_url": null,
    "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 1,
-   "secs": 2.0,
+   "requests": 2,
+   "secs": 36.8,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-24T21:51:35+00:00",
@@ -429,10 +442,10 @@
    "filter_id": "82005d75",
    "rejected_examples": [],
    "requests": 1,
-   "secs": 1.3,
+   "secs": 1.5,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T20:50:49+00:00",
+    "checked_at": "2026-12-26T02:51:22+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -454,10 +467,10 @@
    "filter_id": "cf17677d",
    "rejected_examples": [],
    "requests": 1,
-   "secs": 1.9,
+   "secs": 2.1,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T20:50:49+00:00",
+    "checked_at": "2026-12-26T03:51:15+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -485,7 +498,7 @@
     "location: Business Intelligence Engineer, eCS Data Engineering and Analytics | Bengaluru, Karnataka, IND; IN, KA, Bengaluru"
    ],
    "requests": 23,
-   "secs": 11.9,
+   "secs": 10.3,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-25T06:51:32+00:00",
@@ -507,7 +520,7 @@
    "careers_url": "https://jobs.amdocs.com/careers",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T14:51:19+00:00",
+    "checked_at": "2026-12-26T03:51:15+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -529,7 +542,7 @@
    "careers_url": "https://amgbt.arcelormittal.com/explore-opportunities/",
    "rejected_examples": [],
    "requests": 10,
-   "secs": 3.8,
+   "secs": 4.8,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-24T22:50:44+00:00",
@@ -551,7 +564,7 @@
    "careers_url": "https://www.arista.com/en/careers",
    "rejected_examples": [],
    "requests": 1,
-   "secs": 0.2,
+   "secs": 0.3,
    "fail_streak": 0
   },
   {
@@ -568,7 +581,7 @@
    "careers_url": "https://www.jobs.atlascopcogroup.com/search/?q=data",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T08:51:22+00:00",
+    "checked_at": "2026-12-25T22:51:00+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -591,7 +604,7 @@
    "secs": 0.1,
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T13:51:18+00:00",
+    "checked_at": "2026-12-25T18:50:56+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -614,7 +627,7 @@
    "filter_id": "cf17677d",
    "rejected_examples": [],
    "requests": 1,
-   "secs": 2.0,
+   "secs": 18.4,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-25T00:51:46+00:00",
@@ -636,10 +649,10 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 1,
-   "secs": 0.1,
+   "secs": 0.2,
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T12:57:26+00:00",
+    "checked_at": "2026-12-25T18:50:58+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -659,7 +672,7 @@
    "careers_url": "https://careers.avalara.com/",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-24T18:51:12+00:00",
+    "checked_at": "2026-12-25T19:50:35+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -682,7 +695,7 @@
    "secs": 0.2,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T15:51:12+00:00",
+    "checked_at": "2026-12-25T23:51:02+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -701,7 +714,7 @@
    "careers_url": "https://www.axis.bank.in/careers",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T06:51:04+00:00",
+    "checked_at": "2026-12-25T21:51:06+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -713,7 +726,7 @@
     "avature"
    ],
    "status": "ok",
-   "fetched": 20,
+   "fetched": 21,
    "title_matches": 1,
    "matched": 1,
    "errors": [],
@@ -721,7 +734,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 10,
-   "secs": 8.0,
+   "secs": 9.2,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-25T13:51:18+00:00",
@@ -743,7 +756,7 @@
    "careers_url": "https://www.bmwgroup.jobs/in/en.html",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T06:51:09+00:00",
+    "checked_at": "2026-12-25T21:51:15+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -763,7 +776,7 @@
    "careers_url": "https://group.bnpparibas/en/careers/all-job-offers/india",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T06:51:32+00:00",
+    "checked_at": "2026-12-25T22:50:55+00:00",
     "fetched": 2,
     "matched": 2,
     "rejected_examples": []
@@ -783,7 +796,7 @@
    "careers_url": "https://bny.wd1.myworkdayjobs.com/",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T15:51:14+00:00",
+    "checked_at": "2026-12-26T03:51:15+00:00",
     "fetched": 1,
     "matched": 0,
     "rejected_examples": [
@@ -797,18 +810,18 @@
     "workday"
    ],
    "status": "ok",
-   "fetched": 25,
+   "fetched": 24,
    "title_matches": 0,
    "matched": 0,
    "errors": [],
    "notes": [
-    "workday: locationHierarchy in [Pune, Mumbai] (cached filter); read all 25 India postings"
+    "workday: locationHierarchy in [Pune, Mumbai] (cached filter); read all 24 India postings"
    ],
    "careers_url": null,
    "filter_id": "136243b9",
    "rejected_examples": [],
-   "requests": 3,
-   "secs": 20.2,
+   "requests": 2,
+   "secs": 3.8,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-25T00:51:46+00:00",
@@ -834,11 +847,11 @@
    ],
    "careers_url": null,
    "rejected_examples": [],
-   "requests": 25,
-   "secs": 136.4,
+   "requests": 27,
+   "secs": 140.5,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T20:51:20+00:00",
+    "checked_at": "2026-12-26T03:51:15+00:00",
     "fetched": 1,
     "missed_by_site": 0
    }
@@ -849,18 +862,18 @@
     "workday"
    ],
    "status": "ok",
-   "fetched": 61,
+   "fetched": 58,
    "title_matches": 1,
    "matched": 1,
    "errors": [],
    "notes": [
-    "workday: locations in [Ceejay House, Mumbai, Mumbai, Altimus, Mumbai, Nirlon Knowledge Park (BX) 9th & 11-12 floor, Mumbai, Nirlon Knowledge Park (IB) , 9th floor, Pune, Gera Commerzone SEZ] (cached filter); read all 61 India postings"
+    "workday: locations in [Ceejay House, Mumbai, Mumbai, Altimus, Mumbai, Nirlon Knowledge Park (BX) 9th & 11-12 floor, Mumbai, Nirlon Knowledge Park (IB) , 9th floor, Pune, Gera Commerzone SEZ] (cached filter); read all 58 India postings"
    ],
    "careers_url": null,
    "filter_id": "1d5bbdf9",
    "rejected_examples": [],
-   "requests": 4,
-   "secs": 20.9,
+   "requests": 3,
+   "secs": 21.8,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-24T22:51:13+00:00",
@@ -882,7 +895,7 @@
    "careers_url": "https://baxterplanning.applytojob.com/apply",
    "rejected_examples": [],
    "requests": 2,
-   "secs": 2.2,
+   "secs": 2.5,
    "fail_streak": 0
   },
   {
@@ -899,7 +912,7 @@
    "careers_url": "https://www.billdesk.com/web/careers",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-24T19:51:18+00:00",
+    "checked_at": "2026-12-25T21:51:15+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -919,7 +932,7 @@
    "careers_url": "https://www.biz2credit.com/careers",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-24T19:51:33+00:00",
+    "checked_at": "2026-12-25T20:50:38+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -945,8 +958,8 @@
     "location: Data Engineering, Director | Gurugram, India",
     "location: Client Data Ops - Aladdin Data, Director | Gurugram, India"
    ],
-   "requests": 2,
-   "secs": 3.4,
+   "requests": 4,
+   "secs": 55.5,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-25T06:51:32+00:00",
@@ -960,25 +973,25 @@
     "avature"
    ],
    "status": "ok",
-   "fetched": 92,
+   "fetched": 95,
    "title_matches": 7,
    "matched": 1,
    "errors": [],
    "notes": [],
    "careers_url": null,
    "rejected_examples": [
-    "location: Senior Software Engineer – Data and Platform Tools – Bloomberg Connects | New York, New York, United States of America",
-    "location: Senior Data Management Professional - Data Engineering - Private Credit | Dublin, Ireland",
-    "location: Senior Data Management Professional - Data Engineering - Entities | New York, New York, United States of America",
     "location: Senior Data Management Professional – Automation Engineer - Economics News | New York, New York, United States of America",
+    "location: Senior Data Management Professional - Data Engineering - Private Credit | Dublin, Ireland",
     "location: Senior Data Management Professional - Data Engineering - OTC Composites & Instruments | Dublin, Ireland",
-    "location: Senior Software Engineer - Hadoop Infrastructure | New York, New York, United States of America"
+    "location: Senior Data Management Professional - Data Engineering - Entities | New York, New York, United States of America",
+    "location: Senior Software Engineer - Hadoop Infrastructure | New York, New York, United States of America",
+    "location: Senior Software Engineer – Data and Platform Tools – Bloomberg Connects | New York, New York, United States of America"
    ],
    "requests": 15,
-   "secs": 16.2,
+   "secs": 18.0,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T21:51:20+00:00",
+    "checked_at": "2026-12-26T03:51:15+00:00",
     "fetched": 3,
     "missed_by_site": 0
    }
@@ -997,7 +1010,7 @@
    "careers_url": "https://bookmyshow.hire.trakstar.com/",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T13:51:18+00:00",
+    "checked_at": "2026-12-26T01:50:43+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -1017,10 +1030,10 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 1,
-   "secs": 0.6,
+   "secs": 0.4,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T21:51:20+00:00",
+    "checked_at": "2026-12-26T02:51:22+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -1042,10 +1055,10 @@
    "filter_id": "14e374a5",
    "rejected_examples": [],
    "requests": 1,
-   "secs": 17.2,
+   "secs": 16.2,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T19:51:33+00:00",
+    "checked_at": "2026-12-26T01:50:43+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -1066,7 +1079,7 @@
     "location: fraud analytics engineer | bengaluru; bengaluru"
    ],
    "requests": 1,
-   "secs": 0.5,
+   "secs": 0.1,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-24T22:51:13+00:00",
@@ -1108,27 +1121,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "ok",
-   "fetched": 32,
-   "title_matches": 3,
+   "status": "error",
+   "fetched": 0,
+   "title_matches": 0,
    "matched": 0,
-   "errors": [],
-   "notes": [
-    "workday: no India facet; location filters: locationCountry (1 values), locationRegionStateProvince (9 values), locations (14 values) (cached filter)",
-    "answered on a later retry"
+   "errors": [
+    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
    ],
+   "notes": [],
    "careers_url": "https://chamberlain.wd1.myworkdayjobs.com/Chamberlain_Group",
-   "filter_id": "bf21a9e8",
-   "rejected_examples": [
-    "location: Lead Analytics Engineer | Oak Brook, IL",
-    "location: Lead Analytics Engineer | Oak Brook, IL",
-    "location: Lead Analytics Engineer | Oak Brook, IL"
-   ],
-   "requests": 10,
-   "secs": 63.4,
-   "fail_streak": 0,
+   "rejected_examples": [],
+   "requests": 11,
+   "secs": 71.5,
+   "fail_streak": 1,
    "linkedin": {
-    "checked_at": "2026-12-25T14:51:17+00:00",
+    "checked_at": "2026-12-25T18:50:58+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -1148,10 +1155,10 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 9,
-   "secs": 34.2,
+   "secs": 2.1,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T15:51:15+00:00",
+    "checked_at": "2026-12-25T23:51:02+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -1170,7 +1177,7 @@
    "careers_url": "https://careers.cimpress.com/",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T14:51:17+00:00",
+    "checked_at": "2026-12-26T02:51:10+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -1190,7 +1197,7 @@
    "careers_url": "https://www.circle.com/careers",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T14:51:17+00:00",
+    "checked_at": "2026-12-26T02:50:39+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -1202,18 +1209,18 @@
     "workday"
    ],
    "status": "ok",
-   "fetched": 23,
+   "fetched": 24,
    "title_matches": 0,
    "matched": 0,
    "errors": [],
    "notes": [
-    "workday: locations in [Mumbai, India, Pune, India] (cached filter); read all 23 India postings"
+    "workday: locations in [Mumbai, India, Pune, India] (cached filter); read all 24 India postings"
    ],
    "careers_url": null,
    "filter_id": "ae37a651",
    "rejected_examples": [],
-   "requests": 4,
-   "secs": 60.4,
+   "requests": 2,
+   "secs": 1.9,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-24T22:51:13+00:00",
@@ -1238,21 +1245,21 @@
    ],
    "careers_url": null,
    "rejected_examples": [],
-   "requests": 11,
-   "secs": 134.7,
-   "fail_streak": 4,
+   "requests": 3,
+   "secs": 19.0,
+   "fail_streak": 5,
    "carried": {
     "from": "2026-12-24T17:02:23+00:00",
     "roles": 19
    },
    "linkedin": {
-    "checked_at": "2026-12-25T12:51:35+00:00",
+    "checked_at": "2026-12-25T17:48:19+00:00",
     "fetched": 10,
     "matched": 0,
     "rejected_examples": []
    },
    "alerts": [
-    "site failed 4 scans in a row; showing 19 roles last verified 2026-12-24"
+    "site failed 5 scans in a row; showing 19 roles last verified 2026-12-24"
    ]
   },
   {
@@ -1269,7 +1276,7 @@
    "careers_url": "https://www.claroda.com/careers",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T05:51:22+00:00",
+    "checked_at": "2026-12-25T20:50:49+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -1289,7 +1296,7 @@
    "careers_url": "https://careers.kula.ai/clevertap",
    "rejected_examples": [],
    "requests": 1,
-   "secs": 0.5,
+   "secs": 1.0,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-24T22:51:15+00:00",
@@ -1338,10 +1345,10 @@
    "filter_id": "cf17677d",
    "rejected_examples": [],
    "requests": 1,
-   "secs": 1.8,
+   "secs": 2.2,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T15:51:12+00:00",
+    "checked_at": "2026-12-25T23:51:10+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -1390,7 +1397,7 @@
    "secs": 0.0,
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T10:36:18+00:00",
+    "checked_at": "2026-12-26T05:51:09+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -1410,7 +1417,7 @@
    "careers_url": "https://jobs.lever.co/coupa",
    "rejected_examples": [],
    "requests": 1,
-   "secs": 0.5,
+   "secs": 0.1,
    "fail_streak": 0
   },
   {
@@ -1430,15 +1437,15 @@
    "rejected_examples": [],
    "requests": 1,
    "secs": 0.1,
-   "fail_streak": 7,
+   "fail_streak": 8,
    "linkedin": {
-    "checked_at": "2026-12-25T14:51:19+00:00",
+    "checked_at": "2026-12-25T18:51:01+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
    },
    "alerts": [
-    "site failed 7 scans in a row; no roles kept"
+    "site failed 8 scans in a row; no roles kept"
    ]
   },
   {
@@ -1455,7 +1462,7 @@
    "careers_url": "https://creliohealth.com/careers/",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T06:51:09+00:00",
+    "checked_at": "2026-12-25T21:51:06+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -1466,24 +1473,24 @@
    "platforms": [
     "workday"
    ],
-   "status": "ok",
-   "fetched": 34,
+   "status": "error",
+   "fetched": 0,
    "title_matches": 0,
    "matched": 0,
-   "errors": [],
-   "notes": [
-    "workday: locationCountry=India (cached filter); read all 34 India postings"
+   "errors": [
+    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
    ],
+   "notes": [],
    "careers_url": null,
-   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 3,
-   "secs": 38.3,
-   "fail_streak": 0,
-   "linkedin_crosscheck": {
+   "requests": 2,
+   "secs": 18.9,
+   "fail_streak": 1,
+   "linkedin": {
     "checked_at": "2026-12-25T01:52:04+00:00",
     "fetched": 0,
-    "missed_by_site": 0
+    "matched": 0,
+    "rejected_examples": []
    }
   },
   {
@@ -1500,7 +1507,7 @@
    "careers_url": "https://cummins.jobs/",
    "rejected_examples": [],
    "requests": 31,
-   "secs": 1.6,
+   "secs": 5.5,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-24T21:51:35+00:00",
@@ -1514,18 +1521,18 @@
     "workday"
    ],
    "status": "ok",
-   "fetched": 102,
+   "fetched": 101,
    "title_matches": 0,
    "matched": 0,
    "errors": [],
    "notes": [
-    "workday: primaryLocation in [Borivli, Mumbai, Chembur, Mumbai, Mumbai, Mumbai, Pune, Pune-DBIL…] (cached filter); read all 102 India postings"
+    "workday: primaryLocation in [Borivli, Mumbai, Chembur, Mumbai, Mumbai, Mumbai, Pune, Pune-DBIL…] (cached filter); read all 101 India postings"
    ],
    "careers_url": null,
    "filter_id": "718cbb6f",
    "rejected_examples": [],
-   "requests": 7,
-   "secs": 61.9,
+   "requests": 6,
+   "secs": 28.6,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-25T06:51:09+00:00",
@@ -1571,10 +1578,10 @@
    "careers_url": "https://jobs.dnv.com/locations/india",
    "rejected_examples": [],
    "requests": 10,
-   "secs": 3.8,
+   "secs": 6.3,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T19:51:18+00:00",
+    "checked_at": "2026-12-25T23:51:10+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -1593,7 +1600,7 @@
    "careers_url": "https://www.3ds.com/careers/jobs?location=Pune",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T14:51:19+00:00",
+    "checked_at": "2026-12-26T02:51:22+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -1616,13 +1623,13 @@
     "location: Engineering Manager - Databricks SQL Control Plane | Mountain View, California",
     "location: Manager, Technical Solutions Spark | Bengaluru, India",
     "location: Senior Manager - Technical Solutions (Big Data / AI) | Bengaluru, India",
+    "location: Senior Software Engineer - Distributed Data Systems | Mountain View, California",
     "location: Senior Software Engineer - Distributed Data Systems | San Francisco, California",
     "location: Senior Software Engineer - Distributed Data Systems | Belgrade, Serbia",
-    "location: Senior Software Engineer - Distributed Data Systems | Mountain View, California",
     "location: Software Engineer - Distributed Data Systems | Belgrade, Serbia"
    ],
    "requests": 1,
-   "secs": 0.3,
+   "secs": 0.2,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-24T22:51:15+00:00",
@@ -1646,11 +1653,11 @@
    "careers_url": null,
    "filter_id": "ee9a56e7",
    "rejected_examples": [],
-   "requests": 9,
-   "secs": 66.6,
+   "requests": 10,
+   "secs": 85.6,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T19:51:33+00:00",
+    "checked_at": "2026-12-26T02:51:22+00:00",
     "fetched": 2,
     "missed_by_site": 0
    }
@@ -1671,7 +1678,7 @@
     "location: Software Engineer, Data Engineering | Hyderabad, India"
    ],
    "requests": 1,
-   "secs": 0.1,
+   "secs": 0.2,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-25T06:51:04+00:00",
@@ -1685,21 +1692,21 @@
     "workday"
    ],
    "status": "ok",
-   "fetched": 34,
+   "fetched": 33,
    "title_matches": 3,
    "matched": 3,
    "errors": [],
    "notes": [
-    "workday: Location_Country=India (cached filter); read all 34 India postings"
+    "workday: Location_Country=India (cached filter); read all 33 India postings"
    ],
    "careers_url": null,
    "filter_id": "5dacb87c",
    "rejected_examples": [],
    "requests": 2,
-   "secs": 2.1,
+   "secs": 22.1,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T19:51:18+00:00",
+    "checked_at": "2026-12-26T01:50:43+00:00",
     "fetched": 4,
     "missed_by_site": 0
    }
@@ -1718,7 +1725,7 @@
    "careers_url": "https://www.dreamsports.group/",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-24T22:50:44+00:00",
+    "checked_at": "2026-12-25T20:50:49+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -1730,7 +1737,7 @@
     "lever"
    ],
    "status": "ok",
-   "fetched": 37,
+   "fetched": 32,
    "title_matches": 2,
    "matched": 0,
    "errors": [],
@@ -1741,7 +1748,7 @@
     "older than 365 days: Software Engineer (Data Engineering) | 2022-12-24"
    ],
    "requests": 1,
-   "secs": 0.5,
+   "secs": 1.4,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-25T06:51:09+00:00",
@@ -1807,10 +1814,10 @@
     "location: Lead Palantir Data Software Engineer | Coimbatore, India"
    ],
    "requests": 27,
-   "secs": 12.5,
+   "secs": 14.9,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T20:51:20+00:00",
+    "checked_at": "2026-12-26T02:51:22+00:00",
     "fetched": 1,
     "missed_by_site": 1
    }
@@ -1829,7 +1836,7 @@
    "careers_url": "https://www.esteco.com/",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T16:51:03+00:00",
+    "checked_at": "2026-12-26T05:50:56+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -1841,7 +1848,7 @@
     "eightfold"
    ],
    "status": "ok",
-   "fetched": 97,
+   "fetched": 95,
    "title_matches": 2,
    "matched": 2,
    "errors": [],
@@ -1849,7 +1856,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 19,
-   "secs": 6.2,
+   "secs": 4.0,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-25T02:51:33+00:00",
@@ -1862,24 +1869,24 @@
    "platforms": [
     "workday"
    ],
-   "status": "ok",
-   "fetched": 116,
+   "status": "error",
+   "fetched": 0,
    "title_matches": 0,
    "matched": 0,
-   "errors": [],
-   "notes": [
-    "workday: locations in [IND - Maharashtra - Mumbai, IND - Maharashtra - Pune] (cached filter); read all 116 India postings"
+   "errors": [
+    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
    ],
+   "notes": [],
    "careers_url": null,
-   "filter_id": "ee4dfaca",
    "rejected_examples": [],
-   "requests": 8,
-   "secs": 80.4,
-   "fail_streak": 0,
-   "linkedin_crosscheck": {
+   "requests": 2,
+   "secs": 20.5,
+   "fail_streak": 1,
+   "linkedin": {
     "checked_at": "2026-12-25T10:36:39+00:00",
     "fetched": 0,
-    "missed_by_site": 0
+    "matched": 0,
+    "rejected_examples": []
    }
   },
   {
@@ -1888,7 +1895,7 @@
     "oracle"
    ],
    "status": "ok",
-   "fetched": 182,
+   "fetched": 180,
    "title_matches": 0,
    "matched": 0,
    "errors": [],
@@ -1898,7 +1905,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 19,
-   "secs": 11.5,
+   "secs": 10.9,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-25T06:51:32+00:00",
@@ -1924,7 +1931,7 @@
     "location: Senior Data Engineer (ETL Frameworks) | India"
    ],
    "requests": 10,
-   "secs": 5.1,
+   "secs": 5.7,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-25T15:51:14+00:00",
@@ -1951,8 +1958,8 @@
     "location: Staff - GCP Data Engineer | Bangalore Office BLS2",
     "location: Senior Staff Engineer - Network Telemetry & Data Platforms | Bangalore Office BLS2"
    ],
-   "requests": 1,
-   "secs": 1.7,
+   "requests": 2,
+   "secs": 19.9,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-25T13:51:18+00:00",
@@ -1974,7 +1981,7 @@
    "careers_url": "https://eruditus.com/",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T06:51:04+00:00",
+    "checked_at": "2026-12-25T21:50:50+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -1997,10 +2004,10 @@
    "filter_id": "82834e4e",
    "rejected_examples": [],
    "requests": 5,
-   "secs": 43.4,
+   "secs": 41.1,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T19:51:33+00:00",
+    "checked_at": "2026-12-26T01:50:54+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -2019,7 +2026,7 @@
    "careers_url": "https://www.forvia.com/en/careers",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T06:51:04+00:00",
+    "checked_at": "2026-12-25T21:51:15+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -2061,7 +2068,7 @@
    "careers_url": "https://careers.fedex.com/jobs",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-24T16:50:57+00:00",
+    "checked_at": "2026-12-25T18:50:56+00:00",
     "fetched": 1,
     "matched": 1,
     "rejected_examples": []
@@ -2081,7 +2088,7 @@
    "careers_url": "https://www.federalbank.co.in/careers",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T16:51:03+00:00",
+    "checked_at": "2026-12-26T04:51:13+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -2101,7 +2108,7 @@
    "careers_url": "https://firstadvantage.applytojob.com/apply",
    "rejected_examples": [],
    "requests": 1,
-   "secs": 0.1,
+   "secs": 0.5,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-25T07:51:28+00:00",
@@ -2123,7 +2130,7 @@
    "careers_url": "https://www.firstcry.com/careers",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T06:51:09+00:00",
+    "checked_at": "2026-12-25T22:50:55+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -2135,18 +2142,18 @@
     "workday"
    ],
    "status": "ok",
-   "fetched": 38,
+   "fetched": 36,
    "title_matches": 1,
    "matched": 1,
    "errors": [],
    "notes": [
-    "workday: locations in [Bengaluru - GS, India, Chennai, India, Noida, India, Pune - Trion Business Park, India, Thane, India] (cached filter); read all 38 India postings"
+    "workday: locations in [Bengaluru - GS, India, Chennai, India, Noida, India, Pune - Trion Business Park, India, Thane, India] (cached filter); read all 36 India postings"
    ],
    "careers_url": null,
    "filter_id": "618d8e7e",
    "rejected_examples": [],
-   "requests": 3,
-   "secs": 19.7,
+   "requests": 2,
+   "secs": 3.5,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-24T20:51:20+00:00",
@@ -2203,7 +2210,7 @@
     "location: Software Engineer, Data | San Jose, California; San Jose, California"
    ],
    "requests": 1,
-   "secs": 0.5,
+   "secs": 0.6,
    "fail_streak": 0
   },
   {
@@ -2220,7 +2227,7 @@
    "careers_url": "https://ats.rippling.com/forbes-advisor/jobs",
    "rejected_examples": [],
    "requests": 7,
-   "secs": 1.4,
+   "secs": 1.0,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-25T12:57:26+00:00",
@@ -2242,7 +2249,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 1,
-   "secs": 0.3,
+   "secs": 0.4,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-25T02:51:33+00:00",
@@ -2283,16 +2290,16 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 1,
-   "secs": 0.2,
-   "fail_streak": 29,
+   "secs": 0.3,
+   "fail_streak": 30,
    "linkedin": {
-    "checked_at": "2026-12-25T14:51:17+00:00",
+    "checked_at": "2026-12-25T18:50:56+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
    },
    "alerts": [
-    "site failed 29 scans in a row; no roles kept"
+    "site failed 30 scans in a row; no roles kept"
    ]
   },
   {
@@ -2309,7 +2316,7 @@
    "careers_url": "https://careers.generac.com/en/brands/gbtc/",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T12:57:26+00:00",
+    "checked_at": "2026-12-26T01:50:54+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -2331,8 +2338,8 @@
    "careers_url": null,
    "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 9,
-   "secs": 82.0,
+   "requests": 7,
+   "secs": 46.7,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-25T12:57:26+00:00",
@@ -2390,7 +2397,7 @@
     "goldman"
    ],
    "status": "ok",
-   "fetched": 503,
+   "fetched": 495,
    "title_matches": 9,
    "matched": 0,
    "errors": [],
@@ -2401,13 +2408,13 @@
     "location: Data Engineer - Global Banking&Markets - Warsaw-Vice President-Software Engineering | Warsaw, Mazowieckie, Poland",
     "location: Global Banking & Markets, Quantitative Volatility Trading Data Engineer, Vice President, Hong Kong | Hong Kong, Hong Kong",
     "location: Asset & Wealth Management- Data Engineering - Cloud Architect - Software Engineer - Vice President - Dallas | Dallas, TX, United States",
-    "location: The Core Engineering, Shared Services, Data Engineering, Vice President, Dallas | Dallas, TX, United States",
     "location: The Core Engineering, Shared Services, Data Engineering, Associate, Dallas: | Dallas, TX, United States",
-    "location: Asset & Wealth Management: Data Lakehouse and AI Data Platform Engineer - Associate - Athens | Athens, Attica, Greece",
-    "location: Asset & Wealth Management: Data Lakehouse and AI Data Platform Engineer, Vice President, Athens | Athens, Attica, Greece"
+    "location: The Core Engineering, Shared Services, Data Engineering, Vice President, Dallas | Dallas, TX, United States",
+    "location: The Core Engineering - NFR & Controls Data Eng - Associate - Bengaluru | Bengaluru, Karnataka, India",
+    "location: Asset & Wealth Management: Data Lakehouse and AI Data Platform Engineer - Associate - Athens | Athens, Attica, Greece"
    ],
    "requests": 16,
-   "secs": 1.8,
+   "secs": 4.3,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-25T07:51:28+00:00",
@@ -2429,7 +2436,7 @@
    "careers_url": "https://www.google.com/about/careers/applications/jobs/results?location=India",
    "rejected_examples": [],
    "requests": 23,
-   "secs": 1.5,
+   "secs": 8.6,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-25T07:51:58+00:00",
@@ -2451,7 +2458,7 @@
    "careers_url": "https://www.hdfc.bank.in/careers",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-24T16:51:10+00:00",
+    "checked_at": "2026-12-25T19:51:18+00:00",
     "fetched": 1,
     "matched": 1,
     "rejected_examples": []
@@ -2474,15 +2481,15 @@
    "rejected_examples": [],
    "requests": 1,
    "secs": 369.8,
-   "fail_streak": 29,
+   "fail_streak": 30,
    "linkedin": {
-    "checked_at": "2026-12-25T12:57:26+00:00",
+    "checked_at": "2026-12-26T04:51:13+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
    },
    "alerts": [
-    "site failed 29 scans in a row; no roles kept"
+    "site failed 30 scans in a row; no roles kept"
    ]
   },
   {
@@ -2491,7 +2498,7 @@
     "jobsyn"
    ],
    "status": "ok",
-   "fetched": 61,
+   "fetched": 55,
    "title_matches": 0,
    "matched": 0,
    "errors": [],
@@ -2499,7 +2506,7 @@
    "careers_url": "https://mycareer.hsbc.com/en_GB/external/SearchJobs",
    "rejected_examples": [],
    "requests": 24,
-   "secs": 1.3,
+   "secs": 7.8,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-25T14:51:17+00:00",
@@ -2521,7 +2528,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 1,
-   "secs": 0.8,
+   "secs": 3.9,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-25T07:51:58+00:00",
@@ -2534,29 +2541,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "ok",
-   "fetched": 790,
-   "title_matches": 5,
+   "status": "error",
+   "fetched": 0,
+   "title_matches": 0,
    "matched": 2,
-   "errors": [],
-   "notes": [
-    "workday: locationCountry=India; 805 India postings, no Pune/Mumbai filter found among: locationCountry (59 values) (cached filter)",
-    "answered on a later retry"
+   "errors": [
+    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
    ],
+   "notes": [],
    "careers_url": null,
-   "filter_id": "cf17677d",
-   "rejected_examples": [
-    "location: Data Engineer-65175 | Hyderabad, Telangana, India",
-    "location: Celonis Data Engineer | Bengaluru, Karnataka, India; Krakow, Lesser Poland, Poland",
-    "location: Enterprise Solutions Engineer (Data & Infrastructure) | Hyderabad, Telangana, India; Kolkata, West Bengal, India",
-    "location: Legal & Integrity Operations Developer & Data Analyst | Bengaluru, Karnataka, India",
-    "location: Service Manager - Databricks platform, AICC | Bengaluru, Karnataka, India"
-   ],
-   "requests": 53,
-   "secs": 134.1,
-   "fail_streak": 0,
+   "rejected_examples": [],
+   "requests": 5,
+   "secs": 72.1,
+   "fail_streak": 1,
    "linkedin": {
-    "checked_at": "2026-12-25T08:51:22+00:00",
+    "checked_at": "2026-12-25T17:49:09+00:00",
     "fetched": 2,
     "matched": 2,
     "rejected_examples": []
@@ -2578,7 +2577,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 15,
-   "secs": 8.3,
+   "secs": 11.4,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-25T12:57:26+00:00",
@@ -2592,7 +2591,7 @@
    "status": "not scanned",
    "fetched": 0,
    "title_matches": 0,
-   "matched": 13,
+   "matched": 12,
    "errors": [],
    "notes": [
     "platform: IBM own site; no public feed seen"
@@ -2600,9 +2599,9 @@
    "careers_url": "https://www.ibm.com/in-en/careers",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-24T18:57:23+00:00",
-    "fetched": 13,
-    "matched": 13,
+    "checked_at": "2026-12-25T19:51:18+00:00",
+    "fetched": 12,
+    "matched": 12,
     "rejected_examples": []
    }
   },
@@ -2623,15 +2622,15 @@
    "rejected_examples": [],
    "requests": 1,
    "secs": 369.7,
-   "fail_streak": 29,
+   "fail_streak": 30,
    "linkedin": {
-    "checked_at": "2026-12-25T14:57:01+00:00",
+    "checked_at": "2026-12-25T19:57:04+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
    },
    "alerts": [
-    "site failed 29 scans in a row; no roles kept"
+    "site failed 30 scans in a row; no roles kept"
    ]
   },
   {
@@ -2648,7 +2647,7 @@
    "careers_url": "https://careers.icici.bank.in/",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T05:51:22+00:00",
+    "checked_at": "2026-12-25T21:51:06+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -2668,7 +2667,7 @@
    "careers_url": "https://www.idfcfirstbank.com/careers",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T06:51:04+00:00",
+    "checked_at": "2026-12-25T21:51:06+00:00",
     "fetched": 1,
     "matched": 0,
     "rejected_examples": [
@@ -2690,10 +2689,10 @@
    "careers_url": "https://jobs.lever.co/idt",
    "rejected_examples": [],
    "requests": 1,
-   "secs": 1.1,
+   "secs": 0.2,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T03:51:12+00:00",
+    "checked_at": "2026-12-25T21:51:06+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -2712,7 +2711,7 @@
    "careers_url": "https://ideas-sas.icims.com/jobs/intro",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T15:51:14+00:00",
+    "checked_at": "2026-12-26T03:51:15+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -2734,10 +2733,10 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 10,
-   "secs": 5.7,
+   "secs": 4.6,
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T12:57:26+00:00",
+    "checked_at": "2026-12-26T04:51:13+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -2757,7 +2756,7 @@
    "careers_url": "https://www.indusind.com/in/en/careers.html",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T06:51:32+00:00",
+    "checked_at": "2026-12-25T22:51:00+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -2777,7 +2776,7 @@
    "careers_url": "https://www.infiniteelectronics.com/",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T15:51:14+00:00",
+    "checked_at": "2026-12-26T05:51:09+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -2799,10 +2798,10 @@
    "careers_url": "https://jobs.jobvite.com/infoblox",
    "rejected_examples": [],
    "requests": 10,
-   "secs": 4.1,
+   "secs": 9.0,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T02:57:43+00:00",
+    "checked_at": "2026-12-25T17:49:09+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -2826,19 +2825,19 @@
    "rejected_examples": [],
    "requests": 1,
    "secs": 0.3,
-   "fail_streak": 6,
+   "fail_streak": 7,
    "carried": {
     "from": "2026-12-24T00:51:26+00:00",
     "roles": 1
    },
    "linkedin": {
-    "checked_at": "2026-12-25T10:36:18+00:00",
+    "checked_at": "2026-12-25T17:48:23+00:00",
     "fetched": 1,
     "matched": 0,
     "rejected_examples": []
    },
    "alerts": [
-    "site failed 6 scans in a row; showing 1 roles last verified 2026-12-24"
+    "site failed 7 scans in a row; showing 1 roles last verified 2026-12-24"
    ]
   },
   {
@@ -2855,8 +2854,8 @@
    "careers_url": "https://www.jefferies.com/careers/",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-24T18:57:23+00:00",
-    "fetched": 3,
+    "checked_at": "2026-12-25T20:50:49+00:00",
+    "fetched": 2,
     "matched": 1,
     "rejected_examples": []
    }
@@ -2875,7 +2874,7 @@
    "careers_url": "https://careers.jio.com/",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T06:51:09+00:00",
+    "checked_at": "2026-12-25T22:51:00+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -2895,7 +2894,7 @@
    "careers_url": "https://careers.jiostar.com/",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-24T22:51:15+00:00",
+    "checked_at": "2026-12-25T21:51:15+00:00",
     "fetched": 2,
     "matched": 2,
     "rejected_examples": []
@@ -2907,7 +2906,7 @@
     "eightfold"
    ],
    "status": "ok",
-   "fetched": 131,
+   "fetched": 129,
    "title_matches": 0,
    "matched": 0,
    "errors": [],
@@ -2915,7 +2914,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 25,
-   "secs": 8.2,
+   "secs": 8.7,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-25T14:51:19+00:00",
@@ -2928,26 +2927,24 @@
    "platforms": [
     "workday"
    ],
-   "status": "ok",
-   "fetched": 85,
-   "title_matches": 1,
+   "status": "error",
+   "fetched": 0,
+   "title_matches": 0,
    "matched": 0,
-   "errors": [],
-   "notes": [
-    "workday: locations in [Aurangabad, Maharashtra, India, Bangalore, Karnataka, India, Chandigarh, Chandigarh, India, Chandigarh, Haryana, India, Delhi, Delhi, India, Gurgaon, Haryana, India…] (cached filter); read all 85 India postings"
+   "errors": [
+    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
    ],
+   "notes": [],
    "careers_url": null,
-   "filter_id": "c4110310",
-   "rejected_examples": [
-    "location: Manager, Forward Deployed Engineer, Data & Intelligence | Hyderabad, Andhra Pradesh, India"
-   ],
-   "requests": 7,
-   "secs": 47.0,
-   "fail_streak": 0,
-   "linkedin_crosscheck": {
+   "rejected_examples": [],
+   "requests": 2,
+   "secs": 18.3,
+   "fail_streak": 1,
+   "linkedin": {
     "checked_at": "2026-12-25T02:51:21+00:00",
     "fetched": 0,
-    "missed_by_site": 0
+    "matched": 0,
+    "rejected_examples": []
    }
   },
   {
@@ -2955,24 +2952,30 @@
    "platforms": [
     "workday"
    ],
-   "status": "ok",
-   "fetched": 118,
-   "title_matches": 1,
+   "status": "error",
+   "fetched": 0,
+   "title_matches": 0,
    "matched": 1,
-   "errors": [],
+   "errors": [
+    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   ],
    "notes": [
-    "workday: locations in [Ahmedabad-Gujarat-India, Andheri(East), Mumbai-Maharashtra-India, Bangalore-Karnataka-India, Bengaluru-Karnataka-India, Chennai-Tamil Nadu-India, Gurgaon-Haryana-India…] (cached filter); read all 118 India postings"
+    "site failed today; showing 1 roles from the scan at 2026-12-25T17:06:27+00:00"
    ],
    "careers_url": null,
-   "filter_id": "ab447b15",
    "rejected_examples": [],
-   "requests": 7,
-   "secs": 24.1,
-   "fail_streak": 0,
-   "linkedin_crosscheck": {
+   "requests": 4,
+   "secs": 22.7,
+   "fail_streak": 1,
+   "carried": {
+    "from": "2026-12-25T17:06:27+00:00",
+    "roles": 1
+   },
+   "linkedin": {
     "checked_at": "2026-12-25T12:57:26+00:00",
     "fetched": 0,
-    "missed_by_site": 0
+    "matched": 0,
+    "rejected_examples": []
    }
   },
   {
@@ -2981,21 +2984,21 @@
     "workday"
    ],
    "status": "ok",
-   "fetched": 50,
+   "fetched": 48,
    "title_matches": 0,
    "matched": 0,
    "errors": [],
    "notes": [
-    "workday: Country=India (cached filter); read all 50 India postings"
+    "workday: Country=India (cached filter); read all 48 India postings"
    ],
    "careers_url": null,
    "filter_id": "82005d75",
    "rejected_examples": [],
    "requests": 3,
-   "secs": 3.3,
+   "secs": 4.8,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T03:51:14+00:00",
+    "checked_at": "2026-12-25T19:51:18+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -3006,7 +3009,7 @@
    "status": "not scanned",
    "fetched": 0,
    "title_matches": 0,
-   "matched": 1,
+   "matched": 0,
    "errors": [],
    "notes": [
     "no public job feed found"
@@ -3014,9 +3017,9 @@
    "careers_url": "https://www.kotak.bank.in/en/about-us/careers.html",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T05:51:27+00:00",
-    "fetched": 1,
-    "matched": 1,
+    "checked_at": "2026-12-25T21:51:15+00:00",
+    "fetched": 0,
+    "matched": 0,
     "rejected_examples": []
    }
   },
@@ -3037,7 +3040,7 @@
    "filter_id": "9954333d",
    "rejected_examples": [],
    "requests": 1,
-   "secs": 2.5,
+   "secs": 2.4,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-25T14:51:19+00:00",
@@ -3059,7 +3062,7 @@
    "careers_url": "https://lentra.ai/",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T16:50:47+00:00",
+    "checked_at": "2026-12-26T04:51:13+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -3133,7 +3136,7 @@
    "filter_id": "5dacb87c",
    "rejected_examples": [],
    "requests": 3,
-   "secs": 4.1,
+   "secs": 4.5,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-24T21:51:35+00:00",
@@ -3147,12 +3150,12 @@
     "workday"
    ],
    "status": "ok",
-   "fetched": 53,
+   "fetched": 49,
    "title_matches": 3,
    "matched": 0,
    "errors": [],
    "notes": [
-    "workday: locations in [IND - Maharashtra - Mumbai (WeWork), IND - Maharashtra - Pune (Wework), IND - Telangana - Hyderabad, IND - Telangana - Hyderabad (Hitec City Raidurg)] (cached filter); read all 53 India postings"
+    "workday: locations in [IND - Maharashtra - Mumbai (WeWork), IND - Maharashtra - Pune (Wework), IND - Telangana - Hyderabad, IND - Telangana - Hyderabad (Hitec City Raidurg)] (cached filter); read all 49 India postings"
    ],
    "careers_url": null,
    "filter_id": "6dd783d5",
@@ -3162,7 +3165,7 @@
     "location: Lead Analytics Engineer | IND - Telangana - Hyderabad (Hitec City Raidurg)"
    ],
    "requests": 4,
-   "secs": 23.2,
+   "secs": 37.1,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-24T22:51:15+00:00",
@@ -3175,24 +3178,24 @@
    "platforms": [
     "workday"
    ],
-   "status": "ok",
-   "fetched": 124,
+   "status": "error",
+   "fetched": 0,
    "title_matches": 0,
    "matched": 0,
-   "errors": [],
-   "notes": [
-    "workday: locations in [India, Airoli, 400708, India,Maharashtra,Pune,411014, India,Maharashtra,Thane,421101, India, Maharashtra, Thane, 421101, India, Maharashtra, Thane, 421302, India,Maharasthra,Pune,410501…] (cached filter); read all 124 India postings"
+   "errors": [
+    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
    ],
+   "notes": [],
    "careers_url": null,
-   "filter_id": "0c04e38e",
    "rejected_examples": [],
-   "requests": 7,
-   "secs": 48.2,
-   "fail_streak": 0,
-   "linkedin_crosscheck": {
+   "requests": 3,
+   "secs": 39.0,
+   "fail_streak": 1,
+   "linkedin": {
     "checked_at": "2026-12-24T22:51:15+00:00",
     "fetched": 0,
-    "missed_by_site": 0
+    "matched": 0,
+    "rejected_examples": []
    }
   },
   {
@@ -3212,7 +3215,7 @@
    "filter_id": "90e0c91b",
    "rejected_examples": [],
    "requests": 3,
-   "secs": 3.7,
+   "secs": 19.7,
    "fail_streak": 0
   },
   {
@@ -3220,26 +3223,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "ok",
-   "fetched": 80,
-   "title_matches": 2,
+   "status": "error",
+   "fetched": 0,
+   "title_matches": 0,
    "matched": 0,
-   "errors": [],
-   "notes": [
-    "workday: Location_Country=India (cached filter); read all 80 India postings",
-    "answered on a later retry"
+   "errors": [
+    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
    ],
+   "notes": [],
    "careers_url": null,
-   "filter_id": "5dacb87c",
-   "rejected_examples": [
-    "location: Oliver Wyman - Lead Data Engineer - Data and Analytics (DNA) - Gurugram, India | Gurugram - Horizon",
-    "location: Oliver Wyman - Data Engineer / Senior Data Engineer - Data and Analytics (DNA) - Gurugram, India | Gurugram - Horizon"
-   ],
-   "requests": 6,
-   "secs": 56.1,
-   "fail_streak": 0,
+   "rejected_examples": [],
+   "requests": 2,
+   "secs": 20.1,
+   "fail_streak": 1,
    "linkedin": {
-    "checked_at": "2026-12-25T07:51:28+00:00",
+    "checked_at": "2026-12-25T17:48:23+00:00",
     "fetched": 1,
     "matched": 0,
     "rejected_examples": [
@@ -3252,24 +3250,24 @@
    "platforms": [
     "workday"
    ],
-   "status": "ok",
-   "fetched": 60,
+   "status": "error",
+   "fetched": 0,
    "title_matches": 0,
    "matched": 0,
-   "errors": [],
-   "notes": [
-    "workday: Country=India (cached filter); read all 60 India postings"
+   "errors": [
+    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
    ],
+   "notes": [],
    "careers_url": null,
-   "filter_id": "82005d75",
    "rejected_examples": [],
-   "requests": 6,
-   "secs": 79.4,
-   "fail_streak": 0,
-   "linkedin_crosscheck": {
+   "requests": 5,
+   "secs": 43.0,
+   "fail_streak": 1,
+   "linkedin": {
     "checked_at": "2026-12-25T01:51:14+00:00",
     "fetched": 0,
-    "missed_by_site": 0
+    "matched": 0,
+    "rejected_examples": []
    }
   },
   {
@@ -3278,12 +3276,12 @@
     "workday"
    ],
    "status": "ok",
-   "fetched": 81,
+   "fetched": 80,
    "title_matches": 6,
    "matched": 4,
    "errors": [],
    "notes": [
-    "workday: locations in [Gurgaon, India, Hyderabad, India, Pune, India, Vadodara, India] (cached filter); read all 81 India postings"
+    "workday: locations in [Gurgaon, India, Hyderabad, India, Pune, India, Vadodara, India] (cached filter); read all 80 India postings"
    ],
    "careers_url": null,
    "filter_id": "b200db81",
@@ -3292,7 +3290,7 @@
     "location: Lead Data Engineer | Hyderabad, India"
    ],
    "requests": 6,
-   "secs": 61.2,
+   "secs": 56.4,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-25T04:50:51+00:00",
@@ -3314,7 +3312,7 @@
    "careers_url": "https://careers.media.net/",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-24T19:51:18+00:00",
+    "checked_at": "2026-12-25T19:57:04+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -3325,24 +3323,30 @@
    "platforms": [
     "workday"
    ],
-   "status": "ok",
-   "fetched": 80,
-   "title_matches": 3,
+   "status": "error",
+   "fetched": 0,
+   "title_matches": 0,
    "matched": 3,
-   "errors": [],
+   "errors": [
+    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   ],
    "notes": [
-    "workday: Country=India (cached filter); read all 80 India postings"
+    "site failed today; showing 3 roles from the scan at 2026-12-25T17:06:27+00:00"
    ],
    "careers_url": null,
-   "filter_id": "82005d75",
    "rejected_examples": [],
-   "requests": 4,
-   "secs": 22.2,
-   "fail_streak": 0,
-   "linkedin_crosscheck": {
+   "requests": 6,
+   "secs": 78.8,
+   "fail_streak": 1,
+   "carried": {
+    "from": "2026-12-25T17:06:27+00:00",
+    "roles": 3
+   },
+   "linkedin": {
     "checked_at": "2026-12-25T13:51:18+00:00",
     "fetched": 3,
-    "missed_by_site": 0
+    "matched": 0,
+    "rejected_examples": []
    }
   },
   {
@@ -3361,7 +3365,7 @@
     "location: Software Development Engineer III Data | Bangalore, Karnataka; Bangalore, Karnataka"
    ],
    "requests": 1,
-   "secs": 1.2,
+   "secs": 0.2,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-25T14:51:17+00:00",
@@ -3386,7 +3390,7 @@
     "location: Principal Infrastructure Engineer - ETL | Cary, United States"
    ],
    "requests": 9,
-   "secs": 7.0,
+   "secs": 6.2,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-25T14:51:19+00:00",
@@ -3430,11 +3434,11 @@
    "careers_url": null,
    "filter_id": "5dacb87c",
    "rejected_examples": [],
-   "requests": 1,
-   "secs": 2.0,
+   "requests": 2,
+   "secs": 19.2,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-23T21:51:08+00:00",
+    "checked_at": "2026-12-25T17:48:19+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -3445,25 +3449,24 @@
     "eightfold"
    ],
    "status": "ok",
-   "fetched": 131,
+   "fetched": 130,
    "title_matches": 1,
    "matched": 0,
    "errors": [],
    "notes": [
-    "answered on a later retry"
+    "answered on the second try"
    ],
    "careers_url": "https://apply.careers.microsoft.com/careers?location=India",
    "rejected_examples": [
     "location: Data Analytics Manager (AI Engineer) | India, Telangana, Hyderabad; India, Karnataka, Bangalore"
    ],
    "requests": 26,
-   "secs": 34.3,
+   "secs": 15.2,
    "fail_streak": 0,
-   "linkedin": {
+   "linkedin_crosscheck": {
     "checked_at": "2026-12-24T22:51:15+00:00",
     "fetched": 0,
-    "matched": 0,
-    "rejected_examples": []
+    "missed_by_site": 0
    }
   },
   {
@@ -3480,7 +3483,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 1,
-   "secs": 0.5,
+   "secs": 0.2,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-25T07:51:28+00:00",
@@ -3502,7 +3505,7 @@
    "careers_url": "https://www.mitsubishielectric.in/careers",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-24T18:51:12+00:00",
+    "checked_at": "2026-12-25T19:57:04+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -3522,7 +3525,7 @@
    "careers_url": "https://www.mizuhogroup.com/asia-pacific/mizuho-global-services/careers",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T06:51:04+00:00",
+    "checked_at": "2026-12-25T21:50:50+00:00",
     "fetched": 4,
     "matched": 3,
     "rejected_examples": []
@@ -3534,21 +3537,21 @@
     "workday"
    ],
    "status": "ok",
-   "fetched": 58,
+   "fetched": 56,
    "title_matches": 1,
    "matched": 1,
    "errors": [],
    "notes": [
-    "workday: locationCountry=India (cached filter); read all 58 India postings"
+    "workday: locationCountry=India (cached filter); read all 56 India postings"
    ],
    "careers_url": null,
    "filter_id": "cf17677d",
    "rejected_examples": [],
    "requests": 3,
-   "secs": 38.4,
+   "secs": 20.3,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T18:57:23+00:00",
+    "checked_at": "2026-12-25T23:51:10+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -3570,7 +3573,7 @@
    "secs": 0.2,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T02:51:43+00:00",
+    "checked_at": "2026-12-25T17:48:19+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -3589,10 +3592,10 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 12,
-   "secs": 2.9,
+   "secs": 2.1,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T03:51:14+00:00",
+    "checked_at": "2026-12-25T21:51:15+00:00",
     "fetched": 1,
     "missed_by_site": 0
    }
@@ -3614,7 +3617,7 @@
    "secs": 0.1,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T15:51:15+00:00",
+    "checked_at": "2026-12-25T23:51:02+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -3633,7 +3636,7 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 1,
-   "secs": 0.2,
+   "secs": 0.3,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-25T15:51:14+00:00",
@@ -3658,7 +3661,7 @@
    "secs": 0.1,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T06:51:17+00:00",
+    "checked_at": "2026-12-25T22:51:00+00:00",
     "fetched": 1,
     "missed_by_site": 0
    }
@@ -3677,7 +3680,7 @@
    "careers_url": "https://www.npci.org.in/careers",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-24T16:51:10+00:00",
+    "checked_at": "2026-12-25T18:50:56+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -3697,7 +3700,7 @@
    "careers_url": "https://netcore.ai/careers/",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-24T20:50:49+00:00",
+    "checked_at": "2026-12-25T20:50:38+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -3717,10 +3720,10 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 1,
-   "secs": 0.9,
+   "secs": 4.5,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T04:51:18+00:00",
+    "checked_at": "2026-12-25T22:51:15+00:00",
     "fetched": 3,
     "missed_by_site": 0
    }
@@ -3739,10 +3742,10 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 26,
-   "secs": 3.6,
+   "secs": 9.1,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-23T21:51:04+00:00",
+    "checked_at": "2026-12-25T17:49:09+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -3752,24 +3755,30 @@
    "platforms": [
     "workday"
    ],
-   "status": "ok",
-   "fetched": 78,
-   "title_matches": 4,
+   "status": "error",
+   "fetched": 0,
+   "title_matches": 0,
    "matched": 4,
-   "errors": [],
+   "errors": [
+    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   ],
    "notes": [
-    "workday: locationCountry=India (cached filter); read all 78 India postings"
+    "site failed today; showing 4 roles from the scan at 2026-12-25T17:06:27+00:00"
    ],
    "careers_url": null,
-   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 4,
-   "secs": 4.5,
-   "fail_streak": 0,
-   "linkedin_crosscheck": {
+   "requests": 2,
+   "secs": 21.5,
+   "fail_streak": 1,
+   "carried": {
+    "from": "2026-12-25T17:06:27+00:00",
+    "roles": 4
+   },
+   "linkedin": {
     "checked_at": "2026-12-25T02:51:33+00:00",
     "fetched": 3,
-    "missed_by_site": 0
+    "matched": 0,
+    "rejected_examples": []
    }
   },
   {
@@ -3778,22 +3787,21 @@
     "workday"
    ],
    "status": "ok",
-   "fetched": 109,
-   "title_matches": 3,
+   "fetched": 107,
+   "title_matches": 2,
    "matched": 0,
    "errors": [],
    "notes": [
-    "workday: locationCountry=India (cached filter); read all 109 India postings"
+    "workday: locationCountry=India (cached filter); read all 107 India postings"
    ],
    "careers_url": null,
    "filter_id": "cf17677d",
    "rejected_examples": [
     "location: Data Platform Architecture and Strategy Lead | Hyderabad (Office)",
-    "location: Procurement Data Integration & Architecture Manager | Hyderabad (Office); Telangana",
-    "location: Associate Director, Cloud Data Platform Architecture | Hyderabad (Office)"
+    "location: Procurement Data Integration & Architecture Manager | Hyderabad (Office); Telangana"
    ],
-   "requests": 6,
-   "secs": 42.2,
+   "requests": 7,
+   "secs": 96.9,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-25T05:51:22+00:00",
@@ -3817,10 +3825,10 @@
     "location: Sr. Data Platform Architect | San Jose, California"
    ],
    "requests": 1,
-   "secs": 0.9,
+   "secs": 1.1,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T06:51:17+00:00",
+    "checked_at": "2026-12-25T22:51:15+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -3841,8 +3849,8 @@
    "careers_url": null,
    "filter_id": "681d828e",
    "rejected_examples": [],
-   "requests": 6,
-   "secs": 58.2,
+   "requests": 7,
+   "secs": 72.6,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-24T22:51:15+00:00",
@@ -3864,7 +3872,7 @@
    "careers_url": "https://careers.nykaa.com/",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T14:51:17+00:00",
+    "checked_at": "2026-12-26T02:51:22+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -3912,10 +3920,10 @@
     "location: Senior Data Systems Software Engineer | India; BENGALURU, KARNATAKA, India; NOIDA, UTTAR PRADESH, India"
    ],
    "requests": 22,
-   "secs": 17.2,
+   "secs": 21.7,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T06:51:17+00:00",
+    "checked_at": "2026-12-25T23:51:02+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -3931,8 +3939,7 @@
    "matched": 2,
    "errors": [],
    "notes": [
-    "workday: locationCountry=India (cached filter); read all 36 India postings",
-    "answered on a later retry"
+    "workday: locationCountry=India (cached filter); read all 36 India postings"
    ],
    "careers_url": null,
    "filter_id": "cf17677d",
@@ -3940,14 +3947,13 @@
     "location: Senior Data Engineer (TOP Organization) | HYDERABAD OFFICE APAC PSC GDOP",
     "location: Senior Data Engineer | HYDERABAD OFFICE APAC PSC GDOP"
    ],
-   "requests": 3,
-   "secs": 20.9,
+   "requests": 4,
+   "secs": 39.2,
    "fail_streak": 0,
-   "linkedin": {
+   "linkedin_crosscheck": {
     "checked_at": "2026-12-25T04:51:11+00:00",
     "fetched": 2,
-    "matched": 0,
-    "rejected_examples": []
+    "missed_by_site": 0
    }
   },
   {
@@ -3964,10 +3970,10 @@
    "careers_url": "https://www.panasonic.aero/join-us",
    "rejected_examples": [],
    "requests": 21,
-   "secs": 1.0,
+   "secs": 4.2,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-23T22:50:42+00:00",
+    "checked_at": "2026-12-25T17:49:09+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -3978,21 +3984,21 @@
     "workday"
    ],
    "status": "ok",
-   "fetched": 25,
+   "fetched": 24,
    "title_matches": 2,
    "matched": 2,
    "errors": [],
    "notes": [
-    "workday: Location_Country=India (cached filter); read all 25 India postings"
+    "workday: Location_Country=India (cached filter); read all 24 India postings"
    ],
    "careers_url": null,
    "filter_id": "5dacb87c",
    "rejected_examples": [],
-   "requests": 4,
-   "secs": 55.4,
+   "requests": 2,
+   "secs": 17.7,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T21:51:20+00:00",
+    "checked_at": "2026-12-26T03:51:15+00:00",
     "fetched": 1,
     "missed_by_site": 0
    }
@@ -4003,21 +4009,21 @@
     "workday"
    ],
    "status": "ok",
-   "fetched": 53,
+   "fetched": 52,
    "title_matches": 0,
    "matched": 0,
    "errors": [],
    "notes": [
-    "workday: locationHierarchy1=India (cached filter); read all 53 India postings"
+    "workday: locationHierarchy1=India (cached filter); read all 52 India postings"
    ],
    "careers_url": null,
    "filter_id": "7f0c061c",
    "rejected_examples": [],
    "requests": 3,
-   "secs": 7.5,
+   "secs": 8.6,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T19:51:18+00:00",
+    "checked_at": "2026-12-26T01:50:44+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -4036,7 +4042,7 @@
    "careers_url": "https://www.phonepe.com/careers/",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-24T16:50:57+00:00",
+    "checked_at": "2026-12-25T18:51:01+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -4056,7 +4062,7 @@
    "careers_url": "https://www.postman.com/company/careers/open-positions/",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-24T18:51:12+00:00",
+    "checked_at": "2026-12-25T18:51:01+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -4079,7 +4085,7 @@
    "filter_id": "52e8edaa",
    "rejected_examples": [],
    "requests": 1,
-   "secs": 1.3,
+   "secs": 16.9,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-25T15:51:14+00:00",
@@ -4103,16 +4109,16 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 1,
-   "secs": 9.5,
-   "fail_streak": 29,
+   "secs": 9.9,
+   "fail_streak": 30,
    "linkedin": {
-    "checked_at": "2026-12-25T10:36:18+00:00",
+    "checked_at": "2026-12-26T05:51:09+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
    },
    "alerts": [
-    "site failed 29 scans in a row; no roles kept"
+    "site failed 30 scans in a row; no roles kept"
    ]
   },
   {
@@ -4129,7 +4135,7 @@
    "careers_url": "https://promobitech.com/",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T14:51:19+00:00",
+    "checked_at": "2026-12-26T02:51:10+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -4154,7 +4160,7 @@
    "secs": 0.1,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T03:51:12+00:00",
+    "checked_at": "2026-12-25T22:51:00+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -4173,7 +4179,7 @@
    "careers_url": "https://www.rblbank.com/careers",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T15:51:14+00:00",
+    "checked_at": "2026-12-26T03:51:15+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -4193,7 +4199,7 @@
    "careers_url": "https://careers.rapid7.com/",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T05:51:22+00:00",
+    "checked_at": "2026-12-25T21:50:50+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -4216,7 +4222,7 @@
    "secs": 0.1,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T11:51:27+00:00",
+    "checked_at": "2026-12-25T22:51:15+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -4238,7 +4244,7 @@
    "filter_id": "421246d8",
    "rejected_examples": [],
    "requests": 1,
-   "secs": 18.1,
+   "secs": 18.8,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-24T21:51:35+00:00",
@@ -4282,8 +4288,8 @@
    "careers_url": "https://www.reliaquest.com/careers/",
    "filter_id": "c9f10b34",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 20.4,
+   "requests": 1,
+   "secs": 1.4,
    "fail_streak": 0
   },
   {
@@ -4300,10 +4306,10 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 1,
-   "secs": 0.4,
+   "secs": 5.2,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T11:51:27+00:00",
+    "checked_at": "2026-12-25T23:51:10+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -4314,23 +4320,23 @@
     "workday"
    ],
    "status": "ok",
-   "fetched": 58,
+   "fetched": 57,
    "title_matches": 4,
-   "matched": 5,
+   "matched": 4,
    "errors": [],
    "notes": [
-    "workday: locationCountry=India (cached filter); read all 58 India postings"
+    "workday: locationCountry=India (cached filter); read all 57 India postings"
    ],
    "careers_url": null,
    "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 5,
-   "secs": 76.4,
+   "requests": 3,
+   "secs": 19.2,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-23T22:50:37+00:00",
-    "fetched": 2,
-    "missed_by_site": 1
+    "checked_at": "2026-12-25T22:50:55+00:00",
+    "fetched": 1,
+    "missed_by_site": 0
    }
   },
   {
@@ -4352,7 +4358,7 @@
    "secs": 0.1,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T04:51:18+00:00",
+    "checked_at": "2026-12-25T23:51:10+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -4363,13 +4369,12 @@
     "workday"
    ],
    "status": "ok",
-   "fetched": 58,
+   "fetched": 60,
    "title_matches": 4,
    "matched": 0,
    "errors": [],
    "notes": [
-    "workday: Location_Country=India (cached filter); read all 58 India postings",
-    "answered on a later retry"
+    "workday: Location_Country=India (cached filter); read all 60 India postings"
    ],
    "careers_url": null,
    "filter_id": "5dacb87c",
@@ -4379,14 +4384,13 @@
     "location: Lead, Data Engineering | IN - HYDERABAD ORION",
     "location: Director, Data Platform Engineering {Individual Contributor} | Hyderabad, Telangana"
    ],
-   "requests": 4,
-   "secs": 42.2,
+   "requests": 6,
+   "secs": 111.2,
    "fail_streak": 0,
-   "linkedin": {
-    "checked_at": "2026-12-25T01:51:14+00:00",
+   "linkedin_crosscheck": {
+    "checked_at": "2026-12-25T17:49:09+00:00",
     "fetched": 0,
-    "matched": 0,
-    "rejected_examples": []
+    "missed_by_site": 0
    }
   },
   {
@@ -4403,10 +4407,10 @@
    "careers_url": "https://jobs.sap.com/",
    "rejected_examples": [],
    "requests": 21,
-   "secs": 1.1,
+   "secs": 6.7,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T15:51:15+00:00",
+    "checked_at": "2026-12-25T23:51:10+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -4425,7 +4429,7 @@
    "careers_url": "https://sbi.co.in/web/careers",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T06:51:32+00:00",
+    "checked_at": "2026-12-25T22:51:15+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -4448,7 +4452,7 @@
    "filter_id": "cf17677d",
    "rejected_examples": [],
    "requests": 1,
-   "secs": 1.3,
+   "secs": 1.9,
    "fail_streak": 0
   },
   {
@@ -4470,10 +4474,10 @@
     "location: Customer Success Manager – Informatica Implementation Experience (CDI / Data Governance/ MDM) | India - Bangalore"
    ],
    "requests": 4,
-   "secs": 21.1,
+   "secs": 40.4,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T13:50:52+00:00",
+    "checked_at": "2026-12-25T23:51:02+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -4497,7 +4501,7 @@
    "filter_id": "82005d75",
    "rejected_examples": [],
    "requests": 2,
-   "secs": 20.0,
+   "secs": 3.5,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-25T01:52:04+00:00",
@@ -4519,7 +4523,7 @@
    "careers_url": "https://sciative.com/careers",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T08:51:22+00:00",
+    "checked_at": "2026-12-25T22:51:15+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -4539,7 +4543,7 @@
    "careers_url": "https://www.shopify.com/careers",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-24T17:52:43+00:00",
+    "checked_at": "2026-12-25T18:51:01+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -4551,26 +4555,26 @@
     "avature"
    ],
    "status": "ok",
-   "fetched": 43,
-   "title_matches": 14,
-   "matched": 8,
+   "fetched": 36,
+   "title_matches": 13,
+   "matched": 7,
    "errors": [],
    "notes": [],
    "careers_url": null,
    "rejected_examples": [
     "location: Senior Data Engineer (Data Engineer – AI Solutions) | Bangalore",
-    "location: Data Platform Ops Engineer | Bangalore",
+    "location: IT Solution Expert-Data Pipeline and Retrieval Engineer (AI Capability) | Bangalore",
+    "location: Data Engineer (w/m/d) | Frankfurt am Main",
     "location: Senior Data Engineer - AI Solutions | Bangalore",
     "location: Senior Analytics Engineer | Bangalore",
     "location: Senior Analytics Engineer | Bangalore",
-    "location: Senior Analytics Engineer - Anaplan | Bangalore",
-    "location: Data Engineer (w/m/d) | Frankfurt am Main"
+    "location: Senior Analytics Engineer - Anaplan | Bangalore"
    ],
-   "requests": 23,
-   "secs": 38.2,
+   "requests": 22,
+   "secs": 38.1,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T15:51:07+00:00",
+    "checked_at": "2026-12-25T23:51:02+00:00",
     "fetched": 3,
     "missed_by_site": 1
    }
@@ -4581,7 +4585,7 @@
     "ashby"
    ],
    "status": "ok",
-   "fetched": 399,
+   "fetched": 398,
    "title_matches": 13,
    "matched": 0,
    "errors": [],
@@ -4598,10 +4602,10 @@
     "location: Senior Software Engineer - Snowflake Feature Store | US-WA-Bellevue; US-CA-Menlo Park"
    ],
    "requests": 1,
-   "secs": 0.2,
+   "secs": 0.4,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T12:51:02+00:00",
+    "checked_at": "2026-12-25T23:51:02+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -4620,7 +4624,7 @@
    "careers_url": "https://careers.societegenerale.com/en/search?refinementList%5BjobLocation%5D%5B0%5D=India",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T13:51:18+00:00",
+    "checked_at": "2026-12-26T01:50:44+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -4640,7 +4644,7 @@
    "careers_url": "https://softlinkglobal.keka.com/careers",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T13:51:18+00:00",
+    "checked_at": "2026-12-26T01:50:54+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -4677,7 +4681,7 @@
    "careers_url": "https://careers-sonnysdirect.icims.com/jobs/intro",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-24T18:57:23+00:00",
+    "checked_at": "2026-12-25T19:57:04+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -4689,21 +4693,20 @@
     "csb_unify"
    ],
    "status": "ok",
-   "fetched": 150,
-   "title_matches": 2,
+   "fetched": 140,
+   "title_matches": 1,
    "matched": 0,
    "errors": [],
    "notes": [],
    "careers_url": null,
    "rejected_examples": [
-    "location: Analyst Data Engineer | Bangalore, IND",
     "location: VP, Hive Tech Lead, Group Investigations | Chennai, IND"
    ],
    "requests": 36,
-   "secs": 7.4,
+   "secs": 9.8,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T13:50:52+00:00",
+    "checked_at": "2026-12-25T23:51:10+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -4722,7 +4725,7 @@
    "careers_url": "https://careers.synopsys.com/",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T14:51:19+00:00",
+    "checked_at": "2026-12-26T03:51:15+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -4739,23 +4742,18 @@
    "matched": 0,
    "errors": [],
    "notes": [
-    "workday: Country=India (cached filter); read all 59 India postings",
-    "answered on a later retry"
+    "workday: Country=India (cached filter); read all 59 India postings"
    ],
    "careers_url": null,
    "filter_id": "82005d75",
    "rejected_examples": [],
    "requests": 3,
-   "secs": 5.2,
+   "secs": 3.7,
    "fail_streak": 0,
-   "linkedin": {
-    "checked_at": "2026-12-25T08:50:52+00:00",
-    "fetched": 6,
-    "matched": 0,
-    "rejected_examples": [
-     "title not a data-engineering role: Associate - RADaR – Data & Analytics, R&C | 2026-12-11",
-     "title not a data-engineering role: Associate - RADaR – Data & Analytics, R&C | 2026-12-04"
-    ]
+   "linkedin_crosscheck": {
+    "checked_at": "2026-12-25T17:48:23+00:00",
+    "fetched": 8,
+    "missed_by_site": 0
    }
   },
   {
@@ -4772,10 +4770,10 @@
    "careers_url": "https://www.teamviewer.com/en/company/careers/",
    "rejected_examples": [],
    "requests": 1,
-   "secs": 0.2,
+   "secs": 0.3,
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T07:51:58+00:00",
+    "checked_at": "2026-12-25T17:48:19+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -4795,10 +4793,10 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 1,
-   "secs": 0.1,
+   "secs": 0.2,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T06:51:17+00:00",
+    "checked_at": "2026-12-25T23:51:02+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -4820,10 +4818,10 @@
    "filter_id": "bf21a9e8",
    "rejected_examples": [],
    "requests": 9,
-   "secs": 12.0,
+   "secs": 46.6,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T16:51:10+00:00",
+    "checked_at": "2026-12-25T23:51:02+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -4842,10 +4840,10 @@
    "careers_url": "https://careers.teradata.com/jobs",
    "rejected_examples": [],
    "requests": 21,
-   "secs": 1.1,
+   "secs": 5.4,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T19:51:33+00:00",
+    "checked_at": "2026-12-26T03:51:15+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -4864,7 +4862,7 @@
    "careers_url": "https://www.tesla.com/careers/search/?country=IN",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T16:51:03+00:00",
+    "checked_at": "2026-12-26T05:51:09+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -4884,10 +4882,10 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 11,
-   "secs": 3.5,
+   "secs": 4.6,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T02:57:43+00:00",
+    "checked_at": "2026-12-25T17:48:19+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -4909,7 +4907,7 @@
    "filter_id": "593ce166",
    "rejected_examples": [],
    "requests": 5,
-   "secs": 41.4,
+   "secs": 73.6,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-25T05:51:27+00:00",
@@ -4934,7 +4932,7 @@
    "secs": 0.2,
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T13:51:18+00:00",
+    "checked_at": "2026-12-25T18:51:01+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -4963,10 +4961,10 @@
     "location: Senior Data Engineer | Chicago, Illinois, United States; Chicago, Illinois, United States; Dallas, Texa"
    ],
    "requests": 10,
-   "secs": 0.8,
+   "secs": 1.3,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T13:50:46+00:00",
+    "checked_at": "2026-12-25T22:51:15+00:00",
     "fetched": 1,
     "missed_by_site": 0
    }
@@ -4985,10 +4983,10 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 1,
-   "secs": 0.5,
+   "secs": 0.8,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T19:51:18+00:00",
+    "checked_at": "2026-12-26T01:50:54+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -5007,7 +5005,7 @@
    "careers_url": "https://www.trajector.com/careers/",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T16:50:47+00:00",
+    "checked_at": "2026-12-26T05:50:37+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -5030,7 +5028,7 @@
    "filter_id": "cf17677d",
    "rejected_examples": [],
    "requests": 1,
-   "secs": 2.1,
+   "secs": 1.8,
    "fail_streak": 0
   },
   {
@@ -5054,7 +5052,7 @@
    "secs": 0.1,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T20:51:20+00:00",
+    "checked_at": "2026-12-26T03:51:15+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -5073,7 +5071,7 @@
    "careers_url": "https://truein.com/",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-24T19:51:33+00:00",
+    "checked_at": "2026-12-25T20:50:49+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -5096,10 +5094,10 @@
     "location: Staff Software Engineer (L4) Data Platform | Remote - US"
    ],
    "requests": 1,
-   "secs": 0.2,
+   "secs": 0.1,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T18:51:12+00:00",
+    "checked_at": "2026-12-25T23:51:02+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -5118,7 +5116,7 @@
    "careers_url": "https://jobs.ubs.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25008&siteid=5012",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-24T20:50:35+00:00",
+    "checked_at": "2026-12-25T21:51:06+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -5138,11 +5136,11 @@
    "careers_url": "https://ukg.eightfold.ai/careers",
    "rejected_examples": [
     "location: Staff Software Engineer- Eng - Data Engineering, Python, GCP, SQL & BigQuery | Noida,UP,India",
-    "location: Software Engineer III- Eng - Data Engineering, Python, SQL and BigQuery | Noida,UP,India",
-    "location: Sr Data Engineer | Bangalore,INKA,India"
+    "location: Sr Data Engineer | Bangalore,INKA,India",
+    "location: Software Engineer III- Eng - Data Engineering, Python, SQL and BigQuery | Noida,UP,India"
    ],
    "requests": 18,
-   "secs": 7.7,
+   "secs": 3.6,
    "fail_streak": 0
   },
   {
@@ -5162,7 +5160,7 @@
    "secs": 0.2,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T20:51:20+00:00",
+    "checked_at": "2026-12-26T02:51:22+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -5204,7 +5202,7 @@
    "filter_id": "c4a65a97",
    "rejected_examples": [],
    "requests": 4,
-   "secs": 23.9,
+   "secs": 6.1,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-25T07:51:58+00:00",
@@ -5226,7 +5224,7 @@
    "careers_url": "https://www.vector.com/int/en/company/career/",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-24T22:51:13+00:00",
+    "checked_at": "2026-12-25T21:50:50+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -5253,7 +5251,7 @@
    "secs": 0.1,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T21:51:20+00:00",
+    "checked_at": "2026-12-26T03:51:15+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -5272,7 +5270,7 @@
    "careers_url": "https://www.veritas.com/company/careers",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-24T19:51:33+00:00",
+    "checked_at": "2026-12-25T19:51:18+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -5294,10 +5292,10 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 15,
-   "secs": 8.4,
+   "secs": 8.2,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T02:57:43+00:00",
+    "checked_at": "2026-12-25T19:51:18+00:00",
     "fetched": 1,
     "missed_by_site": 0
    }
@@ -5316,10 +5314,10 @@
    "careers_url": "https://corporate.visa.com/en/jobs/",
    "rejected_examples": [],
    "requests": 5,
-   "secs": 0.4,
+   "secs": 0.8,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T20:51:20+00:00",
+    "checked_at": "2026-12-26T03:51:15+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -5330,7 +5328,7 @@
     "eightfold"
    ],
    "status": "ok",
-   "fetched": 130,
+   "fetched": 131,
    "title_matches": 8,
    "matched": 4,
    "errors": [],
@@ -5343,10 +5341,10 @@
     "location: Data Core Engineer_Manager | Bangalore, Karnataka, India"
    ],
    "requests": 23,
-   "secs": 7.2,
+   "secs": 8.9,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T20:51:20+00:00",
+    "checked_at": "2026-12-26T05:51:09+00:00",
     "fetched": 7,
     "missed_by_site": 0
    }
@@ -5365,7 +5363,7 @@
    "careers_url": "https://www.vwgds.in/careers/",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T06:51:09+00:00",
+    "checked_at": "2026-12-25T22:51:15+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -5385,7 +5383,7 @@
    "careers_url": "https://godirect.wd5.myworkdayjobs.com/voya_jobs",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T14:51:17+00:00",
+    "checked_at": "2026-12-26T02:51:10+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -5405,7 +5403,7 @@
    "careers_url": "https://www.wacker.com/cms/en-us/careers/fields-of-work/it-and-digitalization.html",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-24T18:57:23+00:00",
+    "checked_at": "2026-12-25T19:51:18+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -5417,18 +5415,18 @@
     "eightfold"
    ],
    "status": "ok",
-   "fetched": 17,
+   "fetched": 16,
    "title_matches": 0,
    "matched": 0,
    "errors": [],
    "notes": [],
    "careers_url": null,
    "rejected_examples": [],
-   "requests": 10,
-   "secs": 2.6,
+   "requests": 9,
+   "secs": 1.6,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T20:51:20+00:00",
+    "checked_at": "2026-12-26T02:51:22+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -5453,7 +5451,7 @@
     "location: Senior Data Engineer(6+ years with MS Fabric, Azure, ADF, Data Platforms only) | IND - Chennai, Neville Towers"
    ],
    "requests": 4,
-   "secs": 58.2,
+   "secs": 41.0,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-24T21:51:20+00:00",
@@ -5477,8 +5475,8 @@
    "careers_url": null,
    "filter_id": "5dacb87c",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 37.5,
+   "requests": 1,
+   "secs": 3.6,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-25T04:50:59+00:00",
@@ -5500,10 +5498,10 @@
    "careers_url": null,
    "rejected_examples": [],
    "requests": 9,
-   "secs": 2.6,
+   "secs": 2.9,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T18:57:23+00:00",
+    "checked_at": "2026-12-25T23:51:02+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -5514,7 +5512,7 @@
     "csb"
    ],
    "status": "ok",
-   "fetched": 12,
+   "fetched": 11,
    "title_matches": 0,
    "matched": 0,
    "errors": [],
@@ -5522,10 +5520,10 @@
    "careers_url": "https://careers.wartsila.com/search/?locationsearch=India",
    "rejected_examples": [],
    "requests": 9,
-   "secs": 3.1,
+   "secs": 4.5,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T02:51:43+00:00",
+    "checked_at": "2026-12-25T21:51:15+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -5544,7 +5542,7 @@
    "careers_url": "https://www.yesbank.in/about-us/careers",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T06:51:32+00:00",
+    "checked_at": "2026-12-25T22:50:55+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -5584,7 +5582,7 @@
    "secs": 0.0,
    "fail_streak": 0,
    "linkedin_crosscheck": {
-    "checked_at": "2026-12-24T21:50:36+00:00",
+    "checked_at": "2026-12-26T03:51:15+00:00",
     "fetched": 0,
     "missed_by_site": 0
    }
@@ -5606,7 +5604,7 @@
    "filter_id": "cf17677d",
    "rejected_examples": [],
    "requests": 2,
-   "secs": 37.1,
+   "secs": 22.4,
    "fail_streak": 0
   },
   {
@@ -5672,7 +5670,7 @@
    "filter_id": "cf17677d",
    "rejected_examples": [],
    "requests": 1,
-   "secs": 0.9,
+   "secs": 1.7,
    "fail_streak": 0,
    "linkedin_crosscheck": {
     "checked_at": "2026-12-24T21:51:35+00:00",
@@ -5694,7 +5692,7 @@
    "careers_url": "https://www.eclinicalworks.com/careers/",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-25T16:51:03+00:00",
+    "checked_at": "2026-12-26T04:51:13+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
@@ -5714,7 +5712,7 @@
    "careers_url": "https://jobs.thyssenkrupp.com/en?cityState=Pune_IN_Maharashtra",
    "fail_streak": 0,
    "linkedin": {
-    "checked_at": "2026-12-24T19:51:18+00:00",
+    "checked_at": "2026-12-25T19:51:18+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
