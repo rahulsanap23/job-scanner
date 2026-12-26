@@ -4,14 +4,13 @@
   "date": "2026-12-26",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 164,
+  "companies_scanned_ok": 165,
   "companies_failed": [
    "Coursera",
    "Gallagher",
    "HERE Technologies",
    "ICE",
    "JPMorgan Chase",
-   "Marsh McLennan",
    "Principal Global Services"
   ],
   "companies_not_scanned": [
@@ -211,10 +210,9 @@
   "blind_spots": [],
   "workday_requests": 276,
   "rejected": 434,
-  "retried_at": "2026-12-26T22:52:47+00:00",
+  "retried_at": "2026-12-26T23:52:25+00:00",
   "retried_ok": [
-   "Ecolab",
-   "General Mills"
+   "Marsh McLennan"
   ]
  },
  "companies": [
@@ -3220,19 +3218,24 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 80,
+   "title_matches": 2,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: Location_Country=India (cached filter); read all 80 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 8,
-   "secs": 121.1,
-   "fail_streak": 1,
+   "filter_id": "5dacb87c",
+   "rejected_examples": [
+    "location: Oliver Wyman - Lead Data Engineer - Data and Analytics (DNA) - Gurugram, India | Gurugram - Horizon",
+    "location: Oliver Wyman - Data Engineer / Senior Data Engineer - Data and Analytics (DNA) - Gurugram, India | Gurugram - Horizon"
+   ],
+   "requests": 4,
+   "secs": 3.1,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-26T07:50:32+00:00",
     "fetched": 1,
