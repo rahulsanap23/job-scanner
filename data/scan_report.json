@@ -4,7 +4,7 @@
   "date": "2026-12-26",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 162,
+  "companies_scanned_ok": 164,
   "companies_failed": [
    "Citi",
    "Coursera",
@@ -12,9 +12,7 @@
    "HERE Technologies",
    "ICE",
    "JPMorgan Chase",
-   "Principal Global Services",
-   "TIAA",
-   "Thermo Fisher Scientific"
+   "Principal Global Services"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -224,9 +222,10 @@
   "blind_spots": [],
   "workday_requests": 200,
   "rejected": 443,
-  "retried_at": "2026-12-26T12:58:14+00:00",
+  "retried_at": "2026-12-26T13:57:56+00:00",
   "retried_ok": [
-   "Johnson & Johnson"
+   "TIAA",
+   "Thermo Fisher Scientific"
   ]
  },
  "companies": [
@@ -4745,19 +4744,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 59,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: Country=India (cached filter); read all 59 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "82005d75",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 21.1,
-   "fail_streak": 1,
+   "requests": 4,
+   "secs": 41.0,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-25T17:48:23+00:00",
     "fetched": 8,
@@ -4908,19 +4909,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 42,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [Mumbai, India, Pune, India, Remote, India] (cached filter); read all 42 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "593ce166",
    "rejected_examples": [],
-   "requests": 3,
-   "secs": 19.8,
-   "fail_streak": 1,
+   "requests": 4,
+   "secs": 24.4,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-25T05:51:27+00:00",
     "fetched": 0,
