@@ -1,18 +1,25 @@
 {
  "meta": {
-  "generated_at": "2026-12-26T09:51:20+00:00",
+  "generated_at": "2026-12-26T16:10:50+00:00",
   "date": "2026-12-26",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 164,
+  "companies_scanned_ok": 157,
   "companies_failed": [
+   "Chamberlain Group",
    "Citi",
    "Coursera",
+   "Ecolab",
    "Gallagher",
+   "General Mills",
    "HERE Technologies",
+   "Hitachi (Vantara, Payment Services)",
    "ICE",
    "JPMorgan Chase",
-   "Principal Global Services"
+   "Johnson & Johnson",
+   "Marsh McLennan",
+   "Principal Global Services",
+   "VMware (Broadcom)"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -85,16 +92,16 @@
   ],
   "companies_carried": [
    "Citi",
+   "General Mills",
    "JPMorgan Chase"
   ],
-  "jobs": 144,
+  "jobs": 148,
   "companies_with_jobs": 57,
-  "uncertain": 17,
+  "uncertain": 20,
   "fresh": 0,
-  "linkedin": "90 of 93 companies checked in the last 24 h; not checked in 24 h: Thermo Fisher Scientific, Mastercard, BlackRock (this scan: stopped after 2 of 5 companies: LinkedIn answered 429)",
+  "linkedin": "86 of 87 companies checked in the last 24 h; not checked in 24 h: General Mills (this scan: stopped after 1 of 2 companies: LinkedIn answered 429)",
   "companies_checked_on_linkedin": [
    "3Pillar Global",
-   "AIG",
    "Amdocs",
    "Atlas Copco",
    "Atlassian",
@@ -106,7 +113,6 @@
    "BNY",
    "BillDesk",
    "Biz2Credit",
-   "BlackRock",
    "BookMyShow",
    "Chamberlain Group",
    "Cimpress",
@@ -119,8 +125,8 @@
    "Dassault Systèmes",
    "Dream Sports",
    "ESTECO",
+   "Ecolab",
    "Eruditus",
-   "FIS",
    "FORVIA",
    "FedEx",
    "Federal Bank",
@@ -147,14 +153,11 @@
    "Kotak Mahindra Bank",
    "Lentra",
    "Marsh McLennan",
-   "Mastercard",
    "Media.net",
-   "Microsoft",
    "Mitsubishi Electric India",
    "Mizuho",
    "NPCI",
    "Netcore Cloud",
-   "Northern Trust",
    "Nykaa",
    "PhonePe",
    "Postman",
@@ -169,15 +172,14 @@
    "Softlink Global",
    "Sonny's Enterprises",
    "Synopsys",
-   "TIAA",
    "TeamViewer",
    "Tesla",
-   "Thermo Fisher Scientific",
    "Tietoevry",
    "Trajector",
    "Truein",
    "UBS",
    "Upstox",
+   "VMware (Broadcom)",
    "Vector Informatik",
    "Veritas Technologies",
    "Volkswagen Group Digital Solutions",
@@ -187,46 +189,41 @@
    "eClinicalWorks",
    "thyssenkrupp Automotive Technology"
   ],
-  "linkedin_crosscheck": "121 of 145 scanned companies cross-checked on LinkedIn in the last 4 days; 6 roles the careers sites missed",
-  "missed_by_site": 8,
+  "linkedin_crosscheck": "127 of 151 scanned companies cross-checked on LinkedIn in the last 4 days; 6 roles the careers sites missed",
+  "missed_by_site": 6,
   "scanner_alerts": [
    {
     "company": "Citi",
-    "why": "site failed 6 scans in a row; showing 19 roles last verified 2026-12-24"
+    "why": "site failed 7 scans in a row; showing 19 roles last verified 2026-12-24"
    },
    {
     "company": "Coursera",
-    "why": "site failed 9 scans in a row; no roles kept"
+    "why": "site failed 10 scans in a row; no roles kept"
    },
    {
     "company": "Gallagher",
-    "why": "site failed 31 scans in a row; no roles kept"
+    "why": "site failed 32 scans in a row; no roles kept"
    },
    {
     "company": "HERE Technologies",
-    "why": "site failed 31 scans in a row; no roles kept"
+    "why": "site failed 32 scans in a row; no roles kept"
    },
    {
     "company": "ICE",
-    "why": "site failed 31 scans in a row; no roles kept"
+    "why": "site failed 32 scans in a row; no roles kept"
    },
    {
     "company": "JPMorgan Chase",
-    "why": "site failed 8 scans in a row; showing 1 roles last verified 2026-12-24"
+    "why": "site failed 9 scans in a row; showing 1 roles last verified 2026-12-24"
    },
    {
     "company": "Principal Global Services",
-    "why": "site failed 31 scans in a row; no roles kept"
+    "why": "site failed 32 scans in a row; no roles kept"
    }
   ],
   "blind_spots": [],
-  "workday_requests": 200,
-  "rejected": 443,
-  "retried_at": "2026-12-26T13:57:56+00:00",
-  "retried_ok": [
-   "TIAA",
-   "Thermo Fisher Scientific"
-  ]
+  "workday_requests": 276,
+  "rejected": 434
  },
  "jobs": [
   {
@@ -323,6 +320,23 @@
   },
   {
    "company": "BNP Paribas",
+   "title": "Python Data Engineer",
+   "location": "Mumbai, Maharashtra, India",
+   "location_tags": [
+    "Mumbai"
+   ],
+   "posted": "2026-12-26",
+   "days_ago": 0,
+   "url": "https://in.linkedin.com/jobs/view/python-data-engineer-at-bnp-paribas-4490745382",
+   "source": "linkedin",
+   "match": "title",
+   "flags": [],
+   "fresh": false,
+   "first_seen": "2026-11-14",
+   "new": false
+  },
+  {
+   "company": "BNP Paribas",
    "title": "Assistant Manager - Data Engineer",
    "location": "Mumbai, Maharashtra, India",
    "location_tags": [
@@ -336,23 +350,6 @@
    "flags": [],
    "fresh": false,
    "first_seen": "2026-11-12",
-   "new": false
-  },
-  {
-   "company": "BNP Paribas",
-   "title": "Python Data Engineer",
-   "location": "Mumbai, Maharashtra, India",
-   "location_tags": [
-    "Mumbai"
-   ],
-   "posted": "2026-12-05",
-   "days_ago": 21,
-   "url": "https://in.linkedin.com/jobs/view/python-data-engineer-at-bnp-paribas-4490745382",
-   "source": "linkedin",
-   "match": "title",
-   "flags": [],
-   "fresh": false,
-   "first_seen": "2026-11-14",
    "new": false
   },
   {
@@ -1320,6 +1317,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-26T10:37:34+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1337,6 +1335,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-26T10:37:34+00:00",
    "fresh": false,
    "first_seen": "2026-11-06",
    "new": false
@@ -1354,6 +1353,7 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
+   "carried_from": "2026-12-26T10:37:34+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -1371,6 +1371,7 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
+   "carried_from": "2026-12-26T10:37:34+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -1388,6 +1389,7 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
+   "carried_from": "2026-12-26T10:37:34+00:00",
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
@@ -1407,6 +1409,7 @@
    "flags": [
     "title borderline"
    ],
+   "carried_from": "2026-12-26T10:37:34+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1424,6 +1427,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-26T10:37:34+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1441,6 +1445,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-26T10:37:34+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1458,6 +1463,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-26T10:37:34+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1475,6 +1481,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-26T10:37:34+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1562,7 +1569,6 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
-   "crosscheck": true,
    "fresh": false,
    "first_seen": "2026-12-24",
    "new": false
@@ -1580,7 +1586,6 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
-   "crosscheck": true,
    "fresh": false,
    "first_seen": "2026-11-14",
    "new": false
@@ -1662,12 +1667,29 @@
    ],
    "posted": "2026-12-14",
    "days_ago": 12,
-   "url": "https://in.linkedin.com/jobs/view/data-engineer-data-platforms-aws-at-ibm-4492370056",
+   "url": "https://in.linkedin.com/jobs/view/data-engineer-data-platforms-aws-at-ibm-4492354699",
    "source": "linkedin",
    "match": "title",
    "flags": [],
    "fresh": false,
-   "first_seen": "2026-12-24",
+   "first_seen": "2026-12-20",
+   "new": false
+  },
+  {
+   "company": "IBM",
+   "title": "Data Engineer-Data Platforms-AWS",
+   "location": "Pune Division, Maharashtra, India",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-12-13",
+   "days_ago": 13,
+   "url": "https://in.linkedin.com/jobs/view/data-engineer-data-platforms-aws-at-ibm-4492367105",
+   "source": "linkedin",
+   "match": "title",
+   "flags": [],
+   "fresh": false,
+   "first_seen": "2026-12-20",
    "new": false
   },
   {
@@ -1694,15 +1716,15 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-11",
-   "days_ago": 15,
-   "url": "https://in.linkedin.com/jobs/view/data-engineer-data-platforms-aws-at-ibm-4499144533",
+   "posted": "2026-12-12",
+   "days_ago": 14,
+   "url": "https://in.linkedin.com/jobs/view/data-engineer-data-platforms-aws-at-ibm-4491998794",
    "source": "linkedin",
    "match": "title",
    "flags": [],
    "fresh": false,
-   "first_seen": "2026-12-26",
-   "new": true
+   "first_seen": "2026-12-08",
+   "new": false
   },
   {
    "company": "IBM",
@@ -2543,6 +2565,23 @@
   },
   {
    "company": "Siemens Digital Industries Software",
+   "title": "Data Engineer (m/f/d)",
+   "location": "Multiple Locations",
+   "location_tags": [],
+   "posted": null,
+   "days_ago": null,
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532465",
+   "source": "avature",
+   "match": "title",
+   "flags": [
+    "multiple locations - check"
+   ],
+   "fresh": false,
+   "first_seen": "2026-12-11",
+   "new": false
+  },
+  {
+   "company": "Siemens Digital Industries Software",
    "title": "Senior Analytics Engineer (m/f/d)",
    "location": "Amadora - Lisboa - Portugal; Bangalore - Karnataka - India; Pune - Maharashtra - India",
    "location_tags": [
@@ -2554,6 +2593,40 @@
    "source": "avature",
    "match": "title",
    "flags": [],
+   "fresh": false,
+   "first_seen": "2026-10-24",
+   "new": false
+  },
+  {
+   "company": "Siemens Digital Industries Software",
+   "title": "Senior Data Engineer",
+   "location": "Multiple Locations",
+   "location_tags": [],
+   "posted": null,
+   "days_ago": null,
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/524101",
+   "source": "avature",
+   "match": "title",
+   "flags": [
+    "multiple locations - check"
+   ],
+   "fresh": false,
+   "first_seen": "2026-10-24",
+   "new": false
+  },
+  {
+   "company": "Siemens Digital Industries Software",
+   "title": "Snowflake Platform Senior Developer",
+   "location": "Multiple Locations",
+   "location_tags": [],
+   "posted": null,
+   "days_ago": null,
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/507816",
+   "source": "avature",
+   "match": "keyword:snowflake",
+   "flags": [
+    "multiple locations - check"
+   ],
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
