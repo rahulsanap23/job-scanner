@@ -4,22 +4,15 @@
   "date": "2026-12-26",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 154,
+  "companies_scanned_ok": 161,
   "companies_failed": [
-   "AIG",
-   "Chamberlain Group",
    "Citi",
    "Coursera",
-   "FIS",
    "Gallagher",
    "HERE Technologies",
-   "Hitachi (Vantara, Payment Services)",
    "ICE",
    "JPMorgan Chase",
    "Johnson & Johnson",
-   "Mastercard",
-   "Microsoft",
-   "Northern Trust",
    "Principal Global Services",
    "TIAA",
    "Thermo Fisher Scientific"
@@ -95,10 +88,7 @@
   ],
   "companies_carried": [
    "Citi",
-   "FIS",
-   "JPMorgan Chase",
-   "Mastercard",
-   "Northern Trust"
+   "JPMorgan Chase"
   ],
   "jobs": 144,
   "companies_with_jobs": 57,
@@ -201,16 +191,8 @@
    "thyssenkrupp Automotive Technology"
   ],
   "linkedin_crosscheck": "121 of 145 scanned companies cross-checked on LinkedIn in the last 4 days; 6 roles the careers sites missed",
-  "missed_by_site": 6,
+  "missed_by_site": 8,
   "scanner_alerts": [
-   {
-    "company": "AIG",
-    "why": "site failed 2 scans in a row; no roles kept"
-   },
-   {
-    "company": "Chamberlain Group",
-    "why": "site failed 2 scans in a row; no roles kept"
-   },
    {
     "company": "Citi",
     "why": "site failed 6 scans in a row; showing 19 roles last verified 2026-12-24"
@@ -228,20 +210,12 @@
     "why": "site failed 31 scans in a row; no roles kept"
    },
    {
-    "company": "Hitachi (Vantara, Payment Services)",
-    "why": "site failed 2 scans in a row; no roles kept"
-   },
-   {
     "company": "ICE",
     "why": "site failed 31 scans in a row; no roles kept"
    },
    {
     "company": "JPMorgan Chase",
     "why": "site failed 8 scans in a row; showing 1 roles last verified 2026-12-24"
-   },
-   {
-    "company": "Northern Trust",
-    "why": "site failed 2 scans in a row; showing 4 roles last verified 2026-12-25"
    },
    {
     "company": "Principal Global Services",
@@ -251,11 +225,15 @@
   "blind_spots": [],
   "workday_requests": 200,
   "rejected": 443,
-  "retried_at": "2026-12-26T10:37:34+00:00",
+  "retried_at": "2026-12-26T11:52:00+00:00",
   "retried_ok": [
-   "BlackRock",
-   "General Mills",
-   "Marsh McLennan"
+   "AIG",
+   "Chamberlain Group",
+   "FIS",
+   "Hitachi (Vantara, Payment Services)",
+   "Mastercard",
+   "Microsoft",
+   "Northern Trust"
   ]
  },
  "companies": [
@@ -284,28 +262,29 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 130,
+   "title_matches": 1,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: no India facet; location filters: locationCountry (34 values), locationRegionStateProvince (87 values), locations (123 values) (cached filter)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 2,
-   "secs": 22.2,
-   "fail_streak": 2,
+   "filter_id": "bf21a9e8",
+   "rejected_examples": [
+    "location: Snowflake Platform Leader | NJ-Jersey City; NJ-Parsippany; NY-New York; NC-Charlotte"
+   ],
+   "requests": 22,
+   "secs": 88.5,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-25T17:49:09+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
-   },
-   "alerts": [
-    "site failed 2 scans in a row; no roles kept"
-   ]
+   }
   },
   {
    "company": "Abbott",
@@ -1143,28 +1122,31 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 32,
+   "title_matches": 3,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: no India facet; location filters: locationCountry (1 values), locationRegionStateProvince (9 values), locations (14 values) (cached filter)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": "https://chamberlain.wd1.myworkdayjobs.com/Chamberlain_Group",
-   "rejected_examples": [],
-   "requests": 5,
-   "secs": 41.0,
-   "fail_streak": 2,
+   "filter_id": "bf21a9e8",
+   "rejected_examples": [
+    "location: Lead Analytics Engineer | Oak Brook, IL",
+    "location: Lead Analytics Engineer | Oak Brook, IL",
+    "location: Lead Analytics Engineer | Oak Brook, IL"
+   ],
+   "requests": 10,
+   "secs": 14.9,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-26T08:51:32+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
-   },
-   "alerts": [
-    "site failed 2 scans in a row; no roles kept"
-   ]
+   }
   },
   {
    "company": "Chargebee",
@@ -2017,25 +1999,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 75,
+   "title_matches": 2,
    "matched": 2,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 2 roles from the scan at 2026-12-26T06:51:11+00:00"
+    "workday: locations in [IND BNGL FL2-3 TWR 3, IND CHNN 32 A&B 3FL STE C-D, IND HRYN 402, IND HYDB 18-23 OB3, IND MUMB FL3, IND NOID C-25 SEC-62 TWR 1…] (cached filter); read all 75 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "82834e4e",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 34.9,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-26T06:51:11+00:00",
-    "roles": 2
-   },
+   "requests": 4,
+   "secs": 6.3,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-26T01:50:54+00:00",
     "fetched": 0,
@@ -2574,28 +2552,33 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 790,
+   "title_matches": 5,
    "matched": 2,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India; 805 India postings, no Pune/Mumbai filter found among: locationCountry (59 values) (cached filter)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 2,
-   "secs": 33.9,
-   "fail_streak": 2,
+   "filter_id": "cf17677d",
+   "rejected_examples": [
+    "location: Data Engineer-65175 | Hyderabad, Telangana, India",
+    "location: Celonis Data Engineer | Bengaluru, Karnataka, India; Krakow, Lesser Poland, Poland",
+    "location: Enterprise Solutions Engineer (Data & Infrastructure) | Hyderabad, Telangana, India; Kolkata, West Bengal, India",
+    "location: Service Manager - Databricks platform, AICC | Bengaluru, Karnataka, India",
+    "location: Legal & Integrity Operations Developer & Data Analyst | Bengaluru, Karnataka, India"
+   ],
+   "requests": 50,
+   "secs": 89.2,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-26T08:57:56+00:00",
     "fetched": 2,
     "matched": 2,
     "rejected_examples": []
-   },
-   "alerts": [
-    "site failed 2 scans in a row; no roles kept"
-   ]
+   }
   },
   {
    "company": "Honeywell",
@@ -3310,25 +3293,24 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
-   "matched": 3,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "status": "ok",
+   "fetched": 80,
+   "title_matches": 6,
+   "matched": 4,
+   "errors": [],
    "notes": [
-    "site failed today; showing 3 roles from the scan at 2026-12-26T06:51:11+00:00"
+    "workday: locations in [Gurgaon, India, Hyderabad, India, Pune, India, Vadodara, India] (cached filter); read all 80 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 2,
-   "secs": 19.2,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-26T06:51:11+00:00",
-    "roles": 3
-   },
+   "filter_id": "b200db81",
+   "rejected_examples": [
+    "location: Lead Data Engineer | Hyderabad, India",
+    "location: Lead Data Engineer | Hyderabad, India"
+   ],
+   "requests": 4,
+   "secs": 7.1,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-25T04:50:51+00:00",
     "fetched": 2,
@@ -3480,19 +3462,21 @@
    "platforms": [
     "eightfold"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 129,
+   "title_matches": 1,
    "matched": 0,
-   "errors": [
-    "eightfold: RelayUnreachable: relay unreachable: RetryError: HTTPSConnectionPool(host='workday-relay.rahulsanap23.workers.dev', port=443): Max retries exceeded with url: /?u=https%3"
+   "errors": [],
+   "notes": [
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": "https://apply.careers.microsoft.com/careers?location=India",
-   "rejected_examples": [],
-   "requests": 7,
-   "secs": 14.7,
-   "fail_streak": 1,
+   "rejected_examples": [
+    "location: Data Analytics Manager (AI Engineer) | India, Telangana, Hyderabad; India, Karnataka, Bangalore"
+   ],
+   "requests": 26,
+   "secs": 14.5,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-26T09:51:00+00:00",
     "fetched": 0,
@@ -3786,34 +3770,27 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 65,
+   "title_matches": 4,
    "matched": 4,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 4 roles from the scan at 2026-12-25T17:06:27+00:00"
+    "workday: locationCountry=India (cached filter); read all 65 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 36.5,
-   "fail_streak": 2,
-   "carried": {
-    "from": "2026-12-25T17:06:27+00:00",
-    "roles": 4
-   },
+   "requests": 5,
+   "secs": 24.9,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-26T07:50:45+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
-   },
-   "alerts": [
-    "site failed 2 scans in a row; showing 4 roles last verified 2026-12-25"
-   ]
+   }
   },
   {
    "company": "Novartis",
