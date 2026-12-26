@@ -4,10 +4,8 @@
   "date": "2026-12-26",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 160,
+  "companies_scanned_ok": 162,
   "companies_failed": [
-   "Chamberlain Group",
-   "Citi",
    "Coursera",
    "Ecolab",
    "Gallagher",
@@ -88,7 +86,6 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
-   "Citi",
    "General Mills",
    "JPMorgan Chase"
   ],
@@ -190,10 +187,6 @@
   "missed_by_site": 8,
   "scanner_alerts": [
    {
-    "company": "Citi",
-    "why": "site failed 7 scans in a row; showing 19 roles last verified 2026-12-24"
-   },
-   {
     "company": "Coursera",
     "why": "site failed 10 scans in a row; no roles kept"
    },
@@ -221,9 +214,10 @@
   "blind_spots": [],
   "workday_requests": 276,
   "rejected": 434,
-  "retried_at": "2026-12-26T20:52:20+00:00",
+  "retried_at": "2026-12-26T21:52:03+00:00",
   "retried_ok": [
-   "Johnson & Johnson"
+   "Chamberlain Group",
+   "Citi"
   ]
  },
  "companies": [
@@ -1109,19 +1103,25 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 32,
+   "title_matches": 3,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: no India facet; location filters: locationCountry (1 values), locationRegionStateProvince (9 values), locations (14 values) (cached filter)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": "https://chamberlain.wd1.myworkdayjobs.com/Chamberlain_Group",
-   "rejected_examples": [],
-   "requests": 9,
-   "secs": 72.7,
-   "fail_streak": 1,
+   "filter_id": "bf21a9e8",
+   "rejected_examples": [
+    "location: Lead Analytics Engineer | Oak Brook, IL",
+    "location: Lead Analytics Engineer | Oak Brook, IL",
+    "location: Lead Analytics Engineer | Oak Brook, IL"
+   ],
+   "requests": 14,
+   "secs": 160.9,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-26T11:51:03+00:00",
     "fetched": 0,
@@ -1221,34 +1221,36 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 382,
+   "title_matches": 28,
    "matched": 19,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 19 roles from the scan at 2026-12-24T17:02:23+00:00"
+    "workday: locations in [DO NOT USE - BANDRA KURLA COMPLEX PLOTS C21 & C36, BLOCK G MUMBAI, Mumbai Maharashtra India, Pune Maharashtra India] (cached filter)",
+    "answered on a later retry"
    ],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 9,
-   "secs": 76.9,
-   "fail_streak": 7,
-   "carried": {
-    "from": "2026-12-24T17:02:23+00:00",
-    "roles": 19
-   },
+   "filter_id": "3814fc97",
+   "rejected_examples": [
+    "older than 365 days: Officer - Data Engineer (Big Data, Python, PySpark) | 2025-10-07",
+    "older than 365 days: Data Engineer - C11 | 2025-03-04",
+    "older than 365 days: Data Engineer - C10 | 2025-03-04",
+    "older than 365 days: Senior Big Data Developer | 2024-06-18",
+    "older than 365 days: Lead Data Engineer - Assistant Vice President | 2025-09-25",
+    "older than 365 days: Data Architect (Hadoop, Spark) -VP-C13 - PUNE | 2025-07-14",
+    "older than 365 days: Application Developer - Java Spark Big Data - Assistant Vice President - C12 - Pune | 2025-04-16",
+    "older than 365 days: Application Developer - Java Spark Big Data - Assistant Vice President - C12 - Pune | 2025-04-16"
+   ],
+   "requests": 46,
+   "secs": 387.6,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-26T12:51:24+00:00",
     "fetched": 10,
     "matched": 0,
     "rejected_examples": []
-   },
-   "alerts": [
-    "site failed 7 scans in a row; showing 19 roles last verified 2026-12-24"
-   ]
+   }
   },
   {
    "company": "Claroda",
