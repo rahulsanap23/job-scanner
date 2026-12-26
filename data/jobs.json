@@ -4,10 +4,9 @@
   "date": "2026-12-26",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 151,
+  "companies_scanned_ok": 153,
   "companies_failed": [
    "AIG",
-   "Abbott",
    "Chamberlain Group",
    "Citi",
    "Coursera",
@@ -18,7 +17,6 @@
    "Hitachi (Vantara, Payment Services)",
    "ICE",
    "JPMorgan Chase",
-   "Johnson & Johnson",
    "Johnson Controls",
    "Maersk",
    "Marsh McLennan",
@@ -237,7 +235,12 @@
   ],
   "blind_spots": [],
   "workday_requests": 229,
-  "rejected": 443
+  "rejected": 443,
+  "retried_at": "2026-12-26T06:52:23+00:00",
+  "retried_ok": [
+   "Abbott",
+   "Johnson & Johnson"
+  ]
  },
  "jobs": [
   {

@@ -4,10 +4,9 @@
   "date": "2026-12-26",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 151,
+  "companies_scanned_ok": 153,
   "companies_failed": [
    "AIG",
-   "Abbott",
    "Chamberlain Group",
    "Citi",
    "Coursera",
@@ -18,7 +17,6 @@
    "Hitachi (Vantara, Payment Services)",
    "ICE",
    "JPMorgan Chase",
-   "Johnson & Johnson",
    "Johnson Controls",
    "Maersk",
    "Marsh McLennan",
@@ -237,7 +235,12 @@
   ],
   "blind_spots": [],
   "workday_requests": 229,
-  "rejected": 443
+  "rejected": 443,
+  "retried_at": "2026-12-26T06:52:23+00:00",
+  "retried_ok": [
+   "Abbott",
+   "Johnson & Johnson"
+  ]
  },
  "companies": [
   {
@@ -290,19 +293,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 47,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [INDIA > BIHAR > MUZAFFARPUR : Remote, INDIA > KERALA > KOTTAYAM : Remote, India > Mumbai : BKC Building, India > Mumbai : Mumbai Development Center - EPD, INDIA > RAJASTHAN > JHUNJHUNU : Remote, INDIA - MAHARASHTRA - MUMBAI…] (cached filter); read all 47 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "c6fa12ee",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 36.0,
-   "fail_streak": 1,
+   "requests": 3,
+   "secs": 21.1,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-26T05:51:09+00:00",
     "fetched": 0,
@@ -2927,19 +2932,23 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 83,
+   "title_matches": 1,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [Aurangabad, Maharashtra, India, Bangalore, Karnataka, India, Chandigarh, Chandigarh, India, Chandigarh, Haryana, India, Delhi, Delhi, India, Gurgaon, Haryana, India…] (cached filter); read all 83 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 2,
-   "secs": 18.3,
-   "fail_streak": 1,
+   "filter_id": "c4110310",
+   "rejected_examples": [
+    "location: Manager, Forward Deployed Engineer, Data & Intelligence | Hyderabad, Andhra Pradesh, India"
+   ],
+   "requests": 7,
+   "secs": 98.7,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-25T02:51:21+00:00",
     "fetched": 0,
