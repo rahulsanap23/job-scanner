@@ -4,7 +4,7 @@
   "date": "2026-12-26",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 157,
+  "companies_scanned_ok": 159,
   "companies_failed": [
    "Chamberlain Group",
    "Citi",
@@ -13,13 +13,11 @@
    "Gallagher",
    "General Mills",
    "HERE Technologies",
-   "Hitachi (Vantara, Payment Services)",
    "ICE",
    "JPMorgan Chase",
    "Johnson & Johnson",
    "Marsh McLennan",
-   "Principal Global Services",
-   "VMware (Broadcom)"
+   "Principal Global Services"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -190,7 +188,7 @@
    "thyssenkrupp Automotive Technology"
   ],
   "linkedin_crosscheck": "127 of 151 scanned companies cross-checked on LinkedIn in the last 4 days; 6 roles the careers sites missed",
-  "missed_by_site": 6,
+  "missed_by_site": 8,
   "scanner_alerts": [
    {
     "company": "Citi",
@@ -223,7 +221,12 @@
   ],
   "blind_spots": [],
   "workday_requests": 276,
-  "rejected": 434
+  "rejected": 434,
+  "retried_at": "2026-12-26T16:41:09+00:00",
+  "retried_ok": [
+   "Hitachi (Vantara, Payment Services)",
+   "VMware (Broadcom)"
+  ]
  },
  "companies": [
   {
@@ -2534,19 +2537,27 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 790,
+   "title_matches": 5,
    "matched": 2,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India; 805 India postings, no Pune/Mumbai filter found among: locationCountry (59 values) (cached filter)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 3,
-   "secs": 37.6,
-   "fail_streak": 1,
+   "filter_id": "cf17677d",
+   "rejected_examples": [
+    "location: Data Engineer-65175 | Hyderabad, Telangana, India",
+    "location: Celonis Data Engineer | Bengaluru, Karnataka, India; Krakow, Lesser Poland, Poland",
+    "location: Enterprise Solutions Engineer (Data & Infrastructure) | Hyderabad, Telangana, India; Kolkata, West Bengal, India",
+    "location: Service Manager - Databricks platform, AICC | Bengaluru, Karnataka, India",
+    "location: Legal & Integrity Operations Developer & Data Analyst | Bengaluru, Karnataka, India"
+   ],
+   "requests": 50,
+   "secs": 210.4,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-26T08:57:56+00:00",
     "fetched": 2,
@@ -5162,19 +5173,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 74,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [IND-Bangalore Electronic City - S1, IND-Bangalore-Kalyani Vista II, IND-Hyderabad 115 IT Park Area, India-All Remote Location, IND-Pune EON Kharadi Infrastructure] (cached filter); read all 74 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "c4a65a97",
    "rejected_examples": [],
-   "requests": 4,
-   "secs": 54.5,
-   "fail_streak": 1,
+   "requests": 6,
+   "secs": 43.3,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-26T16:10:35+00:00",
     "fetched": 0,

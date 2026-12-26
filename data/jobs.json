@@ -4,7 +4,7 @@
   "date": "2026-12-26",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 157,
+  "companies_scanned_ok": 159,
   "companies_failed": [
    "Chamberlain Group",
    "Citi",
@@ -13,13 +13,11 @@
    "Gallagher",
    "General Mills",
    "HERE Technologies",
-   "Hitachi (Vantara, Payment Services)",
    "ICE",
    "JPMorgan Chase",
    "Johnson & Johnson",
    "Marsh McLennan",
-   "Principal Global Services",
-   "VMware (Broadcom)"
+   "Principal Global Services"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -190,7 +188,7 @@
    "thyssenkrupp Automotive Technology"
   ],
   "linkedin_crosscheck": "127 of 151 scanned companies cross-checked on LinkedIn in the last 4 days; 6 roles the careers sites missed",
-  "missed_by_site": 6,
+  "missed_by_site": 8,
   "scanner_alerts": [
    {
     "company": "Citi",
@@ -223,7 +221,12 @@
   ],
   "blind_spots": [],
   "workday_requests": 276,
-  "rejected": 434
+  "rejected": 434,
+  "retried_at": "2026-12-26T16:41:09+00:00",
+  "retried_ok": [
+   "Hitachi (Vantara, Payment Services)",
+   "VMware (Broadcom)"
+  ]
  },
  "jobs": [
   {
@@ -1569,6 +1572,7 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
+   "crosscheck": true,
    "fresh": false,
    "first_seen": "2026-12-24",
    "new": false
@@ -1586,6 +1590,7 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
+   "crosscheck": true,
    "fresh": false,
    "first_seen": "2026-11-14",
    "new": false
