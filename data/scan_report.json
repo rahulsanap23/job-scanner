@@ -4,13 +4,12 @@
   "date": "2026-12-26",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 153,
+  "companies_scanned_ok": 155,
   "companies_failed": [
    "AIG",
    "Chamberlain Group",
    "Citi",
    "Coursera",
-   "CrowdStrike",
    "Ecolab",
    "Gallagher",
    "HERE Technologies",
@@ -18,7 +17,6 @@
    "ICE",
    "JPMorgan Chase",
    "Johnson Controls",
-   "Maersk",
    "Marsh McLennan",
    "Marvell",
    "Medline",
@@ -236,10 +234,10 @@
   "blind_spots": [],
   "workday_requests": 229,
   "rejected": 443,
-  "retried_at": "2026-12-26T06:52:23+00:00",
+  "retried_at": "2026-12-26T08:58:50+00:00",
   "retried_ok": [
-   "Abbott",
-   "Johnson & Johnson"
+   "CrowdStrike",
+   "Maersk"
   ]
  },
  "companies": [
@@ -1478,19 +1476,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 34,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India (cached filter); read all 34 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
    "requests": 2,
-   "secs": 18.9,
-   "fail_streak": 1,
+   "secs": 3.1,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-25T01:52:04+00:00",
     "fetched": 0,
@@ -3187,19 +3187,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 124,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [India, Airoli, 400708, India,Maharashtra,Pune,411014, India,Maharashtra,Thane,421101, India, Maharashtra, Thane, 421101, India, Maharashtra, Thane, 421302, India,Maharasthra,Pune,410501…] (cached filter); read all 124 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "0c04e38e",
    "rejected_examples": [],
-   "requests": 3,
-   "secs": 39.0,
-   "fail_streak": 1,
+   "requests": 10,
+   "secs": 78.4,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-24T22:51:15+00:00",
     "fetched": 0,
