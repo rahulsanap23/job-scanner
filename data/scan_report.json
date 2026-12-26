@@ -4,7 +4,7 @@
   "date": "2026-12-26",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 159,
+  "companies_scanned_ok": 160,
   "companies_failed": [
    "Chamberlain Group",
    "Citi",
@@ -15,7 +15,6 @@
    "HERE Technologies",
    "ICE",
    "JPMorgan Chase",
-   "Johnson & Johnson",
    "Marsh McLennan",
    "Principal Global Services"
   ],
@@ -222,10 +221,9 @@
   "blind_spots": [],
   "workday_requests": 276,
   "rejected": 434,
-  "retried_at": "2026-12-26T16:41:09+00:00",
+  "retried_at": "2026-12-26T20:52:20+00:00",
   "retried_ok": [
-   "Hitachi (Vantara, Payment Services)",
-   "VMware (Broadcom)"
+   "Johnson & Johnson"
   ]
  },
  "companies": [
@@ -2931,19 +2929,23 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 83,
+   "title_matches": 1,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [Aurangabad, Maharashtra, India, Bangalore, Karnataka, India, Chandigarh, Chandigarh, India, Chandigarh, Haryana, India, Delhi, Delhi, India, Gurgaon, Haryana, India…] (cached filter); read all 83 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 7,
-   "secs": 61.3,
-   "fail_streak": 1,
+   "filter_id": "c4110310",
+   "rejected_examples": [
+    "location: Manager, Forward Deployed Engineer, Data & Intelligence | Hyderabad, Andhra Pradesh, India"
+   ],
+   "requests": 5,
+   "secs": 8.3,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-26T12:51:24+00:00",
     "fetched": 0,
