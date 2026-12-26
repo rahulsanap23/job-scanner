@@ -4,13 +4,12 @@
   "date": "2026-12-25",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 163,
+  "companies_scanned_ok": 164,
   "companies_failed": [
    "Citi",
    "Coursera",
    "Gallagher",
    "HERE Technologies",
-   "Hitachi (Vantara, Payment Services)",
    "ICE",
    "JPMorgan Chase",
    "Principal Global Services"
@@ -184,7 +183,7 @@
    "thyssenkrupp Automotive Technology"
   ],
   "linkedin_crosscheck": "126 of 150 scanned companies cross-checked on LinkedIn in the last 4 days; 7 roles the careers sites missed",
-  "missed_by_site": 7,
+  "missed_by_site": 9,
   "scanner_alerts": [
    {
     "company": "Citi",
@@ -218,9 +217,9 @@
   "blind_spots": [],
   "workday_requests": 254,
   "rejected": 461,
-  "retried_at": "2026-12-25T22:52:21+00:00",
+  "retried_at": "2026-12-26T04:52:29+00:00",
   "retried_ok": [
-   "Marsh McLennan"
+   "Hitachi (Vantara, Payment Services)"
   ]
  },
  "companies": [
@@ -2535,19 +2534,27 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 790,
+   "title_matches": 5,
    "matched": 2,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India; 805 India postings, no Pune/Mumbai filter found among: locationCountry (59 values) (cached filter)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 2,
-   "secs": 17.6,
-   "fail_streak": 1,
+   "filter_id": "cf17677d",
+   "rejected_examples": [
+    "location: Data Engineer-65175 | Hyderabad, Telangana, India",
+    "location: Celonis Data Engineer | Bengaluru, Karnataka, India; Krakow, Lesser Poland, Poland",
+    "location: Enterprise Solutions Engineer (Data & Infrastructure) | Hyderabad, Telangana, India; Kolkata, West Bengal, India",
+    "location: Legal & Integrity Operations Developer & Data Analyst | Bengaluru, Karnataka, India",
+    "location: Service Manager - Databricks platform, AICC | Bengaluru, Karnataka, India"
+   ],
+   "requests": 53,
+   "secs": 134.1,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-25T08:51:22+00:00",
     "fetched": 2,

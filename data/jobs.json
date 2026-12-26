@@ -4,13 +4,12 @@
   "date": "2026-12-25",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 163,
+  "companies_scanned_ok": 164,
   "companies_failed": [
    "Citi",
    "Coursera",
    "Gallagher",
    "HERE Technologies",
-   "Hitachi (Vantara, Payment Services)",
    "ICE",
    "JPMorgan Chase",
    "Principal Global Services"
@@ -184,7 +183,7 @@
    "thyssenkrupp Automotive Technology"
   ],
   "linkedin_crosscheck": "126 of 150 scanned companies cross-checked on LinkedIn in the last 4 days; 7 roles the careers sites missed",
-  "missed_by_site": 7,
+  "missed_by_site": 9,
   "scanner_alerts": [
    {
     "company": "Citi",
@@ -218,9 +217,9 @@
   "blind_spots": [],
   "workday_requests": 254,
   "rejected": 461,
-  "retried_at": "2026-12-25T22:52:21+00:00",
+  "retried_at": "2026-12-26T04:52:29+00:00",
   "retried_ok": [
-   "Marsh McLennan"
+   "Hitachi (Vantara, Payment Services)"
   ]
  },
  "jobs": [
@@ -1552,14 +1551,15 @@
     "Pune"
    ],
    "posted": "2026-12-21",
-   "days_ago": 4,
+   "days_ago": 5,
    "url": "https://in.linkedin.com/jobs/view/senior-data-engineer-at-hitachi-solutions-india-pvt-ltd-4503669788",
    "source": "linkedin",
    "match": "title",
    "flags": [],
+   "crosscheck": true,
    "fresh": false,
    "first_seen": "2026-12-24",
-   "new": true
+   "new": false
   },
   {
    "company": "Hitachi (Vantara, Payment Services)",
@@ -1569,11 +1569,12 @@
     "Pune"
    ],
    "posted": "2026-10-13",
-   "days_ago": 73,
+   "days_ago": 74,
    "url": "https://in.linkedin.com/jobs/view/databricks-data-engineer-at-hitachi-solutions-india-pvt-ltd-4478105207",
    "source": "linkedin",
    "match": "title",
    "flags": [],
+   "crosscheck": true,
    "fresh": false,
    "first_seen": "2026-11-14",
    "new": false
