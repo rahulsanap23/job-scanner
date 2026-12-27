@@ -4,14 +4,13 @@
   "date": "2026-12-27",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 165,
+  "companies_scanned_ok": 166,
   "companies_failed": [
    "Coursera",
    "Gallagher",
    "HERE Technologies",
    "ICE",
-   "Principal Global Services",
-   "S&P Global"
+   "Principal Global Services"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -209,10 +208,9 @@
   "blind_spots": [],
   "workday_requests": 241,
   "rejected": 430,
-  "retried_at": "2026-12-27T03:52:13+00:00",
+  "retried_at": "2026-12-27T04:51:59+00:00",
   "retried_ok": [
-   "Citi",
-   "JPMorgan Chase"
+   "S&P Global"
   ]
  },
  "companies": [
@@ -4358,19 +4356,26 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 61,
+   "title_matches": 4,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: Location_Country=India (cached filter); read all 61 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 2,
-   "secs": 20.0,
-   "fail_streak": 1,
+   "filter_id": "5dacb87c",
+   "rejected_examples": [
+    "location: Lead Data Engineer- Databricks | Hyderabad, Telangana",
+    "location: Data Engineer, Data Platforms | IN - HYDERABAD ORION",
+    "location: Lead, Data Engineering | IN - HYDERABAD ORION",
+    "location: Director, Data Platform Engineering {Individual Contributor} | Hyderabad, Telangana"
+   ],
+   "requests": 5,
+   "secs": 22.7,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-27T00:51:05+00:00",
     "fetched": 0,
