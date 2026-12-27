@@ -4,22 +4,15 @@
   "date": "2026-12-27",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 152,
+  "companies_scanned_ok": 159,
   "companies_failed": [
-   "Baker Hughes",
    "Citi",
    "Coursera",
    "Ecolab",
    "Gallagher",
-   "General Mills",
    "HERE Technologies",
-   "Hitachi (Vantara, Payment Services)",
    "ICE",
    "JPMorgan Chase",
-   "MSD (Merck & Co.)",
-   "Northern Trust",
-   "Nvidia",
-   "Priceline (Booking Holdings)",
    "Principal Global Services",
    "S&P Global",
    "Tetra Pak",
@@ -97,11 +90,7 @@
   ],
   "companies_carried": [
    "Citi",
-   "General Mills",
-   "JPMorgan Chase",
-   "Northern Trust",
-   "Nvidia",
-   "Priceline (Booking Holdings)"
+   "JPMorgan Chase"
   ],
   "jobs": 146,
   "companies_with_jobs": 57,
@@ -203,7 +192,7 @@
    "thyssenkrupp Automotive Technology"
   ],
   "linkedin_crosscheck": "122 of 146 scanned companies cross-checked on LinkedIn in the last 4 days; 6 roles the careers sites missed",
-  "missed_by_site": 6,
+  "missed_by_site": 8,
   "scanner_alerts": [
    {
     "company": "Coursera",
@@ -232,7 +221,17 @@
   ],
   "blind_spots": [],
   "workday_requests": 241,
-  "rejected": 430
+  "rejected": 430,
+  "retried_at": "2026-12-27T01:02:03+00:00",
+  "retried_ok": [
+   "Baker Hughes",
+   "General Mills",
+   "Hitachi (Vantara, Payment Services)",
+   "MSD (Merck & Co.)",
+   "Northern Trust",
+   "Nvidia",
+   "Priceline (Booking Holdings)"
+  ]
  },
  "companies": [
   {
@@ -805,19 +804,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 24,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationHierarchy in [Pune, Mumbai] (cached filter); read all 24 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "136243b9",
    "rejected_examples": [],
    "requests": 3,
-   "secs": 19.2,
-   "fail_streak": 1,
+   "secs": 37.9,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-26T16:53:14+00:00",
     "fetched": 1,
@@ -2326,25 +2327,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
-   "matched": 10,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "status": "ok",
+   "fetched": 139,
+   "title_matches": 11,
+   "matched": 11,
+   "errors": [],
    "notes": [
-    "site failed today; showing 10 roles from the scan at 2026-12-26T22:52:47+00:00"
+    "workday: locationCountry=India (cached filter); read all 139 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 22.3,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-26T22:52:47+00:00",
-    "roles": 10
-   },
+   "requests": 7,
+   "secs": 28.9,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-26T19:50:54+00:00",
     "fetched": 5,
@@ -2546,19 +2543,27 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 790,
+   "title_matches": 5,
    "matched": 2,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India; 805 India postings, no Pune/Mumbai filter found among: locationCountry (59 values) (cached filter)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 3,
-   "secs": 34.9,
-   "fail_streak": 1,
+   "filter_id": "cf17677d",
+   "rejected_examples": [
+    "location: Data Engineer-65175 | Hyderabad, Telangana, India",
+    "location: Celonis Data Engineer | Bengaluru, Karnataka, India; Krakow, Lesser Poland, Poland",
+    "location: Enterprise Solutions Engineer (Data & Infrastructure) | Hyderabad, Telangana, India; Kolkata, West Bengal, India",
+    "location: Service Manager - Databricks platform, AICC | Bengaluru, Karnataka, India",
+    "location: Legal & Integrity Operations Developer & Data Analyst | Bengaluru, Karnataka, India"
+   ],
+   "requests": 51,
+   "secs": 145.9,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-26T08:57:56+00:00",
     "fetched": 2,
@@ -3150,19 +3155,25 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 47,
+   "title_matches": 3,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [IND - Maharashtra - Mumbai (WeWork), IND - Maharashtra - Pune (Wework), IND - Telangana - Hyderabad, IND - Telangana - Hyderabad (Hitec City Raidurg)] (cached filter); read all 47 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 2,
-   "secs": 20.2,
-   "fail_streak": 1,
+   "filter_id": "6dd783d5",
+   "rejected_examples": [
+    "location: Junior Analytics Engineer | IND - Telangana - Hyderabad (Hitec City Raidurg)",
+    "location: Specialist, Analytics Engineer | IND - Telangana - Hyderabad (Hitec City Raidurg)",
+    "location: Lead Analytics Engineer | IND - Telangana - Hyderabad (Hitec City Raidurg)"
+   ],
+   "requests": 6,
+   "secs": 59.3,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-26T16:53:14+00:00",
     "fetched": 0,
@@ -3744,25 +3755,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 65,
+   "title_matches": 4,
    "matched": 4,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 4 roles from the scan at 2026-12-26T16:10:50+00:00"
+    "workday: locationCountry=India (cached filter); read all 65 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 19.7,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-26T16:10:50+00:00",
-    "roles": 4
-   },
+   "requests": 4,
+   "secs": 6.5,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-26T07:50:45+00:00",
     "fetched": 0,
@@ -3827,25 +3834,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 72,
+   "title_matches": 1,
    "matched": 1,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 1 roles from the scan at 2026-12-26T16:10:50+00:00"
+    "workday: locations in [India, Mumbai, India, Pune, India, Remote] (cached filter); read all 72 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "681d828e",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 16.1,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-26T16:10:50+00:00",
-    "roles": 1
-   },
+   "requests": 5,
+   "secs": 27.3,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-26T18:51:08+00:00",
     "fetched": 1,
@@ -4068,25 +4071,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 9,
+   "title_matches": 1,
    "matched": 1,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 1 roles from the scan at 2026-12-26T16:10:50+00:00"
+    "workday: locationHierarchy1=India (cached filter); read all 9 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "52e8edaa",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 18.1,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-26T16:10:50+00:00",
-    "roles": 1
-   },
+   "requests": 1,
+   "secs": 1.4,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-26T23:51:16+00:00",
     "fetched": 0,
