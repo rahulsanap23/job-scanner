@@ -4,15 +4,13 @@
   "date": "2026-12-27",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 159,
+  "companies_scanned_ok": 161,
   "companies_failed": [
    "AIG",
-   "Chamberlain Group",
    "Coursera",
    "Ecolab",
    "Gallagher",
    "HERE Technologies",
-   "Hitachi (Vantara, Payment Services)",
    "ICE",
    "JPMorgan Chase",
    "Marsh McLennan",
@@ -186,7 +184,7 @@
    "thyssenkrupp Automotive Technology"
   ],
   "linkedin_crosscheck": "128 of 152 scanned companies cross-checked on LinkedIn in the last 4 days; 5 roles the careers sites missed",
-  "missed_by_site": 5,
+  "missed_by_site": 7,
   "scanner_alerts": [
    {
     "company": "Coursera",
@@ -201,10 +199,6 @@
     "why": "site failed 35 scans in a row; no roles kept"
    },
    {
-    "company": "Hitachi (Vantara, Payment Services)",
-    "why": "site failed 2 scans in a row; no roles kept"
-   },
-   {
     "company": "ICE",
     "why": "site failed 35 scans in a row; no roles kept"
    },
@@ -216,9 +210,10 @@
   "blind_spots": [],
   "workday_requests": 251,
   "rejected": 452,
-  "retried_at": "2026-12-27T16:51:40+00:00",
+  "retried_at": "2026-12-27T19:52:18+00:00",
   "retried_ok": [
-   "General Mills"
+   "Chamberlain Group",
+   "Hitachi (Vantara, Payment Services)"
   ]
  },
  "companies": [
@@ -1103,19 +1098,25 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 32,
+   "title_matches": 3,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: no India facet; location filters: locationCountry (1 values), locationRegionStateProvince (9 values), locations (14 values) (cached filter)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": "https://chamberlain.wd1.myworkdayjobs.com/Chamberlain_Group",
-   "rejected_examples": [],
-   "requests": 2,
-   "secs": 21.0,
-   "fail_streak": 1,
+   "filter_id": "bf21a9e8",
+   "rejected_examples": [
+    "location: Lead Analytics Engineer | Oak Brook, IL",
+    "location: Lead Analytics Engineer | Oak Brook, IL",
+    "location: Lead Analytics Engineer | Oak Brook, IL"
+   ],
+   "requests": 11,
+   "secs": 36.7,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-26T16:53:22+00:00",
     "fetched": 0,
@@ -2525,28 +2526,33 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 788,
+   "title_matches": 5,
    "matched": 2,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India; 805 India postings, no Pune/Mumbai filter found among: locationCountry (59 values) (cached filter)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 5,
-   "secs": 26.7,
-   "fail_streak": 2,
+   "filter_id": "cf17677d",
+   "rejected_examples": [
+    "location: Data Engineer-65175 | Hyderabad, Telangana, India",
+    "location: Celonis Data Engineer | Bengaluru, Karnataka, India; Krakow, Lesser Poland, Poland",
+    "location: Enterprise Solutions Engineer (Data & Infrastructure) | Hyderabad, Telangana, India; Kolkata, West Bengal, India",
+    "location: Service Manager - Databricks platform, AICC | Bengaluru, Karnataka, India",
+    "location: Legal & Integrity Operations Developer & Data Analyst | Bengaluru, Karnataka, India"
+   ],
+   "requests": 50,
+   "secs": 205.7,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-27T08:51:47+00:00",
     "fetched": 2,
     "matched": 2,
     "rejected_examples": []
-   },
-   "alerts": [
-    "site failed 2 scans in a row; no roles kept"
-   ]
+   }
   },
   {
    "company": "Honeywell",

@@ -4,15 +4,13 @@
   "date": "2026-12-27",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 159,
+  "companies_scanned_ok": 161,
   "companies_failed": [
    "AIG",
-   "Chamberlain Group",
    "Coursera",
    "Ecolab",
    "Gallagher",
    "HERE Technologies",
-   "Hitachi (Vantara, Payment Services)",
    "ICE",
    "JPMorgan Chase",
    "Marsh McLennan",
@@ -186,7 +184,7 @@
    "thyssenkrupp Automotive Technology"
   ],
   "linkedin_crosscheck": "128 of 152 scanned companies cross-checked on LinkedIn in the last 4 days; 5 roles the careers sites missed",
-  "missed_by_site": 5,
+  "missed_by_site": 7,
   "scanner_alerts": [
    {
     "company": "Coursera",
@@ -201,10 +199,6 @@
     "why": "site failed 35 scans in a row; no roles kept"
    },
    {
-    "company": "Hitachi (Vantara, Payment Services)",
-    "why": "site failed 2 scans in a row; no roles kept"
-   },
-   {
     "company": "ICE",
     "why": "site failed 35 scans in a row; no roles kept"
    },
@@ -216,9 +210,10 @@
   "blind_spots": [],
   "workday_requests": 251,
   "rejected": 452,
-  "retried_at": "2026-12-27T16:51:40+00:00",
+  "retried_at": "2026-12-27T19:52:18+00:00",
   "retried_ok": [
-   "General Mills"
+   "Chamberlain Group",
+   "Hitachi (Vantara, Payment Services)"
   ]
  },
  "jobs": [
@@ -1530,11 +1525,12 @@
     "Pune"
    ],
    "posted": "2026-12-21",
-   "days_ago": 6,
+   "days_ago": 7,
    "url": "https://in.linkedin.com/jobs/view/senior-data-engineer-at-hitachi-solutions-india-pvt-ltd-4503669788",
    "source": "linkedin",
    "match": "title",
    "flags": [],
+   "crosscheck": true,
    "fresh": false,
    "first_seen": "2026-12-24",
    "new": false
@@ -1547,11 +1543,12 @@
     "Pune"
    ],
    "posted": "2026-10-13",
-   "days_ago": 75,
+   "days_ago": 76,
    "url": "https://in.linkedin.com/jobs/view/databricks-data-engineer-at-hitachi-solutions-india-pvt-ltd-4478105207",
    "source": "linkedin",
    "match": "title",
    "flags": [],
+   "crosscheck": true,
    "fresh": false,
    "first_seen": "2026-11-14",
    "new": false
