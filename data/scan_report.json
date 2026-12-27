@@ -4,11 +4,10 @@
   "date": "2026-12-27",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 161,
+  "companies_scanned_ok": 162,
   "companies_failed": [
    "AIG",
    "Coursera",
-   "Ecolab",
    "Gallagher",
    "HERE Technologies",
    "ICE",
@@ -210,10 +209,9 @@
   "blind_spots": [],
   "workday_requests": 251,
   "rejected": 452,
-  "retried_at": "2026-12-27T19:52:18+00:00",
+  "retried_at": "2026-12-27T20:52:10+00:00",
   "retried_ok": [
-   "Chamberlain Group",
-   "Hitachi (Vantara, Payment Services)"
+   "Ecolab"
   ]
  },
  "companies": [
@@ -1852,19 +1850,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 116,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [IND - Maharashtra - Mumbai, IND - Maharashtra - Pune] (cached filter); read all 116 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "ee4dfaca",
    "rejected_examples": [],
-   "requests": 5,
-   "secs": 42.0,
-   "fail_streak": 1,
+   "requests": 9,
+   "secs": 115.6,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-27T01:51:34+00:00",
     "fetched": 0,
