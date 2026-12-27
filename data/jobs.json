@@ -4,17 +4,15 @@
   "date": "2026-12-27",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 160,
+  "companies_scanned_ok": 162,
   "companies_failed": [
    "Coursera",
-   "Dow",
    "Gallagher",
    "General Mills",
    "HERE Technologies",
    "Hitachi (Vantara, Payment Services)",
    "ICE",
    "Marvell",
-   "Microsoft",
    "Pfizer",
    "Principal Global Services"
   ],
@@ -88,7 +86,6 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
-   "Dow",
    "General Mills",
    "Pfizer"
   ],
@@ -209,7 +206,12 @@
   ],
   "blind_spots": [],
   "workday_requests": 294,
-  "rejected": 487
+  "rejected": 487,
+  "retried_at": "2026-12-27T07:51:41+00:00",
+  "retried_ok": [
+   "Dow",
+   "Microsoft"
+  ]
  },
  "jobs": [
   {
@@ -934,7 +936,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-27T00:51:19+00:00",
    "fresh": false,
    "first_seen": "2026-12-22",
    "new": false
@@ -952,7 +953,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-27T00:51:19+00:00",
    "fresh": false,
    "first_seen": "2026-12-17",
    "new": false
