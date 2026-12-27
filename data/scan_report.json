@@ -4,20 +4,16 @@
   "date": "2026-12-27",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 159,
+  "companies_scanned_ok": 163,
   "companies_failed": [
    "Citi",
    "Coursera",
-   "Ecolab",
    "Gallagher",
    "HERE Technologies",
    "ICE",
    "JPMorgan Chase",
    "Principal Global Services",
-   "S&P Global",
-   "Tetra Pak",
-   "VMware (Broadcom)",
-   "Wärtsilä"
+   "S&P Global"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -222,15 +218,12 @@
   "blind_spots": [],
   "workday_requests": 241,
   "rejected": 430,
-  "retried_at": "2026-12-27T01:02:03+00:00",
+  "retried_at": "2026-12-27T01:53:00+00:00",
   "retried_ok": [
-   "Baker Hughes",
-   "General Mills",
-   "Hitachi (Vantara, Payment Services)",
-   "MSD (Merck & Co.)",
-   "Northern Trust",
-   "Nvidia",
-   "Priceline (Booking Holdings)"
+   "Ecolab",
+   "Tetra Pak",
+   "VMware (Broadcom)",
+   "Wärtsilä"
   ]
  },
  "companies": [
@@ -1869,19 +1862,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 116,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [IND - Maharashtra - Mumbai, IND - Maharashtra - Pune] (cached filter); read all 116 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "ee4dfaca",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 20.6,
-   "fail_streak": 1,
+   "requests": 6,
+   "secs": 24.5,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-26T16:53:22+00:00",
     "fetched": 0,
@@ -4867,19 +4862,19 @@
    "platforms": [
     "csb_unify"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 15,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "csb_unify: ConnectTimeout: HTTPSConnectionPool(host='jobs.tetrapak.com', port=443): Max retries exceeded with url: /services/recruiting/v1/jobs (Caused by ConnectTimeoutError(<HTTPSConnection(host='jobs.tetrapak.com', port=443)"
+   "errors": [],
+   "notes": [
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
    "rejected_examples": [],
-   "requests": 1,
-   "secs": 129.8,
-   "fail_streak": 1,
+   "requests": 11,
+   "secs": 4.4,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-26T23:51:16+00:00",
     "fetched": 0,
@@ -5187,19 +5182,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 74,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [IND-Bangalore Electronic City - S1, IND-Bangalore-Kalyani Vista II, IND-Hyderabad 115 IT Park Area, India-All Remote Location, IND-Pune EON Kharadi Infrastructure] (cached filter); read all 74 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "c4a65a97",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 35.6,
-   "fail_streak": 1,
+   "requests": 4,
+   "secs": 19.4,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-26T16:10:35+00:00",
     "fetched": 0,
@@ -5505,19 +5502,19 @@
    "platforms": [
     "csb"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 11,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "csb: ConnectTimeout: HTTPSConnectionPool(host='careers.wartsila.com', port=443): Max retries exceeded with url: /search/?q=data&locationsearch=India&startrow=0 (Caused by ConnectTimeoutError(<HTTPSConnection(host='careers"
+   "errors": [],
+   "notes": [
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": "https://careers.wartsila.com/search/?locationsearch=India",
    "rejected_examples": [],
-   "requests": 1,
-   "secs": 129.4,
-   "fail_streak": 1,
+   "requests": 9,
+   "secs": 3.5,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-27T00:51:05+00:00",
     "fetched": 0,
