@@ -4,11 +4,10 @@
   "date": "2026-12-29",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 164,
+  "companies_scanned_ok": 165,
   "companies_failed": [
    "Citi",
    "Coursera",
-   "FIS",
    "Gallagher",
    "HERE Technologies",
    "ICE",
@@ -84,8 +83,7 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
-   "Citi",
-   "FIS"
+   "Citi"
   ],
   "jobs": 150,
   "companies_with_jobs": 58,
@@ -211,12 +209,9 @@
   "blind_spots": [],
   "workday_requests": 262,
   "rejected": 477,
-  "retried_at": "2026-12-28T21:42:10+00:00",
+  "retried_at": "2026-12-28T23:51:31+00:00",
   "retried_ok": [
-   "Johnson & Johnson",
-   "Nvidia",
-   "Red Hat",
-   "S&P Global"
+   "FIS"
   ]
  },
  "companies": [
@@ -1976,25 +1971,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 70,
+   "title_matches": 2,
    "matched": 2,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 2 roles from the scan at 2026-12-28T10:23:18+00:00"
+    "workday: locations in [IND BNGL FL2-3 TWR 3, IND CHNN 32 A&B 3FL STE C-D, IND HRYN 402, IND HYDB 18-23 OB3, IND MUMB FL3, IND NOID C-25 SEC-62 TWR 1…] (cached filter); read all 70 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "82834e4e",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 17.8,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-28T10:23:18+00:00",
-    "roles": 2
-   },
+   "requests": 6,
+   "secs": 55.5,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-27T22:50:42+00:00",
     "fetched": 0,
