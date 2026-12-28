@@ -4,7 +4,7 @@
   "date": "2026-12-28",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 161,
+  "companies_scanned_ok": 162,
   "companies_failed": [
    "Coursera",
    "Ecolab",
@@ -13,7 +13,6 @@
    "HERE Technologies",
    "Hitachi (Vantara, Payment Services)",
    "ICE",
-   "Mastercard",
    "Principal Global Services",
    "Rockwell Automation"
   ],
@@ -88,7 +87,6 @@
   ],
   "companies_carried": [
    "General Mills",
-   "Mastercard",
    "Rockwell Automation"
   ],
   "jobs": 149,
@@ -218,9 +216,9 @@
   "blind_spots": [],
   "workday_requests": 250,
   "rejected": 443,
-  "retried_at": "2026-12-28T05:52:13+00:00",
+  "retried_at": "2026-12-28T06:52:08+00:00",
   "retried_ok": [
-   "VMware (Broadcom)"
+   "Mastercard"
   ]
  },
  "companies": [
@@ -3284,25 +3282,24 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
-   "matched": 3,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "status": "ok",
+   "fetched": 79,
+   "title_matches": 6,
+   "matched": 4,
+   "errors": [],
    "notes": [
-    "site failed today; showing 3 roles from the scan at 2026-12-27T22:18:48+00:00"
+    "workday: locations in [Gurgaon, India, Hyderabad, India, Pune, India, Vadodara, India] (cached filter); read all 79 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 2,
-   "secs": 18.6,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-27T22:18:48+00:00",
-    "roles": 3
-   },
+   "filter_id": "b200db81",
+   "rejected_examples": [
+    "location: Lead Data Engineer | Hyderabad, India",
+    "location: Lead Data Engineer | Hyderabad, India"
+   ],
+   "requests": 4,
+   "secs": 39.4,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-27T20:51:13+00:00",
     "fetched": 1,
