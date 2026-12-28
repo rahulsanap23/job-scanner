@@ -4,10 +4,9 @@
   "date": "2026-12-28",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 151,
+  "companies_scanned_ok": 153,
   "companies_failed": [
    "AIG",
-   "AllianceBernstein (Equitable)",
    "BlackRock",
    "Chamberlain Group",
    "Coursera",
@@ -19,7 +18,6 @@
    "Hitachi (Vantara, Payment Services)",
    "ICE",
    "JPMorgan Chase",
-   "Marsh McLennan",
    "Mastercard",
    "Pfizer",
    "Principal Global Services",
@@ -228,17 +226,18 @@
     "why": "site failed 2 scans in a row; showing 1 roles last verified 2026-12-27"
    },
    {
-    "company": "Marsh McLennan",
-    "why": "site failed 2 scans in a row; no roles kept"
-   },
-   {
     "company": "Principal Global Services",
     "why": "site failed 36 scans in a row; no roles kept"
    }
   ],
   "blind_spots": [],
   "workday_requests": 250,
-  "rejected": 443
+  "rejected": 443,
+  "retried_at": "2026-12-28T01:43:02+00:00",
+  "retried_ok": [
+   "AllianceBernstein (Equitable)",
+   "Marsh McLennan"
+  ]
  },
  "companies": [
   {
@@ -405,19 +404,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 19,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India (cached filter); read all 19 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
    "requests": 2,
-   "secs": 36.2,
-   "fail_streak": 1,
+   "secs": 18.0,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-27T21:51:03+00:00",
     "fetched": 0,
@@ -3226,19 +3227,24 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 78,
+   "title_matches": 2,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: Location_Country=India (cached filter); read all 78 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 2,
-   "secs": 19.5,
-   "fail_streak": 2,
+   "filter_id": "5dacb87c",
+   "rejected_examples": [
+    "location: Oliver Wyman - Lead Data Engineer - Data and Analytics (DNA) - Gurugram, India | Gurugram - Horizon",
+    "location: Oliver Wyman - Data Engineer / Senior Data Engineer - Data and Analytics (DNA) - Gurugram, India | Gurugram - Horizon"
+   ],
+   "requests": 4,
+   "secs": 20.1,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-27T17:50:56+00:00",
     "fetched": 1,
@@ -3246,10 +3252,7 @@
     "rejected_examples": [
      "title not a data-engineering role: IJP - Senior Manager - Data Science | 2026-12-14"
     ]
-   },
-   "alerts": [
-    "site failed 2 scans in a row; no roles kept"
-   ]
+   }
   },
   {
    "company": "Marvell",
