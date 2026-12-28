@@ -4,18 +4,16 @@
   "date": "2026-12-28",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 161,
+  "companies_scanned_ok": 163,
   "companies_failed": [
    "Citi",
    "Coursera",
    "Gallagher",
    "HERE Technologies",
    "ICE",
-   "Johnson & Johnson",
    "Medline",
    "Principal Global Services",
-   "S&P Global",
-   "Thermo Fisher Scientific"
+   "S&P Global"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -225,14 +223,10 @@
   "blind_spots": [],
   "workday_requests": 266,
   "rejected": 474,
-  "retried_at": "2026-12-28T10:23:18+00:00",
+  "retried_at": "2026-12-28T11:34:24+00:00",
   "retried_ok": [
-   "Cisco",
-   "FIS",
-   "Johnson Controls",
-   "MSD (Merck & Co.)",
-   "Novartis",
-   "Nvidia"
+   "Johnson & Johnson",
+   "Thermo Fisher Scientific"
   ]
  },
  "companies": [
@@ -2936,19 +2930,23 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 79,
+   "title_matches": 1,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [Aurangabad, Maharashtra, India, Bangalore, Karnataka, India, Chandigarh, Chandigarh, India, Chandigarh, Haryana, India, Delhi, Delhi, India, Gurgaon, Haryana, India…] (cached filter); read all 79 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 3,
-   "secs": 19.5,
-   "fail_streak": 1,
+   "filter_id": "c4110310",
+   "rejected_examples": [
+    "location: Manager, Forward Deployed Engineer, Data & Intelligence | Hyderabad, Andhra Pradesh, India"
+   ],
+   "requests": 4,
+   "secs": 38.5,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-27T23:51:16+00:00",
     "fetched": 0,
@@ -4902,19 +4900,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 40,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [Mumbai, India, Pune, India, Remote, India] (cached filter); read all 40 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "593ce166",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 20.1,
-   "fail_streak": 1,
+   "requests": 3,
+   "secs": 20.5,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-27T22:50:39+00:00",
     "fetched": 0,
