@@ -4,19 +4,14 @@
   "date": "2026-12-28",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 146,
+  "companies_scanned_ok": 152,
   "companies_failed": [
-   "AIG",
-   "Allstate",
-   "Chamberlain Group",
    "Citi",
    "Coursera",
    "CrowdStrike",
-   "Dow",
    "Ecolab",
    "Fiserv",
    "Gallagher",
-   "General Mills",
    "HERE Technologies",
    "Hitachi (Vantara, Payment Services)",
    "ICE",
@@ -28,7 +23,6 @@
    "Pfizer",
    "Principal Global Services",
    "Red Hat",
-   "Rockwell Automation",
    "S&P Global",
    "TIAA"
   ],
@@ -103,14 +97,11 @@
   ],
   "companies_carried": [
    "Citi",
-   "Dow",
    "Fiserv",
-   "General Mills",
    "Mastercard",
    "Medline",
    "Northern Trust",
-   "Pfizer",
-   "Rockwell Automation"
+   "Pfizer"
   ],
   "jobs": 144,
   "companies_with_jobs": 57,
@@ -233,10 +224,6 @@
     "why": "site failed 37 scans in a row; no roles kept"
    },
    {
-    "company": "General Mills",
-    "why": "site failed 2 scans in a row; showing 10 roles last verified 2026-12-27"
-   },
-   {
     "company": "HERE Technologies",
     "why": "site failed 37 scans in a row; no roles kept"
    },
@@ -251,15 +238,20 @@
    {
     "company": "Principal Global Services",
     "why": "site failed 37 scans in a row; no roles kept"
-   },
-   {
-    "company": "Rockwell Automation",
-    "why": "site failed 2 scans in a row; showing 4 roles last verified 2026-12-27"
    }
   ],
   "blind_spots": [],
   "workday_requests": 206,
-  "rejected": 433
+  "rejected": 433,
+  "retried_at": "2026-12-28T07:51:25+00:00",
+  "retried_ok": [
+   "AIG",
+   "Allstate",
+   "Chamberlain Group",
+   "Dow",
+   "General Mills",
+   "Rockwell Automation"
+  ]
  },
  "companies": [
   {
@@ -287,19 +279,23 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 130,
+   "title_matches": 1,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: no India facet; location filters: locationCountry (34 values), locationRegionStateProvince (87 values), locations (123 values) (cached filter)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 2,
-   "secs": 17.9,
-   "fail_streak": 1,
+   "filter_id": "bf21a9e8",
+   "rejected_examples": [
+    "location: Snowflake Platform Leader | NJ-Jersey City; NJ-Parsippany; NY-New York; NC-Charlotte"
+   ],
+   "requests": 26,
+   "secs": 223.7,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-28T01:51:15+00:00",
     "fetched": 0,
@@ -451,19 +447,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 2,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: Country=India (cached filter); read all 2 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "82005d75",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 36.7,
-   "fail_streak": 1,
+   "requests": 1,
+   "secs": 2.1,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-27T14:51:04+00:00",
     "fetched": 0,
@@ -1143,19 +1141,25 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 32,
+   "title_matches": 3,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: no India facet; location filters: locationCountry (1 values), locationRegionStateProvince (9 values), locations (14 values) (cached filter)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": "https://chamberlain.wd1.myworkdayjobs.com/Chamberlain_Group",
-   "rejected_examples": [],
-   "requests": 2,
-   "secs": 18.2,
-   "fail_streak": 1,
+   "filter_id": "bf21a9e8",
+   "rejected_examples": [
+    "location: Lead Analytics Engineer | Oak Brook, IL",
+    "location: Lead Analytics Engineer | Oak Brook, IL",
+    "location: Lead Analytics Engineer | Oak Brook, IL"
+   ],
+   "requests": 14,
+   "secs": 153.3,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-28T02:51:05+00:00",
     "fetched": 0,
@@ -1710,25 +1714,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
-   "matched": 2,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "status": "ok",
+   "fetched": 31,
+   "title_matches": 3,
+   "matched": 3,
+   "errors": [],
    "notes": [
-    "site failed today; showing 2 roles from the scan at 2026-12-28T00:50:37+00:00"
+    "workday: Location_Country=India (cached filter); read all 31 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "5dacb87c",
    "rejected_examples": [],
    "requests": 2,
-   "secs": 38.7,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-28T00:50:37+00:00",
-    "roles": 2
-   },
+   "secs": 3.6,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-27T07:50:49+00:00",
     "fetched": 4,
@@ -2361,34 +2361,27 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
-   "matched": 10,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "status": "ok",
+   "fetched": 138,
+   "title_matches": 11,
+   "matched": 11,
+   "errors": [],
    "notes": [
-    "site failed today; showing 10 roles from the scan at 2026-12-27T16:51:40+00:00"
+    "workday: locationCountry=India (cached filter); read all 138 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 19.4,
-   "fail_streak": 2,
-   "carried": {
-    "from": "2026-12-27T16:51:40+00:00",
-    "roles": 10
-   },
+   "requests": 9,
+   "secs": 79.5,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-28T01:51:15+00:00",
     "fetched": 5,
     "matched": 0,
     "rejected_examples": []
-   },
-   "alerts": [
-    "site failed 2 scans in a row; showing 10 roles last verified 2026-12-27"
-   ]
+   }
   },
   {
    "company": "GitLab",
@@ -4365,34 +4358,27 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 59,
+   "title_matches": 4,
    "matched": 4,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 4 roles from the scan at 2026-12-27T16:47:45+00:00"
+    "workday: locationCountry=India (cached filter); read all 59 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 36.0,
-   "fail_streak": 2,
-   "carried": {
-    "from": "2026-12-27T16:47:45+00:00",
-    "roles": 4
-   },
+   "requests": 3,
+   "secs": 20.7,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-28T01:51:51+00:00",
     "fetched": 1,
     "matched": 0,
     "rejected_examples": []
-   },
-   "alerts": [
-    "site failed 2 scans in a row; showing 4 roles last verified 2026-12-27"
-   ]
+   }
   },
   {
    "company": "Rubrik",

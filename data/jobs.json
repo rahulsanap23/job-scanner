@@ -4,19 +4,14 @@
   "date": "2026-12-28",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 146,
+  "companies_scanned_ok": 152,
   "companies_failed": [
-   "AIG",
-   "Allstate",
-   "Chamberlain Group",
    "Citi",
    "Coursera",
    "CrowdStrike",
-   "Dow",
    "Ecolab",
    "Fiserv",
    "Gallagher",
-   "General Mills",
    "HERE Technologies",
    "Hitachi (Vantara, Payment Services)",
    "ICE",
@@ -28,7 +23,6 @@
    "Pfizer",
    "Principal Global Services",
    "Red Hat",
-   "Rockwell Automation",
    "S&P Global",
    "TIAA"
   ],
@@ -103,14 +97,11 @@
   ],
   "companies_carried": [
    "Citi",
-   "Dow",
    "Fiserv",
-   "General Mills",
    "Mastercard",
    "Medline",
    "Northern Trust",
-   "Pfizer",
-   "Rockwell Automation"
+   "Pfizer"
   ],
   "jobs": 144,
   "companies_with_jobs": 57,
@@ -233,10 +224,6 @@
     "why": "site failed 37 scans in a row; no roles kept"
    },
    {
-    "company": "General Mills",
-    "why": "site failed 2 scans in a row; showing 10 roles last verified 2026-12-27"
-   },
-   {
     "company": "HERE Technologies",
     "why": "site failed 37 scans in a row; no roles kept"
    },
@@ -251,15 +238,20 @@
    {
     "company": "Principal Global Services",
     "why": "site failed 37 scans in a row; no roles kept"
-   },
-   {
-    "company": "Rockwell Automation",
-    "why": "site failed 2 scans in a row; showing 4 roles last verified 2026-12-27"
    }
   ],
   "blind_spots": [],
   "workday_requests": 206,
-  "rejected": 433
+  "rejected": 433,
+  "retried_at": "2026-12-28T07:51:25+00:00",
+  "retried_ok": [
+   "AIG",
+   "Allstate",
+   "Chamberlain Group",
+   "Dow",
+   "General Mills",
+   "Rockwell Automation"
+  ]
  },
  "jobs": [
   {
@@ -1003,7 +995,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-28T00:50:37+00:00",
    "fresh": false,
    "first_seen": "2026-12-22",
    "new": false
@@ -1021,7 +1012,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-28T00:50:37+00:00",
    "fresh": false,
    "first_seen": "2026-12-17",
    "new": false
@@ -1332,13 +1322,12 @@
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-12-08",
-   "days_ago": 20,
+   "posted": "2026-12-09",
+   "days_ago": 19,
    "url": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Powai-Mumbai-MH/Data-Engineer-II_10128894",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-27T16:51:40+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1350,13 +1339,12 @@
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-12-08",
-   "days_ago": 20,
+   "posted": "2026-12-09",
+   "days_ago": 19,
    "url": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Powai-Mumbai-MH/Lead-Data-Engineer_10128222",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-27T16:51:40+00:00",
    "fresh": false,
    "first_seen": "2026-11-06",
    "new": false
@@ -1374,7 +1362,6 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
-   "carried_from": "2026-12-27T16:51:40+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -1392,7 +1379,6 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
-   "carried_from": "2026-12-27T16:51:40+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -1410,7 +1396,6 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
-   "carried_from": "2026-12-27T16:51:40+00:00",
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
@@ -1430,7 +1415,6 @@
    "flags": [
     "title borderline"
    ],
-   "carried_from": "2026-12-27T16:51:40+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1448,7 +1432,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-27T16:51:40+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1466,7 +1449,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-27T16:51:40+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1484,7 +1466,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-27T16:51:40+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1502,7 +1483,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-27T16:51:40+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2450,7 +2430,6 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
-   "carried_from": "2026-12-27T16:47:45+00:00",
    "fresh": false,
    "first_seen": "2026-12-24",
    "new": false
@@ -2468,7 +2447,6 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
-   "carried_from": "2026-12-27T16:47:45+00:00",
    "fresh": false,
    "first_seen": "2026-12-21",
    "new": false
@@ -2488,7 +2466,6 @@
    "flags": [
     "title borderline"
    ],
-   "carried_from": "2026-12-27T16:47:45+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2506,7 +2483,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-27T16:47:45+00:00",
    "fresh": false,
    "first_seen": "2026-10-30",
    "new": false
