@@ -4,10 +4,8 @@
   "date": "2026-12-28",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 157,
+  "companies_scanned_ok": 160,
   "companies_failed": [
-   "BlackRock",
-   "Chamberlain Group",
    "Coursera",
    "Ecolab",
    "Gallagher",
@@ -16,7 +14,6 @@
    "Hitachi (Vantara, Payment Services)",
    "ICE",
    "Mastercard",
-   "Pfizer",
    "Principal Global Services",
    "Rockwell Automation",
    "VMware (Broadcom)"
@@ -91,10 +88,8 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
-   "BlackRock",
    "General Mills",
    "Mastercard",
-   "Pfizer",
    "Rockwell Automation"
   ],
   "jobs": 149,
@@ -224,10 +219,11 @@
   "blind_spots": [],
   "workday_requests": 250,
   "rejected": 443,
-  "retried_at": "2026-12-28T03:52:20+00:00",
+  "retried_at": "2026-12-28T04:52:23+00:00",
   "retried_ok": [
-   "JPMorgan Chase",
-   "TIAA"
+   "BlackRock",
+   "Chamberlain Group",
+   "Pfizer"
   ]
  },
  "companies": [
@@ -939,25 +935,25 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 36,
+   "title_matches": 5,
    "matched": 2,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 2 roles from the scan at 2026-12-27T16:47:45+00:00"
+    "workday: locations in [Bengaluru, India, Gurugram, India, MU8-South (A) Wing, 7-10 Floor, Nesco IT Park Tower 4, Western Express Highway, Mumbai, Mumbai, India] (cached filter); read all 36 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
-   "rejected_examples": [],
+   "filter_id": "55e970cf",
+   "rejected_examples": [
+    "location: Associate - Analytics Engineer, Workplace Data & Insights | Gurugram, India",
+    "location: Data Engineering, Director | Gurugram, India",
+    "location: Client Data Ops - Aladdin Data, Director | Gurugram, India"
+   ],
    "requests": 2,
-   "secs": 21.7,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-27T16:47:45+00:00",
-    "roles": 2
-   },
+   "secs": 2.0,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-26T22:51:14+00:00",
     "fetched": 2,
@@ -1121,19 +1117,25 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 32,
+   "title_matches": 3,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: no India facet; location filters: locationCountry (1 values), locationRegionStateProvince (9 values), locations (14 values) (cached filter)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": "https://chamberlain.wd1.myworkdayjobs.com/Chamberlain_Group",
-   "rejected_examples": [],
-   "requests": 2,
-   "secs": 18.3,
-   "fail_streak": 1,
+   "filter_id": "bf21a9e8",
+   "rejected_examples": [
+    "location: Lead Analytics Engineer | Oak Brook, IL",
+    "location: Lead Analytics Engineer | Oak Brook, IL",
+    "location: Lead Analytics Engineer | Oak Brook, IL"
+   ],
+   "requests": 11,
+   "secs": 76.6,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-27T18:50:56+00:00",
     "fetched": 0,
@@ -3981,25 +3983,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 22,
+   "title_matches": 2,
    "matched": 2,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 2 roles from the scan at 2026-12-27T16:47:45+00:00"
+    "workday: Location_Country=India (cached filter); read all 22 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "5dacb87c",
    "rejected_examples": [],
-   "requests": 4,
-   "secs": 77.9,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-27T16:47:45+00:00",
-    "roles": 2
-   },
+   "requests": 3,
+   "secs": 56.7,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-27T08:51:09+00:00",
     "fetched": 1,
