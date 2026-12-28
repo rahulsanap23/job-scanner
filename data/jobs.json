@@ -4,21 +4,15 @@
   "date": "2026-12-28",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 155,
+  "companies_scanned_ok": 161,
   "companies_failed": [
-   "Cisco",
    "Citi",
    "Coursera",
-   "FIS",
    "Gallagher",
    "HERE Technologies",
    "ICE",
    "Johnson & Johnson",
-   "Johnson Controls",
-   "MSD (Merck & Co.)",
    "Medline",
-   "Novartis",
-   "Nvidia",
    "Principal Global Services",
    "S&P Global",
    "Thermo Fisher Scientific"
@@ -94,9 +88,7 @@
   ],
   "companies_carried": [
    "Citi",
-   "FIS",
-   "Medline",
-   "Nvidia"
+   "Medline"
   ],
   "jobs": 145,
   "companies_with_jobs": 57,
@@ -218,10 +210,6 @@
     "why": "site failed 38 scans in a row; no roles kept"
    },
    {
-    "company": "MSD (Merck & Co.)",
-    "why": "site failed 2 scans in a row; no roles kept"
-   },
-   {
     "company": "Medline",
     "why": "site failed 2 scans in a row; showing 3 roles last verified 2026-12-28"
    },
@@ -236,7 +224,16 @@
   ],
   "blind_spots": [],
   "workday_requests": 266,
-  "rejected": 474
+  "rejected": 474,
+  "retried_at": "2026-12-28T10:23:18+00:00",
+  "retried_ok": [
+   "Cisco",
+   "FIS",
+   "Johnson Controls",
+   "MSD (Merck & Co.)",
+   "Novartis",
+   "Nvidia"
+  ]
  },
  "jobs": [
   {
@@ -1113,13 +1110,12 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-19",
-   "days_ago": 9,
+   "posted": "2026-12-18",
+   "days_ago": 10,
    "url": "https://fis.wd5.myworkdayjobs.com/en-US/SearchJobs/job/IND-PUNE-FL7/ETL-Lead-Developer--6-10-Years----Pune_JR0311412",
    "source": "workday",
    "match": "keyword:etl",
    "flags": [],
-   "carried_from": "2026-12-28T07:36:04+00:00",
    "fresh": false,
    "first_seen": "2026-12-18",
    "new": false
@@ -1131,13 +1127,12 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-19",
-   "days_ago": 9,
+   "posted": "2026-12-18",
+   "days_ago": 10,
    "url": "https://fis.wd5.myworkdayjobs.com/en-US/SearchJobs/job/IND-PUNE-FL7/Senior-Data-Engineer---Lakehouse-Architect_JR0311407",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-28T07:36:04+00:00",
    "fresh": false,
    "first_seen": "2026-12-18",
    "new": false
@@ -2214,13 +2209,12 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-02",
-   "days_ago": 26,
+   "posted": "2026-12-01",
+   "days_ago": 27,
    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/India-Pune/Senior-Data-Platform-Engineer_JR2030586",
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
-   "carried_from": "2026-12-28T07:36:04+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false

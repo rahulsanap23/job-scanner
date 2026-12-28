@@ -4,21 +4,15 @@
   "date": "2026-12-28",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 155,
+  "companies_scanned_ok": 161,
   "companies_failed": [
-   "Cisco",
    "Citi",
    "Coursera",
-   "FIS",
    "Gallagher",
    "HERE Technologies",
    "ICE",
    "Johnson & Johnson",
-   "Johnson Controls",
-   "MSD (Merck & Co.)",
    "Medline",
-   "Novartis",
-   "Nvidia",
    "Principal Global Services",
    "S&P Global",
    "Thermo Fisher Scientific"
@@ -94,9 +88,7 @@
   ],
   "companies_carried": [
    "Citi",
-   "FIS",
-   "Medline",
-   "Nvidia"
+   "Medline"
   ],
   "jobs": 145,
   "companies_with_jobs": 57,
@@ -218,10 +210,6 @@
     "why": "site failed 38 scans in a row; no roles kept"
    },
    {
-    "company": "MSD (Merck & Co.)",
-    "why": "site failed 2 scans in a row; no roles kept"
-   },
-   {
     "company": "Medline",
     "why": "site failed 2 scans in a row; showing 3 roles last verified 2026-12-28"
    },
@@ -236,7 +224,16 @@
   ],
   "blind_spots": [],
   "workday_requests": 266,
-  "rejected": 474
+  "rejected": 474,
+  "retried_at": "2026-12-28T10:23:18+00:00",
+  "retried_ok": [
+   "Cisco",
+   "FIS",
+   "Johnson Controls",
+   "MSD (Merck & Co.)",
+   "Novartis",
+   "Nvidia"
+  ]
  },
  "companies": [
   {
@@ -1210,19 +1207,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 24,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [Mumbai, India, Pune, India] (cached filter); read all 24 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "ae37a651",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 18.0,
-   "fail_streak": 1,
+   "requests": 3,
+   "secs": 35.9,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-27T23:51:13+00:00",
     "fetched": 0,
@@ -1994,25 +1993,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 69,
+   "title_matches": 2,
    "matched": 2,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 2 roles from the scan at 2026-12-28T07:36:04+00:00"
+    "workday: locations in [IND BNGL FL2-3 TWR 3, IND CHNN 32 A&B 3FL STE C-D, IND HRYN 402, IND HYDB 18-23 OB3, IND MUMB FL3, IND NOID C-25 SEC-62 TWR 1…] (cached filter); read all 69 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "82834e4e",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 21.7,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-28T07:36:04+00:00",
-    "roles": 2
-   },
+   "requests": 6,
+   "secs": 76.5,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-27T22:50:42+00:00",
     "fetched": 0,
@@ -2966,19 +2961,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 116,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [Ahmedabad-Gujarat-India, Andheri(East), Mumbai-Maharashtra-India, Bangalore-Karnataka-India, Bengaluru-Karnataka-India, Chennai-Tamil Nadu-India, Gurgaon-Haryana-India…] (cached filter); read all 116 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "ab447b15",
    "rejected_examples": [],
-   "requests": 3,
-   "secs": 22.4,
-   "fail_streak": 1,
+   "requests": 7,
+   "secs": 46.6,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-27T21:51:04+00:00",
     "fetched": 0,
@@ -3157,28 +3154,32 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 51,
+   "title_matches": 4,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [IND - Maharashtra - Mumbai (WeWork), IND - Maharashtra - Pune (Wework), IND - Telangana - Hyderabad, IND - Telangana - Hyderabad (Hitec City Raidurg)] (cached filter); read all 51 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 2,
-   "secs": 17.3,
-   "fail_streak": 2,
+   "filter_id": "6dd783d5",
+   "rejected_examples": [
+    "location: Specialist, Databricks Platform Engineer | IND - Telangana - Hyderabad (Hitec City Raidurg)",
+    "location: Junior Analytics Engineer | IND - Telangana - Hyderabad (Hitec City Raidurg)",
+    "location: Specialist, Analytics Engineer | IND - Telangana - Hyderabad (Hitec City Raidurg)",
+    "location: Lead Analytics Engineer | IND - Telangana - Hyderabad (Hitec City Raidurg)"
+   ],
+   "requests": 5,
+   "secs": 55.5,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-27T23:51:11+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
-   },
-   "alerts": [
-    "site failed 2 scans in a row; no roles kept"
-   ]
+   }
   },
   {
    "company": "Maersk",
@@ -3789,19 +3790,24 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 109,
+   "title_matches": 2,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India (cached filter); read all 109 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 4,
-   "secs": 56.4,
-   "fail_streak": 1,
+   "filter_id": "cf17677d",
+   "rejected_examples": [
+    "location: Data Platform Architecture and Strategy Lead | Hyderabad (Office)",
+    "location: Procurement Data Integration & Architecture Manager | Hyderabad (Office); Telangana"
+   ],
+   "requests": 6,
+   "secs": 42.0,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-28T09:51:25+00:00",
     "fetched": 0,
@@ -3838,25 +3844,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 71,
+   "title_matches": 1,
    "matched": 1,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 1 roles from the scan at 2026-12-28T07:36:04+00:00"
+    "workday: locations in [India, Mumbai, India, Pune, India, Remote] (cached filter); read all 71 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "681d828e",
    "rejected_examples": [],
-   "requests": 3,
-   "secs": 34.2,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-28T07:36:04+00:00",
-    "roles": 1
-   },
+   "requests": 7,
+   "secs": 54.6,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-27T23:51:13+00:00",
     "fetched": 1,
