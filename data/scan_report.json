@@ -4,7 +4,7 @@
   "date": "2026-12-29",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 161,
+  "companies_scanned_ok": 162,
   "companies_failed": [
    "Citi",
    "Coursera",
@@ -12,7 +12,6 @@
    "HERE Technologies",
    "Hitachi (Vantara, Payment Services)",
    "ICE",
-   "Johnson Controls",
    "Principal Global Services",
    "Rockwell Automation",
    "S&P Global"
@@ -226,9 +225,9 @@
   "blind_spots": [],
   "workday_requests": 213,
   "rejected": 463,
-  "retried_at": "2026-12-29T10:58:50+00:00",
+  "retried_at": "2026-12-29T11:52:09+00:00",
   "retried_ok": [
-   "Medline"
+   "Johnson Controls"
   ]
  },
  "companies": [
@@ -2957,19 +2956,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 119,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [Ahmedabad-Gujarat-India, Andheri(East), Mumbai-Maharashtra-India, Bangalore-Karnataka-India, Bengaluru-Karnataka-India, Chennai-Tamil Nadu-India, Gurgaon-Haryana-India…] (cached filter); read all 119 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "ab447b15",
    "rejected_examples": [],
-   "requests": 4,
-   "secs": 70.8,
-   "fail_streak": 1,
+   "requests": 7,
+   "secs": 57.8,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-29T07:55:47+00:00",
     "fetched": 0,
