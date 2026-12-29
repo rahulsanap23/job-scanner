@@ -4,18 +4,11 @@
   "date": "2026-12-29",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 149,
+  "companies_scanned_ok": 156,
   "companies_failed": [
-   "AIG",
-   "Autodesk",
-   "BlackRock",
    "Chamberlain Group",
-   "Citi",
    "Coursera",
-   "CrowdStrike",
-   "Dow",
    "Ecolab",
-   "FIS",
    "Gallagher",
    "General Mills",
    "HERE Technologies",
@@ -99,10 +92,6 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
-   "BlackRock",
-   "Citi",
-   "Dow",
-   "FIS",
    "General Mills",
    "Mastercard",
    "Northern Trust"
@@ -213,10 +202,6 @@
   "missed_by_site": 7,
   "scanner_alerts": [
    {
-    "company": "Citi",
-    "why": "site failed 4 scans in a row; showing 20 roles last verified 2026-12-28"
-   },
-   {
     "company": "Coursera",
     "why": "site failed 20 scans in a row; no roles kept"
    },
@@ -243,7 +228,17 @@
   ],
   "blind_spots": [],
   "workday_requests": 197,
-  "rejected": 436
+  "rejected": 436,
+  "retried_at": "2026-12-29T17:52:42+00:00",
+  "retried_ok": [
+   "AIG",
+   "Autodesk",
+   "BlackRock",
+   "Citi",
+   "CrowdStrike",
+   "Dow",
+   "FIS"
+  ]
  },
  "jobs": [
   {
@@ -414,13 +409,12 @@
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-12-09",
-   "days_ago": 20,
+   "posted": "2026-12-08",
+   "days_ago": 21,
    "url": "https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Mumbai-India/VP---Senior-Data-Engineer--Python-Snowflake-Apache-Airflow-_R264460",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-29T07:56:05+00:00",
    "fresh": false,
    "first_seen": "2026-12-08",
    "new": false
@@ -438,7 +432,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-29T07:56:05+00:00",
    "fresh": false,
    "first_seen": "2026-12-24",
    "new": false
@@ -492,7 +485,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-28T16:52:33+00:00",
    "fresh": false,
    "first_seen": "2026-11-03",
    "new": false
@@ -510,7 +502,6 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
-   "carried_from": "2026-12-28T16:52:33+00:00",
    "fresh": false,
    "first_seen": "2026-12-28",
    "new": true
@@ -528,7 +519,6 @@
    "source": "workday",
    "match": "keyword:spark",
    "flags": [],
-   "carried_from": "2026-12-28T16:52:33+00:00",
    "fresh": false,
    "first_seen": "2026-12-24",
    "new": false
@@ -546,7 +536,6 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
-   "carried_from": "2026-12-28T16:52:33+00:00",
    "fresh": false,
    "first_seen": "2026-12-24",
    "new": false
@@ -564,7 +553,6 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
-   "carried_from": "2026-12-28T16:52:33+00:00",
    "fresh": false,
    "first_seen": "2026-12-14",
    "new": false
@@ -582,7 +570,6 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
-   "carried_from": "2026-12-28T16:52:33+00:00",
    "fresh": false,
    "first_seen": "2026-12-14",
    "new": false
@@ -600,7 +587,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-28T16:52:33+00:00",
    "fresh": false,
    "first_seen": "2026-12-11",
    "new": false
@@ -618,7 +604,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-28T16:52:33+00:00",
    "fresh": false,
    "first_seen": "2026-12-09",
    "new": false
@@ -636,7 +621,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-28T16:52:33+00:00",
    "fresh": false,
    "first_seen": "2026-11-27",
    "new": false
@@ -654,7 +638,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-28T16:52:33+00:00",
    "fresh": false,
    "first_seen": "2026-11-26",
    "new": false
@@ -672,7 +655,6 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
-   "carried_from": "2026-12-28T16:52:33+00:00",
    "fresh": false,
    "first_seen": "2026-11-26",
    "new": false
@@ -690,7 +672,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-28T16:52:33+00:00",
    "fresh": false,
    "first_seen": "2026-11-26",
    "new": false
@@ -708,7 +689,6 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
-   "carried_from": "2026-12-28T16:52:33+00:00",
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
@@ -726,7 +706,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-28T16:52:33+00:00",
    "fresh": false,
    "first_seen": "2026-11-06",
    "new": false
@@ -744,7 +723,6 @@
    "source": "workday",
    "match": "keyword:hadoop",
    "flags": [],
-   "carried_from": "2026-12-28T16:52:33+00:00",
    "fresh": false,
    "first_seen": "2026-11-03",
    "new": false
@@ -763,7 +741,6 @@
    "source": "workday",
    "match": "keyword:etl",
    "flags": [],
-   "carried_from": "2026-12-28T16:52:33+00:00",
    "fresh": false,
    "first_seen": "2026-11-02",
    "new": false
@@ -781,7 +758,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-28T16:52:33+00:00",
    "fresh": false,
    "first_seen": "2026-11-05",
    "new": false
@@ -799,7 +775,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-28T16:52:33+00:00",
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
@@ -817,7 +792,6 @@
    "source": "workday",
    "match": "keyword:spark",
    "flags": [],
-   "carried_from": "2026-12-28T16:52:33+00:00",
    "fresh": false,
    "first_seen": "2026-11-27",
    "new": false
@@ -835,7 +809,6 @@
    "source": "workday",
    "match": "keyword:spark",
    "flags": [],
-   "carried_from": "2026-12-28T16:52:33+00:00",
    "fresh": false,
    "first_seen": "2026-11-29",
    "new": false
@@ -1017,13 +990,12 @@
    "location_tags": [
     "Navi Mumbai"
    ],
-   "posted": "2026-12-23",
-   "days_ago": 6,
+   "posted": "2026-12-22",
+   "days_ago": 7,
    "url": "https://dow.wd1.myworkdayjobs.com/en-US/ExternalCareers/job/Navi-Mumbai-IND/Associate-Data-Engineer_R2070644",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-29T07:56:05+00:00",
    "fresh": false,
    "first_seen": "2026-12-22",
    "new": false
@@ -1035,13 +1007,12 @@
    "location_tags": [
     "Navi Mumbai"
    ],
-   "posted": "2026-12-23",
-   "days_ago": 6,
+   "posted": "2026-12-22",
+   "days_ago": 7,
    "url": "https://dow.wd1.myworkdayjobs.com/en-US/ExternalCareers/job/Navi-Mumbai-IND/Data-Engineer_R2069952-1",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-29T07:56:05+00:00",
    "fresh": false,
    "first_seen": "2026-12-17",
    "new": false
@@ -1158,13 +1129,12 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-19",
-   "days_ago": 10,
+   "posted": "2026-12-18",
+   "days_ago": 11,
    "url": "https://fis.wd5.myworkdayjobs.com/en-US/SearchJobs/job/IND-PUNE-FL7/ETL-Lead-Developer--6-10-Years----Pune_JR0311412",
    "source": "workday",
    "match": "keyword:etl",
    "flags": [],
-   "carried_from": "2026-12-29T07:56:05+00:00",
    "fresh": false,
    "first_seen": "2026-12-18",
    "new": false
@@ -1176,13 +1146,12 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-19",
-   "days_ago": 10,
+   "posted": "2026-12-18",
+   "days_ago": 11,
    "url": "https://fis.wd5.myworkdayjobs.com/en-US/SearchJobs/job/IND-PUNE-FL7/Senior-Data-Engineer---Lakehouse-Architect_JR0311407",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-29T07:56:05+00:00",
    "fresh": false,
    "first_seen": "2026-12-18",
    "new": false
