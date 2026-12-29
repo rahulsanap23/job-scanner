@@ -4,9 +4,8 @@
   "date": "2026-12-29",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 155,
+  "companies_scanned_ok": 156,
   "companies_failed": [
-   "AIG",
    "BlackRock",
    "Citi",
    "Coursera",
@@ -229,10 +228,9 @@
   "blind_spots": [],
   "workday_requests": 222,
   "rejected": 450,
-  "retried_at": "2026-12-29T02:59:16+00:00",
+  "retried_at": "2026-12-29T03:52:17+00:00",
   "retried_ok": [
-   "Priceline (Booking Holdings)",
-   "Rockwell Automation"
+   "AIG"
   ]
  },
  "companies": [
@@ -261,19 +259,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 1,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: no India facet; location filters: locationCountry (34 values), locationRegionStateProvince (87 values), locations (123 values) (cached filter)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "bf21a9e8",
    "rejected_examples": [],
-   "requests": 4,
-   "secs": 41.3,
-   "fail_streak": 1,
+   "requests": 12,
+   "secs": 98.6,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-28T01:51:15+00:00",
     "fetched": 0,
