@@ -4,9 +4,8 @@
   "date": "2026-12-29",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 156,
+  "companies_scanned_ok": 157,
   "companies_failed": [
-   "BlackRock",
    "Citi",
    "Coursera",
    "Ecolab",
@@ -92,7 +91,6 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
-   "BlackRock",
    "Citi",
    "Mastercard",
    "Medline",
@@ -228,9 +226,9 @@
   "blind_spots": [],
   "workday_requests": 222,
   "rejected": 450,
-  "retried_at": "2026-12-29T03:52:17+00:00",
+  "retried_at": "2026-12-29T05:52:33+00:00",
   "retried_ok": [
-   "AIG"
+   "BlackRock"
   ]
  },
  "companies": [
@@ -936,25 +934,25 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 34,
+   "title_matches": 5,
    "matched": 2,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 2 roles from the scan at 2026-12-28T20:35:59+00:00"
+    "workday: locations in [Bengaluru, India, Gurugram, India, MU8-South (A) Wing, 7-10 Floor, Nesco IT Park Tower 4, Western Express Highway, Mumbai, Mumbai, India] (cached filter); read all 34 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 3,
-   "secs": 50.2,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-28T20:35:59+00:00",
-    "roles": 2
-   },
+   "filter_id": "55e970cf",
+   "rejected_examples": [
+    "location: Associate - Analytics Engineer, Workplace Data & Insights | Gurugram, India",
+    "location: Data Engineering, Director | Gurugram, India",
+    "location: Client Data Ops - Aladdin Data, Director | Gurugram, India"
+   ],
+   "requests": 2,
+   "secs": 2.7,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-28T01:51:51+00:00",
     "fetched": 2,
