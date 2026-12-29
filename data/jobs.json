@@ -4,9 +4,8 @@
   "date": "2026-12-29",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 154,
+  "companies_scanned_ok": 156,
   "companies_failed": [
-   "AIG",
    "AllianceBernstein (Equitable)",
    "Citi",
    "Coursera",
@@ -17,7 +16,6 @@
    "Johnson Controls",
    "Marsh McLennan",
    "Medline",
-   "Northern Trust",
    "Nvidia",
    "Principal Global Services",
    "Rockwell Automation",
@@ -96,11 +94,10 @@
   "companies_carried": [
    "Citi",
    "Medline",
-   "Northern Trust",
    "Nvidia",
    "Rockwell Automation"
   ],
-  "jobs": 151,
+  "jobs": 152,
   "companies_with_jobs": 58,
   "uncertain": 19,
   "fresh": 3,
@@ -239,7 +236,12 @@
   ],
   "blind_spots": [],
   "workday_requests": 213,
-  "rejected": 463
+  "rejected": 463,
+  "retried_at": "2026-12-29T07:56:39+00:00",
+  "retried_ok": [
+   "AIG",
+   "Northern Trust"
+  ]
  },
  "jobs": [
   {
@@ -2260,20 +2262,36 @@
   },
   {
    "company": "Northern Trust",
+   "title": "Sr Lead - Cloud Data Platform Engg",
+   "location": "Pune, India",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-12-29",
+   "days_ago": 0,
+   "url": "https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Pune-India/Sr-Lead---Cloud-Data-Engg_R160748",
+   "source": "workday",
+   "match": "keyword:data platform",
+   "flags": [],
+   "fresh": false,
+   "first_seen": "2026-11-05",
+   "new": false
+  },
+  {
+   "company": "Northern Trust",
    "title": "Director- Cloud Data Platform",
    "location": "Pune, India",
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-02",
-   "days_ago": 27,
+   "posted": "2026-12-01",
+   "days_ago": 28,
    "url": "https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Pune-India/Manager---Cloud-Data-Platform-Operations_R158395",
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [
     "title borderline"
    ],
-   "carried_from": "2026-12-29T06:52:15+00:00",
    "fresh": false,
    "first_seen": "2026-10-30",
    "new": false
@@ -2285,13 +2303,12 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-02",
-   "days_ago": 27,
+   "posted": "2026-12-01",
+   "days_ago": 28,
    "url": "https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Pune-India/Principal--Cloud-Data-Platform-Engineer_R158387-1",
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
-   "carried_from": "2026-12-29T06:52:15+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2303,13 +2320,12 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-02",
-   "days_ago": 27,
+   "posted": "2026-12-01",
+   "days_ago": 28,
    "url": "https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Pune-India/Sr-Lead--Azure-Data-Engineering-Support_R164296",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-29T06:52:15+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2327,7 +2343,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-29T06:52:15+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
