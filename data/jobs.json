@@ -1,17 +1,30 @@
 {
  "meta": {
-  "generated_at": "2026-12-28T20:35:59+00:00",
+  "generated_at": "2026-12-29T00:59:43+00:00",
   "date": "2026-12-29",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 165,
+  "companies_scanned_ok": 152,
   "companies_failed": [
+   "AIG",
+   "BlackRock",
    "Citi",
    "Coursera",
+   "Ecolab",
+   "Fiserv",
    "Gallagher",
    "HERE Technologies",
+   "Hitachi (Vantara, Payment Services)",
    "ICE",
-   "Principal Global Services"
+   "Mastercard",
+   "Medline",
+   "Northern Trust",
+   "Priceline (Booking Holdings)",
+   "Principal Global Services",
+   "Rockwell Automation",
+   "S&P Global",
+   "VMware (Broadcom)",
+   "Zendesk"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -83,15 +96,23 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
-   "Citi"
+   "BlackRock",
+   "Citi",
+   "Fiserv",
+   "Mastercard",
+   "Medline",
+   "Northern Trust",
+   "Priceline (Booking Holdings)",
+   "Rockwell Automation"
   ],
-  "jobs": 150,
+  "jobs": 151,
   "companies_with_jobs": 58,
-  "uncertain": 18,
-  "fresh": 2,
-  "linkedin": "86 of 86 companies checked in the last 24 h (this scan: searched 0 companies)",
+  "uncertain": 20,
+  "fresh": 0,
+  "linkedin": "90 of 92 companies checked in the last 24 h; not checked in 24 h: Fiserv, Northern Trust (this scan: stopped after 1 of 3 companies: LinkedIn answered 429)",
   "companies_checked_on_linkedin": [
    "3Pillar Global",
+   "AIG",
    "Amdocs",
    "Atlas Copco",
    "Atlassian",
@@ -103,6 +124,7 @@
    "BNY",
    "BillDesk",
    "Biz2Credit",
+   "BlackRock",
    "BookMyShow",
    "Cimpress",
    "Circle",
@@ -111,20 +133,21 @@
    "Confluent",
    "Coursera",
    "CrelioHealth",
-   "CrowdStrike",
    "Dassault Systèmes",
    "Dream Sports",
    "ESTECO",
+   "Ecolab",
    "Eruditus",
-   "FIS",
    "FORVIA",
    "FedEx",
    "Federal Bank",
    "FirstCry",
+   "Fiserv",
    "Gallagher",
    "Generac",
    "HDFC Bank",
    "HERE Technologies",
+   "Hitachi (Vantara, Payment Services)",
    "IBM",
    "ICE",
    "ICICI Bank",
@@ -136,24 +159,25 @@
    "Jefferies",
    "Jio",
    "JioHotstar",
-   "Johnson & Johnson",
    "Kotak Mahindra Bank",
    "Lentra",
-   "Marvell",
+   "Mastercard",
    "Media.net",
+   "Medline",
    "Mitsubishi Electric India",
    "Mizuho",
    "NPCI",
    "Netcore Cloud",
-   "Nvidia",
+   "Northern Trust",
    "Nykaa",
    "PhonePe",
    "Postman",
+   "Priceline (Booking Holdings)",
    "Principal Global Services",
    "ProMobi Technologies",
    "RBL Bank",
    "Rapid7",
-   "Red Hat",
+   "Rockwell Automation",
    "S&P Global",
    "SBI",
    "Sciative",
@@ -169,50 +193,48 @@
    "Truein",
    "UBS",
    "Upstox",
+   "VMware (Broadcom)",
    "Vector Informatik",
    "Veritas Technologies",
    "Volkswagen Group Digital Solutions",
    "Voya",
    "WACKER Chemie",
    "Yes Bank",
+   "Zendesk",
    "eClinicalWorks",
    "thyssenkrupp Automotive Technology"
   ],
-  "linkedin_crosscheck": "128 of 152 scanned companies cross-checked on LinkedIn in the last 4 days; 7 roles the careers sites missed",
-  "missed_by_site": 7,
+  "linkedin_crosscheck": "123 of 146 scanned companies cross-checked on LinkedIn in the last 4 days; 5 roles the careers sites missed",
+  "missed_by_site": 5,
   "scanner_alerts": [
    {
-    "company": "AIG",
-    "why": "read 40 postings, usually about 130"
+    "company": "Citi",
+    "why": "site failed 2 scans in a row; showing 20 roles last verified 2026-12-28"
    },
    {
     "company": "Coursera",
-    "why": "site failed 17 scans in a row; no roles kept"
+    "why": "site failed 18 scans in a row; no roles kept"
    },
    {
     "company": "Gallagher",
-    "why": "site failed 39 scans in a row; no roles kept"
+    "why": "site failed 40 scans in a row; no roles kept"
    },
    {
     "company": "HERE Technologies",
-    "why": "site failed 39 scans in a row; no roles kept"
+    "why": "site failed 40 scans in a row; no roles kept"
    },
    {
     "company": "ICE",
-    "why": "site failed 39 scans in a row; no roles kept"
+    "why": "site failed 40 scans in a row; no roles kept"
    },
    {
     "company": "Principal Global Services",
-    "why": "site failed 39 scans in a row; no roles kept"
+    "why": "site failed 40 scans in a row; no roles kept"
    }
   ],
   "blind_spots": [],
-  "workday_requests": 262,
-  "rejected": 477,
-  "retried_at": "2026-12-28T23:51:31+00:00",
-  "retried_ok": [
-   "FIS"
-  ]
+  "workday_requests": 222,
+  "rejected": 450
  },
  "jobs": [
   {
@@ -284,7 +306,7 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-29",
    "new": true
   },
@@ -408,6 +430,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-28T20:35:59+00:00",
    "fresh": false,
    "first_seen": "2026-12-08",
    "new": false
@@ -425,6 +448,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-28T20:35:59+00:00",
    "fresh": false,
    "first_seen": "2026-12-24",
    "new": false
@@ -1183,6 +1207,7 @@
    "flags": [
     "title borderline"
    ],
+   "carried_from": "2026-12-28T20:35:59+00:00",
    "fresh": false,
    "first_seen": "2026-12-24",
    "new": false
@@ -1253,7 +1278,7 @@
    "source": "rippling",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-29",
    "new": true
   },
@@ -1599,7 +1624,6 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
-   "crosscheck": true,
    "fresh": false,
    "first_seen": "2026-12-24",
    "new": false
@@ -1617,26 +1641,8 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
-   "crosscheck": true,
    "fresh": false,
    "first_seen": "2026-11-14",
-   "new": false
-  },
-  {
-   "company": "IBM",
-   "title": "Data Engineer-Data Platforms-Databricks",
-   "location": "Kochi, Kerala, India",
-   "location_tags": [
-    "Remote"
-   ],
-   "posted": "2026-12-23",
-   "days_ago": 6,
-   "url": "https://in.linkedin.com/jobs/view/data-engineer-data-platforms-databricks-at-ibm-4495173872",
-   "source": "linkedin",
-   "match": "title",
-   "flags": [],
-   "fresh": false,
-   "first_seen": "2026-12-03",
    "new": false
   },
   {
@@ -1810,6 +1816,23 @@
    "new": false
   },
   {
+   "company": "IBM",
+   "title": "Data Engineer-Data Platforms-Databricks",
+   "location": "Kochi, Kerala, India",
+   "location_tags": [
+    "Remote"
+   ],
+   "posted": "2026-12-08",
+   "days_ago": 21,
+   "url": "https://in.linkedin.com/jobs/view/data-engineer-data-platforms-databricks-at-ibm-4490445126",
+   "source": "linkedin",
+   "match": "title",
+   "flags": [],
+   "fresh": false,
+   "first_seen": "2026-12-06",
+   "new": false
+  },
+  {
    "company": "IDT Corporation",
    "title": "Senior Data Engineer (India)",
    "location": "Pune; Bangalore",
@@ -1946,6 +1969,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-28T20:35:59+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1965,6 +1989,7 @@
    "flags": [
     "title borderline"
    ],
+   "carried_from": "2026-12-28T20:35:59+00:00",
    "fresh": false,
    "first_seen": "2026-10-29",
    "new": false
@@ -1984,6 +2009,7 @@
    "flags": [
     "title borderline"
    ],
+   "carried_from": "2026-12-28T20:35:59+00:00",
    "fresh": false,
    "first_seen": "2026-10-29",
    "new": false
@@ -2001,6 +2027,7 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
+   "carried_from": "2026-12-28T20:35:59+00:00",
    "fresh": false,
    "first_seen": "2026-12-23",
    "new": false
@@ -2018,6 +2045,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-28T20:35:59+00:00",
    "fresh": false,
    "first_seen": "2026-12-10",
    "new": false
@@ -2035,6 +2063,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-28T20:35:59+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -2209,6 +2238,7 @@
    "flags": [
     "title borderline"
    ],
+   "carried_from": "2026-12-28T20:35:59+00:00",
    "fresh": false,
    "first_seen": "2026-10-30",
    "new": false
@@ -2226,6 +2256,7 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
+   "carried_from": "2026-12-28T20:35:59+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2243,6 +2274,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-28T20:35:59+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2260,6 +2292,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-28T20:35:59+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2381,6 +2414,7 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
+   "carried_from": "2026-12-28T20:35:59+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2466,6 +2500,7 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
+   "carried_from": "2026-12-28T20:35:59+00:00",
    "fresh": false,
    "first_seen": "2026-12-24",
    "new": false
@@ -2483,6 +2518,7 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
+   "carried_from": "2026-12-28T20:35:59+00:00",
    "fresh": false,
    "first_seen": "2026-12-21",
    "new": false
@@ -2502,6 +2538,7 @@
    "flags": [
     "title borderline"
    ],
+   "carried_from": "2026-12-28T20:35:59+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2519,6 +2556,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-28T20:35:59+00:00",
    "fresh": false,
    "first_seen": "2026-10-30",
    "new": false
@@ -2596,36 +2634,36 @@
   },
   {
    "company": "Siemens Digital Industries Software",
-   "title": "Data Engineer",
-   "location": "Bangalore - Karnataka - India; Pune - Maharashtra - India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": null,
-   "days_ago": null,
-   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/525786",
-   "source": "avature",
-   "match": "title",
-   "flags": [],
-   "fresh": false,
-   "first_seen": "2026-10-24",
-   "new": false
-  },
-  {
-   "company": "Siemens Digital Industries Software",
-   "title": "Data Engineer (m/f/d)",
+   "title": "Building Controls & Integration Engineer, AI Data Centers",
    "location": "Multiple Locations",
    "location_tags": [],
    "posted": null,
    "days_ago": null,
-   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532465",
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/513493",
+   "source": "avature",
+   "match": "pattern",
+   "flags": [
+    "multiple locations - check"
+   ],
+   "fresh": false,
+   "first_seen": "2026-12-05",
+   "new": false
+  },
+  {
+   "company": "Siemens Digital Industries Software",
+   "title": "Marketing Data Engineer - (m/f/d)",
+   "location": "Multiple Locations",
+   "location_tags": [],
+   "posted": null,
+   "days_ago": null,
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/514655",
    "source": "avature",
    "match": "title",
    "flags": [
     "multiple locations - check"
    ],
    "fresh": false,
-   "first_seen": "2026-12-11",
+   "first_seen": "2026-11-12",
    "new": false
   },
   {
@@ -2643,6 +2681,23 @@
    "flags": [],
    "fresh": false,
    "first_seen": "2026-10-24",
+   "new": false
+  },
+  {
+   "company": "Siemens Digital Industries Software",
+   "title": "Senior Data Engineer - Asset Management Software",
+   "location": "Multiple Locations",
+   "location_tags": [],
+   "posted": null,
+   "days_ago": null,
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531600",
+   "source": "avature",
+   "match": "title",
+   "flags": [
+    "multiple locations - check"
+   ],
+   "fresh": false,
+   "first_seen": "2026-12-17",
    "new": false
   },
   {
