@@ -4,7 +4,7 @@
   "date": "2026-12-29",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 160,
+  "companies_scanned_ok": 161,
   "companies_failed": [
    "Citi",
    "Coursera",
@@ -13,7 +13,6 @@
    "Hitachi (Vantara, Payment Services)",
    "ICE",
    "Johnson Controls",
-   "Medline",
    "Principal Global Services",
    "Rockwell Automation",
    "S&P Global"
@@ -89,7 +88,6 @@
   ],
   "companies_carried": [
    "Citi",
-   "Medline",
    "Rockwell Automation"
   ],
   "jobs": 152,
@@ -217,10 +215,6 @@
     "why": "site failed 41 scans in a row; no roles kept"
    },
    {
-    "company": "Medline",
-    "why": "site failed 2 scans in a row; showing 3 roles last verified 2026-12-28"
-   },
-   {
     "company": "Principal Global Services",
     "why": "site failed 41 scans in a row; no roles kept"
    },
@@ -232,12 +226,9 @@
   "blind_spots": [],
   "workday_requests": 213,
   "rejected": 463,
-  "retried_at": "2026-12-29T08:52:24+00:00",
+  "retried_at": "2026-12-29T10:58:50+00:00",
   "retried_ok": [
-   "AllianceBernstein (Equitable)",
-   "Marsh McLennan",
-   "Nvidia",
-   "SailPoint"
+   "Medline"
   ]
  },
  "companies": [
@@ -3336,34 +3327,27 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 86,
+   "title_matches": 3,
    "matched": 3,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 3 roles from the scan at 2026-12-28T20:35:59+00:00"
+    "workday: Country=India (cached filter); read all 86 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "82005d75",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 17.2,
-   "fail_streak": 2,
-   "carried": {
-    "from": "2026-12-28T20:35:59+00:00",
-    "roles": 3
-   },
+   "requests": 8,
+   "secs": 94.9,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-29T01:51:38+00:00",
     "fetched": 3,
     "matched": 0,
     "rejected_examples": []
-   },
-   "alerts": [
-    "site failed 2 scans in a row; showing 3 roles last verified 2026-12-28"
-   ]
+   }
   },
   {
    "company": "Meesho",
