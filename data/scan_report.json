@@ -4,9 +4,8 @@
   "date": "2026-12-30",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 162,
+  "companies_scanned_ok": 163,
   "companies_failed": [
-   "Abbott",
    "Citi",
    "Coursera",
    "FIS",
@@ -212,11 +211,9 @@
   "blind_spots": [],
   "workday_requests": 258,
   "rejected": 478,
-  "retried_at": "2026-12-30T07:51:21+00:00",
+  "retried_at": "2026-12-30T08:43:32+00:00",
   "retried_ok": [
-   "Baker Hughes",
-   "Johnson & Johnson",
-   "Marsh McLennan"
+   "Abbott"
   ]
  },
  "companies": [
@@ -273,19 +270,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 42,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [INDIA > BIHAR > MUZAFFARPUR : Remote, INDIA > KERALA > KOTTAYAM : Remote, India > Mumbai : BKC Building, India > Mumbai : Mumbai Development Center - EPD, INDIA > RAJASTHAN > JHUNJHUNU : Remote, INDIA - MAHARASHTRA - MUMBAI…] (cached filter); read all 42 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "c6fa12ee",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 19.7,
-   "fail_streak": 1,
+   "requests": 3,
+   "secs": 21.1,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-29T06:51:17+00:00",
     "fetched": 0,
