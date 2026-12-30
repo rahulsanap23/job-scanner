@@ -4,15 +4,14 @@
   "date": "2026-12-30",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 164,
+  "companies_scanned_ok": 165,
   "companies_failed": [
    "Coursera",
    "Gallagher",
    "HERE Technologies",
    "ICE",
    "Johnson & Johnson",
-   "Principal Global Services",
-   "S&P Global"
+   "Principal Global Services"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -209,9 +208,9 @@
   "blind_spots": [],
   "workday_requests": 305,
   "rejected": 489,
-  "retried_at": "2026-12-30T04:57:40+00:00",
+  "retried_at": "2026-12-30T05:52:12+00:00",
   "retried_ok": [
-   "Fiserv"
+   "S&P Global"
   ]
  },
  "companies": [
@@ -4347,19 +4346,27 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 62,
+   "title_matches": 5,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: Location_Country=India (cached filter); read all 62 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 7,
-   "secs": 101.5,
-   "fail_streak": 1,
+   "filter_id": "5dacb87c",
+   "rejected_examples": [
+    "location: Lead Data Platform Architect | Gurugram, Haryana",
+    "location: Lead Data Engineer- Databricks | Hyderabad, Telangana",
+    "location: Data Engineer, Data Platforms | IN - HYDERABAD ORION",
+    "location: Lead, Data Engineering | IN - HYDERABAD ORION",
+    "location: Director, Data Platform Engineering {Individual Contributor} | Hyderabad, Telangana"
+   ],
+   "requests": 5,
+   "secs": 58.1,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-29T11:51:14+00:00",
     "fetched": 0,
