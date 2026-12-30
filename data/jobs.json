@@ -4,7 +4,7 @@
   "date": "2026-12-30",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 162,
+  "companies_scanned_ok": 163,
   "companies_failed": [
    "Citi",
    "Coursera",
@@ -13,7 +13,6 @@
    "HERE Technologies",
    "ICE",
    "Johnson & Johnson",
-   "Nvidia",
    "Principal Global Services"
   ],
   "companies_not_scanned": [
@@ -87,8 +86,7 @@
   ],
   "companies_carried": [
    "Citi",
-   "FIS",
-   "Nvidia"
+   "FIS"
   ],
   "jobs": 154,
   "companies_with_jobs": 58,
@@ -209,7 +207,11 @@
   ],
   "blind_spots": [],
   "workday_requests": 265,
-  "rejected": 484
+  "rejected": 484,
+  "retried_at": "2026-12-30T17:52:55+00:00",
+  "retried_ok": [
+   "Nvidia"
+  ]
  },
  "jobs": [
   {
@@ -2346,7 +2348,6 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
-   "carried_from": "2026-12-30T10:52:24+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
