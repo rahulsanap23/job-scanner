@@ -1,16 +1,19 @@
 {
  "meta": {
-  "generated_at": "2026-12-30T09:49:28+00:00",
+  "generated_at": "2026-12-30T17:32:31+00:00",
   "date": "2026-12-30",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 165,
+  "companies_scanned_ok": 162,
   "companies_failed": [
    "Citi",
    "Coursera",
+   "FIS",
    "Gallagher",
    "HERE Technologies",
    "ICE",
+   "Johnson & Johnson",
+   "Nvidia",
    "Principal Global Services"
   ],
   "companies_not_scanned": [
@@ -83,17 +86,17 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
-   "Citi"
+   "Citi",
+   "FIS",
+   "Nvidia"
   ],
-  "jobs": 153,
+  "jobs": 154,
   "companies_with_jobs": 58,
   "uncertain": 18,
-  "fresh": 0,
-  "linkedin": "83 of 91 companies checked in the last 24 h; not checked in 24 h: Nvidia, Allstate, Federal Bank, Cimpress, Cohesity, Postman, Veritas Technologies, Lentra (this scan: stopped after 0 of 6 companies: LinkedIn answered 429)",
+  "fresh": 2,
+  "linkedin": "60 of 82 companies checked in the last 24 h; not checked in 24 h: PhonePe, Nvidia, Mizuho, BNY, Axis Bank, Jio, Jefferies, IDFC FIRST Bank and 14 more (this scan: stopped after 0 of 6 companies: LinkedIn answered 429)",
   "companies_checked_on_linkedin": [
    "3Pillar Global",
-   "Air Products",
-   "Allstate",
    "Amdocs",
    "Atlas Copco",
    "Atlassian",
@@ -110,11 +113,9 @@
    "Circle",
    "Citi",
    "Claroda",
-   "Cohesity",
    "Confluent",
    "Coursera",
    "CrelioHealth",
-   "CrowdStrike",
    "Dassault Systèmes",
    "Dream Sports",
    "ESTECO",
@@ -140,12 +141,9 @@
    "Jio",
    "JioHotstar",
    "Johnson & Johnson",
-   "Johnson Controls",
    "Kotak Mahindra Bank",
    "Lentra",
-   "MSD (Merck & Co.)",
    "Media.net",
-   "Medline",
    "Mitsubishi Electric India",
    "Mizuho",
    "NPCI",
@@ -158,7 +156,6 @@
    "ProMobi Technologies",
    "RBL Bank",
    "Rapid7",
-   "S&P Global",
    "SBI",
    "Sciative",
    "Shopify",
@@ -168,7 +165,6 @@
    "Synopsys",
    "TeamViewer",
    "Tesla",
-   "Thermo Fisher Scientific",
    "Tietoevry",
    "Trajector",
    "Truein",
@@ -183,45 +179,37 @@
    "eClinicalWorks",
    "thyssenkrupp Automotive Technology"
   ],
-  "linkedin_crosscheck": "123 of 147 scanned companies cross-checked on LinkedIn in the last 4 days; 10 roles the careers sites missed",
-  "missed_by_site": 10,
+  "linkedin_crosscheck": "132 of 156 scanned companies cross-checked on LinkedIn in the last 4 days; 11 roles the careers sites missed",
+  "missed_by_site": 11,
   "scanner_alerts": [
    {
-    "company": "AIG",
-    "why": "read 2 postings, usually about 26"
-   },
-   {
     "company": "Citi",
-    "why": "site failed 2 scans in a row; showing 20 roles last verified 2026-12-30"
+    "why": "site failed 3 scans in a row; showing 20 roles last verified 2026-12-30"
    },
    {
     "company": "Coursera",
-    "why": "site failed 23 scans in a row; no roles kept"
+    "why": "site failed 24 scans in a row; no roles kept"
    },
    {
     "company": "Gallagher",
-    "why": "site failed 45 scans in a row; no roles kept"
+    "why": "site failed 46 scans in a row; no roles kept"
    },
    {
     "company": "HERE Technologies",
-    "why": "site failed 45 scans in a row; no roles kept"
+    "why": "site failed 46 scans in a row; no roles kept"
    },
    {
     "company": "ICE",
-    "why": "site failed 45 scans in a row; no roles kept"
+    "why": "site failed 46 scans in a row; no roles kept"
    },
    {
     "company": "Principal Global Services",
-    "why": "site failed 45 scans in a row; no roles kept"
+    "why": "site failed 46 scans in a row; no roles kept"
    }
   ],
   "blind_spots": [],
-  "workday_requests": 245,
-  "rejected": 472,
-  "retried_at": "2026-12-30T11:52:07+00:00",
-  "retried_ok": [
-   "S&P Global"
-  ]
+  "workday_requests": 265,
+  "rejected": 484
  },
  "jobs": [
   {
@@ -1158,6 +1146,7 @@
    "source": "workday",
    "match": "keyword:etl",
    "flags": [],
+   "carried_from": "2026-12-30T09:54:19+00:00",
    "fresh": false,
    "first_seen": "2026-12-18",
    "new": false
@@ -1175,6 +1164,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-30T09:54:19+00:00",
    "fresh": false,
    "first_seen": "2026-12-18",
    "new": false
@@ -2001,6 +1991,23 @@
   },
   {
    "company": "Medline",
+   "title": "Data Engineer – Artificial Intelligence",
+   "location": "Pune",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-12-30",
+   "days_ago": 0,
+   "url": "https://medline.wd5.myworkdayjobs.com/en-US/Medline/job/Pune/Data-Engineer---Artificial-Intelligence_R2623720-1",
+   "source": "workday",
+   "match": "title",
+   "flags": [],
+   "fresh": true,
+   "first_seen": "2026-12-30",
+   "new": true
+  },
+  {
+   "company": "Medline",
    "title": "Developer IT - Data Engineer",
    "location": "Pune",
    "location_tags": [
@@ -2339,6 +2346,7 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
+   "carried_from": "2026-12-30T10:52:24+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2675,6 +2683,23 @@
   },
   {
    "company": "Siemens Digital Industries Software",
+   "title": "Marketing Data Engineer - (m/f/d)",
+   "location": "Multiple Locations",
+   "location_tags": [],
+   "posted": null,
+   "days_ago": null,
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/514655",
+   "source": "avature",
+   "match": "title",
+   "flags": [
+    "multiple locations - check"
+   ],
+   "fresh": false,
+   "first_seen": "2026-11-12",
+   "new": false
+  },
+  {
+   "company": "Siemens Digital Industries Software",
    "title": "Senior Analytics Engineer (m/f/d)",
    "location": "Amadora - Lisboa - Portugal; Bangalore - Karnataka - India; Pune - Maharashtra - India",
    "location_tags": [
@@ -2688,23 +2713,6 @@
    "flags": [],
    "fresh": false,
    "first_seen": "2026-10-24",
-   "new": false
-  },
-  {
-   "company": "Siemens Digital Industries Software",
-   "title": "Senior Salesforce Developer – Agentforce & Data 360",
-   "location": "Multiple Locations",
-   "location_tags": [],
-   "posted": null,
-   "days_ago": null,
-   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/524136",
-   "source": "avature",
-   "match": "pattern",
-   "flags": [
-    "multiple locations - check"
-   ],
-   "fresh": false,
-   "first_seen": "2026-10-29",
    "new": false
   },
   {
@@ -2813,6 +2821,24 @@
   },
   {
    "company": "Vodafone (VOIS)",
+   "title": "AWS Data Engineer - VOIS",
+   "location": "Pune Division, Maharashtra, India",
+   "location_tags": [
+    "Pune"
+   ],
+   "posted": "2026-12-20",
+   "days_ago": 10,
+   "url": "https://in.linkedin.com/jobs/view/aws-data-engineer-vois-at-vodafone-4502834312",
+   "source": "linkedin",
+   "match": "title",
+   "flags": [],
+   "crosscheck": true,
+   "fresh": true,
+   "first_seen": "2026-12-30",
+   "new": true
+  },
+  {
+   "company": "Vodafone (VOIS)",
    "title": "Big Data Platform Administrator - VOIS",
    "location": "Pune, Maharashtra, India",
    "location_tags": [
@@ -2826,23 +2852,6 @@
    "flags": [],
    "fresh": false,
    "first_seen": "2026-11-04",
-   "new": false
-  },
-  {
-   "company": "Vodafone (VOIS)",
-   "title": "AWS Data Engineer - VOIS",
-   "location": "Pune, Maharashtra, India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": "2026-11-02",
-   "days_ago": 58,
-   "url": "https://jobs.vodafone.com/careers/job/563018698313894",
-   "source": "eightfold",
-   "match": "title",
-   "flags": [],
-   "fresh": false,
-   "first_seen": "2026-11-02",
    "new": false
   },
   {
