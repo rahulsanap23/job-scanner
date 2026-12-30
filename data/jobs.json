@@ -4,19 +4,14 @@
   "date": "2026-12-30",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 153,
+  "companies_scanned_ok": 158,
   "companies_failed": [
-   "Air Products",
    "Allstate",
    "Citi",
-   "Cohesity",
    "Coursera",
-   "CrowdStrike",
-   "FIS",
    "Gallagher",
    "HERE Technologies",
    "ICE",
-   "Johnson & Johnson",
    "Johnson Controls",
    "MSD (Merck & Co.)",
    "Medline",
@@ -96,7 +91,6 @@
   ],
   "companies_carried": [
    "Citi",
-   "FIS",
    "Medline",
    "Nvidia"
   ],
@@ -214,10 +208,6 @@
     "why": "site failed 23 scans in a row; no roles kept"
    },
    {
-    "company": "FIS",
-    "why": "site failed 2 scans in a row; showing 2 roles last verified 2026-12-30"
-   },
-   {
     "company": "Gallagher",
     "why": "site failed 45 scans in a row; no roles kept"
    },
@@ -240,7 +230,15 @@
   ],
   "blind_spots": [],
   "workday_requests": 245,
-  "rejected": 472
+  "rejected": 472,
+  "retried_at": "2026-12-30T09:54:19+00:00",
+  "retried_ok": [
+   "Air Products",
+   "Cohesity",
+   "CrowdStrike",
+   "FIS",
+   "Johnson & Johnson"
+  ]
  },
  "jobs": [
   {
@@ -1171,13 +1169,12 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-19",
-   "days_ago": 11,
+   "posted": "2026-12-18",
+   "days_ago": 12,
    "url": "https://fis.wd5.myworkdayjobs.com/en-US/SearchJobs/job/IND-PUNE-FL7/ETL-Lead-Developer--6-10-Years----Pune_JR0311412",
    "source": "workday",
    "match": "keyword:etl",
    "flags": [],
-   "carried_from": "2026-12-30T00:54:35+00:00",
    "fresh": false,
    "first_seen": "2026-12-18",
    "new": false
@@ -1189,13 +1186,12 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-19",
-   "days_ago": 11,
+   "posted": "2026-12-18",
+   "days_ago": 12,
    "url": "https://fis.wd5.myworkdayjobs.com/en-US/SearchJobs/job/IND-PUNE-FL7/Senior-Data-Engineer---Lakehouse-Architect_JR0311407",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-30T00:54:35+00:00",
    "fresh": false,
    "first_seen": "2026-12-18",
    "new": false
