@@ -4,21 +4,15 @@
   "date": "2026-12-30",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 158,
+  "companies_scanned_ok": 164,
   "companies_failed": [
-   "Allstate",
    "Citi",
    "Coursera",
    "Gallagher",
    "HERE Technologies",
    "ICE",
-   "Johnson Controls",
-   "MSD (Merck & Co.)",
-   "Medline",
-   "Nvidia",
    "Principal Global Services",
-   "S&P Global",
-   "Thermo Fisher Scientific"
+   "S&P Global"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -90,9 +84,7 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
-   "Citi",
-   "Medline",
-   "Nvidia"
+   "Citi"
   ],
   "jobs": 153,
   "companies_with_jobs": 58,
@@ -220,10 +212,6 @@
     "why": "site failed 45 scans in a row; no roles kept"
    },
    {
-    "company": "Johnson Controls",
-    "why": "site failed 2 scans in a row; no roles kept"
-   },
-   {
     "company": "Principal Global Services",
     "why": "site failed 45 scans in a row; no roles kept"
    }
@@ -231,13 +219,14 @@
   "blind_spots": [],
   "workday_requests": 245,
   "rejected": 472,
-  "retried_at": "2026-12-30T09:54:19+00:00",
+  "retried_at": "2026-12-30T10:52:24+00:00",
   "retried_ok": [
-   "Air Products",
-   "Cohesity",
-   "CrowdStrike",
-   "FIS",
-   "Johnson & Johnson"
+   "Allstate",
+   "Johnson Controls",
+   "MSD (Merck & Co.)",
+   "Medline",
+   "Nvidia",
+   "Thermo Fisher Scientific"
   ]
  },
  "companies": [
@@ -435,19 +424,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 2,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: Country=India (cached filter); read all 2 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "82005d75",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 33.9,
-   "fail_streak": 1,
+   "requests": 1,
+   "secs": 17.0,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-29T03:51:17+00:00",
     "fetched": 0,
@@ -2977,28 +2968,27 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 125,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [Ahmedabad-Gujarat-India, Andheri(East), Mumbai-Maharashtra-India, Bangalore-Karnataka-India, Bengaluru-Karnataka-India, Chennai-Tamil Nadu-India, Gurgaon-Haryana-India…] (cached filter); read all 125 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "ab447b15",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 19.6,
-   "fail_streak": 2,
+   "requests": 7,
+   "secs": 27.7,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-30T08:42:15+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
-   },
-   "alerts": [
-    "site failed 2 scans in a row; no roles kept"
-   ]
+   }
   },
   {
    "company": "KONE",
@@ -3171,19 +3161,25 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 50,
+   "title_matches": 3,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [IND - Maharashtra - Mumbai (WeWork), IND - Maharashtra - Pune (Wework), IND - Telangana - Hyderabad, IND - Telangana - Hyderabad (Hitec City Raidurg)] (cached filter); read all 50 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
+   "filter_id": "6dd783d5",
+   "rejected_examples": [
+    "location: Junior Analytics Engineer | IND - Telangana - Hyderabad (Hitec City Raidurg)",
+    "location: Specialist, Analytics Engineer | IND - Telangana - Hyderabad (Hitec City Raidurg)",
+    "location: Lead Analytics Engineer | IND - Telangana - Hyderabad (Hitec City Raidurg)"
+   ],
    "requests": 3,
-   "secs": 22.0,
-   "fail_streak": 1,
+   "secs": 19.5,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-29T13:34:09+00:00",
     "fetched": 0,
@@ -3339,25 +3335,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
-   "matched": 5,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "status": "ok",
+   "fetched": 89,
+   "title_matches": 6,
+   "matched": 6,
+   "errors": [],
    "notes": [
-    "site failed today; showing 5 roles from the scan at 2026-12-30T07:21:34+00:00"
+    "workday: Country=India (cached filter); read all 89 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "82005d75",
    "rejected_examples": [],
    "requests": 5,
-   "secs": 41.7,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-30T07:21:34+00:00",
-    "roles": 5
-   },
+   "secs": 8.5,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-30T02:51:24+00:00",
     "fetched": 5,
@@ -3848,25 +3840,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 68,
+   "title_matches": 1,
    "matched": 1,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 1 roles from the scan at 2026-12-30T07:21:34+00:00"
+    "workday: locations in [India, Mumbai, India, Pune, India, Remote] (cached filter); read all 68 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "681d828e",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 17.9,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-30T07:21:34+00:00",
-    "roles": 1
-   },
+   "requests": 5,
+   "secs": 22.6,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-29T08:51:21+00:00",
     "fetched": 1,
@@ -4907,19 +4895,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 37,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [Mumbai, India, Pune, India, Remote, India] (cached filter); read all 37 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "593ce166",
    "rejected_examples": [],
    "requests": 2,
-   "secs": 21.0,
-   "fail_streak": 1,
+   "secs": 20.5,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-30T05:51:12+00:00",
     "fetched": 0,
