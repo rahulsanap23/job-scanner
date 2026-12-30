@@ -1,15 +1,22 @@
 {
  "meta": {
-  "generated_at": "2026-12-30T00:54:35+00:00",
+  "generated_at": "2026-12-30T07:21:34+00:00",
   "date": "2026-12-30",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 166,
+  "companies_scanned_ok": 159,
   "companies_failed": [
+   "Abbott",
+   "Baker Hughes",
+   "Citi",
    "Coursera",
+   "FIS",
    "Gallagher",
    "HERE Technologies",
    "ICE",
+   "Johnson & Johnson",
+   "Johnson Controls",
+   "Marsh McLennan",
    "Principal Global Services"
   ],
   "companies_not_scanned": [
@@ -81,15 +88,18 @@
    "eClinicalWorks",
    "thyssenkrupp Automotive Technology"
   ],
-  "companies_carried": [],
-  "jobs": 152,
-  "companies_with_jobs": 57,
-  "uncertain": 17,
-  "fresh": 0,
-  "linkedin": "86 of 87 companies checked in the last 24 h; not checked in 24 h: Air Products (this scan: stopped after 1 of 2 companies: LinkedIn answered 429)",
+  "companies_carried": [
+   "Citi",
+   "FIS"
+  ],
+  "jobs": 154,
+  "companies_with_jobs": 58,
+  "uncertain": 19,
+  "fresh": 1,
+  "linkedin": "83 of 85 companies checked in the last 24 h; not checked in 24 h: Abbott, Federal Bank (this scan: stopped after 1 of 3 companies: LinkedIn answered 429)",
   "companies_checked_on_linkedin": [
    "3Pillar Global",
-   "Air Products",
+   "Abbott",
    "Amdocs",
    "Atlas Copco",
    "Atlassian",
@@ -99,25 +109,26 @@
    "BMW TechWorks India",
    "BNP Paribas",
    "BNY",
+   "Baker Hughes",
    "BillDesk",
    "Biz2Credit",
    "BookMyShow",
    "Cimpress",
    "Circle",
+   "Citi",
    "Claroda",
    "Confluent",
    "Coursera",
    "CrelioHealth",
-   "CrowdStrike",
    "Dassault Systèmes",
    "Dream Sports",
    "ESTECO",
    "Eruditus",
+   "FIS",
    "FORVIA",
    "FedEx",
    "Federal Bank",
    "FirstCry",
-   "Fiserv",
    "Gallagher",
    "Generac",
    "HDFC Bank",
@@ -137,10 +148,8 @@
    "Johnson Controls",
    "Kotak Mahindra Bank",
    "Lentra",
-   "MSD (Merck & Co.)",
+   "Marsh McLennan",
    "Media.net",
-   "Medline",
-   "Microsoft",
    "Mitsubishi Electric India",
    "Mizuho",
    "NPCI",
@@ -152,7 +161,6 @@
    "ProMobi Technologies",
    "RBL Bank",
    "Rapid7",
-   "S&P Global",
    "SBI",
    "Sciative",
    "Shopify",
@@ -176,41 +184,37 @@
    "eClinicalWorks",
    "thyssenkrupp Automotive Technology"
   ],
-  "linkedin_crosscheck": "127 of 151 scanned companies cross-checked on LinkedIn in the last 4 days; 9 roles the careers sites missed",
-  "missed_by_site": 9,
+  "linkedin_crosscheck": "129 of 153 scanned companies cross-checked on LinkedIn in the last 4 days; 10 roles the careers sites missed",
+  "missed_by_site": 10,
   "scanner_alerts": [
    {
     "company": "AIG",
-    "why": "read 2 postings, usually about 62"
+    "why": "read 2 postings, usually about 44"
    },
    {
     "company": "Coursera",
-    "why": "site failed 21 scans in a row; no roles kept"
+    "why": "site failed 22 scans in a row; no roles kept"
    },
    {
     "company": "Gallagher",
-    "why": "site failed 43 scans in a row; no roles kept"
+    "why": "site failed 44 scans in a row; no roles kept"
    },
    {
     "company": "HERE Technologies",
-    "why": "site failed 43 scans in a row; no roles kept"
+    "why": "site failed 44 scans in a row; no roles kept"
    },
    {
     "company": "ICE",
-    "why": "site failed 43 scans in a row; no roles kept"
+    "why": "site failed 44 scans in a row; no roles kept"
    },
    {
     "company": "Principal Global Services",
-    "why": "site failed 43 scans in a row; no roles kept"
+    "why": "site failed 44 scans in a row; no roles kept"
    }
   ],
   "blind_spots": [],
-  "workday_requests": 305,
-  "rejected": 489,
-  "retried_at": "2026-12-30T06:51:48+00:00",
-  "retried_ok": [
-   "Johnson & Johnson"
-  ]
+  "workday_requests": 258,
+  "rejected": 478
  },
  "jobs": [
   {
@@ -229,6 +233,26 @@
    "crosscheck": true,
    "fresh": false,
    "first_seen": "2026-12-24",
+   "new": false
+  },
+  {
+   "company": "Amazon",
+   "title": "Data Engineer I, Data Engineer I",
+   "location": "Bengaluru, Karnataka, India",
+   "location_tags": [
+    "Remote"
+   ],
+   "posted": "2026-12-10",
+   "days_ago": 20,
+   "url": "https://in.linkedin.com/jobs/view/data-engineer-i-data-engineer-i-at-amazon-web-services-aws-4500811678",
+   "source": "linkedin",
+   "match": "title",
+   "flags": [
+    "company listed as 'Amazon Web Services (AWS)'"
+   ],
+   "crosscheck": true,
+   "fresh": false,
+   "first_seen": "2026-12-11",
    "new": false
   },
   {
@@ -457,6 +481,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-30T00:54:35+00:00",
    "fresh": false,
    "first_seen": "2026-11-03",
    "new": false
@@ -474,6 +499,7 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
+   "carried_from": "2026-12-30T00:54:35+00:00",
    "fresh": false,
    "first_seen": "2026-12-28",
    "new": false
@@ -491,6 +517,7 @@
    "source": "workday",
    "match": "keyword:spark",
    "flags": [],
+   "carried_from": "2026-12-30T00:54:35+00:00",
    "fresh": false,
    "first_seen": "2026-12-24",
    "new": false
@@ -508,6 +535,7 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
+   "carried_from": "2026-12-30T00:54:35+00:00",
    "fresh": false,
    "first_seen": "2026-12-24",
    "new": false
@@ -525,6 +553,7 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
+   "carried_from": "2026-12-30T00:54:35+00:00",
    "fresh": false,
    "first_seen": "2026-12-14",
    "new": false
@@ -542,6 +571,7 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
+   "carried_from": "2026-12-30T00:54:35+00:00",
    "fresh": false,
    "first_seen": "2026-12-14",
    "new": false
@@ -559,6 +589,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-30T00:54:35+00:00",
    "fresh": false,
    "first_seen": "2026-12-11",
    "new": false
@@ -576,6 +607,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-30T00:54:35+00:00",
    "fresh": false,
    "first_seen": "2026-12-09",
    "new": false
@@ -593,6 +625,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-30T00:54:35+00:00",
    "fresh": false,
    "first_seen": "2026-11-27",
    "new": false
@@ -610,6 +643,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-30T00:54:35+00:00",
    "fresh": false,
    "first_seen": "2026-11-26",
    "new": false
@@ -627,6 +661,7 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
+   "carried_from": "2026-12-30T00:54:35+00:00",
    "fresh": false,
    "first_seen": "2026-11-26",
    "new": false
@@ -644,6 +679,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-30T00:54:35+00:00",
    "fresh": false,
    "first_seen": "2026-11-26",
    "new": false
@@ -661,6 +697,7 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
+   "carried_from": "2026-12-30T00:54:35+00:00",
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
@@ -678,6 +715,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-30T00:54:35+00:00",
    "fresh": false,
    "first_seen": "2026-11-06",
    "new": false
@@ -695,6 +733,7 @@
    "source": "workday",
    "match": "keyword:hadoop",
    "flags": [],
+   "carried_from": "2026-12-30T00:54:35+00:00",
    "fresh": false,
    "first_seen": "2026-11-03",
    "new": false
@@ -713,6 +752,7 @@
    "source": "workday",
    "match": "keyword:etl",
    "flags": [],
+   "carried_from": "2026-12-30T00:54:35+00:00",
    "fresh": false,
    "first_seen": "2026-11-02",
    "new": false
@@ -730,6 +770,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-30T00:54:35+00:00",
    "fresh": false,
    "first_seen": "2026-11-05",
    "new": false
@@ -747,6 +788,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-30T00:54:35+00:00",
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
@@ -764,6 +806,7 @@
    "source": "workday",
    "match": "keyword:spark",
    "flags": [],
+   "carried_from": "2026-12-30T00:54:35+00:00",
    "fresh": false,
    "first_seen": "2026-11-27",
    "new": false
@@ -781,6 +824,7 @@
    "source": "workday",
    "match": "keyword:spark",
    "flags": [],
+   "carried_from": "2026-12-30T00:54:35+00:00",
    "fresh": false,
    "first_seen": "2026-11-29",
    "new": false
@@ -1107,6 +1151,7 @@
    "source": "workday",
    "match": "keyword:etl",
    "flags": [],
+   "carried_from": "2026-12-30T00:54:35+00:00",
    "fresh": false,
    "first_seen": "2026-12-18",
    "new": false
@@ -1124,8 +1169,26 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-30T00:54:35+00:00",
    "fresh": false,
    "first_seen": "2026-12-18",
+   "new": false
+  },
+  {
+   "company": "FedEx",
+   "title": "Data Engineer-Senior II-12",
+   "location": "Chennai, Tamil Nadu, India",
+   "location_tags": [
+    "Remote"
+   ],
+   "posted": "2026-12-15",
+   "days_ago": 15,
+   "url": "https://in.linkedin.com/jobs/view/data-engineer-senior-ii-12-at-fedex-4502677865",
+   "source": "linkedin",
+   "match": "title",
+   "flags": [],
+   "fresh": false,
+   "first_seen": "2026-12-16",
    "new": false
   },
   {
@@ -1657,32 +1720,15 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-15",
-   "days_ago": 15,
-   "url": "https://in.linkedin.com/jobs/view/data-engineer-data-platforms-aws-at-ibm-4500702741",
-   "source": "linkedin",
-   "match": "title",
-   "flags": [],
-   "fresh": false,
-   "first_seen": "2026-12-23",
-   "new": false
-  },
-  {
-   "company": "IBM",
-   "title": "Data Engineer-Data Platforms-AWS",
-   "location": "Pune Division, Maharashtra, India",
-   "location_tags": [
-    "Pune"
-   ],
    "posted": "2026-12-14",
    "days_ago": 16,
-   "url": "https://in.linkedin.com/jobs/view/data-engineer-data-platforms-aws-at-ibm-4492370056",
+   "url": "https://in.linkedin.com/jobs/view/data-engineer-data-platforms-aws-at-ibm-4492360488",
    "source": "linkedin",
    "match": "title",
    "flags": [],
-   "fresh": false,
-   "first_seen": "2026-12-24",
-   "new": false
+   "fresh": true,
+   "first_seen": "2026-12-30",
+   "new": true
   },
   {
    "company": "IBM",
@@ -2624,6 +2670,23 @@
   },
   {
    "company": "Siemens Digital Industries Software",
+   "title": "Marketing Data Engineer - (m/f/d)",
+   "location": "Multiple Locations",
+   "location_tags": [],
+   "posted": null,
+   "days_ago": null,
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/514655",
+   "source": "avature",
+   "match": "title",
+   "flags": [
+    "multiple locations - check"
+   ],
+   "fresh": false,
+   "first_seen": "2026-11-12",
+   "new": false
+  },
+  {
+   "company": "Siemens Digital Industries Software",
    "title": "Senior Analytics Engineer (m/f/d)",
    "location": "Amadora - Lisboa - Portugal; Bangalore - Karnataka - India; Pune - Maharashtra - India",
    "location_tags": [
@@ -2641,14 +2704,14 @@
   },
   {
    "company": "Siemens Digital Industries Software",
-   "title": "Senior Data Engineer",
+   "title": "Snowflake Platform Senior Developer",
    "location": "Multiple Locations",
    "location_tags": [],
    "posted": null,
    "days_ago": null,
-   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/524101",
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/507816",
    "source": "avature",
-   "match": "title",
+   "match": "keyword:snowflake",
    "flags": [
     "multiple locations - check"
    ],
