@@ -4,7 +4,7 @@
   "date": "2026-12-30",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 163,
+  "companies_scanned_ok": 164,
   "companies_failed": [
    "Citi",
    "Coursera",
@@ -12,7 +12,6 @@
    "Gallagher",
    "HERE Technologies",
    "ICE",
-   "Johnson & Johnson",
    "Principal Global Services"
   ],
   "companies_not_scanned": [
@@ -208,9 +207,9 @@
   "blind_spots": [],
   "workday_requests": 265,
   "rejected": 484,
-  "retried_at": "2026-12-30T17:52:55+00:00",
+  "retried_at": "2026-12-30T18:42:52+00:00",
   "retried_ok": [
-   "Nvidia"
+   "Johnson & Johnson"
   ]
  },
  "companies": [
@@ -2916,19 +2915,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 65,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [Aurangabad, Maharashtra, India, Bangalore, Karnataka, India, Chandigarh, Chandigarh, India, Chandigarh, Haryana, India, Delhi, Delhi, India, Gurgaon, Haryana, India…] (cached filter); read all 65 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "c4110310",
    "rejected_examples": [],
    "requests": 5,
-   "secs": 36.8,
-   "fail_streak": 1,
+   "secs": 37.2,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-30T03:51:30+00:00",
     "fetched": 0,
