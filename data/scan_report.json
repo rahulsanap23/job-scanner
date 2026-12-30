@@ -4,19 +4,16 @@
   "date": "2026-12-30",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 159,
+  "companies_scanned_ok": 162,
   "companies_failed": [
    "Abbott",
-   "Baker Hughes",
    "Citi",
    "Coursera",
    "FIS",
    "Gallagher",
    "HERE Technologies",
    "ICE",
-   "Johnson & Johnson",
    "Johnson Controls",
-   "Marsh McLennan",
    "Principal Global Services"
   ],
   "companies_not_scanned": [
@@ -214,7 +211,13 @@
   ],
   "blind_spots": [],
   "workday_requests": 258,
-  "rejected": 478
+  "rejected": 478,
+  "retried_at": "2026-12-30T07:51:21+00:00",
+  "retried_ok": [
+   "Baker Hughes",
+   "Johnson & Johnson",
+   "Marsh McLennan"
+  ]
  },
  "companies": [
   {
@@ -788,19 +791,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 17,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationHierarchy in [Pune, Mumbai] (cached filter); read all 17 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "136243b9",
    "rejected_examples": [],
    "requests": 2,
-   "secs": 21.2,
-   "fail_streak": 1,
+   "secs": 38.1,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-29T13:34:09+00:00",
     "fetched": 1,
@@ -2923,19 +2928,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 68,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [Aurangabad, Maharashtra, India, Bangalore, Karnataka, India, Chandigarh, Chandigarh, India, Chandigarh, Haryana, India, Delhi, Delhi, India, Gurgaon, Haryana, India…] (cached filter); read all 68 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "c4110310",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 20.8,
-   "fail_streak": 1,
+   "requests": 6,
+   "secs": 76.8,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-30T03:51:30+00:00",
     "fetched": 0,
@@ -3213,19 +3220,24 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 82,
+   "title_matches": 2,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: Location_Country=India (cached filter); read all 82 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 3,
-   "secs": 22.8,
-   "fail_streak": 1,
+   "filter_id": "5dacb87c",
+   "rejected_examples": [
+    "location: Oliver Wyman - Lead Data Engineer - Data and Analytics (DNA) - Gurugram, India | Gurugram - Horizon",
+    "location: Oliver Wyman - Data Engineer / Senior Data Engineer - Data and Analytics (DNA) - Gurugram, India | Gurugram - Horizon"
+   ],
+   "requests": 5,
+   "secs": 5.6,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-30T07:21:23+00:00",
     "fetched": 1,
