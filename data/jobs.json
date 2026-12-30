@@ -1,19 +1,29 @@
 {
  "meta": {
-  "generated_at": "2026-12-30T07:21:34+00:00",
+  "generated_at": "2026-12-30T09:49:28+00:00",
   "date": "2026-12-30",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 163,
+  "companies_scanned_ok": 153,
   "companies_failed": [
+   "Air Products",
+   "Allstate",
    "Citi",
+   "Cohesity",
    "Coursera",
+   "CrowdStrike",
    "FIS",
    "Gallagher",
    "HERE Technologies",
    "ICE",
+   "Johnson & Johnson",
    "Johnson Controls",
-   "Principal Global Services"
+   "MSD (Merck & Co.)",
+   "Medline",
+   "Nvidia",
+   "Principal Global Services",
+   "S&P Global",
+   "Thermo Fisher Scientific"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -86,16 +96,19 @@
   ],
   "companies_carried": [
    "Citi",
-   "FIS"
+   "FIS",
+   "Medline",
+   "Nvidia"
   ],
-  "jobs": 154,
+  "jobs": 153,
   "companies_with_jobs": 58,
-  "uncertain": 19,
-  "fresh": 1,
-  "linkedin": "83 of 85 companies checked in the last 24 h; not checked in 24 h: Abbott, Federal Bank (this scan: stopped after 1 of 3 companies: LinkedIn answered 429)",
+  "uncertain": 18,
+  "fresh": 0,
+  "linkedin": "83 of 91 companies checked in the last 24 h; not checked in 24 h: Nvidia, Allstate, Federal Bank, Cimpress, Cohesity, Postman, Veritas Technologies, Lentra (this scan: stopped after 0 of 6 companies: LinkedIn answered 429)",
   "companies_checked_on_linkedin": [
    "3Pillar Global",
-   "Abbott",
+   "Air Products",
+   "Allstate",
    "Amdocs",
    "Atlas Copco",
    "Atlassian",
@@ -105,7 +118,6 @@
    "BMW TechWorks India",
    "BNP Paribas",
    "BNY",
-   "Baker Hughes",
    "BillDesk",
    "Biz2Credit",
    "BookMyShow",
@@ -113,9 +125,11 @@
    "Circle",
    "Citi",
    "Claroda",
+   "Cohesity",
    "Confluent",
    "Coursera",
    "CrelioHealth",
+   "CrowdStrike",
    "Dassault Systèmes",
    "Dream Sports",
    "ESTECO",
@@ -144,12 +158,14 @@
    "Johnson Controls",
    "Kotak Mahindra Bank",
    "Lentra",
-   "Marsh McLennan",
+   "MSD (Merck & Co.)",
    "Media.net",
+   "Medline",
    "Mitsubishi Electric India",
    "Mizuho",
    "NPCI",
    "Netcore Cloud",
+   "Nvidia",
    "Nykaa",
    "PhonePe",
    "Postman",
@@ -157,6 +173,7 @@
    "ProMobi Technologies",
    "RBL Bank",
    "Rapid7",
+   "S&P Global",
    "SBI",
    "Sciative",
    "Shopify",
@@ -166,6 +183,7 @@
    "Synopsys",
    "TeamViewer",
    "Tesla",
+   "Thermo Fisher Scientific",
    "Tietoevry",
    "Trajector",
    "Truein",
@@ -180,41 +198,49 @@
    "eClinicalWorks",
    "thyssenkrupp Automotive Technology"
   ],
-  "linkedin_crosscheck": "129 of 153 scanned companies cross-checked on LinkedIn in the last 4 days; 10 roles the careers sites missed",
+  "linkedin_crosscheck": "123 of 147 scanned companies cross-checked on LinkedIn in the last 4 days; 10 roles the careers sites missed",
   "missed_by_site": 10,
   "scanner_alerts": [
    {
     "company": "AIG",
-    "why": "read 2 postings, usually about 44"
+    "why": "read 2 postings, usually about 26"
+   },
+   {
+    "company": "Citi",
+    "why": "site failed 2 scans in a row; showing 20 roles last verified 2026-12-30"
    },
    {
     "company": "Coursera",
-    "why": "site failed 22 scans in a row; no roles kept"
+    "why": "site failed 23 scans in a row; no roles kept"
+   },
+   {
+    "company": "FIS",
+    "why": "site failed 2 scans in a row; showing 2 roles last verified 2026-12-30"
    },
    {
     "company": "Gallagher",
-    "why": "site failed 44 scans in a row; no roles kept"
+    "why": "site failed 45 scans in a row; no roles kept"
    },
    {
     "company": "HERE Technologies",
-    "why": "site failed 44 scans in a row; no roles kept"
+    "why": "site failed 45 scans in a row; no roles kept"
    },
    {
     "company": "ICE",
-    "why": "site failed 44 scans in a row; no roles kept"
+    "why": "site failed 45 scans in a row; no roles kept"
+   },
+   {
+    "company": "Johnson Controls",
+    "why": "site failed 2 scans in a row; no roles kept"
    },
    {
     "company": "Principal Global Services",
-    "why": "site failed 44 scans in a row; no roles kept"
+    "why": "site failed 45 scans in a row; no roles kept"
    }
   ],
   "blind_spots": [],
-  "workday_requests": 258,
-  "rejected": 478,
-  "retried_at": "2026-12-30T08:43:32+00:00",
-  "retried_ok": [
-   "Abbott"
-  ]
+  "workday_requests": 245,
+  "rejected": 472
  },
  "jobs": [
   {
@@ -405,8 +431,8 @@
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-12-09",
-   "days_ago": 21,
+   "posted": "2026-12-08",
+   "days_ago": 22,
    "url": "https://blackrock.wd1.myworkdayjobs.com/en-US/BlackRock_Professional/job/Mumbai-India/VP---Senior-Data-Engineer--Python-Snowflake-Apache-Airflow-_R264460",
    "source": "workday",
    "match": "title",
@@ -1006,8 +1032,8 @@
    "location_tags": [
     "Navi Mumbai"
    ],
-   "posted": "2026-12-23",
-   "days_ago": 7,
+   "posted": "2026-12-22",
+   "days_ago": 8,
    "url": "https://dow.wd1.myworkdayjobs.com/en-US/ExternalCareers/job/Navi-Mumbai-IND/Associate-Data-Engineer_R2070644",
    "source": "workday",
    "match": "title",
@@ -1023,8 +1049,8 @@
    "location_tags": [
     "Navi Mumbai"
    ],
-   "posted": "2026-12-23",
-   "days_ago": 7,
+   "posted": "2026-12-22",
+   "days_ago": 8,
    "url": "https://dow.wd1.myworkdayjobs.com/en-US/ExternalCareers/job/Navi-Mumbai-IND/Data-Engineer_R2069952-1",
    "source": "workday",
    "match": "title",
@@ -1198,8 +1224,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-25",
-   "days_ago": 5,
+   "posted": "2026-12-24",
+   "days_ago": 6,
    "url": "https://fiserv.wd5.myworkdayjobs.com/en-US/EXT/job/Pune---Trion-Business-Park-India/Professional--Application-Support-Kafka-Spark--Java-_R-10408916",
    "source": "workday",
    "match": "keyword:spark",
@@ -1357,8 +1383,8 @@
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-12-09",
-   "days_ago": 21,
+   "posted": "2026-12-08",
+   "days_ago": 22,
    "url": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Powai-Mumbai-MH/Data-Engineer-II_10128894",
    "source": "workday",
    "match": "title",
@@ -1374,8 +1400,8 @@
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-12-09",
-   "days_ago": 21,
+   "posted": "2026-12-08",
+   "days_ago": 22,
    "url": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Powai-Mumbai-MH/Lead-Data-Engineer_10128222",
    "source": "workday",
    "match": "title",
@@ -1726,7 +1752,7 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-30",
    "new": true
   },
@@ -1927,8 +1953,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-18",
-   "days_ago": 12,
+   "posted": "2026-12-17",
+   "days_ago": 13,
    "url": "https://mgpru.wd3.myworkdayjobs.com/en-US/mandgprudential/job/Pune/Test-Lead---Enterprise-Data-Platform_R20803",
    "source": "workday",
    "match": "keyword:data platform",
@@ -1946,8 +1972,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-01",
-   "days_ago": 29,
+   "posted": "2026-11-30",
+   "days_ago": 30,
    "url": "https://mastercard.wd1.myworkdayjobs.com/en-US/CorporateCareers/job/Pune-India/Lead-Data-Engineer_R-291934",
    "source": "workday",
    "match": "title",
@@ -2007,6 +2033,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-30T07:21:34+00:00",
    "fresh": false,
    "first_seen": "2026-12-29",
    "new": true
@@ -2024,6 +2051,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-30T07:21:34+00:00",
    "fresh": false,
    "first_seen": "2026-12-29",
    "new": true
@@ -2041,6 +2069,7 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
+   "carried_from": "2026-12-30T07:21:34+00:00",
    "fresh": false,
    "first_seen": "2026-12-23",
    "new": false
@@ -2058,6 +2087,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-30T07:21:34+00:00",
    "fresh": false,
    "first_seen": "2026-12-10",
    "new": false
@@ -2075,6 +2105,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-30T07:21:34+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -2137,8 +2168,8 @@
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-12-22",
-   "days_ago": 8,
+   "posted": "2026-12-21",
+   "days_ago": 9,
    "url": "https://mdlz.wd3.myworkdayjobs.com/en-US/External/job/Mumbai-India/Sr-Data-Engineer_R-179226",
    "source": "workday",
    "match": "title",
@@ -2241,8 +2272,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-30",
-   "days_ago": 0,
+   "posted": "2026-12-29",
+   "days_ago": 1,
    "url": "https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Pune-India/Sr-Lead---Cloud-Data-Engg_R160748",
    "source": "workday",
    "match": "keyword:data platform",
@@ -2258,8 +2289,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-02",
-   "days_ago": 28,
+   "posted": "2026-12-01",
+   "days_ago": 29,
    "url": "https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Pune-India/Manager---Cloud-Data-Platform-Operations_R158395",
    "source": "workday",
    "match": "keyword:data platform",
@@ -2277,8 +2308,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-02",
-   "days_ago": 28,
+   "posted": "2026-12-01",
+   "days_ago": 29,
    "url": "https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Pune-India/Principal--Cloud-Data-Platform-Engineer_R158387-1",
    "source": "workday",
    "match": "keyword:data platform",
@@ -2294,8 +2325,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-02",
-   "days_ago": 28,
+   "posted": "2026-12-01",
+   "days_ago": 29,
    "url": "https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Pune-India/Sr-Lead--Azure-Data-Engineering-Support_R164296",
    "source": "workday",
    "match": "title",
@@ -2334,6 +2365,7 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
+   "carried_from": "2026-12-30T07:21:34+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2362,8 +2394,8 @@
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-12-02",
-   "days_ago": 28,
+   "posted": "2026-12-01",
+   "days_ago": 29,
    "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/MUMBAI-GENERAL-OFFICE/Data-Engineer_R000163861",
    "source": "workday",
    "match": "title",
@@ -2396,8 +2428,8 @@
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-12-18",
-   "days_ago": 12,
+   "posted": "2026-12-17",
+   "days_ago": 13,
    "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/India---Mumbai/Manager--Data-Engineering_4969289",
    "source": "workday",
    "match": "title",
@@ -2432,8 +2464,8 @@
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-12-02",
-   "days_ago": 28,
+   "posted": "2026-12-01",
+   "days_ago": 29,
    "url": "https://priceline.wd1.myworkdayjobs.com/en-US/Priceline/job/Mumbai/Principal-Data-Platform-Architect_R5942",
    "source": "workday",
    "match": "keyword:data platform",
@@ -2587,8 +2619,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-16",
-   "days_ago": 14,
+   "posted": "2026-12-15",
+   "days_ago": 15,
    "url": "https://sandvik.wd3.myworkdayjobs.com/en-US/seco-jobs/job/India-Pune/Sr-Data-Engineer---Databricks--Python--SQL--CI-CD-_R0100003",
    "source": "workday",
    "match": "title",
@@ -2670,23 +2702,6 @@
   },
   {
    "company": "Siemens Digital Industries Software",
-   "title": "Marketing Data Engineer - (m/f/d)",
-   "location": "Multiple Locations",
-   "location_tags": [],
-   "posted": null,
-   "days_ago": null,
-   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/514655",
-   "source": "avature",
-   "match": "title",
-   "flags": [
-    "multiple locations - check"
-   ],
-   "fresh": false,
-   "first_seen": "2026-11-12",
-   "new": false
-  },
-  {
-   "company": "Siemens Digital Industries Software",
    "title": "Senior Analytics Engineer (m/f/d)",
    "location": "Amadora - Lisboa - Portugal; Bangalore - Karnataka - India; Pune - Maharashtra - India",
    "location_tags": [
@@ -2704,19 +2719,19 @@
   },
   {
    "company": "Siemens Digital Industries Software",
-   "title": "Snowflake Platform Senior Developer",
+   "title": "Senior Salesforce Developer – Agentforce & Data 360",
    "location": "Multiple Locations",
    "location_tags": [],
    "posted": null,
    "days_ago": null,
-   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/507816",
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/524136",
    "source": "avature",
-   "match": "keyword:snowflake",
+   "match": "pattern",
    "flags": [
     "multiple locations - check"
    ],
    "fresh": false,
-   "first_seen": "2026-10-24",
+   "first_seen": "2026-10-29",
    "new": false
   },
   {
@@ -2898,8 +2913,8 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-25",
-   "days_ago": 5,
+   "posted": "2026-12-24",
+   "days_ago": 6,
    "url": "https://bpinternational.wd3.myworkdayjobs.com/en-US/bpCareers/job/India---Pune/Senior-Data-Engineer_RQ119211-1",
    "source": "workday",
    "match": "title",
