@@ -4,9 +4,8 @@
   "date": "2026-12-30",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 157,
+  "companies_scanned_ok": 160,
   "companies_failed": [
-   "Air Products",
    "Coursera",
    "CrowdStrike",
    "Fiserv",
@@ -14,8 +13,6 @@
    "HERE Technologies",
    "ICE",
    "Johnson & Johnson",
-   "Johnson Controls",
-   "MSD (Merck & Co.)",
    "Medline",
    "Microsoft",
    "Principal Global Services",
@@ -218,7 +215,13 @@
   ],
   "blind_spots": [],
   "workday_requests": 305,
-  "rejected": 489
+  "rejected": 489,
+  "retried_at": "2026-12-30T01:52:22+00:00",
+  "retried_ok": [
+   "Air Products",
+   "Johnson Controls",
+   "MSD (Merck & Co.)"
+  ]
  },
  "companies": [
   {
@@ -336,19 +339,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 1,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India (cached filter); read all 1 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 39.3,
-   "fail_streak": 1,
+   "requests": 1,
+   "secs": 0.9,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-28T22:51:23+00:00",
     "fetched": 0,
@@ -2951,19 +2956,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 125,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [Ahmedabad-Gujarat-India, Andheri(East), Mumbai-Maharashtra-India, Bangalore-Karnataka-India, Bengaluru-Karnataka-India, Chennai-Tamil Nadu-India, Gurgaon-Haryana-India…] (cached filter); read all 125 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "ab447b15",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 37.1,
-   "fail_streak": 1,
+   "requests": 8,
+   "secs": 79.1,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-29T18:51:21+00:00",
     "fetched": 0,
@@ -3142,19 +3149,25 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 49,
+   "title_matches": 3,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [IND - Maharashtra - Mumbai (WeWork), IND - Maharashtra - Pune (Wework), IND - Telangana - Hyderabad, IND - Telangana - Hyderabad (Hitec City Raidurg)] (cached filter); read all 49 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 2,
-   "secs": 20.8,
-   "fail_streak": 1,
+   "filter_id": "6dd783d5",
+   "rejected_examples": [
+    "location: Junior Analytics Engineer | IND - Telangana - Hyderabad (Hitec City Raidurg)",
+    "location: Specialist, Analytics Engineer | IND - Telangana - Hyderabad (Hitec City Raidurg)",
+    "location: Lead Analytics Engineer | IND - Telangana - Hyderabad (Hitec City Raidurg)"
+   ],
+   "requests": 3,
+   "secs": 5.7,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-29T13:34:09+00:00",
     "fetched": 0,
