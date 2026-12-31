@@ -4,18 +4,15 @@
   "date": "2026-12-31",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 144,
+  "companies_scanned_ok": 147,
   "companies_failed": [
    "AIG",
    "Abbott",
    "Allstate",
-   "Chamberlain Group",
    "Cisco",
    "Citi",
    "Coursera",
-   "CrowdStrike",
    "Dow",
-   "FIS",
    "Fiserv",
    "Gallagher",
    "General Mills",
@@ -106,7 +103,6 @@
   "companies_carried": [
    "Citi",
    "Dow",
-   "FIS",
    "Fiserv",
    "General Mills",
    "Medline",
@@ -268,7 +264,13 @@
    }
   ],
   "workday_requests": 267,
-  "rejected": 443
+  "rejected": 443,
+  "retried_at": "2026-12-31T00:53:36+00:00",
+  "retried_ok": [
+   "Chamberlain Group",
+   "CrowdStrike",
+   "FIS"
+  ]
  },
  "jobs": [
   {
@@ -1211,7 +1213,6 @@
    "source": "workday",
    "match": "keyword:etl",
    "flags": [],
-   "carried_from": "2026-12-30T19:57:32+00:00",
    "fresh": false,
    "first_seen": "2026-12-18",
    "new": false
@@ -1229,7 +1230,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-30T19:57:32+00:00",
    "fresh": false,
    "first_seen": "2026-12-18",
    "new": false
