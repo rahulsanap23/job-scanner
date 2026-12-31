@@ -4,14 +4,13 @@
   "date": "2026-12-31",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 152,
+  "companies_scanned_ok": 153,
   "companies_failed": [
    "AIG",
    "Abbott",
    "Allstate",
    "Citi",
    "Coursera",
-   "Dow",
    "Gallagher",
    "HERE Technologies",
    "Hitachi (Vantara, Payment Services)",
@@ -97,7 +96,6 @@
   ],
   "companies_carried": [
    "Citi",
-   "Dow",
    "Medline",
    "Nvidia",
    "Rockwell Automation"
@@ -244,11 +242,67 @@
     "why": "no careers feed; LinkedIn last checked 2026-12-29"
    },
    {
+    "company": "Mizuho",
+    "why": "no careers feed; LinkedIn last checked 2026-12-29"
+   },
+   {
     "company": "BNY",
     "why": "no careers feed; LinkedIn last checked 2026-12-29"
    },
    {
+    "company": "Axis Bank",
+    "why": "no careers feed; LinkedIn last checked 2026-12-29"
+   },
+   {
+    "company": "Jio",
+    "why": "no careers feed; LinkedIn last checked 2026-12-29"
+   },
+   {
+    "company": "Jefferies",
+    "why": "no careers feed; LinkedIn last checked 2026-12-29"
+   },
+   {
+    "company": "IDFC FIRST Bank",
+    "why": "no careers feed; LinkedIn last checked 2026-12-29"
+   },
+   {
+    "company": "Yes Bank",
+    "why": "no careers feed; LinkedIn last checked 2026-12-29"
+   },
+   {
+    "company": "Claroda",
+    "why": "no careers feed; LinkedIn last checked 2026-12-29"
+   },
+   {
+    "company": "Media.net",
+    "why": "no careers feed; LinkedIn last checked 2026-12-29"
+   },
+   {
+    "company": "Dream Sports",
+    "why": "no careers feed; LinkedIn last checked 2026-12-29"
+   },
+   {
     "company": "Mitsubishi Electric India",
+    "why": "no careers feed; LinkedIn last checked 2026-12-29"
+   },
+   {
+    "company": "Atlas Copco",
+    "why": "no careers feed; LinkedIn last checked 2026-12-29"
+   },
+   {
+    "company": "Eruditus",
+    "why": "no careers feed; LinkedIn last checked 2026-12-29"
+   },
+   {
+    "company": "BookMyShow",
+    "why": "no careers feed; LinkedIn last checked 2026-12-29"
+   },
+   {
+    "company": "Biz2Credit",
+    "why": "no careers feed; LinkedIn last checked 2026-12-29"
+   },
+   {
+    "company": "thyssenkrupp Automotive Technology",
     "why": "no careers feed; LinkedIn last checked 2026-12-29"
    },
    {
@@ -262,11 +316,9 @@
   ],
   "workday_requests": 267,
   "rejected": 443,
-  "retried_at": "2026-12-31T02:52:46+00:00",
+  "retried_at": "2026-12-31T03:52:02+00:00",
   "retried_ok": [
-   "Fiserv",
-   "General Mills",
-   "MSD (Merck & Co.)"
+   "Dow"
   ]
  },
  "companies": [
@@ -1723,25 +1775,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
-   "matched": 2,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "status": "ok",
+   "fetched": 29,
+   "title_matches": 3,
+   "matched": 3,
+   "errors": [],
    "notes": [
-    "site failed today; showing 2 roles from the scan at 2026-12-30T17:32:31+00:00"
+    "workday: Location_Country=India; read all 29 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "5dacb87c",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 35.7,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-30T17:32:31+00:00",
-    "roles": 2
-   },
+   "requests": 4,
+   "secs": 75.6,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-29T03:51:17+00:00",
     "fetched": 3,
