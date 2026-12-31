@@ -4,20 +4,15 @@
   "date": "2026-12-31",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 157,
+  "companies_scanned_ok": 162,
   "companies_failed": [
    "Allstate",
    "Citi",
    "Coursera",
-   "FIS",
    "Fiserv",
    "Gallagher",
    "HERE Technologies",
-   "Hitachi (Vantara, Payment Services)",
    "ICE",
-   "Johnson & Johnson",
-   "Johnson Controls",
-   "P&G",
    "Principal Global Services",
    "S&P Global"
   ],
@@ -92,9 +87,7 @@
   ],
   "companies_carried": [
    "Citi",
-   "FIS",
-   "Fiserv",
-   "P&G"
+   "Fiserv"
   ],
   "jobs": 146,
   "companies_with_jobs": 55,
@@ -192,7 +185,7 @@
    "thyssenkrupp Automotive Technology"
   ],
   "linkedin_crosscheck": "126 of 150 scanned companies cross-checked on LinkedIn in the last 4 days; 16 roles the careers sites missed",
-  "missed_by_site": 18,
+  "missed_by_site": 20,
   "scanner_alerts": [
    {
     "company": "Allstate",
@@ -213,10 +206,6 @@
    {
     "company": "HERE Technologies",
     "why": "site failed 49 scans in a row; no roles kept"
-   },
-   {
-    "company": "Hitachi (Vantara, Payment Services)",
-    "why": "site failed 3 scans in a row; no roles kept"
    },
    {
     "company": "ICE",
@@ -338,7 +327,15 @@
    }
   ],
   "workday_requests": 245,
-  "rejected": 457
+  "rejected": 457,
+  "retried_at": "2026-12-31T09:51:44+00:00",
+  "retried_ok": [
+   "FIS",
+   "Hitachi (Vantara, Payment Services)",
+   "Johnson & Johnson",
+   "Johnson Controls",
+   "P&G"
+  ]
  },
  "jobs": [
   {
@@ -1273,13 +1270,12 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-19",
-   "days_ago": 12,
+   "posted": "2026-12-18",
+   "days_ago": 13,
    "url": "https://fis.wd5.myworkdayjobs.com/en-US/SearchJobs/job/IND-PUNE-FL7/ETL-Lead-Developer--6-10-Years----Pune_JR0311412",
    "source": "workday",
    "match": "keyword:etl",
    "flags": [],
-   "carried_from": "2026-12-31T07:28:36+00:00",
    "fresh": false,
    "first_seen": "2026-12-18",
    "new": false
@@ -1291,13 +1287,12 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-19",
-   "days_ago": 12,
+   "posted": "2026-12-18",
+   "days_ago": 13,
    "url": "https://fis.wd5.myworkdayjobs.com/en-US/SearchJobs/job/IND-PUNE-FL7/Senior-Data-Engineer---Lakehouse-Architect_JR0311407",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-31T07:28:36+00:00",
    "fresh": false,
    "first_seen": "2026-12-18",
    "new": false
@@ -1751,6 +1746,7 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
+   "crosscheck": true,
    "fresh": false,
    "first_seen": "2026-12-24",
    "new": false
@@ -1768,6 +1764,7 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
+   "crosscheck": true,
    "fresh": false,
    "first_seen": "2026-11-14",
    "new": false
@@ -2400,13 +2397,12 @@
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-12-02",
-   "days_ago": 29,
+   "posted": "2026-12-01",
+   "days_ago": 30,
    "url": "https://pg.wd5.myworkdayjobs.com/en-US/1000/job/MUMBAI-GENERAL-OFFICE/Data-Engineer_R000163861",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-31T07:28:36+00:00",
    "fresh": false,
    "first_seen": "2026-12-02",
    "new": false
@@ -2424,7 +2420,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2026-12-31T07:28:36+00:00",
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
