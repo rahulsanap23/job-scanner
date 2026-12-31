@@ -4,9 +4,8 @@
   "date": "2026-12-31",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 159,
+  "companies_scanned_ok": 161,
   "companies_failed": [
-   "Abbott",
    "Allstate",
    "Citi",
    "Coursera",
@@ -16,8 +15,7 @@
    "ICE",
    "Nvidia",
    "Principal Global Services",
-   "S&P Global",
-   "Workday"
+   "S&P Global"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -316,10 +314,10 @@
   ],
   "workday_requests": 267,
   "rejected": 443,
-  "retried_at": "2026-12-31T05:52:17+00:00",
+  "retried_at": "2026-12-31T06:58:23+00:00",
   "retried_ok": [
-   "Medline",
-   "TIAA"
+   "Abbott",
+   "Workday"
   ]
  },
  "companies": [
@@ -375,19 +373,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 112,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: Location_Country=India; read all 112 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "5dacb87c",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 34.2,
-   "fail_streak": 1,
+   "requests": 8,
+   "secs": 46.9,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-30T08:42:15+00:00",
     "fetched": 0,
@@ -5559,19 +5559,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 13,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: Location_Country=India; read all 13 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "5dacb87c",
    "rejected_examples": [],
    "requests": 2,
-   "secs": 35.7,
-   "fail_streak": 1,
+   "secs": 6.7,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-29T14:51:17+00:00",
     "fetched": 0,
