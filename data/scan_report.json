@@ -4,15 +4,14 @@
   "date": "2026-12-31",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 164,
+  "companies_scanned_ok": 165,
   "companies_failed": [
    "Citi",
    "Coursera",
    "Gallagher",
    "HERE Technologies",
    "ICE",
-   "Principal Global Services",
-   "S&P Global"
+   "Principal Global Services"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -207,16 +206,16 @@
    {
     "company": "Principal Global Services",
     "why": "site failed 49 scans in a row; no roles kept"
-   },
-   {
-    "company": "S&P Global",
-    "why": "site failed 3 scans in a row; no roles kept"
    }
   ],
   "blind_spots": [
    {
     "company": "PhonePe",
     "why": "no careers feed; LinkedIn last checked 2026-12-29"
+   },
+   {
+    "company": "Tesla",
+    "why": "no careers feed; LinkedIn last checked 2026-12-30"
    },
    {
     "company": "UBS",
@@ -271,6 +270,10 @@
     "why": "no careers feed; LinkedIn last checked 2026-12-29"
    },
    {
+    "company": "BillDesk",
+    "why": "no careers feed; LinkedIn last checked 2026-12-30"
+   },
+   {
     "company": "Claroda",
     "why": "no careers feed; LinkedIn last checked 2026-12-29"
    },
@@ -303,6 +306,10 @@
     "why": "no careers feed; LinkedIn last checked 2026-12-29"
    },
    {
+    "company": "Avalara",
+    "why": "no careers feed; LinkedIn last checked 2026-12-30"
+   },
+   {
     "company": "BookMyShow",
     "why": "no careers feed; LinkedIn last checked 2026-12-29"
    },
@@ -331,19 +338,15 @@
     "why": "no careers feed; LinkedIn last checked 2026-12-29"
    },
    {
-    "company": "WACKER Chemie",
-    "why": "no careers feed; LinkedIn last checked 2026-12-29"
-   },
-   {
     "company": "Shopify",
     "why": "no careers feed; LinkedIn last checked 2026-12-29"
    }
   ],
   "workday_requests": 245,
   "rejected": 457,
-  "retried_at": "2026-12-31T14:52:11+00:00",
+  "retried_at": "2026-12-31T15:52:07+00:00",
   "retried_ok": [
-   "Allstate"
+   "S&P Global"
   ]
  },
  "companies": [
@@ -4474,28 +4477,33 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 54,
+   "title_matches": 5,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: Location_Country=India; read all 54 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 2,
-   "secs": 37.6,
-   "fail_streak": 3,
+   "filter_id": "5dacb87c",
+   "rejected_examples": [
+    "location: Lead Data Platform Architect | Gurugram, Haryana",
+    "location: Lead Data Engineer- Databricks | Hyderabad, Telangana",
+    "location: Data Engineer, Data Platforms | IN - HYDERABAD ORION",
+    "location: Lead, Data Engineering | IN - HYDERABAD ORION",
+    "location: Director, Data Platform Engineering {Individual Contributor} | Hyderabad, Telangana"
+   ],
+   "requests": 6,
+   "secs": 81.9,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-31T07:51:06+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
-   },
-   "alerts": [
-    "site failed 3 scans in a row; no roles kept"
-   ]
+   }
   },
   {
    "company": "SAP",
