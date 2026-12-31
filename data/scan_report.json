@@ -4,7 +4,7 @@
   "date": "2026-12-31",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 149,
+  "companies_scanned_ok": 152,
   "companies_failed": [
    "AIG",
    "Abbott",
@@ -12,13 +12,10 @@
    "Citi",
    "Coursera",
    "Dow",
-   "Fiserv",
    "Gallagher",
-   "General Mills",
    "HERE Technologies",
    "Hitachi (Vantara, Payment Services)",
    "ICE",
-   "MSD (Merck & Co.)",
    "Marvell",
    "Medline",
    "Nvidia",
@@ -101,8 +98,6 @@
   "companies_carried": [
    "Citi",
    "Dow",
-   "Fiserv",
-   "General Mills",
    "Medline",
    "Nvidia",
    "Rockwell Automation"
@@ -259,14 +254,19 @@
    {
     "company": "WACKER Chemie",
     "why": "no careers feed; LinkedIn last checked 2026-12-29"
+   },
+   {
+    "company": "Shopify",
+    "why": "no careers feed; LinkedIn last checked 2026-12-29"
    }
   ],
   "workday_requests": 267,
   "rejected": 443,
-  "retried_at": "2026-12-31T01:52:15+00:00",
+  "retried_at": "2026-12-31T02:52:46+00:00",
   "retried_ok": [
-   "Cisco",
-   "Johnson & Johnson"
+   "Fiserv",
+   "General Mills",
+   "MSD (Merck & Co.)"
   ]
  },
  "companies": [
@@ -2184,25 +2184,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 17,
+   "title_matches": 1,
    "matched": 1,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 1 roles from the scan at 2026-12-30T17:32:31+00:00"
+    "workday: locations in [Bengaluru - GS, India, Chennai, India, Noida, India, Pune - Trion Business Park, India, Thane, India]; read all 17 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "618d8e7e",
    "rejected_examples": [],
-   "requests": 3,
-   "secs": 17.7,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-30T17:32:31+00:00",
-    "roles": 1
-   },
+   "requests": 2,
+   "secs": 21.9,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-30T01:51:29+00:00",
     "fetched": 0,
@@ -2376,25 +2372,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
-   "matched": 10,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "status": "ok",
+   "fetched": 130,
+   "title_matches": 11,
+   "matched": 11,
+   "errors": [],
    "notes": [
-    "site failed today; showing 10 roles from the scan at 2026-12-30T17:32:31+00:00"
+    "workday: locationCountry=India; read all 130 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 4,
-   "secs": 59.1,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2026-12-30T17:32:31+00:00",
-    "roles": 10
-   },
+   "requests": 8,
+   "secs": 30.6,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-29T19:51:08+00:00",
     "fetched": 5,
@@ -3201,19 +3193,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 32,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [IND - Maharashtra - Mumbai (WeWork), IND - Maharashtra - Pune (Wework), IND - Telangana - Hyderabad (Hitec City Raidurg)]; read all 32 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "d27ae365",
    "rejected_examples": [],
-   "requests": 4,
-   "secs": 39.1,
-   "fail_streak": 1,
+   "requests": 3,
+   "secs": 5.0,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-29T13:34:09+00:00",
     "fetched": 0,
