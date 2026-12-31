@@ -1,11 +1,14 @@
 {
  "meta": {
-  "generated_at": "2026-12-31T00:53:04+00:00",
+  "generated_at": "2026-12-31T07:28:36+00:00",
   "date": "2026-12-31",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 161,
+  "companies_scanned_ok": 156,
   "companies_failed": [
+   "AIG",
+   "Abbott",
+   "Air Products",
    "Allstate",
    "Citi",
    "Coursera",
@@ -13,8 +16,10 @@
    "HERE Technologies",
    "Hitachi (Vantara, Payment Services)",
    "ICE",
+   "Medline",
    "Nvidia",
    "Principal Global Services",
+   "ReliaQuest",
    "S&P Global"
   ],
   "companies_not_scanned": [
@@ -88,17 +93,19 @@
   ],
   "companies_carried": [
    "Citi",
+   "Medline",
    "Nvidia"
   ],
-  "jobs": 147,
+  "jobs": 148,
   "companies_with_jobs": 56,
-  "uncertain": 14,
-  "fresh": 3,
-  "linkedin": "56 of 101 companies checked in the last 24 h; not checked in 24 h: PhonePe, Nvidia, UBS, SBI, MSD (Merck & Co.), Mizuho, Cisco, TIAA and 37 more (this scan: stopped after 0 of 6 companies: LinkedIn answered 429)",
+  "uncertain": 15,
+  "fresh": 1,
+  "linkedin": "32 of 89 companies checked in the last 24 h; not checked in 24 h: PhonePe, BNP Paribas, Tesla, UBS, Société Générale, SBI, Mizuho, BNY and 49 more (this scan: stopped after 0 of 6 companies: LinkedIn answered 429)",
   "companies_checked_on_linkedin": [
    "3Pillar Global",
    "AIG",
    "Abbott",
+   "Air Products",
    "Allstate",
    "Amdocs",
    "Atlas Copco",
@@ -112,30 +119,23 @@
    "BillDesk",
    "Biz2Credit",
    "BookMyShow",
-   "Chamberlain Group",
    "Cimpress",
    "Circle",
-   "Cisco",
    "Citi",
    "Claroda",
    "Confluent",
    "Coursera",
    "CrelioHealth",
-   "CrowdStrike",
    "Dassault Systèmes",
-   "Dow",
    "Dream Sports",
    "ESTECO",
    "Eruditus",
-   "FIS",
    "FORVIA",
    "FedEx",
    "Federal Bank",
    "FirstCry",
-   "Fiserv",
    "Gallagher",
    "Generac",
-   "General Mills",
    "HDFC Bank",
    "HERE Technologies",
    "Hitachi (Vantara, Payment Services)",
@@ -150,11 +150,8 @@
    "Jefferies",
    "Jio",
    "JioHotstar",
-   "Johnson & Johnson",
    "Kotak Mahindra Bank",
    "Lentra",
-   "MSD (Merck & Co.)",
-   "Marvell",
    "Media.net",
    "Medline",
    "Mitsubishi Electric India",
@@ -170,8 +167,6 @@
    "ProMobi Technologies",
    "RBL Bank",
    "Rapid7",
-   "Red Hat",
-   "Rockwell Automation",
    "S&P Global",
    "SBI",
    "Sciative",
@@ -180,7 +175,6 @@
    "Softlink Global",
    "Sonny's Enterprises",
    "Synopsys",
-   "TIAA",
    "TeamViewer",
    "Tesla",
    "Tietoevry",
@@ -193,37 +187,56 @@
    "Volkswagen Group Digital Solutions",
    "Voya",
    "WACKER Chemie",
-   "Workday",
    "Yes Bank",
    "eClinicalWorks",
    "thyssenkrupp Automotive Technology"
   ],
-  "linkedin_crosscheck": "113 of 137 scanned companies cross-checked on LinkedIn in the last 4 days; 14 roles the careers sites missed",
-  "missed_by_site": 17,
+  "linkedin_crosscheck": "126 of 149 scanned companies cross-checked on LinkedIn in the last 4 days; 16 roles the careers sites missed",
+  "missed_by_site": 18,
   "scanner_alerts": [
    {
+    "company": "Allstate",
+    "why": "site failed 2 scans in a row; no roles kept"
+   },
+   {
+    "company": "Citi",
+    "why": "site failed 2 scans in a row; showing 19 roles last verified 2026-12-30"
+   },
+   {
     "company": "Coursera",
-    "why": "site failed 25 scans in a row; no roles kept"
+    "why": "site failed 26 scans in a row; no roles kept"
    },
    {
     "company": "Gallagher",
-    "why": "site failed 47 scans in a row; no roles kept"
+    "why": "site failed 48 scans in a row; no roles kept"
    },
    {
     "company": "HERE Technologies",
-    "why": "site failed 47 scans in a row; no roles kept"
+    "why": "site failed 48 scans in a row; no roles kept"
+   },
+   {
+    "company": "Hitachi (Vantara, Payment Services)",
+    "why": "site failed 2 scans in a row; no roles kept"
    },
    {
     "company": "ICE",
-    "why": "site failed 47 scans in a row; no roles kept"
+    "why": "site failed 48 scans in a row; no roles kept"
+   },
+   {
+    "company": "Nvidia",
+    "why": "site failed 2 scans in a row; showing 1 roles last verified 2026-12-30"
    },
    {
     "company": "Panasonic Avionics",
-    "why": "read 0 postings, usually about 6"
+    "why": "read 0 postings, usually about 5"
    },
    {
     "company": "Principal Global Services",
-    "why": "site failed 47 scans in a row; no roles kept"
+    "why": "site failed 48 scans in a row; no roles kept"
+   },
+   {
+    "company": "S&P Global",
+    "why": "site failed 2 scans in a row; no roles kept"
    }
   ],
   "blind_spots": [
@@ -312,13 +325,8 @@
     "why": "no careers feed; LinkedIn last checked 2026-12-29"
    }
   ],
-  "workday_requests": 267,
-  "rejected": 443,
-  "retried_at": "2026-12-31T06:58:23+00:00",
-  "retried_ok": [
-   "Abbott",
-   "Workday"
-  ]
+  "workday_requests": 264,
+  "rejected": 453
  },
  "jobs": [
   {
@@ -516,7 +524,7 @@
    "match": "title",
    "flags": [],
    "crosscheck": true,
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-31",
    "new": true
   },
@@ -1944,15 +1952,16 @@
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-12-21",
-   "days_ago": 10,
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809564",
-   "source": "oracle",
+   "posted": "2026-12-23",
+   "days_ago": 8,
+   "url": "https://in.linkedin.com/jobs/view/senior-manager-software-engineer-java-python-databricks-aws-at-jpmorganchase-4494475845",
+   "source": "linkedin",
    "match": "keyword:databricks",
    "flags": [],
-   "fresh": false,
-   "first_seen": "2026-12-21",
-   "new": false
+   "crosscheck": true,
+   "fresh": true,
+   "first_seen": "2026-12-31",
+   "new": true
   },
   {
    "company": "Jefferies",
@@ -2055,6 +2064,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-31T05:52:17+00:00",
    "fresh": false,
    "first_seen": "2026-12-29",
    "new": false
@@ -2072,6 +2082,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-31T05:52:17+00:00",
    "fresh": false,
    "first_seen": "2026-12-29",
    "new": false
@@ -2089,6 +2100,7 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
+   "carried_from": "2026-12-31T05:52:17+00:00",
    "fresh": false,
    "first_seen": "2026-12-23",
    "new": false
@@ -2106,6 +2118,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-31T05:52:17+00:00",
    "fresh": false,
    "first_seen": "2026-12-10",
    "new": false
@@ -2123,6 +2136,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2026-12-31T05:52:17+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -2296,7 +2310,7 @@
    "match": "keyword:data platform",
    "flags": [],
    "crosscheck": true,
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-31",
    "new": true
   },
@@ -2418,28 +2432,9 @@
    "match": "title",
    "flags": [],
    "crosscheck": true,
-   "fresh": true,
+   "fresh": false,
    "first_seen": "2026-12-31",
    "new": true
-  },
-  {
-   "company": "Pfizer",
-   "title": "Senior Director, Data & Analytics Architecture, Innovation & Engineering",
-   "location": "United States - New York - New York City; India - Mumbai; Greece - Thessaloniki Pylaia",
-   "location_tags": [
-    "Mumbai"
-   ],
-   "posted": "2026-12-16",
-   "days_ago": 15,
-   "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-States---New-York---New-York-City/Senior-Director--Data---Analytics-Architecture--Innovation---Engineering_4969452-1",
-   "source": "workday",
-   "match": "pattern",
-   "flags": [
-    "title borderline"
-   ],
-   "fresh": false,
-   "first_seen": "2026-12-17",
-   "new": false
   },
   {
    "company": "Priceline (Booking Holdings)",
@@ -2687,6 +2682,23 @@
   },
   {
    "company": "Siemens Digital Industries Software",
+   "title": "Marketing Data Engineer - (m/f/d)",
+   "location": "Multiple Locations",
+   "location_tags": [],
+   "posted": null,
+   "days_ago": null,
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/514655",
+   "source": "avature",
+   "match": "title",
+   "flags": [
+    "multiple locations - check"
+   ],
+   "fresh": false,
+   "first_seen": "2026-11-12",
+   "new": false
+  },
+  {
+   "company": "Siemens Digital Industries Software",
    "title": "Senior Analytics Engineer (m/f/d)",
    "location": "Amadora - Lisboa - Portugal; Bangalore - Karnataka - India; Pune - Maharashtra - India",
    "location_tags": [
@@ -2698,6 +2710,23 @@
    "source": "avature",
    "match": "title",
    "flags": [],
+   "fresh": false,
+   "first_seen": "2026-10-24",
+   "new": false
+  },
+  {
+   "company": "Siemens Digital Industries Software",
+   "title": "Senior Data Engineer",
+   "location": "Multiple Locations",
+   "location_tags": [],
+   "posted": null,
+   "days_ago": null,
+   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/524101",
+   "source": "avature",
+   "match": "title",
+   "flags": [
+    "multiple locations - check"
+   ],
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
