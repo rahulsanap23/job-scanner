@@ -1,13 +1,19 @@
 {
  "meta": {
-  "generated_at": "2027-01-01T09:49:50+00:00",
+  "generated_at": "2027-01-01T17:58:52+00:00",
   "date": "2027-01-01",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 166,
+  "companies_scanned_ok": 160,
   "companies_failed": [
+   "Air Products",
+   "AllianceBernstein (Equitable)",
+   "Chamberlain Group",
+   "Citi",
    "Coursera",
+   "Dow",
    "Gallagher",
+   "General Mills",
    "HERE Technologies",
    "ICE",
    "Principal Global Services"
@@ -81,15 +87,20 @@
    "eClinicalWorks",
    "thyssenkrupp Automotive Technology"
   ],
-  "companies_carried": [],
+  "companies_carried": [
+   "Citi",
+   "Dow",
+   "General Mills"
+  ],
   "jobs": 144,
   "companies_with_jobs": 56,
-  "uncertain": 14,
-  "fresh": 0,
-  "linkedin": "19 of 80 companies checked in the last 24 h; not checked in 24 h: PhonePe, BNP Paribas, Tesla, FedEx, UBS, Société Générale, SBI, Mizuho and 53 more (this scan: stopped after 0 of 6 companies: LinkedIn answered 429)",
+  "uncertain": 13,
+  "fresh": 1,
+  "linkedin": "20 of 85 companies checked in the last 24 h; not checked in 24 h: PhonePe, BNP Paribas, Tesla, FedEx, UBS, Société Générale, SBI, Mizuho and 57 more (this scan: stopped after 1 of 6 companies: LinkedIn answered 429)",
   "companies_checked_on_linkedin": [
    "3Pillar Global",
    "Air Products",
+   "AllianceBernstein (Equitable)",
    "Amdocs",
    "Atlas Copco",
    "Atlassian",
@@ -102,13 +113,16 @@
    "BillDesk",
    "Biz2Credit",
    "BookMyShow",
+   "Chamberlain Group",
    "Cimpress",
    "Circle",
+   "Citi",
    "Claroda",
    "Confluent",
    "Coursera",
    "CrelioHealth",
    "Dassault Systèmes",
+   "Dow",
    "Dream Sports",
    "ESTECO",
    "Eruditus",
@@ -118,6 +132,7 @@
    "FirstCry",
    "Gallagher",
    "Generac",
+   "General Mills",
    "HDFC Bank",
    "HERE Technologies",
    "IBM",
@@ -169,28 +184,28 @@
    "eClinicalWorks",
    "thyssenkrupp Automotive Technology"
   ],
-  "linkedin_crosscheck": "134 of 158 scanned companies cross-checked on LinkedIn in the last 4 days; 18 roles the careers sites missed",
+  "linkedin_crosscheck": "128 of 153 scanned companies cross-checked on LinkedIn in the last 4 days; 18 roles the careers sites missed",
   "missed_by_site": 18,
   "scanner_alerts": [
    {
     "company": "Coursera",
-    "why": "site failed 30 scans in a row; no roles kept"
+    "why": "site failed 31 scans in a row; no roles kept"
    },
    {
     "company": "Gallagher",
-    "why": "site failed 52 scans in a row; no roles kept"
+    "why": "site failed 53 scans in a row; no roles kept"
    },
    {
     "company": "HERE Technologies",
-    "why": "site failed 52 scans in a row; no roles kept"
+    "why": "site failed 53 scans in a row; no roles kept"
    },
    {
     "company": "ICE",
-    "why": "site failed 52 scans in a row; no roles kept"
+    "why": "site failed 53 scans in a row; no roles kept"
    },
    {
     "company": "Principal Global Services",
-    "why": "site failed 52 scans in a row; no roles kept"
+    "why": "site failed 53 scans in a row; no roles kept"
    }
   ],
   "blind_spots": [
@@ -435,12 +450,8 @@
     "why": "no careers feed; LinkedIn last checked 2026-12-30"
    }
   ],
-  "workday_requests": 298,
-  "rejected": 495,
-  "retried_at": "2027-01-01T12:58:18+00:00",
-  "retried_ok": [
-   "Air Products"
-  ]
+  "workday_requests": 284,
+  "rejected": 458
  },
  "jobs": [
   {
@@ -710,6 +721,7 @@
    "flags": [
     "title borderline"
    ],
+   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-12-31",
    "new": true
@@ -727,6 +739,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-11-03",
    "new": false
@@ -744,6 +757,7 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
+   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-12-28",
    "new": false
@@ -761,6 +775,7 @@
    "source": "workday",
    "match": "keyword:spark",
    "flags": [],
+   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-12-24",
    "new": false
@@ -778,6 +793,7 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
+   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-12-24",
    "new": false
@@ -795,6 +811,7 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
+   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-12-14",
    "new": false
@@ -812,6 +829,7 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
+   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-12-14",
    "new": false
@@ -829,6 +847,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-12-11",
    "new": false
@@ -846,6 +865,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-12-09",
    "new": false
@@ -863,6 +883,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-11-27",
    "new": false
@@ -880,6 +901,7 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
+   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-11-26",
    "new": false
@@ -897,6 +919,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-11-26",
    "new": false
@@ -914,6 +937,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-11-06",
    "new": false
@@ -931,6 +955,7 @@
    "source": "workday",
    "match": "keyword:hadoop",
    "flags": [],
+   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-11-03",
    "new": false
@@ -949,6 +974,7 @@
    "source": "workday",
    "match": "keyword:etl",
    "flags": [],
+   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-11-02",
    "new": false
@@ -966,6 +992,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-11-05",
    "new": false
@@ -983,6 +1010,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
@@ -1000,6 +1028,7 @@
    "source": "workday",
    "match": "keyword:spark",
    "flags": [],
+   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-11-27",
    "new": false
@@ -1017,6 +1046,7 @@
    "source": "workday",
    "match": "keyword:spark",
    "flags": [],
+   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-11-29",
    "new": false
@@ -1204,6 +1234,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-12-22",
    "new": false
@@ -1221,6 +1252,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-12-17",
    "new": false
@@ -1536,6 +1568,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1553,6 +1586,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-11-06",
    "new": false
@@ -1570,6 +1604,7 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
+   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -1587,6 +1622,7 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
+   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -1604,6 +1640,7 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
+   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
@@ -1623,6 +1660,7 @@
    "flags": [
     "title borderline"
    ],
+   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1640,6 +1678,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1657,6 +1696,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1674,6 +1714,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1691,6 +1732,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2005,6 +2047,23 @@
    "fresh": false,
    "first_seen": "2026-12-04",
    "new": false
+  },
+  {
+   "company": "JPMorgan Chase",
+   "title": "Data Engineer III",
+   "location": "Mumbai, Maharashtra, India",
+   "location_tags": [
+    "Mumbai"
+   ],
+   "posted": "2027-01-01",
+   "days_ago": 0,
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814467",
+   "source": "oracle",
+   "match": "title",
+   "flags": [],
+   "fresh": true,
+   "first_seen": "2027-01-01",
+   "new": true
   },
   {
    "company": "JPMorgan Chase",
@@ -2401,7 +2460,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "date_source": "posting page",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2717,23 +2775,6 @@
    "crosscheck": true,
    "fresh": false,
    "first_seen": "2026-12-19",
-   "new": false
-  },
-  {
-   "company": "Siemens Digital Industries Software",
-   "title": "Marketing Data Engineer - (m/f/d)",
-   "location": "Multiple Locations",
-   "location_tags": [],
-   "posted": null,
-   "days_ago": null,
-   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/514655",
-   "source": "avature",
-   "match": "title",
-   "flags": [
-    "multiple locations - check"
-   ],
-   "fresh": false,
-   "first_seen": "2026-11-12",
    "new": false
   },
   {
