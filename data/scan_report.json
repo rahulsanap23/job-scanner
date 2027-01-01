@@ -4,12 +4,11 @@
   "date": "2027-01-01",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 165,
+  "companies_scanned_ok": 166,
   "companies_failed": [
    "Coursera",
    "Gallagher",
    "HERE Technologies",
-   "Hitachi (Vantara, Payment Services)",
    "ICE",
    "Principal Global Services"
   ],
@@ -171,7 +170,7 @@
    "thyssenkrupp Automotive Technology"
   ],
   "linkedin_crosscheck": "134 of 158 scanned companies cross-checked on LinkedIn in the last 4 days; 16 roles the careers sites missed",
-  "missed_by_site": 16,
+  "missed_by_site": 18,
   "scanner_alerts": [
    {
     "company": "Coursera",
@@ -208,6 +207,10 @@
     "why": "no careers feed; LinkedIn last checked 2026-12-30"
    },
    {
+    "company": "FedEx",
+    "why": "no careers feed; LinkedIn last checked 2026-12-30"
+   },
+   {
     "company": "UBS",
     "why": "no careers feed; LinkedIn last checked 2026-12-29"
    },
@@ -224,19 +227,11 @@
     "why": "no careers feed; LinkedIn last checked 2026-12-29"
    },
    {
-    "company": "BNY",
-    "why": "no careers feed; LinkedIn last checked 2026-12-29"
-   },
-   {
     "company": "ICICI Bank",
     "why": "no careers feed; LinkedIn last checked 2026-12-29"
    },
    {
     "company": "Axis Bank",
-    "why": "no careers feed; LinkedIn last checked 2026-12-29"
-   },
-   {
-    "company": "Jio",
     "why": "no careers feed; LinkedIn last checked 2026-12-29"
    },
    {
@@ -276,6 +271,10 @@
     "why": "no careers feed; LinkedIn last checked 2026-12-29"
    },
    {
+    "company": "Cimpress",
+    "why": "no careers feed; LinkedIn last checked 2026-12-30"
+   },
+   {
     "company": "RBL Bank",
     "why": "no careers feed; LinkedIn last checked 2026-12-29"
    },
@@ -289,6 +288,10 @@
    },
    {
     "company": "Sciative",
+    "why": "no careers feed; LinkedIn last checked 2026-12-30"
+   },
+   {
+    "company": "Veritas Technologies",
     "why": "no careers feed; LinkedIn last checked 2026-12-30"
    },
    {
@@ -376,10 +379,6 @@
     "why": "no careers feed; LinkedIn last checked 2026-12-29"
    },
    {
-    "company": "Biz2Credit",
-    "why": "no careers feed; LinkedIn last checked 2026-12-29"
-   },
-   {
     "company": "Generac",
     "why": "no careers feed; LinkedIn last checked 2026-12-29"
    },
@@ -401,7 +400,11 @@
    }
   ],
   "workday_requests": 285,
-  "rejected": 488
+  "rejected": 488,
+  "retried_at": "2027-01-01T01:57:34+00:00",
+  "retried_ok": [
+   "Hitachi (Vantara, Payment Services)"
+  ]
  },
  "companies": [
   {
@@ -2709,19 +2712,27 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 644,
+   "title_matches": 5,
    "matched": 2,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India; 651 India postings, no Pune/Mumbai filter found among: locationCountry (59 values) (cached filter)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 12,
-   "secs": 67.6,
-   "fail_streak": 1,
+   "filter_id": "cf17677d",
+   "rejected_examples": [
+    "location: Data Engineer-65175 | Hyderabad, Telangana, India",
+    "location: Celonis Data Engineer | Bengaluru, Karnataka, India; Krakow, Lesser Poland, Poland",
+    "location: Enterprise Solutions Engineer (Data & Infrastructure) | Hyderabad, Telangana, India; Kolkata, West Bengal, India",
+    "location: Legal & Integrity Operations Developer & Data Analyst | Bengaluru, Karnataka, India",
+    "location: Service Manager - Databricks platform, AICC | Bengaluru, Karnataka, India"
+   ],
+   "requests": 43,
+   "secs": 35.1,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-31T07:51:19+00:00",
     "fetched": 2,

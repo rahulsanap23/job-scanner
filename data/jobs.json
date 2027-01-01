@@ -4,12 +4,11 @@
   "date": "2027-01-01",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 165,
+  "companies_scanned_ok": 166,
   "companies_failed": [
    "Coursera",
    "Gallagher",
    "HERE Technologies",
-   "Hitachi (Vantara, Payment Services)",
    "ICE",
    "Principal Global Services"
   ],
@@ -171,7 +170,7 @@
    "thyssenkrupp Automotive Technology"
   ],
   "linkedin_crosscheck": "134 of 158 scanned companies cross-checked on LinkedIn in the last 4 days; 16 roles the careers sites missed",
-  "missed_by_site": 16,
+  "missed_by_site": 18,
   "scanner_alerts": [
    {
     "company": "Coursera",
@@ -208,6 +207,10 @@
     "why": "no careers feed; LinkedIn last checked 2026-12-30"
    },
    {
+    "company": "FedEx",
+    "why": "no careers feed; LinkedIn last checked 2026-12-30"
+   },
+   {
     "company": "UBS",
     "why": "no careers feed; LinkedIn last checked 2026-12-29"
    },
@@ -224,19 +227,11 @@
     "why": "no careers feed; LinkedIn last checked 2026-12-29"
    },
    {
-    "company": "BNY",
-    "why": "no careers feed; LinkedIn last checked 2026-12-29"
-   },
-   {
     "company": "ICICI Bank",
     "why": "no careers feed; LinkedIn last checked 2026-12-29"
    },
    {
     "company": "Axis Bank",
-    "why": "no careers feed; LinkedIn last checked 2026-12-29"
-   },
-   {
-    "company": "Jio",
     "why": "no careers feed; LinkedIn last checked 2026-12-29"
    },
    {
@@ -276,6 +271,10 @@
     "why": "no careers feed; LinkedIn last checked 2026-12-29"
    },
    {
+    "company": "Cimpress",
+    "why": "no careers feed; LinkedIn last checked 2026-12-30"
+   },
+   {
     "company": "RBL Bank",
     "why": "no careers feed; LinkedIn last checked 2026-12-29"
    },
@@ -289,6 +288,10 @@
    },
    {
     "company": "Sciative",
+    "why": "no careers feed; LinkedIn last checked 2026-12-30"
+   },
+   {
+    "company": "Veritas Technologies",
     "why": "no careers feed; LinkedIn last checked 2026-12-30"
    },
    {
@@ -376,10 +379,6 @@
     "why": "no careers feed; LinkedIn last checked 2026-12-29"
    },
    {
-    "company": "Biz2Credit",
-    "why": "no careers feed; LinkedIn last checked 2026-12-29"
-   },
-   {
     "company": "Generac",
     "why": "no careers feed; LinkedIn last checked 2026-12-29"
    },
@@ -401,7 +400,11 @@
    }
   ],
   "workday_requests": 285,
-  "rejected": 488
+  "rejected": 488,
+  "retried_at": "2027-01-01T01:57:34+00:00",
+  "retried_ok": [
+   "Hitachi (Vantara, Payment Services)"
+  ]
  },
  "jobs": [
   {
@@ -1756,6 +1759,7 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
+   "crosscheck": true,
    "fresh": false,
    "first_seen": "2026-12-24",
    "new": false
@@ -1773,6 +1777,7 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
+   "crosscheck": true,
    "fresh": false,
    "first_seen": "2026-11-14",
    "new": false
