@@ -4,9 +4,8 @@
   "date": "2027-01-01",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 165,
+  "companies_scanned_ok": 166,
   "companies_failed": [
-   "Air Products",
    "Coursera",
    "Gallagher",
    "HERE Technologies",
@@ -173,10 +172,6 @@
   "linkedin_crosscheck": "134 of 158 scanned companies cross-checked on LinkedIn in the last 4 days; 18 roles the careers sites missed",
   "missed_by_site": 18,
   "scanner_alerts": [
-   {
-    "company": "Air Products",
-    "why": "site failed 2 scans in a row; no roles kept"
-   },
    {
     "company": "Coursera",
     "why": "site failed 30 scans in a row; no roles kept"
@@ -441,7 +436,11 @@
    }
   ],
   "workday_requests": 298,
-  "rejected": 495
+  "rejected": 495,
+  "retried_at": "2027-01-01T12:58:18+00:00",
+  "retried_ok": [
+   "Air Products"
+  ]
  },
  "jobs": [
   {

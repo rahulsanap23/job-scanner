@@ -4,9 +4,8 @@
   "date": "2027-01-01",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 165,
+  "companies_scanned_ok": 166,
   "companies_failed": [
-   "Air Products",
    "Coursera",
    "Gallagher",
    "HERE Technologies",
@@ -173,10 +172,6 @@
   "linkedin_crosscheck": "134 of 158 scanned companies cross-checked on LinkedIn in the last 4 days; 18 roles the careers sites missed",
   "missed_by_site": 18,
   "scanner_alerts": [
-   {
-    "company": "Air Products",
-    "why": "site failed 2 scans in a row; no roles kept"
-   },
    {
     "company": "Coursera",
     "why": "site failed 30 scans in a row; no roles kept"
@@ -441,7 +436,11 @@
    }
   ],
   "workday_requests": 298,
-  "rejected": 495
+  "rejected": 495,
+  "retried_at": "2027-01-01T12:58:18+00:00",
+  "retried_ok": [
+   "Air Products"
+  ]
  },
  "companies": [
   {
@@ -556,28 +555,27 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 398,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: no India facet; location filters: locationCountry (27 values), locations (167 values) (cached filter)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "bf21a9e8",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 19.3,
-   "fail_streak": 2,
+   "requests": 29,
+   "secs": 23.7,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-30T01:51:09+00:00",
     "fetched": 0,
     "matched": 0,
     "rejected_examples": []
-   },
-   "alerts": [
-    "site failed 2 scans in a row; no roles kept"
-   ]
+   }
   },
   {
    "company": "Airbnb",
