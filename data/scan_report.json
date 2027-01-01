@@ -4,10 +4,8 @@
   "date": "2027-01-01",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 164,
+  "companies_scanned_ok": 166,
   "companies_failed": [
-   "Air Products",
-   "Citi",
    "Coursera",
    "Gallagher",
    "HERE Technologies",
@@ -83,9 +81,7 @@
    "eClinicalWorks",
    "thyssenkrupp Automotive Technology"
   ],
-  "companies_carried": [
-   "Citi"
-  ],
+  "companies_carried": [],
   "jobs": 144,
   "companies_with_jobs": 56,
   "uncertain": 13,
@@ -446,12 +442,10 @@
   ],
   "workday_requests": 284,
   "rejected": 458,
-  "retried_at": "2027-01-01T17:59:14+00:00",
+  "retried_at": "2027-01-01T20:58:15+00:00",
   "retried_ok": [
-   "AllianceBernstein (Equitable)",
-   "Chamberlain Group",
-   "Dow",
-   "General Mills"
+   "Air Products",
+   "Citi"
   ]
  },
  "companies": [
@@ -567,19 +561,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 398,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: no India facet; location filters: locationCountry (27 values), locations (167 values) (cached filter)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "bf21a9e8",
    "rejected_examples": [],
-   "requests": 9,
-   "secs": 60.5,
-   "fail_streak": 1,
+   "requests": 30,
+   "secs": 62.9,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2027-01-01T09:55:06+00:00",
     "fetched": 0,
@@ -1456,25 +1452,30 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 364,
+   "title_matches": 28,
    "matched": 19,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 19 roles from the scan at 2027-01-01T09:49:50+00:00"
+    "workday: locations in [DO NOT USE - BANDRA KURLA COMPLEX PLOTS C21 & C36, BLOCK G MUMBAI, Mumbai Maharashtra India, Pune Maharashtra India] (cached filter)",
+    "answered on a later retry"
    ],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 19,
-   "secs": 125.7,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2027-01-01T09:49:50+00:00",
-    "roles": 19
-   },
+   "filter_id": "3814fc97",
+   "rejected_examples": [
+    "older than 365 days: Officer - Data Engineer (Big Data, Python, PySpark) | 2025-10-07",
+    "older than 365 days: Data Engineer - C11 | 2025-03-04",
+    "older than 365 days: Data Engineer - C10 | 2025-03-04",
+    "older than 365 days: Senior Big Data Developer | 2024-06-18",
+    "older than 365 days: Lead Data Engineer - Assistant Vice President | 2025-09-25",
+    "older than 365 days: Data Architect (Hadoop, Spark) -VP-C13 - PUNE | 2025-07-14",
+    "older than 365 days: Application Developer - Java Spark Big Data - Assistant Vice President - C12 - Pune | 2025-04-16",
+    "older than 365 days: Application Developer - Java Spark Big Data - Assistant Vice President - C12 - Pune | 2025-04-16"
+   ],
+   "requests": 33,
+   "secs": 66.4,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-31T18:15:27+00:00",
     "fetched": 10,
