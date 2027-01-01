@@ -4,16 +4,12 @@
   "date": "2027-01-01",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 160,
+  "companies_scanned_ok": 164,
   "companies_failed": [
    "Air Products",
-   "AllianceBernstein (Equitable)",
-   "Chamberlain Group",
    "Citi",
    "Coursera",
-   "Dow",
    "Gallagher",
-   "General Mills",
    "HERE Technologies",
    "ICE",
    "Principal Global Services"
@@ -88,9 +84,7 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
-   "Citi",
-   "Dow",
-   "General Mills"
+   "Citi"
   ],
   "jobs": 144,
   "companies_with_jobs": 56,
@@ -451,7 +445,14 @@
    }
   ],
   "workday_requests": 284,
-  "rejected": 458
+  "rejected": 458,
+  "retried_at": "2027-01-01T17:59:14+00:00",
+  "retried_ok": [
+   "AllianceBernstein (Equitable)",
+   "Chamberlain Group",
+   "Dow",
+   "General Mills"
+  ]
  },
  "jobs": [
   {
@@ -1234,7 +1235,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-12-22",
    "new": false
@@ -1252,7 +1252,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-12-17",
    "new": false
@@ -1568,7 +1567,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1586,7 +1584,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-11-06",
    "new": false
@@ -1604,7 +1601,6 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
-   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -1622,7 +1618,6 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
-   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -1640,7 +1635,6 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
-   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
@@ -1660,7 +1654,6 @@
    "flags": [
     "title borderline"
    ],
-   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1678,7 +1671,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1696,7 +1688,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1714,7 +1705,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1732,7 +1722,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2027-01-01T09:49:50+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false

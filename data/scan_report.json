@@ -4,16 +4,12 @@
   "date": "2027-01-01",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 160,
+  "companies_scanned_ok": 164,
   "companies_failed": [
    "Air Products",
-   "AllianceBernstein (Equitable)",
-   "Chamberlain Group",
    "Citi",
    "Coursera",
-   "Dow",
    "Gallagher",
-   "General Mills",
    "HERE Technologies",
    "ICE",
    "Principal Global Services"
@@ -88,9 +84,7 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
-   "Citi",
-   "Dow",
-   "General Mills"
+   "Citi"
   ],
   "jobs": 144,
   "companies_with_jobs": 56,
@@ -451,7 +445,14 @@
    }
   ],
   "workday_requests": 284,
-  "rejected": 458
+  "rejected": 458,
+  "retried_at": "2027-01-01T17:59:14+00:00",
+  "retried_ok": [
+   "AllianceBernstein (Equitable)",
+   "Chamberlain Group",
+   "Dow",
+   "General Mills"
+  ]
  },
  "companies": [
   {
@@ -618,19 +619,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 20,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India (cached filter); read all 20 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 21.5,
-   "fail_streak": 1,
+   "requests": 1,
+   "secs": 0.7,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2027-01-01T17:58:40+00:00",
     "fetched": 1,
@@ -1335,19 +1338,25 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 33,
+   "title_matches": 3,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: no India facet; location filters: locationCountry (1 values), locationRegionStateProvince (8 values), locations (13 values) (cached filter)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": "https://chamberlain.wd1.myworkdayjobs.com/Chamberlain_Group",
-   "rejected_examples": [],
-   "requests": 2,
-   "secs": 33.9,
-   "fail_streak": 1,
+   "filter_id": "bf21a9e8",
+   "rejected_examples": [
+    "location: Lead Analytics Engineer | Oak Brook, IL",
+    "location: Lead Analytics Engineer | Oak Brook, IL",
+    "location: Lead Analytics Engineer | Oak Brook, IL"
+   ],
+   "requests": 10,
+   "secs": 31.5,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-29T14:51:13+00:00",
     "fetched": 0,
@@ -1901,25 +1910,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
-   "matched": 2,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "status": "ok",
+   "fetched": 27,
+   "title_matches": 3,
+   "matched": 3,
+   "errors": [],
    "notes": [
-    "site failed today; showing 2 roles from the scan at 2027-01-01T09:49:50+00:00"
+    "workday: Location_Country=India (cached filter); read all 27 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "5dacb87c",
    "rejected_examples": [],
    "requests": 2,
-   "secs": 36.7,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2027-01-01T09:49:50+00:00",
-    "roles": 2
-   },
+   "secs": 3.9,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-31T02:51:14+00:00",
     "fetched": 4,
@@ -2546,25 +2551,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
-   "matched": 10,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "status": "ok",
+   "fetched": 130,
+   "title_matches": 11,
+   "matched": 11,
+   "errors": [],
    "notes": [
-    "site failed today; showing 10 roles from the scan at 2027-01-01T09:49:50+00:00"
+    "workday: locationCountry=India (cached filter); read all 130 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 5,
-   "secs": 25.8,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2027-01-01T09:49:50+00:00",
-    "roles": 10
-   },
+   "requests": 7,
+   "secs": 43.8,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-29T19:51:08+00:00",
     "fetched": 5,
