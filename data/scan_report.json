@@ -4,14 +4,12 @@
   "date": "2027-01-02",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 164,
+  "companies_scanned_ok": 166,
   "companies_failed": [
    "Coursera",
    "Gallagher",
    "HERE Technologies",
    "ICE",
-   "Johnson & Johnson",
-   "Northern Trust",
    "Principal Global Services"
   ],
   "companies_not_scanned": [
@@ -83,9 +81,7 @@
    "eClinicalWorks",
    "thyssenkrupp Automotive Technology"
   ],
-  "companies_carried": [
-   "Northern Trust"
-  ],
+  "companies_carried": [],
   "jobs": 140,
   "companies_with_jobs": 53,
   "uncertain": 15,
@@ -442,7 +438,12 @@
    }
   ],
   "workday_requests": 328,
-  "rejected": 497
+  "rejected": 497,
+  "retried_at": "2027-01-02T09:52:15+00:00",
+  "retried_ok": [
+   "Johnson & Johnson",
+   "Northern Trust"
+  ]
  },
  "companies": [
   {
@@ -3072,19 +3073,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 61,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [Aurangabad, Maharashtra, India, Bangalore, Karnataka, India, Chandigarh, Chandigarh, India, Delhi, Delhi, India, Gurgaon, Haryana, India, Hyderabad, Andhra Pradesh, India…] (cached filter); read all 61 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "d62464ec",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 18.8,
-   "fail_streak": 1,
+   "requests": 5,
+   "secs": 22.6,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-30T03:51:30+00:00",
     "fetched": 0,
@@ -3849,25 +3852,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 25,
+   "title_matches": 2,
    "matched": 4,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 2 roles from the scan at 2027-01-02T07:18:06+00:00"
+    "workday: locationCountry=India (cached filter); read all 25 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 3,
-   "secs": 35.6,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2027-01-02T07:18:06+00:00",
-    "roles": 2
-   },
+   "requests": 2,
+   "secs": 2.8,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-29T18:51:21+00:00",
     "fetched": 4,

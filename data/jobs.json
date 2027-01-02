@@ -4,14 +4,12 @@
   "date": "2027-01-02",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 164,
+  "companies_scanned_ok": 166,
   "companies_failed": [
    "Coursera",
    "Gallagher",
    "HERE Technologies",
    "ICE",
-   "Johnson & Johnson",
-   "Northern Trust",
    "Principal Global Services"
   ],
   "companies_not_scanned": [
@@ -83,9 +81,7 @@
    "eClinicalWorks",
    "thyssenkrupp Automotive Technology"
   ],
-  "companies_carried": [
-   "Northern Trust"
-  ],
+  "companies_carried": [],
   "jobs": 140,
   "companies_with_jobs": 53,
   "uncertain": 15,
@@ -442,7 +438,12 @@
    }
   ],
   "workday_requests": 328,
-  "rejected": 497
+  "rejected": 497,
+  "retried_at": "2027-01-02T09:52:15+00:00",
+  "retried_ok": [
+   "Johnson & Johnson",
+   "Northern Trust"
+  ]
  },
  "jobs": [
   {
@@ -2289,13 +2290,12 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-30",
-   "days_ago": 3,
+   "posted": "2026-12-29",
+   "days_ago": 4,
    "url": "https://ntrs.wd1.myworkdayjobs.com/en-US/northerntrust/job/Pune-India/Sr-Lead---Cloud-Data-Engg_R160748",
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
-   "carried_from": "2027-01-02T07:18:06+00:00",
    "fresh": false,
    "first_seen": "2026-11-05",
    "new": false
@@ -2349,7 +2349,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2027-01-02T07:18:06+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
