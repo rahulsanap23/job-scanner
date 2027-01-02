@@ -1,15 +1,18 @@
 {
  "meta": {
-  "generated_at": "2027-01-02T00:51:16+00:00",
+  "generated_at": "2027-01-02T07:18:06+00:00",
   "date": "2027-01-02",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 164,
+  "companies_scanned_ok": 161,
   "companies_failed": [
+   "Air Products",
+   "AllianceBernstein (Equitable)",
+   "Chamberlain Group",
+   "Citi",
    "Coursera",
-   "Ecolab",
+   "FIS",
    "Gallagher",
-   "General Mills",
    "HERE Technologies",
    "ICE",
    "Principal Global Services"
@@ -84,16 +87,16 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
-   "General Mills"
+   "Citi",
+   "FIS"
   ],
-  "jobs": 143,
-  "companies_with_jobs": 54,
-  "uncertain": 15,
+  "jobs": 138,
+  "companies_with_jobs": 53,
+  "uncertain": 13,
   "fresh": 0,
-  "linkedin": "16 of 93 companies checked in the last 24 h; not checked in 24 h: PhonePe, Citi, BNP Paribas, Tesla, FedEx, UBS, Société Générale, SBI and 69 more (this scan: stopped after 0 of 6 companies: LinkedIn answered 429)",
+  "linkedin": "18 of 85 companies checked in the last 24 h; not checked in 24 h: PhonePe, BNP Paribas, Tesla, FedEx, UBS, Société Générale, SBI, Mizuho and 59 more (this scan: stopped after 0 of 6 companies: LinkedIn answered 429)",
   "companies_checked_on_linkedin": [
    "3Pillar Global",
-   "AIG",
    "Air Products",
    "AllianceBernstein (Equitable)",
    "Amdocs",
@@ -119,7 +122,7 @@
    "Dassault Systèmes",
    "Dream Sports",
    "ESTECO",
-   "Ecolab",
+   "Emirates NBD",
    "Eruditus",
    "FIS",
    "FORVIA",
@@ -128,10 +131,8 @@
    "FirstCry",
    "Gallagher",
    "Generac",
-   "General Mills",
    "HDFC Bank",
    "HERE Technologies",
-   "Hitachi (Vantara, Payment Services)",
    "IBM",
    "ICE",
    "ICICI Bank",
@@ -145,7 +146,6 @@
    "JioHotstar",
    "Kotak Mahindra Bank",
    "Lentra",
-   "Mastercard",
    "Media.net",
    "Mitsubishi Electric India",
    "Mizuho",
@@ -160,14 +160,12 @@
    "RBL Bank",
    "Rapid7",
    "SBI",
-   "SailPoint",
    "Sciative",
    "Shopify",
    "Société Générale",
    "Softlink Global",
    "Sonny's Enterprises",
    "Synopsys",
-   "TIAA",
    "TeamViewer",
    "Tesla",
    "Tietoevry",
@@ -180,33 +178,32 @@
    "Volkswagen Group Digital Solutions",
    "Voya",
    "WACKER Chemie",
-   "Wolters Kluwer",
    "Yes Bank",
    "eClinicalWorks",
    "thyssenkrupp Automotive Technology"
   ],
-  "linkedin_crosscheck": "100 of 145 scanned companies cross-checked on LinkedIn in the last 4 days; 13 roles the careers sites missed",
-  "missed_by_site": 16,
+  "linkedin_crosscheck": "88 of 153 scanned companies cross-checked on LinkedIn in the last 4 days; 13 roles the careers sites missed",
+  "missed_by_site": 13,
   "scanner_alerts": [
    {
     "company": "Coursera",
-    "why": "site failed 32 scans in a row; no roles kept"
+    "why": "site failed 33 scans in a row; no roles kept"
    },
    {
     "company": "Gallagher",
-    "why": "site failed 54 scans in a row; no roles kept"
+    "why": "site failed 55 scans in a row; no roles kept"
    },
    {
     "company": "HERE Technologies",
-    "why": "site failed 54 scans in a row; no roles kept"
+    "why": "site failed 55 scans in a row; no roles kept"
    },
    {
     "company": "ICE",
-    "why": "site failed 54 scans in a row; no roles kept"
+    "why": "site failed 55 scans in a row; no roles kept"
    },
    {
     "company": "Principal Global Services",
-    "why": "site failed 54 scans in a row; no roles kept"
+    "why": "site failed 55 scans in a row; no roles kept"
    }
   ],
   "blind_spots": [
@@ -451,12 +448,8 @@
     "why": "no careers feed; LinkedIn last checked 2026-12-30"
    }
   ],
-  "workday_requests": 242,
-  "rejected": 425,
-  "retried_at": "2027-01-02T05:10:48+00:00",
-  "retried_ok": [
-   "Citi"
-  ]
+  "workday_requests": 304,
+  "rejected": 462
  },
  "jobs": [
   {
@@ -642,24 +635,6 @@
   },
   {
    "company": "BlackRock",
-   "title": "Java Backend & Data Engineer, Aladdin Data, Vice President",
-   "location": "Mumbai, Maharashtra, India",
-   "location_tags": [
-    "Mumbai"
-   ],
-   "posted": "2026-12-26",
-   "days_ago": 7,
-   "url": "https://in.linkedin.com/jobs/view/java-backend-data-engineer-aladdin-data-vice-president-at-blackrock-4495279253",
-   "source": "linkedin",
-   "match": "title",
-   "flags": [],
-   "crosscheck": true,
-   "fresh": false,
-   "first_seen": "2026-12-31",
-   "new": false
-  },
-  {
-   "company": "BlackRock",
    "title": "Senior Data Engineer, Data Management – Aladdin",
    "location": "Mumbai, India",
    "location_tags": [
@@ -673,42 +648,6 @@
    "flags": [],
    "fresh": false,
    "first_seen": "2026-12-08",
-   "new": false
-  },
-  {
-   "company": "Bloomberg",
-   "title": "Senior Software Engineer - Data License Analytics, Pune",
-   "location": "Pune Division, Maharashtra, India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": "2026-12-24",
-   "days_ago": 9,
-   "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-data-license-analytics-pune-at-bloomberg-4504200834",
-   "source": "linkedin",
-   "match": "title",
-   "flags": [],
-   "crosscheck": true,
-   "fresh": false,
-   "first_seen": "2026-12-29",
-   "new": false
-  },
-  {
-   "company": "Bloomberg",
-   "title": "Senior Software Engineer - Data License Analytics, Pune",
-   "location": "Pune Division, Maharashtra, India",
-   "location_tags": [
-    "Pune"
-   ],
-   "posted": "2026-12-22",
-   "days_ago": 11,
-   "url": "https://in.linkedin.com/jobs/view/senior-software-engineer-data-license-analytics-pune-at-bloomberg-4492605434",
-   "source": "linkedin",
-   "match": "title",
-   "flags": [],
-   "crosscheck": true,
-   "fresh": false,
-   "first_seen": "2026-11-25",
    "new": false
   },
   {
@@ -726,6 +665,7 @@
    "flags": [
     "title borderline"
    ],
+   "carried_from": "2027-01-02T05:10:48+00:00",
    "fresh": false,
    "first_seen": "2026-12-31",
    "new": false
@@ -743,6 +683,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2027-01-02T05:10:48+00:00",
    "fresh": false,
    "first_seen": "2026-11-03",
    "new": false
@@ -760,6 +701,7 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
+   "carried_from": "2027-01-02T05:10:48+00:00",
    "fresh": false,
    "first_seen": "2026-12-28",
    "new": false
@@ -777,6 +719,7 @@
    "source": "workday",
    "match": "keyword:spark",
    "flags": [],
+   "carried_from": "2027-01-02T05:10:48+00:00",
    "fresh": false,
    "first_seen": "2026-12-24",
    "new": false
@@ -794,6 +737,7 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
+   "carried_from": "2027-01-02T05:10:48+00:00",
    "fresh": false,
    "first_seen": "2026-12-24",
    "new": false
@@ -811,6 +755,7 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
+   "carried_from": "2027-01-02T05:10:48+00:00",
    "fresh": false,
    "first_seen": "2026-12-14",
    "new": false
@@ -828,6 +773,7 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
+   "carried_from": "2027-01-02T05:10:48+00:00",
    "fresh": false,
    "first_seen": "2026-12-14",
    "new": false
@@ -845,6 +791,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2027-01-02T05:10:48+00:00",
    "fresh": false,
    "first_seen": "2026-12-11",
    "new": false
@@ -862,6 +809,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2027-01-02T05:10:48+00:00",
    "fresh": false,
    "first_seen": "2026-12-09",
    "new": false
@@ -879,6 +827,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2027-01-02T05:10:48+00:00",
    "fresh": false,
    "first_seen": "2026-11-27",
    "new": false
@@ -896,6 +845,7 @@
    "source": "workday",
    "match": "keyword:data platform",
    "flags": [],
+   "carried_from": "2027-01-02T05:10:48+00:00",
    "fresh": false,
    "first_seen": "2026-11-26",
    "new": false
@@ -913,6 +863,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2027-01-02T05:10:48+00:00",
    "fresh": false,
    "first_seen": "2026-11-26",
    "new": false
@@ -930,6 +881,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2027-01-02T05:10:48+00:00",
    "fresh": false,
    "first_seen": "2026-11-06",
    "new": false
@@ -947,6 +899,7 @@
    "source": "workday",
    "match": "keyword:hadoop",
    "flags": [],
+   "carried_from": "2027-01-02T05:10:48+00:00",
    "fresh": false,
    "first_seen": "2026-11-03",
    "new": false
@@ -965,6 +918,7 @@
    "source": "workday",
    "match": "keyword:etl",
    "flags": [],
+   "carried_from": "2027-01-02T05:10:48+00:00",
    "fresh": false,
    "first_seen": "2026-11-02",
    "new": false
@@ -982,6 +936,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2027-01-02T05:10:48+00:00",
    "fresh": false,
    "first_seen": "2026-11-05",
    "new": false
@@ -999,6 +954,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2027-01-02T05:10:48+00:00",
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
@@ -1016,6 +972,7 @@
    "source": "workday",
    "match": "keyword:spark",
    "flags": [],
+   "carried_from": "2027-01-02T05:10:48+00:00",
    "fresh": false,
    "first_seen": "2026-11-27",
    "new": false
@@ -1033,6 +990,7 @@
    "source": "workday",
    "match": "keyword:spark",
    "flags": [],
+   "carried_from": "2027-01-02T05:10:48+00:00",
    "fresh": false,
    "first_seen": "2026-11-29",
    "new": false
@@ -1324,6 +1282,7 @@
    "source": "workday",
    "match": "keyword:etl",
    "flags": [],
+   "carried_from": "2027-01-02T00:56:25+00:00",
    "fresh": false,
    "first_seen": "2026-12-18",
    "new": false
@@ -1341,6 +1300,7 @@
    "source": "workday",
    "match": "title",
    "flags": [],
+   "carried_from": "2027-01-02T00:56:25+00:00",
    "fresh": false,
    "first_seen": "2026-12-18",
    "new": false
@@ -1528,13 +1488,12 @@
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-12-08",
-   "days_ago": 25,
+   "posted": "2026-12-09",
+   "days_ago": 24,
    "url": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Powai-Mumbai-MH/Data-Engineer-II_10128894",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2027-01-01T17:59:14+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1546,13 +1505,12 @@
    "location_tags": [
     "Mumbai"
    ],
-   "posted": "2026-12-08",
-   "days_ago": 25,
+   "posted": "2026-12-09",
+   "days_ago": 24,
    "url": "https://genmills.wd1.myworkdayjobs.com/en-US/GMI_External_Careers/job/Powai-Mumbai-MH/Lead-Data-Engineer_10128222",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2027-01-01T17:59:14+00:00",
    "fresh": false,
    "first_seen": "2026-11-06",
    "new": false
@@ -1570,7 +1528,6 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
-   "carried_from": "2027-01-01T17:59:14+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -1588,7 +1545,6 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
-   "carried_from": "2027-01-01T17:59:14+00:00",
    "fresh": false,
    "first_seen": "2026-10-24",
    "new": false
@@ -1606,7 +1562,6 @@
    "source": "workday",
    "match": "pattern",
    "flags": [],
-   "carried_from": "2027-01-01T17:59:14+00:00",
    "fresh": false,
    "first_seen": "2026-11-13",
    "new": false
@@ -1626,7 +1581,6 @@
    "flags": [
     "title borderline"
    ],
-   "carried_from": "2027-01-01T17:59:14+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1644,7 +1598,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2027-01-01T17:59:14+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1662,7 +1615,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2027-01-01T17:59:14+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1680,7 +1632,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2027-01-01T17:59:14+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -1698,7 +1649,6 @@
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2027-01-01T17:59:14+00:00",
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false
@@ -2691,23 +2641,6 @@
   },
   {
    "company": "Siemens Digital Industries Software",
-   "title": "Marketing Data Engineer - (m/f/d)",
-   "location": "Multiple Locations",
-   "location_tags": [],
-   "posted": null,
-   "days_ago": null,
-   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/514655",
-   "source": "avature",
-   "match": "title",
-   "flags": [
-    "multiple locations - check"
-   ],
-   "fresh": false,
-   "first_seen": "2026-11-12",
-   "new": false
-  },
-  {
-   "company": "Siemens Digital Industries Software",
    "title": "Senior Analytics Engineer (m/f/d)",
    "location": "Amadora - Lisboa - Portugal; Bangalore - Karnataka - India; Pune - Maharashtra - India",
    "location_tags": [
@@ -2721,23 +2654,6 @@
    "flags": [],
    "fresh": false,
    "first_seen": "2026-10-24",
-   "new": false
-  },
-  {
-   "company": "Siemens Digital Industries Software",
-   "title": "Senior Data Engineer - Asset Management Software",
-   "location": "Multiple Locations",
-   "location_tags": [],
-   "posted": null,
-   "days_ago": null,
-   "url": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531600",
-   "source": "avature",
-   "match": "title",
-   "flags": [
-    "multiple locations - check"
-   ],
-   "fresh": false,
-   "first_seen": "2026-12-17",
    "new": false
   },
   {
