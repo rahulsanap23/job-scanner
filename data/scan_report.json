@@ -4,11 +4,10 @@
   "date": "2027-01-02",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 165,
+  "companies_scanned_ok": 166,
   "companies_failed": [
    "Coursera",
    "Gallagher",
-   "General Mills",
    "HERE Technologies",
    "ICE",
    "Principal Global Services"
@@ -82,9 +81,7 @@
    "eClinicalWorks",
    "thyssenkrupp Automotive Technology"
   ],
-  "companies_carried": [
-   "General Mills"
-  ],
+  "companies_carried": [],
   "jobs": 131,
   "companies_with_jobs": 49,
   "uncertain": 13,
@@ -322,6 +319,10 @@
     "why": "no careers feed; LinkedIn last checked 2026-12-30"
    },
    {
+    "company": "Media.net",
+    "why": "no careers feed; LinkedIn last checked 2027-01-01"
+   },
+   {
     "company": "FirstCry",
     "why": "no careers feed; LinkedIn not checked"
    },
@@ -436,14 +437,17 @@
    {
     "company": "Circle",
     "why": "no careers feed; LinkedIn last checked 2026-12-30"
+   },
+   {
+    "company": "Shopify",
+    "why": "no careers feed; LinkedIn last checked 2027-01-01"
    }
   ],
   "workday_requests": 318,
   "rejected": 474,
-  "retried_at": "2027-01-02T16:57:16+00:00",
+  "retried_at": "2027-01-02T19:57:42+00:00",
   "retried_ok": [
-   "Chamberlain Group",
-   "Marsh McLennan"
+   "General Mills"
   ]
  },
  "companies": [
@@ -2313,25 +2317,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
-   "matched": 10,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "status": "ok",
+   "fetched": 130,
+   "title_matches": 11,
+   "matched": 11,
+   "errors": [],
    "notes": [
-    "site failed today; showing 10 roles from the scan at 2027-01-02T09:51:55+00:00"
+    "workday: locationCountry=India (cached filter); read all 130 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 37.4,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2027-01-02T09:51:55+00:00",
-    "roles": 10
-   },
+   "requests": 12,
+   "secs": 94.9,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2027-01-02T03:51:24+00:00",
     "fetched": 5,
