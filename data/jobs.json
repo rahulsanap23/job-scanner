@@ -4,14 +4,11 @@
   "date": "2027-01-02",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 161,
+  "companies_scanned_ok": 164,
   "companies_failed": [
    "Air Products",
-   "AllianceBernstein (Equitable)",
-   "Chamberlain Group",
    "Citi",
    "Coursera",
-   "FIS",
    "Gallagher",
    "HERE Technologies",
    "ICE",
@@ -87,8 +84,7 @@
    "thyssenkrupp Automotive Technology"
   ],
   "companies_carried": [
-   "Citi",
-   "FIS"
+   "Citi"
   ],
   "jobs": 138,
   "companies_with_jobs": 53,
@@ -449,7 +445,13 @@
    }
   ],
   "workday_requests": 304,
-  "rejected": 462
+  "rejected": 462,
+  "retried_at": "2027-01-02T08:38:58+00:00",
+  "retried_ok": [
+   "AllianceBernstein (Equitable)",
+   "Chamberlain Group",
+   "FIS"
+  ]
  },
  "jobs": [
   {
@@ -1276,13 +1278,12 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-19",
-   "days_ago": 14,
+   "posted": "2026-12-18",
+   "days_ago": 15,
    "url": "https://fis.wd5.myworkdayjobs.com/en-US/SearchJobs/job/IND-PUNE-FL7/ETL-Lead-Developer--6-10-Years----Pune_JR0311412",
    "source": "workday",
    "match": "keyword:etl",
    "flags": [],
-   "carried_from": "2027-01-02T00:56:25+00:00",
    "fresh": false,
    "first_seen": "2026-12-18",
    "new": false
@@ -1294,13 +1295,12 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-19",
-   "days_ago": 14,
+   "posted": "2026-12-18",
+   "days_ago": 15,
    "url": "https://fis.wd5.myworkdayjobs.com/en-US/SearchJobs/job/IND-PUNE-FL7/Senior-Data-Engineer---Lakehouse-Architect_JR0311407",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2027-01-02T00:56:25+00:00",
    "fresh": false,
    "first_seen": "2026-12-18",
    "new": false
