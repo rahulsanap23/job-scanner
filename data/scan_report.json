@@ -4,10 +4,9 @@
   "date": "2027-01-02",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 158,
+  "companies_scanned_ok": 161,
   "companies_failed": [
    "Air Products",
-   "Chamberlain Group",
    "Citi",
    "Coursera",
    "Ecolab",
@@ -16,9 +15,7 @@
    "HERE Technologies",
    "ICE",
    "Principal Global Services",
-   "SailPoint",
-   "TIAA",
-   "Wolters Kluwer"
+   "TIAA"
   ],
   "companies_not_scanned": [
    "3Pillar Global",
@@ -91,8 +88,7 @@
   ],
   "companies_carried": [
    "Citi",
-   "General Mills",
-   "Wolters Kluwer"
+   "General Mills"
   ],
   "jobs": 143,
   "companies_with_jobs": 54,
@@ -457,13 +453,11 @@
   ],
   "workday_requests": 242,
   "rejected": 425,
-  "retried_at": "2027-01-02T00:56:25+00:00",
+  "retried_at": "2027-01-02T01:51:55+00:00",
   "retried_ok": [
-   "AIG",
-   "AllianceBernstein (Equitable)",
-   "FIS",
-   "Hitachi (Vantara, Payment Services)",
-   "Mastercard"
+   "Chamberlain Group",
+   "SailPoint",
+   "Wolters Kluwer"
   ]
  },
  "companies": [
@@ -1352,19 +1346,25 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 33,
+   "title_matches": 3,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: no India facet; location filters: locationCountry (1 values), locationRegionStateProvince (8 values), locations (13 values) (cached filter)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": "https://chamberlain.wd1.myworkdayjobs.com/Chamberlain_Group",
-   "rejected_examples": [],
-   "requests": 5,
-   "secs": 41.3,
-   "fail_streak": 1,
+   "filter_id": "bf21a9e8",
+   "rejected_examples": [
+    "location: Lead Analytics Engineer | Oak Brook, IL",
+    "location: Lead Analytics Engineer | Oak Brook, IL",
+    "location: Lead Analytics Engineer | Oak Brook, IL"
+   ],
+   "requests": 14,
+   "secs": 186.0,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-29T14:51:13+00:00",
     "fetched": 0,
@@ -4586,19 +4586,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 7,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India (cached filter); read all 7 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": "https://www.sailpoint.com/careers/",
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 36.8,
-   "fail_streak": 1,
+   "requests": 1,
+   "secs": 1.5,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-29T07:55:47+00:00",
     "fetched": 0,
@@ -5542,25 +5544,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 42,
+   "title_matches": 1,
    "matched": 1,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 1 roles from the scan at 2027-01-01T17:58:52+00:00"
+    "workday: locationCountry=India (cached filter); read all 42 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 39.5,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2027-01-01T17:58:52+00:00",
-    "roles": 1
-   },
+   "requests": 4,
+   "secs": 36.4,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-29T12:51:04+00:00",
     "fetched": 1,
