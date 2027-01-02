@@ -4,15 +4,13 @@
   "date": "2027-01-02",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 163,
+  "companies_scanned_ok": 165,
   "companies_failed": [
-   "Chamberlain Group",
    "Coursera",
    "Gallagher",
    "General Mills",
    "HERE Technologies",
    "ICE",
-   "Marsh McLennan",
    "Principal Global Services"
   ],
   "companies_not_scanned": [
@@ -441,7 +439,12 @@
    }
   ],
   "workday_requests": 318,
-  "rejected": 474
+  "rejected": 474,
+  "retried_at": "2027-01-02T16:57:16+00:00",
+  "retried_ok": [
+   "Chamberlain Group",
+   "Marsh McLennan"
+  ]
  },
  "jobs": [
   {

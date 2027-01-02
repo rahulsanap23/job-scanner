@@ -4,15 +4,13 @@
   "date": "2027-01-02",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 163,
+  "companies_scanned_ok": 165,
   "companies_failed": [
-   "Chamberlain Group",
    "Coursera",
    "Gallagher",
    "General Mills",
    "HERE Technologies",
    "ICE",
-   "Marsh McLennan",
    "Principal Global Services"
   ],
   "companies_not_scanned": [
@@ -441,7 +439,12 @@
    }
   ],
   "workday_requests": 318,
-  "rejected": 474
+  "rejected": 474,
+  "retried_at": "2027-01-02T16:57:16+00:00",
+  "retried_ok": [
+   "Chamberlain Group",
+   "Marsh McLennan"
+  ]
  },
  "companies": [
   {
@@ -1241,19 +1244,25 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 33,
+   "title_matches": 3,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: no India facet; location filters: locationCountry (1 values), locationRegionStateProvince (8 values), locations (13 values) (cached filter)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": "https://chamberlain.wd1.myworkdayjobs.com/Chamberlain_Group",
-   "rejected_examples": [],
-   "requests": 2,
-   "secs": 18.5,
-   "fail_streak": 1,
+   "filter_id": "bf21a9e8",
+   "rejected_examples": [
+    "location: Lead Analytics Engineer | Oak Brook, IL",
+    "location: Lead Analytics Engineer | Oak Brook, IL",
+    "location: Lead Analytics Engineer | Oak Brook, IL"
+   ],
+   "requests": 10,
+   "secs": 31.4,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2027-01-02T01:50:52+00:00",
     "fetched": 0,
@@ -3109,19 +3118,24 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 72,
+   "title_matches": 2,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: Location_Country=India (cached filter); read all 72 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 3,
-   "secs": 22.1,
-   "fail_streak": 1,
+   "filter_id": "5dacb87c",
+   "rejected_examples": [
+    "location: Oliver Wyman - Lead Data Engineer - Data and Analytics (DNA) - Gurugram, India | Gurugram - Horizon",
+    "location: Oliver Wyman - Data Engineer / Senior Data Engineer - Data and Analytics (DNA) - Gurugram, India | Gurugram - Horizon"
+   ],
+   "requests": 4,
+   "secs": 7.0,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-30T07:21:23+00:00",
     "fetched": 1,
