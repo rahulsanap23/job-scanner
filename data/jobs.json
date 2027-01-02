@@ -4,22 +4,17 @@
   "date": "2027-01-02",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 153,
+  "companies_scanned_ok": 158,
   "companies_failed": [
-   "AIG",
    "Air Products",
-   "AllianceBernstein (Equitable)",
    "Chamberlain Group",
    "Citi",
    "Coursera",
    "Ecolab",
-   "FIS",
    "Gallagher",
    "General Mills",
    "HERE Technologies",
-   "Hitachi (Vantara, Payment Services)",
    "ICE",
-   "Mastercard",
    "Principal Global Services",
    "SailPoint",
    "TIAA",
@@ -96,7 +91,6 @@
   ],
   "companies_carried": [
    "Citi",
-   "FIS",
    "General Mills",
    "Wolters Kluwer"
   ],
@@ -200,7 +194,7 @@
    "thyssenkrupp Automotive Technology"
   ],
   "linkedin_crosscheck": "100 of 145 scanned companies cross-checked on LinkedIn in the last 4 days; 13 roles the careers sites missed",
-  "missed_by_site": 13,
+  "missed_by_site": 16,
   "scanner_alerts": [
    {
     "company": "Coursera",
@@ -429,10 +423,6 @@
     "why": "no careers feed; LinkedIn last checked 2026-12-30"
    },
    {
-    "company": "BookMyShow",
-    "why": "no careers feed; LinkedIn last checked 2026-12-29"
-   },
-   {
     "company": "eClinicalWorks",
     "why": "no careers feed; LinkedIn last checked 2026-12-30"
    },
@@ -466,7 +456,15 @@
    }
   ],
   "workday_requests": 242,
-  "rejected": 425
+  "rejected": 425,
+  "retried_at": "2027-01-02T00:56:25+00:00",
+  "retried_ok": [
+   "AIG",
+   "AllianceBernstein (Equitable)",
+   "FIS",
+   "Hitachi (Vantara, Payment Services)",
+   "Mastercard"
+  ]
  },
  "jobs": [
   {
@@ -1347,13 +1345,12 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-18",
-   "days_ago": 15,
+   "posted": "2026-12-19",
+   "days_ago": 14,
    "url": "https://fis.wd5.myworkdayjobs.com/en-US/SearchJobs/job/IND-PUNE-FL7/ETL-Lead-Developer--6-10-Years----Pune_JR0311412",
    "source": "workday",
    "match": "keyword:etl",
    "flags": [],
-   "carried_from": "2027-01-01T17:58:52+00:00",
    "fresh": false,
    "first_seen": "2026-12-18",
    "new": false
@@ -1365,13 +1362,12 @@
    "location_tags": [
     "Pune"
    ],
-   "posted": "2026-12-18",
-   "days_ago": 15,
+   "posted": "2026-12-19",
+   "days_ago": 14,
    "url": "https://fis.wd5.myworkdayjobs.com/en-US/SearchJobs/job/IND-PUNE-FL7/Senior-Data-Engineer---Lakehouse-Architect_JR0311407",
    "source": "workday",
    "match": "title",
    "flags": [],
-   "carried_from": "2027-01-01T17:58:52+00:00",
    "fresh": false,
    "first_seen": "2026-12-18",
    "new": false
@@ -1834,6 +1830,7 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
+   "crosscheck": true,
    "fresh": false,
    "first_seen": "2026-12-24",
    "new": false
@@ -1851,6 +1848,7 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
+   "crosscheck": true,
    "fresh": false,
    "first_seen": "2026-11-14",
    "new": false
@@ -2161,6 +2159,7 @@
    "source": "linkedin",
    "match": "title",
    "flags": [],
+   "crosscheck": true,
    "fresh": false,
    "first_seen": "2026-12-01",
    "new": false

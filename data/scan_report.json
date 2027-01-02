@@ -4,22 +4,17 @@
   "date": "2027-01-02",
   "recency_days": 365,
   "companies_total": 238,
-  "companies_scanned_ok": 153,
+  "companies_scanned_ok": 158,
   "companies_failed": [
-   "AIG",
    "Air Products",
-   "AllianceBernstein (Equitable)",
    "Chamberlain Group",
    "Citi",
    "Coursera",
    "Ecolab",
-   "FIS",
    "Gallagher",
    "General Mills",
    "HERE Technologies",
-   "Hitachi (Vantara, Payment Services)",
    "ICE",
-   "Mastercard",
    "Principal Global Services",
    "SailPoint",
    "TIAA",
@@ -96,7 +91,6 @@
   ],
   "companies_carried": [
    "Citi",
-   "FIS",
    "General Mills",
    "Wolters Kluwer"
   ],
@@ -200,7 +194,7 @@
    "thyssenkrupp Automotive Technology"
   ],
   "linkedin_crosscheck": "100 of 145 scanned companies cross-checked on LinkedIn in the last 4 days; 13 roles the careers sites missed",
-  "missed_by_site": 13,
+  "missed_by_site": 16,
   "scanner_alerts": [
    {
     "company": "Coursera",
@@ -429,10 +423,6 @@
     "why": "no careers feed; LinkedIn last checked 2026-12-30"
    },
    {
-    "company": "BookMyShow",
-    "why": "no careers feed; LinkedIn last checked 2026-12-29"
-   },
-   {
     "company": "eClinicalWorks",
     "why": "no careers feed; LinkedIn last checked 2026-12-30"
    },
@@ -466,7 +456,15 @@
    }
   ],
   "workday_requests": 242,
-  "rejected": 425
+  "rejected": 425,
+  "retried_at": "2027-01-02T00:56:25+00:00",
+  "retried_ok": [
+   "AIG",
+   "AllianceBernstein (Equitable)",
+   "FIS",
+   "Hitachi (Vantara, Payment Services)",
+   "Mastercard"
+  ]
  },
  "companies": [
   {
@@ -494,19 +492,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 4,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: no India facet; location filters: locationCountry (4 values), locationRegionStateProvince (5 values), locations (5 values) (cached filter)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "bf21a9e8",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 20.5,
-   "fail_streak": 1,
+   "requests": 9,
+   "secs": 51.0,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-29T17:51:18+00:00",
     "fetched": 0,
@@ -633,19 +633,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 20,
    "title_matches": 0,
    "matched": 0,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India (cached filter); read all 20 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "cf17677d",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 37.5,
-   "fail_streak": 1,
+   "requests": 1,
+   "secs": 2.0,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2027-01-01T17:58:40+00:00",
     "fetched": 1,
@@ -2193,25 +2195,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 56,
+   "title_matches": 2,
    "matched": 2,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
-   ],
+   "errors": [],
    "notes": [
-    "site failed today; showing 2 roles from the scan at 2027-01-01T17:58:52+00:00"
+    "workday: locations in [IND BNGL FL2-3 TWR 3, IND CHNN 32 A&B 3FL STE C-D, IND HRYN 402, IND HYDB 18-23 OB3, IND MUMB FL3, IND NOID C-25 SEC-62 TWR 1…] (cached filter); read all 56 India postings",
+    "answered on a later retry"
    ],
    "careers_url": null,
+   "filter_id": "82834e4e",
    "rejected_examples": [],
    "requests": 3,
-   "secs": 37.4,
-   "fail_streak": 1,
-   "carried": {
-    "from": "2027-01-01T17:58:52+00:00",
-    "roles": 2
-   },
+   "secs": 20.6,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-30T17:51:37+00:00",
     "fetched": 0,
@@ -2749,19 +2747,27 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
-   "title_matches": 0,
+   "status": "ok",
+   "fetched": 644,
+   "title_matches": 5,
    "matched": 2,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locationCountry=India; 651 India postings, no Pune/Mumbai filter found among: locationCountry (59 values) (cached filter)",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
-   "rejected_examples": [],
-   "requests": 36,
-   "secs": 172.0,
-   "fail_streak": 1,
+   "filter_id": "cf17677d",
+   "rejected_examples": [
+    "location: Data Engineer-65175 | Hyderabad, Telangana, India",
+    "location: Celonis Data Engineer | Bengaluru, Karnataka, India; Krakow, Lesser Poland, Poland",
+    "location: Enterprise Solutions Engineer (Data & Infrastructure) | Hyderabad, Telangana, India; Kolkata, West Bengal, India",
+    "location: Legal & Integrity Operations Developer & Data Analyst | Bengaluru, Karnataka, India",
+    "location: Service Manager - Databricks platform, AICC | Bengaluru, Karnataka, India"
+   ],
+   "requests": 47,
+   "secs": 123.9,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-31T07:51:19+00:00",
     "fetched": 2,
@@ -3460,19 +3466,21 @@
    "platforms": [
     "workday"
    ],
-   "status": "error",
-   "fetched": 0,
+   "status": "ok",
+   "fetched": 51,
    "title_matches": 0,
    "matched": 1,
-   "errors": [
-    "workday: RateLimited: 429 Too Many Requests after waiting 15 s"
+   "errors": [],
+   "notes": [
+    "workday: locations in [Gurgaon, India, Hyderabad, India, Pune, India, Vadodara, India] (cached filter); read all 51 India postings",
+    "answered on a later retry"
    ],
-   "notes": [],
    "careers_url": null,
+   "filter_id": "b200db81",
    "rejected_examples": [],
-   "requests": 2,
-   "secs": 18.3,
-   "fail_streak": 1,
+   "requests": 3,
+   "secs": 5.5,
+   "fail_streak": 0,
    "linkedin": {
     "checked_at": "2026-12-29T17:51:25+00:00",
     "fetched": 1,
